@@ -1,18 +1,17 @@
-# Unstable Archive
+# Unstable Universe Archive
 
-A fan-made Unstable SMP video archive built with React 18, Vite, plain JavaScript, and CSS variables.
+A dark-themed, searchable episode archive for Unstable SMP.
 
-## Run locally
-```bash
-npm install
-npm run dev
-```
-Build with `npm run build`; Vite outputs to `site/` for this repository's GitHub Pages branch deployment. The root `index.html` forwards visitors to the built site.
+## Features
+- 161 indexed episodes from the imported fan-maintained timeline snapshot
+- Story arc grouping
+- Search by title, creator, arc, or episode ID
+- Creator filter for Wemmbu, ParrotX2, SpokeIsHere, and FlameFrags
+- Direct links to original YouTube videos
+- Local watch-progress tracking in the browser
 
-## Add videos
-Edit only `src/data/videos.json`. Each entry has `id`, `title`, `creator`, `url`, `thumbnail`, `date` (ISO format recommended), and `tags` (array). The app derives search, creator/tag filters, and sorting from this file. The existing 163 episode entries were preserved and merged with additional unique videos in the repository feed snapshot.
+## Data and attribution
+Episode metadata and arc labels were imported from [unstable-atlas/timeline](https://github.com/unstable-atlas/timeline). That project credits the Unstable Universe Wiki and provides its own licensing/attribution information. This archive is an independent fan project and is not affiliated with the creators or server. The imported list is a snapshot and may not include uploads added after the source was updated.
 
-## Pages
-The Build Unstable Archive workflow builds the app and commits its `site/` output. Keep GitHub Pages configured for deploy from the `main` branch, root folder. The root page redirects to `/Unstable-smp-videos/site/`.
-
-Independent fan-made project; not affiliated with Mojang, the Unstable SMP, or its creators. Videos open on their original YouTube pages.
+## Run / publish
+Open `index.html` in a browser, or enable GitHub Pages for this repository (Settings → Pages → Deploy from a branch → `main` / `/(root)`).
