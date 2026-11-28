@@ -241,7 +241,7 @@ function enhanceNativeSelect(select){
  const label=document.createElement("span");label.className="dropdownLabel";
  const chevron=document.createElement("span");chevron.className="chevron";chevron.setAttribute("aria-hidden","true");chevron.textContent="⌄";
  trigger.append(label,chevron);
- select.classList.add("nativeSelectSource");
+ select.classList.add("nativeSelectSource");select.setAttribute("aria-hidden","true");select.tabIndex=-1;
  select.parentNode.insertBefore(root,select);
  root.append(select,trigger,menu);
  function rebuild(){
