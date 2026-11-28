@@ -100,20 +100,20 @@ const old=window.checkUpdates;if(typeof old==="function"){$("checkBtn").addEvent
 
 const summaryState={selected:null};
 function generatedOverview(e){
-const title=(e.title||"This episode").replace(/\\s+/g," ").trim();
+const title=(e.title||"This episode").replace(/\s+/g," ").trim();
 const arc=e.arc||"Unassigned";
 const creator=names[e.creator]||e.creator||"The creator";
 const t=title.toLowerCase();
 let focus="a major challenge on the Unstable SMP and how the creator responds to it";
-if(/\\b(war|battle|civil war|invasion|purge|vs\\b|versus)\\b/.test(t))focus="a major conflict between players or groups, told from this creator’s perspective";
-else if(/\\b(king|election|empire|civilization|army|law|kingdom)\\b/.test(t))focus="a struggle involving leadership, power, territory, or the organization of a group";
-else if(/\\b(hunted|assassin|bounty|killer|stalker|trapper)\\b/.test(t))focus="a pursuit in which the creator is being targeted or is tracking another player";
-else if(/\\b(explor|search|searching|finding|find|missing|vault|dimension|farlands|underworld|mist|lost)\\b/.test(t))focus="an expedition to investigate an unfamiliar place, locate something missing, or uncover a mystery";
-else if(/\\b(prison|escape|escaping|trapped|banished|prisoner)\\b/.test(t))focus="a survival challenge centered on confinement, escape, or exile";
-else if(/\\b(surviv|100 days|hardcore)\\b/.test(t))focus="a survival challenge under the server’s high-risk rules";
-else if(/\\b(revenge|destroy|saved|save|betray|expos|manipulat|stole|bankrupt|secret)\\b/.test(t))focus="a turning point involving a major plan, hidden information, or a change in the server’s balance";
-else if(/\\b(train|combat|strongest|tournament|pro)\\b/.test(t))focus="a test of combat skill, preparation, and the creator’s place among other players";
-else if(/\\b(built|build|created|create|made)\\b/.test(t))focus="the creation or development of a base, group, or civilization";
+if(/\b(war|battle|civil war|invasion|purge|vs\\b|versus)\b/.test(t))focus="a major conflict between players or groups, told from this creator’s perspective";
+else if(/\b(king|election|empire|civilization|army|law|kingdom)\b/.test(t))focus="a struggle involving leadership, power, territory, or the organization of a group";
+else if(/\b(hunted|assassin|bounty|killer|stalker|trapper)\b/.test(t))focus="a pursuit in which the creator is being targeted or is tracking another player";
+else if(/\b(explor|search|searching|finding|find|missing|vault|dimension|farlands|underworld|mist|lost)\b/.test(t))focus="an expedition to investigate an unfamiliar place, locate something missing, or uncover a mystery";
+else if(/\b(prison|escape|escaping|trapped|banished|prisoner)\b/.test(t))focus="a survival challenge centered on confinement, escape, or exile";
+else if(/\b(surviv|100 days|hardcore)\b/.test(t))focus="a survival challenge under the server’s high-risk rules";
+else if(/\b(revenge|destroy|saved|save|betray|expos|manipulat|stole|bankrupt|secret)\b/.test(t))focus="a turning point involving a major plan, hidden information, or a change in the server’s balance";
+else if(/\b(train|combat|strongest|tournament|pro)\b/.test(t))focus="a test of combat skill, preparation, and the creator’s place among other players";
+else if(/\b(built|build|created|create|made)\b/.test(t))focus="the creation or development of a base, group, or civilization";
 const arcNotes={
 "Exploit Arc":"The early storyline is associated with unusual exploits, duplicated resources, and the advantages they create.",
 "Empire Arc":"This part of the story follows competing powers and the rise, expansion, or collapse of influential groups.",
