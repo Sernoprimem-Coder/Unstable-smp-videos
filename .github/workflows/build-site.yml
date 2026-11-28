@@ -2,7 +2,7 @@ name: Build Unstable Archive
 on:
   push:
     branches: [main]
-    paths: ['src/**','app/**','package.json','vite.config.js','index.html','.github/workflows/build-site.yml']
+    paths: ['src/**','app/**','package.json','vite.config.js','.github/workflows/build-site.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -23,5 +23,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f site
+          cp site/index.html index.html
+          git add -f site index.html
           git diff --cached --quiet || (git commit -m "Build Unstable Archive site" && git push)
