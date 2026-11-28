@@ -336,6 +336,6 @@ function initializeArchiveDropdowns(){
 }
 initializeArchiveDropdowns();
 
-renderWiki();renderMap();
+window.addEventListener("archive:watched-change",()=>refresh());renderWiki();renderMap();
 refresh();
 })();
