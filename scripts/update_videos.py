@@ -59,6 +59,23 @@ def normalize_entry(entry, creator, source):
     title = (entry.get("title") or "").strip()
     if not title:
         return None
+    duration = entry.get("duration")
+    try:
+        duration_seconds = int(float(duration)) if duration is not None else None
+    except (TypeError, ValueError):
+        duration_seconds = None
+    chapters = []
+    for chapter in entry.get("chapters") or []:
+        try:
+            start_time = float(chapter.get("start_time"))
+        except (TypeError, ValueError, AttributeError):
+            continue
+        chapter_title = str(chapter.get("title") or "").strip()
+        if start_time >= 0 and chapter_title:
+            chapters.append({
+                "start_time": int(start_time),
+                "title": chapter_title,
+            })
     return {
         "id": "YT-" + video_id,
         "videoId": video_id,
@@ -68,6 +85,8 @@ def normalize_entry(entry, creator, source):
         "url": "https://www.youtube.com/watch?v=" + video_id,
         "thumbnail": "https://i.ytimg.com/vi/" + video_id + "/hqdefault.jpg",
         "description": (entry.get("description") or "")[:12000],
+        "durationSeconds": duration_seconds,
+        "chapters": chapters,
         "source": source,
     }
 
@@ -157,6 +176,10 @@ def enrich_missing_dates(items):
                     item["date"] = enriched["date"]
                 if enriched.get("description"):
                     item["description"] = enriched["description"]
+                if enriched.get("durationSeconds"):
+                    item["durationSeconds"] = enriched["durationSeconds"]
+                if enriched.get("chapters"):
+                    item["chapters"] = enriched["chapters"]
     return items
 
 def is_story_video(item):
