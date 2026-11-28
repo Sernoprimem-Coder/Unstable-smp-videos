@@ -11,7 +11,7 @@ def get(url):
 
 def resolve_channel_id(handle):
     page=get("https://www.youtube.com/"+handle).decode("utf-8","ignore")
-    for pattern in (r'"channelId"\\s*:\\s*"(UC[A-Za-z0-9_-]{22})"', r'<meta itemprop="channelId" content="(UC[A-Za-z0-9_-]{22})"'):
+    for pattern in (r'"channelId"\s*:\s*"(UC[A-Za-z0-9_-]{22})"', r'<meta itemprop="channelId" content="(UC[A-Za-z0-9_-]{22})"'):
         match=re.search(pattern,page)
         if match: return match.group(1)
     raise RuntimeError("Could not resolve channel ID for "+handle)
@@ -30,7 +30,7 @@ def full_channel_uploads(handle,creator):
 
 def rss_fallback(handle,creator):
     page=get("https://www.youtube.com/"+handle).decode("utf-8","ignore")
-    match=re.search(r'"channelId"\\s*:\\s*"(UC[A-Za-z0-9_-]{22})"',page)
+    match=re.search(r'"channelId"\s*:\s*"(UC[A-Za-z0-9_-]{22})"',page)
     if not match: raise RuntimeError("Cannot resolve RSS channel ID for "+handle)
     root=ET.fromstring(get("https://www.youtube.com/feeds/videos.xml?channel_id="+match.group(1))); found=[]
     for entry in root.findall("atom:entry",NS):
@@ -57,5 +57,5 @@ terms=("unstable smp","unstable universe","unstable server","unstable")
 story=[{k:v for k,v in x.items() if k!="source"}|{"arc":"Needs arc review"} for x in all_uploads if any(t in x["title"].lower() for t in terms)]
 counts={creator:sum(1 for v in all_uploads if v["creator"]==creator) for creator in CHANNELS}
 out={"checkedAt":datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),"creatorVideos":all_uploads[:24],"allUploads":all_uploads,"storyVideos":story,"videos":story,"channelCounts":counts,"errors":errors}
-Path("latest.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+Path("latest.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print("All uploads:",len(all_uploads),"channel counts:",counts,"errors:",errors)
