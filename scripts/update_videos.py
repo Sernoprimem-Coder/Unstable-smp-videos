@@ -210,7 +210,8 @@ unique = {}
 for item in all_uploads:
     unique[item["videoId"]] = item
 all_uploads = list(unique.values())
-all_uploads = enrich_missing_dates(all_uploads)
+# Enrich only likely story episodes, not every ordinary creator upload.
+enrich_missing_dates([item for item in all_uploads if is_story_video(item)])
 all_uploads = sorted(
     unique.values(),
     key=lambda item: (item.get("date") or "", item.get("title") or ""),
