@@ -225,6 +225,8 @@ function enhanceExistingDropdowns(){
   root.dataset.dropdownReady="yes";
   const menuId=menu.id||dropdownId("archive-listbox");menu.id=menuId;
   trigger.setAttribute("role","combobox");trigger.setAttribute("aria-haspopup","listbox");trigger.setAttribute("aria-controls",menuId);trigger.setAttribute("aria-expanded",String(!menu.hidden));
+  if(root.id==="creatorPicker")trigger.setAttribute("aria-label","Filter episodes by creator");
+  if(root.id==="sortPicker")trigger.setAttribute("aria-label","Sort archived episodes");
   menu.setAttribute("role","listbox");menu.setAttribute("aria-label",trigger.textContent.trim());
   menu.querySelectorAll("button[data-value]").forEach(option=>option.setAttribute("role","option"));
   syncDropdown(root);
@@ -238,6 +240,7 @@ function enhanceNativeSelect(select){
  menu.id=dropdownId("archive-listbox");
  if(select.getAttribute("aria-label"))menu.setAttribute("aria-label",select.getAttribute("aria-label"));
  const trigger=document.createElement("button");trigger.type="button";trigger.className="selectTrigger";trigger.setAttribute("role","combobox");trigger.setAttribute("aria-haspopup","listbox");trigger.setAttribute("aria-controls",menu.id);trigger.setAttribute("aria-expanded","false");
+ if(select.getAttribute("aria-label"))trigger.setAttribute("aria-label",select.getAttribute("aria-label"));
  const label=document.createElement("span");label.className="dropdownLabel";
  const chevron=document.createElement("span");chevron.className="chevron";chevron.setAttribute("aria-hidden","true");chevron.textContent="⌄";
  trigger.append(label,chevron);
