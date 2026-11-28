@@ -1,5 +1,5 @@
-const CACHE="unstable-archive-v43";
-const CORE=["./","./index.html","./features.js","./arabic.js","./manifest.webmanifest","./icon.svg"];
+const CACHE="unstable-archive-v41";
+const CORE=["./","./index.html","./features.js","./manifest.webmanifest","./icon.svg"];
 self.addEventListener("install",event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(CORE);await self.skipWaiting();})()));
 self.addEventListener("activate",event=>event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(key=>key.startsWith("unstable-archive-")&&key!==CACHE).map(key=>caches.delete(key)));await self.clients.claim();})()));
 async function networkFirst(request,isNavigation=false){const cache=await caches.open(CACHE);try{const response=await fetch(request,{cache:"no-store"});if(response&&response.ok)await cache.put(request,response.clone());return response;}catch(error){const cached=await cache.match(request);if(cached)return cached;if(isNavigation){const home=await cache.match("./index.html")||await cache.match("./");if(home)return home;}throw error;}}
