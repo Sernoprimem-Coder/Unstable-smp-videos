@@ -1,66 +1,212 @@
-import json, re, subprocess, sys, urllib.request, xml.etree.ElementTree as ET
+import json
+import re
+import subprocess
+import sys
+import urllib.request
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 
-CHANNELS = {"Wemmbu":"@wemmbumc", "ParrotX2":"@ParrotX2", "SpokeIsHere":"@Spokeishere", "FlameFrags":"@FlameFragsMC"}
-NS = {"atom":"http://www.w3.org/2005/Atom", "media":"http://search.yahoo.com/mrss/", "yt":"http://www.youtube.com/xml/schemas/2015"}
+CHANNELS = {
+    "Wemmbu": "@wemmbumc",
+    "ParrotX2": "@ParrotX2",
+    "SpokeIsHere": "@Spokeishere",
+    "FlameFrags": "@FlameFragsMC",
+}
+NS = {
+    "atom": "http://www.w3.org/2005/Atom",
+    "yt": "http://www.youtube.com/xml/schemas/2015",
+}
 
 def get(url):
-    req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 UnstableArchiveBot/2.0"})
-    with urllib.request.urlopen(req,timeout=30) as response: return response.read()
+    request = urllib.request.Request(
+        url,
+        headers={"User-Agent": "Mozilla/5.0 UnstableArchiveBot/3.0"},
+    )
+    with urllib.request.urlopen(request, timeout=35) as response:
+        return response.read()
 
 def resolve_channel_id(handle):
-    page=get("https://www.youtube.com/"+handle).decode("utf-8","ignore")
-    for pattern in (r'"channelId"\s*:\s*"(UC[A-Za-z0-9_-]{22})"', r'<meta itemprop="channelId" content="(UC[A-Za-z0-9_-]{22})"'):
-        match=re.search(pattern,page)
-        if match: return match.group(1)
-    raise RuntimeError("Could not resolve channel ID for "+handle)
+    page = get("https://www.youtube.com/" + handle).decode("utf-8", "ignore")
+    patterns = (
+        r'"channelId"\s*:\s*"(UC[A-Za-z0-9_-]{22})"',
+        r'"externalId"\s*:\s*"(UC[A-Za-z0-9_-]{22})"',
+        r'<meta itemprop="channelId" content="(UC[A-Za-z0-9_-]{22})"',
+    )
+    for pattern in patterns:
+        match = re.search(pattern, page)
+        if match:
+            return match.group(1)
+    raise RuntimeError("Could not resolve the official channel ID for " + handle)
 
-def full_channel_uploads(handle,creator):
-    found=[]
-    # Scan Videos, Shorts and Streams separately; deduplicate by video ID below.
-    for tab in ("videos","shorts","streams"):
-        url="https://www.youtube.com/"+handle+"/"+tab
-        cmd=[sys.executable,"-m","yt_dlp","--dump-single-json","--no-warnings","--ignore-errors",url]
-        raw=subprocess.check_output(cmd,text=True,stderr=subprocess.PIPE,timeout=420)
-        data=json.loads(raw)
-        for entry in data.get("entries") or []:
-            if not entry or not entry.get("id"): continue
-            vid=entry["id"]; uploaded=entry.get("upload_date") or ""
-            if not uploaded and entry.get("timestamp"):
-                uploaded=datetime.fromtimestamp(entry["timestamp"],timezone.utc).strftime("%Y%m%d")
-            date=(uploaded[:4]+"-"+uploaded[4:6]+"-"+uploaded[6:8]) if len(uploaded)==8 else ""
-            found.append({"id":"YT-"+vid,"videoId":vid,"title":(entry.get("title") or "Untitled video").strip(),"creator":creator,"date":date,"url":"https://www.youtube.com/watch?v="+vid,"thumbnail":"https://i.ytimg.com/vi/"+vid+"/hqdefault.jpg","description":(entry.get("description") or "")[:12000],"source":"public YouTube "+tab+" tab"})
-    if not found: raise RuntimeError("No public videos returned for "+handle)
-    return found
-def rss_fallback(handle,creator):
-    page=get("https://www.youtube.com/"+handle).decode("utf-8","ignore")
-    match=re.search(r'"channelId"\s*:\s*"(UC[A-Za-z0-9_-]{22})"',page)
-    if not match: raise RuntimeError("Cannot resolve RSS channel ID for "+handle)
-    root=ET.fromstring(get("https://www.youtube.com/feeds/videos.xml?channel_id="+match.group(1))); found=[]
-    for entry in root.findall("atom:entry",NS):
-        vid=entry.findtext("yt:videoId",default="",namespaces=NS)
-        if not vid: continue
-        found.append({"id":"YT-"+vid,"videoId":vid,"title":entry.findtext("atom:title",default="",namespaces=NS).strip(),"creator":creator,"date":entry.findtext("atom:published",default="",namespaces=NS)[:10],"url":"https://www.youtube.com/watch?v="+vid,"thumbnail":"https://i.ytimg.com/vi/"+vid+"/hqdefault.jpg","source":"RSS fallback: latest feed window only"})
-    return found
+def normalize_entry(entry, creator, source):
+    video_id = entry.get("id") or entry.get("url")
+    if not video_id:
+        return None
+    video_id = str(video_id).split("v=")[-1].split("&")[0]
+    if len(video_id) != 11:
+        return None
+    uploaded = entry.get("upload_date") or ""
+    if not uploaded and entry.get("timestamp"):
+        uploaded = datetime.fromtimestamp(
+            entry["timestamp"], timezone.utc
+        ).strftime("%Y%m%d")
+    if len(uploaded) == 8 and uploaded.isdigit():
+        date = uploaded[:4] + "-" + uploaded[4:6] + "-" + uploaded[6:8]
+    else:
+        date = (entry.get("published") or "")[:10]
+    title = (entry.get("title") or "").strip()
+    if not title:
+        return None
+    return {
+        "id": "YT-" + video_id,
+        "videoId": video_id,
+        "title": title,
+        "creator": creator,
+        "date": date,
+        "url": "https://www.youtube.com/watch?v=" + video_id,
+        "thumbnail": "https://i.ytimg.com/vi/" + video_id + "/hqdefault.jpg",
+        "description": (entry.get("description") or "")[:12000],
+        "source": source,
+    }
 
-all_uploads=[]; errors={}
-for creator,handle in CHANNELS.items():
-    try: found=full_channel_uploads(handle,creator)
-    except Exception as error:
+def scan_channel_tabs(handle, creator):
+    found = {}
+    errors = {}
+    # A failure on Shorts or Streams must not discard successful Videos results.
+    for tab in ("videos", "shorts", "streams"):
+        url = "https://www.youtube.com/" + handle + "/" + tab
+        command = [
+            sys.executable, "-m", "yt_dlp",
+            "--dump-single-json", "--no-warnings", "--ignore-errors",
+            "--flat-playlist", "--playlist-end", "100", url,
+        ]
         try:
-            found=rss_fallback(handle,creator)
-            errors[creator]="Full channel scan failed; limited RSS fallback used: "+str(error)[:180]
-        except Exception as rss_error:
-            errors[creator]="Full scan: "+str(error)[:120]+" | RSS: "+str(rss_error)[:120]
-            continue
-    all_uploads.extend(found)
+            raw = subprocess.check_output(
+                command, text=True, stderr=subprocess.PIPE, timeout=240
+            )
+            data = json.loads(raw)
+            entries = data.get("entries") or []
+            for entry in entries:
+                if not entry:
+                    continue
+                item = normalize_entry(entry, creator, "YouTube " + tab + " tab")
+                if item:
+                    found[item["videoId"]] = item
+            if not entries:
+                errors[tab] = "No public entries returned"
+        except Exception as error:
+            errors[tab] = str(error).replace("\n", " ")[:220]
+    return list(found.values()), errors
 
-unique={v["url"]:v for v in all_uploads}
-all_uploads=sorted(unique.values(),key=lambda v:(v.get("date") or "",v["title"]),reverse=True)
-terms=("unstable smp","unstable universe","unstable server","unstable")
-story=[{k:v for k,v in x.items() if k not in ("source","description")}|{"arc":"Needs arc review"} for x in all_uploads if any(t in (x["title"]+" "+x.get("description","")).lower() for t in terms)]
-counts={creator:sum(1 for v in all_uploads if v["creator"]==creator) for creator in CHANNELS}
-out={"checkedAt":datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),"creatorVideos":story[:24],"storyVideos":story,"videos":story,"channelCounts":counts,"errors":errors}
-Path("latest.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-print("All uploads:",len(all_uploads),"channel counts:",counts,"errors:",errors)
+def rss_fallback(handle, creator):
+    channel_id = resolve_channel_id(handle)
+    root = ET.fromstring(get(
+        "https://www.youtube.com/feeds/videos.xml?channel_id=" + channel_id
+    ))
+    found = []
+    for entry in root.findall("atom:entry", NS):
+        video_id = entry.findtext("yt:videoId", default="", namespaces=NS)
+        if not video_id:
+            continue
+        title = entry.findtext("atom:title", default="", namespaces=NS).strip()
+        published = entry.findtext("atom:published", default="", namespaces=NS)
+        item = normalize_entry(
+            {"id": video_id, "title": title, "published": published},
+            creator,
+            "Official YouTube channel RSS",
+        )
+        if item:
+            found.append(item)
+    return found
+
+def is_story_video(item):
+    text = (item.get("title", "") + " " + item.get("description", "")).lower()
+    # Do not match the word "unstable" by itself; require the SMP/server context.
+    return bool(re.search(
+        r"\bunstable\s*(?:smp|server|universe)\b", text
+    ))
+
+previous = {}
+try:
+    previous = json.loads(Path("latest.json").read_text(encoding="utf-8"))
+except Exception:
+    previous = {}
+
+all_uploads = []
+channel_status = {}
+errors = {}
+
+for creator, handle in CHANNELS.items():
+    uploads, tab_errors = scan_channel_tabs(handle, creator)
+    method = "full channel tabs"
+    ok = bool(uploads)
+    if not uploads:
+        try:
+            uploads = rss_fallback(handle, creator)
+            method = "official channel RSS (latest-feed window only)"
+            ok = bool(uploads)
+        except Exception as error:
+            tab_errors["rss"] = str(error).replace("\n", " ")[:240]
+    if not uploads:
+        # Preserve known items for a failed channel, but mark them as cached and
+        # never represent them as a successful live scan.
+        cached = [
+            item for item in previous.get("storyVideos", [])
+            if item.get("creator") == creator
+        ]
+        uploads = [dict(item, source="cached previous feed") for item in cached]
+    for item in uploads:
+        all_uploads.append(item)
+    channel_status[creator] = {
+        "ok": ok,
+        "method": method if ok else "cached only / unavailable",
+        "itemsFound": len(uploads),
+        "tabErrors": tab_errors,
+    }
+    if tab_errors:
+        errors[creator] = tab_errors
+
+unique = {}
+for item in all_uploads:
+    unique[item["videoId"]] = item
+all_uploads = sorted(
+    unique.values(),
+    key=lambda item: (item.get("date") or "", item.get("title") or ""),
+    reverse=True,
+)
+
+story = []
+for item in all_uploads:
+    if not is_story_video(item):
+        continue
+    clean = {key: value for key, value in item.items()
+             if key not in ("source", "description")}
+    clean["arc"] = "Needs arc review"
+    story.append(clean)
+
+counts = {
+    creator: sum(1 for item in all_uploads if item["creator"] == creator)
+    for creator in CHANNELS
+}
+output = {
+    "checkedAt": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+    "creatorVideos": story[:24],
+    "storyVideos": story,
+    "videos": story,
+    "channelCounts": counts,
+    "channelStatus": channel_status,
+    "errors": errors,
+    "rules": {
+        "creatorAttribution": "Official channel handle that supplied the video",
+        "storyFilter": "Title or description must mention Unstable SMP, Unstable Server, or Unstable Universe",
+        "liveWindowDays": 45,
+    },
+}
+Path("latest.json").write_text(
+    json.dumps(output, ensure_ascii=False, indent=2) + "\n",
+    encoding="utf-8",
+)
+print("Story videos:", len(story))
+print("Channel counts:", counts)
+print("Channel status:", json.dumps(channel_status, ensure_ascii=False))
