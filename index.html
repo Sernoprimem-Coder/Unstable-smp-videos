@@ -62,4 +62,5 @@ window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installProm
 $("installBtn").addEventListener("click",async()=>{if(!installPrompt){alert("On Android, open your browser menu ⋮ and choose Install app or Add to Home screen.");return}installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;$("installBtn").hidden=true});
 if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
 updateProgress();render();checkUpdates();
-</script></body></html>
+</script><script src="./features.js"></script>
+</body></html>
