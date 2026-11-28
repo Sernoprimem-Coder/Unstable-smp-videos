@@ -2,6 +2,7 @@ import json, re, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 CHANNELS={"Wemmbu":"@wemmbumc","ParrotX2":"@ParrotX2","SpokeIsHere":"@Spokeishere","FlameFrags":"@FlameFragsMC"}
+CHANNEL_IDS={"SpokeIsHere":"UCk2uxbWi5py_iJXaEsh2YRA"}
 NS={"atom":"http://www.w3.org/2005/Atom","media":"http://search.yahoo.com/mrss/","yt":"http://www.youtube.com/xml/schemas/2015"}
 def get(url):
  req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 UnstableArchiveBot/1.1"})
@@ -15,7 +16,7 @@ def channel_id(handle):
 videos=[];errors={}
 for creator,handle in CHANNELS.items():
  try:
-  cid=channel_id(handle);root=ET.fromstring(get("https://www.youtube.com/feeds/videos.xml?channel_id="+cid))
+  cid=CHANNEL_IDS.get(creator) or channel_id(handle);root=ET.fromstring(get("https://www.youtube.com/feeds/videos.xml?channel_id="+cid))
   for e in root.findall("atom:entry",NS):
    title=e.findtext("atom:title",default="",namespaces=NS).strip()
    desc=e.findtext("media:group/media:description",default="",namespaces=NS)
