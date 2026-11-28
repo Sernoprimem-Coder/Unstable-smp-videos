@@ -488,6 +488,36 @@ body .navlinks{min-width:0!important;max-width:100%!important;overflow-x:auto!im
 }
 </style>
 
+<style id="archive-tablet-video-grid-v38">
+/* Tablet-only video grid repair. Mobile and desktop layouts remain unchanged. */
+@media (min-width:768px) and (max-width:899px){
+ body #episodeList .cards{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))!important;gap:16px!important;grid-auto-rows:1fr!important;align-items:stretch!important;width:100%!important}
+ body #episodeList .cards>.video{grid-column:auto!important;width:100%!important;max-width:none!important;min-width:0!important;height:100%!important;display:flex!important;flex-direction:column!important;margin:0!important}
+ body #episodeList .cards>.video .thumb{display:block!important;width:100%!important;height:auto!important;min-height:0!important;aspect-ratio:16/9!important;flex:0 0 auto!important;overflow:hidden!important}
+ body #episodeList .cards>.video .thumb img{display:block!important;width:100%!important;height:100%!important;aspect-ratio:16/9!important;object-fit:cover!important}
+ body #episodeList .cards>.video .vbody{display:flex!important;flex:1 1 auto!important;flex-direction:column!important;width:100%!important;min-width:0!important;box-sizing:border-box!important}
+}
+@media (min-width:900px) and (max-width:1180px){
+ body #episodeList .cards{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important;grid-auto-rows:1fr!important;align-items:stretch!important;width:100%!important}
+ body #episodeList .cards>.video{grid-column:auto!important;width:100%!important;max-width:none!important;min-width:0!important;height:100%!important;display:flex!important;flex-direction:column!important;margin:0!important}
+ body #episodeList .cards>.video .thumb{display:block!important;width:100%!important;height:auto!important;min-height:0!important;aspect-ratio:16/9!important;flex:0 0 auto!important;overflow:hidden!important}
+ body #episodeList .cards>.video .thumb img{display:block!important;width:100%!important;height:100%!important;aspect-ratio:16/9!important;object-fit:cover!important}
+ body #episodeList .cards>.video .vbody{display:flex!important;flex:1 1 auto!important;flex-direction:column!important;width:100%!important;min-width:0!important;box-sizing:border-box!important}
+}
+@media (min-width:768px) and (max-width:1180px){
+ body #episodeList .video .byline{display:flex!important;align-items:center!important;flex-wrap:wrap!important;gap:5px 8px!important;min-width:0!important}
+ body #episodeList .video .vbody h4{display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:2!important;overflow:hidden!important;text-overflow:ellipsis!important;min-height:2.8em!important;line-height:1.4!important;overflow-wrap:anywhere!important;margin:8px 0!important}
+ body #episodeList .video .vfoot{display:flex!important;flex-wrap:wrap!important;align-items:center!important;justify-content:space-between!important;gap:8px!important;margin-top:auto!important;padding-top:10px!important;min-width:0!important}
+ body #episodeList .video .vfoot .tag{white-space:normal!important;overflow-wrap:anywhere!important;max-width:100%!important}
+ body #episodeList .video .vfoot .watched{flex:0 1 auto!important;min-width:0!important;min-height:44px!important;height:auto!important;white-space:normal!important;overflow-wrap:normal!important;padding:10px 12px!important}
+ body #archiveExtras #favourites,body #archiveExtras #continueList{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))!important;grid-auto-rows:1fr!important;align-items:stretch!important;gap:16px!important;width:100%!important}
+ body #archiveExtras #favourites>.extraItem,body #archiveExtras #continueList>.extraItem{grid-column:auto!important;width:100%!important;max-width:none!important;min-width:0!important;height:100%!important;display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:10px!important}
+ body #archiveExtras #favourites>.extraItem img,body #archiveExtras #continueList>.extraItem img{display:block!important;width:100%!important;max-width:100%!important;flex:0 0 auto!important;aspect-ratio:16/9!important;height:auto!important;object-fit:cover!important}
+ body #archiveExtras #favourites>.extraItem>span:first-of-type,body #archiveExtras #continueList>.extraItem>span:first-of-type{display:block!important;flex:1 1 auto!important;min-width:0!important}
+ body #archiveExtras #favourites>.extraItem .extraPill,body #archiveExtras #continueList>.extraItem .extraPill{align-self:flex-start!important;margin-top:auto!important;white-space:nowrap!important}
+}
+</style>
+
 </head><body>
 <div class="topbar"><nav class="wrap nav"><a class="brand" href="#"><span class="brandMark">✦</span><span>UNSTABLE <em>ARCHIVE</em></span></a><div class="navlinks"><a href="#about">ABOUT</a><a href="#creators">CREATORS</a><a href="#storytools">STORY</a><a href="#wiki">WIKI</a><a href="#worldatlas">MAPS</a><a href="#episodes">EPISODES</a><a href="#videosummaries">SUMMARIES</a><a href="#myarchive">MY ARCHIVE</a><a href="#newcalendar">UPDATES</a></div><button class="install" id="installBtn" hidden>INSTALL APP</button></nav></div>
 <header class="wrap hero"><div><div class="eyebrow">Unofficial fan-made story database</div><h1>ONE WORLD.<br><span>COUNTLESS</span><br>STORIES.</h1><p class="heroCopy">Follow the Unstable SMP from every creator perspective. Explore the episode timeline, story arcs, wiki, world atlas and your own watch progress — all in one organised archive.</p><div class="heroActions"><a class="btn gold" href="#episodes">Explore episodes ↗</a><a class="btn" href="#storytools">Explore the story</a></div></div><a class="heroVisual" id="heroLink" href="https://www.youtube.com/watch?v=qvR50Jh7OmU" target="_blank" rel="noopener"><img id="heroImg" src="https://img.youtube.com/vi/qvR50Jh7OmU/maxresdefault.jpg" alt="Featured Unstable SMP episode"><div class="heroCaption"><small>FEATURED STORY · SPOKE</small><h2>10,000 Players Simulate WORLD WAR in Minecraft</h2><p>Featured episode · Open on YouTube</p></div></a></header>
