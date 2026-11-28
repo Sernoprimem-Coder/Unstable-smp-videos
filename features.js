@@ -13,7 +13,7 @@ style.textContent+=".timelineControls{display:grid;grid-template-columns:1fr 1fr
 style.textContent+=".extraGrid{align-items:stretch}.extraGrid>.extraCard{align-self:stretch;justify-self:stretch;width:100%;height:auto;box-sizing:border-box}";
 style.textContent+=".extraGrid{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));align-items:start;grid-auto-rows:min-content}.extraGrid>.extraCard{width:100%;min-width:0;align-self:start;height:auto}";
 style.textContent+=".appEpisodePick{width:100%;font:inherit;color:inherit;text-align:left;cursor:pointer;text-decoration:none}.appEpisodePick:hover{border-color:#d7b76d;background-color:#ffffff0d}.appEpisodeModal{position:fixed;z-index:9999;inset:0;display:grid;place-items:center;padding:18px;background:#03080edb;backdrop-filter:blur(10px)}.appEpisodeModal[hidden]{display:none}.appEpisodeDialog{position:relative;width:min(100%,560px);max-height:min(88vh,780px);overflow:auto;padding:18px;border:1px solid #80683e;border-radius:20px;background:linear-gradient(145deg,#192b3b,#0c151f);box-shadow:0 28px 90px #000b}.appEpisodeImage{display:block;width:100%;max-height:280px;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:#101e2b}.appEpisodeMeta{margin-top:14px;color:#e7c477;font-size:10px;font-weight:850;letter-spacing:.07em}.appEpisodeDialog h2{margin:7px 38px 8px 0;font-size:clamp(19px,4vw,25px);line-height:1.25}.appEpisodeDescription{color:#bac8d2;font-size:12px;line-height:1.75}.appEpisodeActions{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}.appEpisodeClose{position:absolute;top:27px;right:27px;width:38px;height:38px;border:1px solid #ffffff55;border-radius:50%;background:#07111dcc;color:white;font-size:25px;line-height:1;cursor:pointer}.appEpisodeCloseBottom{cursor:pointer}.appEpisodeWatch{text-decoration:none}@media(max-width:520px){.appEpisodeModal{padding:10px}.appEpisodeDialog{padding:13px;border-radius:15px}.appEpisodeImage{max-height:205px}.appEpisodeActions>*{flex:1;min-width:0}.appEpisodeClose{top:20px;right:20px}}";
-document.head.append(style);
+style.textContent+="\n.customSelect{position:relative;min-width:0}\n.customSelect .selectTrigger{box-sizing:border-box;width:100%;min-height:45px;height:45px;display:flex;align-items:center;justify-content:flex-start;gap:10px;padding:10px 12px;border:1px solid #3a5062;border-radius:10px;background:#0a141e;color:#eaf1f7;font:inherit;font-size:11px;font-weight:800;text-align:left;cursor:pointer;touch-action:manipulation}\n.customSelect .selectTrigger:hover{border-color:#7b6946}\n.customSelect .selectTrigger:focus-visible{outline:0;border-color:#edc879;box-shadow:0 0 0 3px #edc87925}\n.customSelect.open .selectTrigger,.customSelect.is-open .selectTrigger{border-color:#edc879}\n.customSelect .chevron{margin-left:auto;flex:0 0 auto;color:#edc879;transition:transform .18s ease}\n.customSelect.open .chevron,.customSelect.is-open .chevron{transform:rotate(180deg)}\n.customSelect .selectMenu{position:absolute;top:calc(100% + 7px);left:0;right:0;z-index:1000;box-sizing:border-box;width:100%;max-height:min(300px,55vh);overflow-y:auto;overscroll-behavior:contain;padding:6px;border:1px solid #edc879;border-radius:12px;background:#142333;box-shadow:0 18px 40px #000b}\n.customSelect.opensAbove .selectMenu{top:auto;bottom:calc(100% + 7px)}\n.customSelect .selectMenu[hidden]{display:none}\n.customSelect .selectMenu button{box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:44px;padding:10px 11px;border:0;border-radius:8px;background:transparent;color:#eaf1f7;font:inherit;font-size:11px;text-align:left;cursor:pointer;white-space:normal}\n.customSelect .selectMenu button:hover,.customSelect .selectMenu button:focus-visible,.customSelect .selectMenu button.selected,.customSelect .selectMenu button[aria-selected=\"true\"]{outline:0;background:#3a301f;color:#ffdf9a}\n.customSelect .selectMenu button[aria-selected=\"true\"]::after{content:\"✓\";flex:0 0 auto;color:#edc879;font-size:14px;font-weight:900}\n.customSelect.nativeSelectPicker{width:100%;min-width:0}\n.customSelect .nativeSelectSource{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important;opacity:0!important;pointer-events:none!important}\n@media(hover:none){.customSelect .selectMenu button{min-height:46px}}\n";document.head.append(style);
 const wrap=document.createElement("div");wrap.id="archiveExtras";wrap.innerHTML=
 '<section class="section" id="storytools"><div class="sectionHead"><div><div class="eyebrow">Explore beyond episodes</div><h2>Story explorer</h2><p>Arc guide, upload timeline, creator connections and lore search.</p></div></div><div class="extraGrid">'+
 '<article class="extraCard featuredInvisibleArc"><div class="featuredArcKicker">FEATURED STORY ARC · SPOKE POV</div><h3>The Invisible Mafia Arc — Spoke’s Complete Perspective</h3><p>The full Mafia storyline collected from Spoke’s point of view. This is the only featured arc card in this section.</p><div id="arcDirectory" class="extraList"></div></article>'+
@@ -167,6 +167,156 @@ function renderRelationship(){const key=$("relationshipCharacter").value,r=relat
 $("timelineCreator").addEventListener("change",()=>{$("timelineMore").dataset.limit="12";renderStoryTimeline()});$("timelineSearch").addEventListener("input",()=>{$("timelineMore").dataset.limit="12";renderStoryTimeline()});$("timelineMore").addEventListener("click",()=>{$("timelineMore").dataset.limit=String(Number($("timelineMore").dataset.limit||12)+12);renderStoryTimeline()});$("relationshipCharacter").addEventListener("change",renderRelationship);
 $("summarySearch").addEventListener("input",()=>{summaryState.selected=null;renderSummaries()});$("summaryCreator").addEventListener("change",()=>{summaryState.selected=null;renderSummaries()});$("summaryArc").addEventListener("change",()=>{summaryState.selected=null;renderSummaries()});$("summaryResults").addEventListener("click",e=>{const b=e.target.closest("[data-summary-id]");if(!b)return;summaryState.selected=b.dataset.summaryId;renderSummaries()});
 const store=(key,fallback)=>readStore(key,fallback),save=(key,value)=>localStorage.setItem(key,JSON.stringify(value));
+
+/* One shared dropdown system for the archive filters and every feature filter. */
+const dropdownId=(prefix)=>prefix+"-"+Math.random().toString(36).slice(2,9);
+function dropdownOptions(root){
+ const menu=root.querySelector(".selectMenu");
+ if(!menu)return [];
+ return [...menu.querySelectorAll('[role="option"],button[data-value]')];
+}
+function dropdownClose(root,restoreFocus=false){
+ if(!root)return;
+ const menu=root.querySelector(".selectMenu"),trigger=root.querySelector(".selectTrigger");
+ if(menu)menu.hidden=true;
+ root.classList.remove("open","is-open","opensAbove");
+ if(trigger)trigger.setAttribute("aria-expanded","false");
+ if(restoreFocus&&trigger)trigger.focus();
+}
+function dropdownOpen(root,focusChoice=false){
+ if(!root)return;
+ document.querySelectorAll(".customSelect").forEach(other=>{if(other!==root)dropdownClose(other)});
+ const menu=root.querySelector(".selectMenu"),trigger=root.querySelector(".selectTrigger");
+ if(!menu||!trigger)return;
+ menu.hidden=false;
+ root.classList.add("open","is-open");
+ const rect=trigger.getBoundingClientRect();
+ const options=dropdownOptions(root);
+ const estimated=Math.min(300,options.length*46+14);
+ root.classList.toggle("opensAbove",(window.innerHeight-rect.bottom)<estimated && rect.top>(window.innerHeight-rect.bottom));
+ trigger.setAttribute("aria-expanded","true");
+ if(focusChoice){
+  const selected=options.find(o=>o.getAttribute("aria-selected")==="true")||options[0];
+  if(selected)selected.focus();
+ }
+}
+function syncDropdown(root){
+ const menu=root.querySelector(".selectMenu"),trigger=root.querySelector(".selectTrigger");
+ if(!menu||!trigger)return;
+ const source=root.querySelector("select.nativeSelectSource");
+ const current=source?source.value:(trigger.dataset.value??"");
+ const options=dropdownOptions(root);
+ options.forEach(option=>{
+  const selected=source?option.dataset.value===current:option.dataset.value===current;
+  option.setAttribute("aria-selected",String(selected));
+  option.classList.toggle("selected",selected);
+ });
+ if(source){
+  const selected=source.options[source.selectedIndex];
+  const label=trigger.querySelector(".dropdownLabel");
+  if(label)label.textContent=selected?selected.textContent:"";
+ }
+}
+function enhanceExistingDropdowns(){
+ document.querySelectorAll(".customSelect:not(.nativeSelectPicker)").forEach(root=>{
+  const trigger=root.querySelector(".selectTrigger"),menu=root.querySelector(".selectMenu");
+  if(!trigger||!menu||root.dataset.dropdownReady==="yes")return;
+  root.dataset.dropdownReady="yes";
+  const menuId=menu.id||dropdownId("archive-listbox");menu.id=menuId;
+  trigger.setAttribute("role","combobox");trigger.setAttribute("aria-haspopup","listbox");trigger.setAttribute("aria-controls",menuId);trigger.setAttribute("aria-expanded",String(!menu.hidden));
+  menu.setAttribute("role","listbox");menu.setAttribute("aria-label",trigger.textContent.trim());
+  menu.querySelectorAll("button[data-value]").forEach(option=>option.setAttribute("role","option"));
+  const label=trigger.querySelector("span");
+  if(label)trigger.dataset.value=root.id==="sortPicker"?"story":"";
+  syncDropdown(root);
+  trigger.addEventListener("click",()=>{
+   if(menu.hidden)dropdownOpen(root,false);
+   else dropdownClose(root);
+  });
+ });
+}
+function enhanceNativeSelect(select){
+ if(select.dataset.customized==="yes")return;
+ select.dataset.customized="yes";
+ const root=document.createElement("div");root.className="customSelect nativeSelectPicker";
+ const menu=document.createElement("div");menu.className="selectMenu";menu.hidden=true;menu.setAttribute("role","listbox");
+ menu.id=dropdownId("archive-listbox");
+ if(select.getAttribute("aria-label"))menu.setAttribute("aria-label",select.getAttribute("aria-label"));
+ const trigger=document.createElement("button");trigger.type="button";trigger.className="selectTrigger";trigger.setAttribute("role","combobox");trigger.setAttribute("aria-haspopup","listbox");trigger.setAttribute("aria-controls",menu.id);trigger.setAttribute("aria-expanded","false");
+ const label=document.createElement("span");label.className="dropdownLabel";
+ const chevron=document.createElement("span");chevron.className="chevron";chevron.setAttribute("aria-hidden","true");chevron.textContent="⌄";
+ trigger.append(label,chevron);
+ select.classList.add("nativeSelectSource");
+ select.parentNode.insertBefore(root,select);
+ root.append(select,trigger,menu);
+ function rebuild(){
+  const old=select.value;
+  menu.replaceChildren();
+  [...select.options].forEach((opt,index)=>{
+   const item=document.createElement("button");item.type="button";item.setAttribute("role","option");item.dataset.value=opt.value;item.textContent=opt.textContent;item.disabled=opt.disabled;
+   item.addEventListener("click",()=>{
+    select.value=opt.value;
+    select.dispatchEvent(new Event("change",{bubbles:true}));
+    syncDropdown(root);dropdownClose(root,true);
+   });
+   menu.append(item);
+  });
+  if([...select.options].some(o=>o.value===old))select.value=old;
+  syncDropdown(root);
+ }
+ trigger.addEventListener("click",()=>{if(menu.hidden)dropdownOpen(root,false);else dropdownClose(root)});
+ select.addEventListener("change",()=>syncDropdown(root));
+ const observer=new MutationObserver(()=>rebuild());
+ observer.observe(select,{childList:true,subtree:true,attributes:true,characterData:true});
+ rebuild();
+}
+function initializeArchiveDropdowns(){
+ enhanceExistingDropdowns();
+ document.querySelectorAll("#archiveExtras select").forEach(enhanceNativeSelect);
+ document.addEventListener("keydown",event=>{
+  const trigger=event.target.closest(".customSelect .selectTrigger");
+  if(!trigger)return;
+  const root=trigger.closest(".customSelect"),menu=root.querySelector(".selectMenu"),options=dropdownOptions(root);
+  if(event.key==="Tab"){dropdownClose(root);return}
+  if(event.key==="Escape"){event.preventDefault();dropdownClose(root,true);return}
+  if(event.key==="ArrowDown"||event.key==="ArrowUp"){
+   event.preventDefault();
+   if(menu.hidden){dropdownOpen(root,true);return}
+   const current=options.indexOf(document.activeElement);
+   const next=event.key==="ArrowDown"?Math.min(options.length-1,current+1):Math.max(0,current<0?0:current-1);
+   if(options[next])options[next].focus();
+   return;
+  }
+  if(event.key==="Home"||event.key==="End"){
+   if(menu.hidden)return;
+   event.preventDefault();const target=event.key==="Home"?options[0]:options[options.length-1];if(target)target.focus();return;
+  }
+  if(event.key==="Enter"||event.key===" "){
+   if(menu.hidden){event.preventDefault();dropdownOpen(root,true)}
+  }
+ });
+ document.addEventListener("keydown",event=>{
+  if(!event.target.matches('.customSelect .selectMenu [role="option"]'))return;
+  const option=event.target,root=option.closest(".customSelect"),options=dropdownOptions(root),index=options.indexOf(option);
+  if(event.key==="ArrowDown"||event.key==="ArrowUp"||event.key==="Home"||event.key==="End"){
+   event.preventDefault();
+   let next=index;
+   if(event.key==="ArrowDown")next=Math.min(options.length-1,index+1);
+   if(event.key==="ArrowUp")next=Math.max(0,index-1);
+   if(event.key==="Home")next=0;if(event.key==="End")next=options.length-1;
+   if(options[next])options[next].focus();
+  }else if(event.key==="Escape"){event.preventDefault();dropdownClose(root,true)}
+  else if(event.key==="Tab"){dropdownClose(root)}
+ });
+ document.addEventListener("click",event=>{
+  document.querySelectorAll(".customSelect").forEach(root=>{
+   if(!root.contains(event.target))dropdownClose(root);
+   else syncDropdown(root);
+  });
+ });
+}
+initializeArchiveDropdowns();
+
 renderWiki();renderMap();
 refresh();
 })();
