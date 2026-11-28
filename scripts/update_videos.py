@@ -1,33 +1,61 @@
-import json, re, urllib.request, xml.etree.ElementTree as ET
+import json, re, subprocess, sys, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
-CHANNELS={"Wemmbu":"@wemmbumc","ParrotX2":"@ParrotX2","SpokeIsHere":"@Spokeishere","FlameFrags":"@FlameFragsMC"}
-CHANNEL_IDS={"SpokeIsHere":"UCk2uxbWi5py_iJXaEsh2YRA"}
-NS={"atom":"http://www.w3.org/2005/Atom","media":"http://search.yahoo.com/mrss/","yt":"http://www.youtube.com/xml/schemas/2015"}
+
+CHANNELS = {"Wemmbu":"@wemmbumc", "ParrotX2":"@ParrotX2", "SpokeIsHere":"@Spokeishere", "FlameFrags":"@FlameFragsMC"}
+NS = {"atom":"http://www.w3.org/2005/Atom", "media":"http://search.yahoo.com/mrss/", "yt":"http://www.youtube.com/xml/schemas/2015"}
+
 def get(url):
- req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 UnstableArchiveBot/1.1"})
- with urllib.request.urlopen(req,timeout=30) as r:return r.read()
-def channel_id(handle):
- page=get("https://www.youtube.com/"+handle).decode("utf-8","ignore")
- for p in [r'"channelId"\s*:\s*"(UC[A-Za-z0-9_-]{22})"',r'<meta itemprop="channelId" content="(UC[A-Za-z0-9_-]{22})"']:
-  m=re.search(p,page)
-  if m:return m.group(1)
- raise RuntimeError("Could not resolve channel ID: "+handle)
-videos=[];errors={}
+    req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 UnstableArchiveBot/2.0"})
+    with urllib.request.urlopen(req,timeout=30) as response: return response.read()
+
+def resolve_channel_id(handle):
+    page=get("https://www.youtube.com/"+handle).decode("utf-8","ignore")
+    for pattern in (r'"channelId"\\s*:\\s*"(UC[A-Za-z0-9_-]{22})"', r'<meta itemprop="channelId" content="(UC[A-Za-z0-9_-]{22})"'):
+        match=re.search(pattern,page)
+        if match: return match.group(1)
+    raise RuntimeError("Could not resolve channel ID for "+handle)
+
+def full_channel_uploads(handle,creator):
+    cmd=[sys.executable,"-m","yt_dlp","--flat-playlist","--dump-single-json","--no-warnings","--ignore-errors","--extractor-args","youtube:player_client=android","https://www.youtube.com/"+handle+"/videos"]
+    raw=subprocess.check_output(cmd,text=True,stderr=subprocess.PIPE,timeout=240)
+    data=json.loads(raw); found=[]
+    for entry in data.get("entries") or []:
+        if not entry or not entry.get("id"): continue
+        vid=entry["id"]; uploaded=entry.get("upload_date") or ""
+        date=(uploaded[:4]+"-"+uploaded[4:6]+"-"+uploaded[6:8]) if len(uploaded)==8 else ""
+        found.append({"id":"YT-"+vid,"videoId":vid,"title":(entry.get("title") or "Untitled video").strip(),"creator":creator,"date":date,"url":"https://www.youtube.com/watch?v="+vid,"thumbnail":"https://i.ytimg.com/vi/"+vid+"/hqdefault.jpg","source":"full public channel Videos tab"})
+    if not found: raise RuntimeError("No public videos returned for "+handle)
+    return found
+
+def rss_fallback(handle,creator):
+    page=get("https://www.youtube.com/"+handle).decode("utf-8","ignore")
+    match=re.search(r'"channelId"\\s*:\\s*"(UC[A-Za-z0-9_-]{22})"',page)
+    if not match: raise RuntimeError("Cannot resolve RSS channel ID for "+handle)
+    root=ET.fromstring(get("https://www.youtube.com/feeds/videos.xml?channel_id="+match.group(1))); found=[]
+    for entry in root.findall("atom:entry",NS):
+        vid=entry.findtext("yt:videoId",default="",namespaces=NS)
+        if not vid: continue
+        found.append({"id":"YT-"+vid,"videoId":vid,"title":entry.findtext("atom:title",default="",namespaces=NS).strip(),"creator":creator,"date":entry.findtext("atom:published",default="",namespaces=NS)[:10],"url":"https://www.youtube.com/watch?v="+vid,"thumbnail":"https://i.ytimg.com/vi/"+vid+"/hqdefault.jpg","source":"RSS fallback: latest feed window only"})
+    return found
+
+all_uploads=[]; errors={}
 for creator,handle in CHANNELS.items():
- try:
-  cid=CHANNEL_IDS.get(creator) or channel_id(handle);root=ET.fromstring(get("https://www.youtube.com/feeds/videos.xml?channel_id="+cid))
-  for e in root.findall("atom:entry",NS):
-   title=e.findtext("atom:title",default="",namespaces=NS).strip()
-   desc=e.findtext("media:group/media:description",default="",namespaces=NS)
-   vid=e.findtext("yt:videoId",default="",namespaces=NS)
-   date=e.findtext("atom:published",default="",namespaces=NS)[:10]
-   if vid:videos.append({"id":"YT-"+vid,"title":title,"creator":creator,"date":date,"url":"https://www.youtube.com/watch?v="+vid,"description":desc[:500]})
- except Exception as ex:errors[creator]=str(ex)
-unique={v["url"]:v for v in videos}
-all_uploads=sorted(unique.values(),key=lambda v:v["date"],reverse=True)
+    try: found=full_channel_uploads(handle,creator)
+    except Exception as error:
+        try:
+            found=rss_fallback(handle,creator)
+            errors[creator]="Full channel scan failed; limited RSS fallback used: "+str(error)[:180]
+        except Exception as rss_error:
+            errors[creator]="Full scan: "+str(error)[:120]+" | RSS: "+str(rss_error)[:120]
+            continue
+    all_uploads.extend(found)
+
+unique={v["url"]:v for v in all_uploads}
+all_uploads=sorted(unique.values(),key=lambda v:(v.get("date") or "",v["title"]),reverse=True)
 terms=("unstable smp","unstable universe","unstable server","unstable")
-story=[{k:v for k,v in x.items() if k!="description"}|{"arc":"New uploads"} for x in all_uploads if any(t in (x["title"]+" "+x["description"]).lower() for t in terms)]
-out={"checkedAt":datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),"creatorVideos":[{k:v for k,v in x.items() if k!="description"} for x in all_uploads],"storyVideos":story,"videos":story,"errors":errors}
-Path("latest.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-print("Creator uploads:",len(all_uploads),"; possible story uploads:",len(story),"; errors:",errors)
+story=[{k:v for k,v in x.items() if k!="source"}|{"arc":"Needs arc review"} for x in all_uploads if any(t in x["title"].lower() for t in terms)]
+counts={creator:sum(1 for v in all_uploads if v["creator"]==creator) for creator in CHANNELS}
+out={"checkedAt":datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),"creatorVideos":all_uploads[:24],"allUploads":all_uploads,"storyVideos":story,"videos":story,"channelCounts":counts,"errors":errors}
+Path("latest.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+print("All uploads:",len(all_uploads),"channel counts:",counts,"errors:",errors)
