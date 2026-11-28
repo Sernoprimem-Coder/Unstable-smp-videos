@@ -30,7 +30,7 @@ def full_channel_uploads(handle,creator):
             if not uploaded and entry.get("timestamp"):
                 uploaded=datetime.fromtimestamp(entry["timestamp"],timezone.utc).strftime("%Y%m%d")
             date=(uploaded[:4]+"-"+uploaded[4:6]+"-"+uploaded[6:8]) if len(uploaded)==8 else ""
-            found.append({"id":"YT-"+vid,"videoId":vid,"title":(entry.get("title") or "Untitled video").strip(),"creator":creator,"date":date,"url":"https://www.youtube.com/watch?v="+vid,"thumbnail":"https://i.ytimg.com/vi/"+vid+"/hqdefault.jpg","source":"public YouTube "+tab+" tab"})
+            found.append({"id":"YT-"+vid,"videoId":vid,"title":(entry.get("title") or "Untitled video").strip(),"creator":creator,"date":date,"url":"https://www.youtube.com/watch?v="+vid,"thumbnail":"https://i.ytimg.com/vi/"+vid+"/hqdefault.jpg","description":(entry.get("description") or "")[:12000],"source":"public YouTube "+tab+" tab"})
     if not found: raise RuntimeError("No public videos returned for "+handle)
     return found
 def rss_fallback(handle,creator):
@@ -59,8 +59,8 @@ for creator,handle in CHANNELS.items():
 unique={v["url"]:v for v in all_uploads}
 all_uploads=sorted(unique.values(),key=lambda v:(v.get("date") or "",v["title"]),reverse=True)
 terms=("unstable smp","unstable universe","unstable server","unstable")
-story=[{k:v for k,v in x.items() if k!="source"}|{"arc":"Needs arc review"} for x in all_uploads if any(t in x["title"].lower() for t in terms)]
+story=[{k:v for k,v in x.items() if k not in ("source","description")}|{"arc":"Needs arc review"} for x in all_uploads if any(t in (x["title"]+" "+x.get("description","")).lower() for t in terms)]
 counts={creator:sum(1 for v in all_uploads if v["creator"]==creator) for creator in CHANNELS}
-out={"checkedAt":datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),"creatorVideos":all_uploads[:24],"allUploads":all_uploads,"storyVideos":story,"videos":story,"channelCounts":counts,"errors":errors}
+out={"checkedAt":datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),"creatorVideos":story[:24],"storyVideos":story,"videos":story,"channelCounts":counts,"errors":errors}
 Path("latest.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print("All uploads:",len(all_uploads),"channel counts:",counts,"errors:",errors)
