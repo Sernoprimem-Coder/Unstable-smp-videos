@@ -1,5 +1,8 @@
 name: Refresh Unstable SMP uploads
 on:
+  push:
+    paths-ignore:
+      - "latest.json"
   schedule:
     - cron: "17 */6 * * *"
   workflow_dispatch:
