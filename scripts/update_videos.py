@@ -74,8 +74,8 @@ def normalize_entry(entry, creator, source):
 def scan_channel_tabs(handle, creator):
     found = {}
     errors = {}
-    # A failure on Shorts or Streams must not discard successful Videos results.
-    for tab in ("videos", "shorts", "streams"):
+    # Scan standard Videos and Streams only. Shorts are intentionally excluded from the archive.
+    for tab in ("videos", "streams"):
         url = "https://www.youtube.com/" + handle + "/" + tab
         command = [
             sys.executable, "-m", "yt_dlp",
@@ -245,7 +245,7 @@ output = {
     "errors": errors,
     "rules": {
         "creatorAttribution": "Official channel handle that supplied the video",
-        "storyFilter": "Title or description must mention Unstable SMP, Unstable Server, or Unstable Universe",
+        "storyFilter": "Title or description must mention Unstable SMP, Unstable Server, or Unstable Universe; YouTube Shorts are excluded (only Videos and Streams tabs are scanned)",
         "liveWindowDays": 45,
     },
 }
