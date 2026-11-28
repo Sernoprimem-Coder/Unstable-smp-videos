@@ -310,6 +310,67 @@ button:disabled,.extraAction:disabled{opacity:.48;cursor:not-allowed;transform:n
  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
 }
 </style>
+
+<style id="archive-single-column-layout-v35">
+/* One full-width card per row across the entire archive. */
+.cards,
+.extraGrid,
+.creatorGrid,
+.featureGrid,
+.latestList,
+.stats,
+.wikiResults,
+.mapRegionGrid,
+.extraGraph{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr)!important;
+  grid-auto-flow:row;
+  grid-auto-rows:auto;
+  columns:auto!important;
+  column-count:1!important;
+  column-gap:0!important;
+  row-gap:14px!important;
+  gap:14px!important;
+  width:100%;
+  align-items:stretch;
+}
+.cards>.video,
+.extraGrid>.extraCard,
+.creatorGrid>.creator,
+.featureGrid>.feature,
+.latestList>.latestItem,
+.stats>.stat,
+.wikiResults>*,
+.mapRegionGrid>*,
+.extraGraph>.extraNode,
+#perspectiveCompare>.extraCard{
+  display:flex;
+  width:100%!important;
+  max-width:none!important;
+  min-width:0;
+  grid-column:1 / -1;
+  box-sizing:border-box;
+}
+#perspectiveCompare{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr)!important;
+  gap:12px!important;
+  width:100%;
+}
+#perspectiveCompare>.extraCard{
+  display:block;
+  margin:0!important;
+}
+#storytools .extraGrid>.extraCard{align-self:stretch}
+@media(max-width:760px){
+  .cards,.extraGrid,.creatorGrid,.featureGrid,.latestList,.stats,
+  .wikiResults,.mapRegionGrid,.extraGraph,#perspectiveCompare{
+    grid-template-columns:minmax(0,1fr)!important;
+    gap:11px!important;
+  }
+}
+</style>
+
 </head><body>
 <div class="topbar"><nav class="wrap nav"><a class="brand" href="#"><span class="brandMark">✦</span><span>UNSTABLE <em>ARCHIVE</em></span></a><div class="navlinks"><a href="#about">ABOUT</a><a href="#creators">CREATORS</a><a href="#storytools">STORY</a><a href="#wiki">WIKI</a><a href="#worldatlas">MAPS</a><a href="#episodes">EPISODES</a><a href="#videosummaries">SUMMARIES</a><a href="#myarchive">MY ARCHIVE</a><a href="#newcalendar">UPDATES</a></div><button class="install" id="installBtn" hidden>INSTALL APP</button></nav></div>
 <header class="wrap hero"><div><div class="eyebrow">Unofficial fan-made story database</div><h1>ONE WORLD.<br><span>COUNTLESS</span><br>STORIES.</h1><p class="heroCopy">Follow the Unstable SMP from every creator perspective. Explore the episode timeline, story arcs, wiki, world atlas and your own watch progress — all in one organised archive.</p><div class="heroActions"><a class="btn gold" href="#episodes">Explore episodes ↗</a><a class="btn" href="#storytools">Explore the story</a></div></div><a class="heroVisual" id="heroLink" href="https://www.youtube.com/watch?v=qvR50Jh7OmU" target="_blank" rel="noopener"><img id="heroImg" src="https://img.youtube.com/vi/qvR50Jh7OmU/maxresdefault.jpg" alt="Featured Unstable SMP episode"><div class="heroCaption"><small>FEATURED STORY · SPOKE</small><h2>10,000 Players Simulate WORLD WAR in Minecraft</h2><p>Featured episode · Open on YouTube</p></div></a></header>
