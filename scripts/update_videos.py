@@ -17,17 +17,22 @@ def resolve_channel_id(handle):
     raise RuntimeError("Could not resolve channel ID for "+handle)
 
 def full_channel_uploads(handle,creator):
-    cmd=[sys.executable,"-m","yt_dlp","--flat-playlist","--dump-single-json","--no-warnings","--ignore-errors","--extractor-args","youtube:player_client=android","https://www.youtube.com/"+handle+"/videos"]
-    raw=subprocess.check_output(cmd,text=True,stderr=subprocess.PIPE,timeout=240)
-    data=json.loads(raw); found=[]
-    for entry in data.get("entries") or []:
-        if not entry or not entry.get("id"): continue
-        vid=entry["id"]; uploaded=entry.get("upload_date") or ""
-        date=(uploaded[:4]+"-"+uploaded[4:6]+"-"+uploaded[6:8]) if len(uploaded)==8 else ""
-        found.append({"id":"YT-"+vid,"videoId":vid,"title":(entry.get("title") or "Untitled video").strip(),"creator":creator,"date":date,"url":"https://www.youtube.com/watch?v="+vid,"thumbnail":"https://i.ytimg.com/vi/"+vid+"/hqdefault.jpg","source":"full public channel Videos tab"})
+    found=[]
+    # Scan Videos, Shorts and Streams separately; deduplicate by video ID below.
+    for tab in ("videos","shorts","streams"):
+        url="https://www.youtube.com/"+handle+"/"+tab
+        cmd=[sys.executable,"-m","yt_dlp","--dump-single-json","--no-warnings","--ignore-errors",url]
+        raw=subprocess.check_output(cmd,text=True,stderr=subprocess.PIPE,timeout=420)
+        data=json.loads(raw)
+        for entry in data.get("entries") or []:
+            if not entry or not entry.get("id"): continue
+            vid=entry["id"]; uploaded=entry.get("upload_date") or ""
+            if not uploaded and entry.get("timestamp"):
+                uploaded=datetime.fromtimestamp(entry["timestamp"],timezone.utc).strftime("%Y%m%d")
+            date=(uploaded[:4]+"-"+uploaded[4:6]+"-"+uploaded[6:8]) if len(uploaded)==8 else ""
+            found.append({"id":"YT-"+vid,"videoId":vid,"title":(entry.get("title") or "Untitled video").strip(),"creator":creator,"date":date,"url":"https://www.youtube.com/watch?v="+vid,"thumbnail":"https://i.ytimg.com/vi/"+vid+"/hqdefault.jpg","source":"public YouTube "+tab+" tab"})
     if not found: raise RuntimeError("No public videos returned for "+handle)
     return found
-
 def rss_fallback(handle,creator):
     page=get("https://www.youtube.com/"+handle).decode("utf-8","ignore")
     match=re.search(r'"channelId"\s*:\s*"(UC[A-Za-z0-9_-]{22})"',page)
