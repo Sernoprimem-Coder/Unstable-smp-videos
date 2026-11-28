@@ -371,6 +371,123 @@ button:disabled,.extraAction:disabled{opacity:.48;cursor:not-allowed;transform:n
 }
 </style>
 
+
+<style id="archive-layout-repair-v36">
+/* Layout-only repair. Existing colors, fonts, borders and card surfaces are unchanged. */
+html,body{max-width:100%;overflow-x:clip}
+.wrap,main,.section,.panel,#archiveExtras,.extraCard,.extraGrid,.extraList,.extraRow,.cards,.video,.wikiResults,.wikiEntry,.mapRegionGrid,.summaryLayout,.summaryToolbar{min-width:0;max-width:100%;box-sizing:border-box}
+/* Every card collection is one full-width column on desktop and mobile. */
+body .stats,body .creatorGrid,body .featureGrid,body .latestList,body .cards,
+body #archiveExtras .extraGrid,body #archiveExtras .wikiResults,
+body #archiveExtras .mapRegionGrid,body #archiveExtras .extraGraph{
+ display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-auto-flow:row!important;grid-auto-rows:auto!important;
+ columns:auto!important;column-count:1!important;gap:14px!important;width:100%!important;align-items:stretch!important
+}
+body .stats>.stat,body .creatorGrid>.creator,body .featureGrid>.feature,body .latestList>.latestItem,
+body .cards>.video,body #archiveExtras .extraGrid>.extraCard,body #archiveExtras .wikiResults>.wikiEntry,
+body #archiveExtras .mapRegionGrid>.mapRegion,body #archiveExtras .extraGraph>.extraNode{
+ width:100%!important;max-width:none!important;min-width:0!important;grid-column:1/-1!important;box-sizing:border-box!important
+}
+/* Stat number above its label. */
+body .stat{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;gap:6px!important}
+body .stat b,body .stat span{display:block!important;width:100%!important;margin:0!important}
+body .stat b{line-height:1.15!important}body .stat span{line-height:1.45!important}
+/* Welcome text and feature tiles stack title above description. */
+body .aboutGrid{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:16px!important}
+body .aboutGrid>div,body .featureGrid,body .feature{width:100%!important;min-width:0!important}
+body .feature{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:5px!important}
+body .feature strong,body .feature span{display:block!important;width:100%!important;white-space:normal!important;overflow-wrap:anywhere!important}
+/* Full-width creator buttons and video cards. */
+body .creator{width:100%!important;min-width:0!important}
+body .cards>.video{display:flex!important;flex-direction:column!important;margin:0!important}
+body .cards>.video .thumb{display:block!important;width:100%!important;height:auto!important;min-height:0!important;aspect-ratio:16/9!important}
+body .cards>.video .thumb img{width:100%!important;height:100%!important;object-fit:cover!important}
+body .cards>.video .vbody{display:flex!important;flex-direction:column!important;width:100%!important;min-width:0!important}
+body .cards>.video .vbody h4{min-height:0!important;overflow-wrap:anywhere!important}
+body .cards>.video .vfoot{display:flex!important;flex-wrap:wrap!important;align-items:center!important;justify-content:space-between!important;gap:8px!important}
+body .latestTop{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:8px!important}
+body .latestItem{width:100%!important;min-width:0!important}
+body .latestItem>span{min-width:0!important;flex:1 1 auto!important}
+/* Feature cards: heading, copy, then full-width content. */
+body #archiveExtras .extraGrid>.extraCard{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:10px!important}
+body #archiveExtras .extraCard h3{display:flex!important;align-items:center!important;flex-wrap:wrap!important;width:100%!important;min-width:0!important}
+body #archiveExtras .extraCard>p,body #archiveExtras .extraCard>.extraMuted,
+body #archiveExtras .extraCard>input,body #archiveExtras .extraCard>button,
+body #archiveExtras .extraCard>.extraList,body #archiveExtras .extraCard>.extraGraph,
+body #archiveExtras .extraCard>.extraTimeline,body #archiveExtras .extraCard>.relationshipDetail,
+body #archiveExtras .extraCard>.timelineControls{width:100%!important;max-width:100%!important;min-width:0!important}
+body #archiveExtras .extraGraph,body #archiveExtras .extraList{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:9px!important;width:100%!important}
+body #archiveExtras .extraNode{width:100%!important}
+body #archiveExtras .extraRow{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;width:100%!important;min-width:0!important}
+body #archiveExtras .extraRow>span:first-child{display:block!important;flex:1 1 auto!important;min-width:0!important;overflow-wrap:anywhere!important}
+body #archiveExtras .extraRow>span:first-child strong{display:flex!important;align-items:center!important;gap:7px!important;flex-wrap:wrap!important}
+body #archiveExtras .extraRow>span:last-child{flex:0 0 auto!important;max-width:48%!important;text-align:right!important}
+body #archiveExtras .extraPill{white-space:nowrap!important;max-width:100%!important}
+body #achievements .extraRow>span:first-child .extraMuted{display:block!important;margin-top:3px!important}
+body #calendarList .extraRow{align-items:center!important}
+body #changeLog>div{display:block!important;width:100%!important;min-width:0!important;padding:8px 0!important}
+body #notifyStatus{display:block!important;width:100%!important;align-self:stretch!important;margin-top:4px!important}
+/* Timeline filters and count are stacked above a full-width timeline. */
+body #storytools .timelineControls{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:9px!important;width:100%!important;margin:10px 0!important}
+body #timelineCreator,body #timelineSearch{display:block!important;width:100%!important;min-width:0!important;max-width:100%!important}
+body #storytools .extraRow:has(#timelineCount){display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;gap:8px!important;margin:0!important;width:100%!important}
+body #timelineCount{display:block!important;width:100%!important;text-align:left!important}
+body #timelineMore{display:block!important;width:100%!important;white-space:nowrap!important}
+body #storyTimeline{display:grid!important;grid-template-columns:minmax(0,1fr)!important;width:100%!important;max-width:100%!important;margin:12px 0 0!important;padding-left:15px!important;box-sizing:border-box!important}
+body #storyTimeline .extraEvent{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:7px!important;width:100%!important;min-width:0!important;max-width:100%!important;box-sizing:border-box!important;overflow-wrap:anywhere!important}
+body #storyTimeline .extraEvent:before{left:-21px!important}
+body #storyTimeline .extraEvent .extraPill{align-self:flex-start!important;width:auto!important}
+/* Lore and spoiler controls; preserve gold fill and readable foreground. */
+body #loreSearch{display:block!important;width:100%!important;max-width:100%!important}
+body #spoilerToggle{display:flex!important;width:100%!important;min-width:0!important;max-width:100%!important;justify-content:center!important;white-space:nowrap!important;padding:13px 16px!important;background:linear-gradient(135deg,#f3d993,#c28a48)!important;color:#17130b!important;border:1px solid #d5b36c!important}
+body #spoilerNote{display:block!important;width:100%!important;margin:6px 0 0!important}
+/* Wiki type badge, title, then description. */
+body #wikiResults{display:grid!important;grid-template-columns:minmax(0,1fr)!important}
+body #wikiResults .wikiEntry{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:6px!important;width:100%!important}
+body #wikiResults .wikiEntry>small{order:0!important;align-self:flex-start!important;display:inline-flex!important;width:auto!important;max-width:100%!important;padding:3px 8px!important;border:1px solid #9d804a!important;border-radius:99px!important;background:#302719!important;color:#ffdf9a!important;white-space:nowrap!important}
+body #wikiResults .wikiEntry>strong{order:1!important;display:block!important;width:100%!important;overflow-wrap:anywhere!important}
+body #wikiResults .wikiEntry>.wikiSummary{order:2!important;display:block!important;width:100%!important;margin:2px 0 0!important;overflow-wrap:anywhere!important}
+/* Detail actions never split words across two lines. */
+body #archiveExtras .extraAction,body #archiveExtras .btn,body #archiveExtras .extraPill,
+body #archiveExtras .featuredArcLink em,body .appEpisodeActions>*{white-space:nowrap!important;max-width:100%!important;box-sizing:border-box!important}
+body #archiveExtras .featuredArcLink{display:flex!important;flex-direction:column!important;align-items:stretch!important;width:100%!important}
+body #archiveExtras .featuredArcLink img{width:100%!important;max-width:100%!important;flex:0 0 auto!important;aspect-ratio:16/9!important;object-fit:cover!important}
+body #archiveExtras .featuredArcLink>span{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:7px!important;min-width:0!important;width:100%!important}
+body #archiveExtras .extraItem{display:flex!important;flex-direction:column!important;align-items:stretch!important;width:100%!important;min-width:0!important}
+body #archiveExtras .extraItem img{width:100%!important;max-width:100%!important;flex:0 0 auto!important;aspect-ratio:16/9!important;object-fit:cover!important}
+body .appEpisodeActions{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:9px!important}
+body .appEpisodeActions>*{display:flex!important;align-items:center!important;justify-content:center!important;width:100%!important;min-width:0!important;padding:12px 14px!important}
+body #archiveExtras .summaryToolbar,body #archiveExtras .summaryLayout{display:grid!important;grid-template-columns:minmax(0,1fr)!important;width:100%!important}
+body #archiveExtras .summaryToolbar>*,body #archiveExtras .summaryLayout>*{width:100%!important;min-width:0!important}
+body #archiveExtras .summaryPick{width:100%!important;min-width:0!important}
+body #archiveExtras .mapControls{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:8px!important}
+body #archiveExtras .mapControls>*{width:100%!important;min-width:0!important}
+/* Navigation chips remain horizontally scrollable without page overflow. */
+body .nav{min-width:0!important}
+body .navlinks{min-width:0!important;max-width:100%!important;overflow-x:auto!important;overflow-y:hidden!important;white-space:nowrap!important;flex-wrap:nowrap!important}
+@media(max-width:767px){
+ body .wrap{width:calc(100% - 24px)!important}
+ body .stats,body .creatorGrid,body .featureGrid,body .latestList,body .cards,body #archiveExtras .extraGrid,body #archiveExtras .wikiResults,body #archiveExtras .mapRegionGrid,body #archiveExtras .extraGraph{grid-template-columns:minmax(0,1fr)!important;gap:11px!important}
+ body .sectionHead{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:8px!important}
+ body .sectionHead>*{width:100%!important;min-width:0!important}
+ body .stat{padding:14px!important}
+ body .creator{display:flex!important;width:100%!important;min-height:64px!important}
+ body .latestItem{display:flex!important;flex-direction:row!important;align-items:center!important}
+ body #archiveExtras .extraCard{padding:14px!important}
+ body #archiveExtras .extraRow{gap:8px!important}
+ body #archiveExtras .extraRow>span:last-child{max-width:45%!important}
+ body #archiveExtras .featuredArcLink em{align-self:flex-start!important}
+ body #storyTimeline .extraEvent{padding:12px!important}
+ body .appEpisodeDialog{width:min(100%,620px)!important;max-height:calc(100dvh - 24px)!important;overflow:auto!important}
+}
+@media(max-width:420px){
+ body .wrap{width:calc(100% - 20px)!important}
+ body .stats{gap:9px!important}
+ body #archiveExtras .extraRow>span:last-child{max-width:42%!important}
+ body #archiveExtras .extraRow .extraPill{font-size:9px!important;padding:4px 7px!important}
+}
+</style>
+
 </head><body>
 <div class="topbar"><nav class="wrap nav"><a class="brand" href="#"><span class="brandMark">✦</span><span>UNSTABLE <em>ARCHIVE</em></span></a><div class="navlinks"><a href="#about">ABOUT</a><a href="#creators">CREATORS</a><a href="#storytools">STORY</a><a href="#wiki">WIKI</a><a href="#worldatlas">MAPS</a><a href="#episodes">EPISODES</a><a href="#videosummaries">SUMMARIES</a><a href="#myarchive">MY ARCHIVE</a><a href="#newcalendar">UPDATES</a></div><button class="install" id="installBtn" hidden>INSTALL APP</button></nav></div>
 <header class="wrap hero"><div><div class="eyebrow">Unofficial fan-made story database</div><h1>ONE WORLD.<br><span>COUNTLESS</span><br>STORIES.</h1><p class="heroCopy">Follow the Unstable SMP from every creator perspective. Explore the episode timeline, story arcs, wiki, world atlas and your own watch progress — all in one organised archive.</p><div class="heroActions"><a class="btn gold" href="#episodes">Explore episodes ↗</a><a class="btn" href="#storytools">Explore the story</a></div></div><a class="heroVisual" id="heroLink" href="https://www.youtube.com/watch?v=qvR50Jh7OmU" target="_blank" rel="noopener"><img id="heroImg" src="https://img.youtube.com/vi/qvR50Jh7OmU/maxresdefault.jpg" alt="Featured Unstable SMP episode"><div class="heroCaption"><small>FEATURED STORY · SPOKE</small><h2>10,000 Players Simulate WORLD WAR in Minecraft</h2><p>Featured episode · Open on YouTube</p></div></a></header>
