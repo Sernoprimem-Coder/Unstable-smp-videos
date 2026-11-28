@@ -126,7 +126,7 @@ def enrich_missing_dates(items):
     # candidate story videos, in batches, so old uploads cannot masquerade
     # as fresh updates.
     by_id = {item["videoId"]: item for item in items}
-    targets = [item for item in items if not item.get("date")]
+    targets = [item for item in items if not item.get("date") or not item.get("description")]
     for offset in range(0, len(targets), 20):
         batch = targets[offset:offset + 20]
         command = [
