@@ -223,8 +223,12 @@ for item in all_uploads:
     if not is_story_video(item):
         continue
     clean = {key: value for key, value in item.items()
-             if key not in ("source", "description")}
-    clean["arc"] = "Needs arc review"
+             if key != "source"}
+    if item.get("videoId") == "ji_ljyIrGxg":
+        clean["arc"] = "The Invisible Mafia Arc — Spoke’s Complete Perspective"
+        clean["duration"] = "11:54:22"
+    else:
+        clean["arc"] = "Unassigned"
     story.append(clean)
 
 counts = {
