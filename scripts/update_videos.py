@@ -46,10 +46,11 @@ def normalize_entry(entry, creator, source):
     video_id = str(video_id).split("v=")[-1].split("&")[0]
     if len(video_id) != 11:
         return None
-    uploaded = entry.get("upload_date") or ""
-    if not uploaded and entry.get("timestamp"):
+    uploaded = entry.get("upload_date") or entry.get("release_date") or ""
+    timestamp = entry.get("timestamp") or entry.get("release_timestamp")
+    if not uploaded and timestamp:
         uploaded = datetime.fromtimestamp(
-            entry["timestamp"], timezone.utc
+            timestamp, timezone.utc
         ).strftime("%Y%m%d")
     if len(uploaded) == 8 and uploaded.isdigit():
         date = uploaded[:4] + "-" + uploaded[4:6] + "-" + uploaded[6:8]
@@ -120,6 +121,44 @@ def rss_fallback(handle, creator):
             found.append(item)
     return found
 
+def enrich_missing_dates(items):
+    # Flat channel playlists often omit dates. Fetch full metadata only for
+    # candidate story videos, in batches, so old uploads cannot masquerade
+    # as fresh updates.
+    by_id = {item["videoId"]: item for item in items}
+    targets = [item for item in items if not item.get("date")]
+    for offset in range(0, len(targets), 20):
+        batch = targets[offset:offset + 20]
+        command = [
+            sys.executable, "-m", "yt_dlp",
+            "--dump-json", "--skip-download", "--no-warnings",
+            "--ignore-errors", "--no-playlist",
+        ] + [item["url"] for item in batch]
+        try:
+            raw = subprocess.check_output(
+                command, text=True, stderr=subprocess.PIPE, timeout=300
+            )
+        except Exception:
+            continue
+        for line in raw.splitlines():
+            try:
+                metadata = json.loads(line)
+            except Exception:
+                continue
+            video_id = metadata.get("id")
+            item = by_id.get(video_id)
+            if not item:
+                continue
+            enriched = normalize_entry(
+                metadata, item["creator"], "YouTube video metadata"
+            )
+            if enriched:
+                if enriched.get("date"):
+                    item["date"] = enriched["date"]
+                if enriched.get("description"):
+                    item["description"] = enriched["description"]
+    return items
+
 def is_story_video(item):
     text = (item.get("title", "") + " " + item.get("description", "")).lower()
     # Do not match the word "unstable" by itself; require the SMP/server context.
@@ -170,6 +209,8 @@ for creator, handle in CHANNELS.items():
 unique = {}
 for item in all_uploads:
     unique[item["videoId"]] = item
+all_uploads = list(unique.values())
+all_uploads = enrich_missing_dates(all_uploads)
 all_uploads = sorted(
     unique.values(),
     key=lambda item: (item.get("date") or "", item.get("title") or ""),
