@@ -97,7 +97,7 @@ $("episodeList").addEventListener("click",e=>{const b=e.target.closest("[data-id
 document.querySelectorAll("[data-filter]").forEach(b=>b.addEventListener("click",()=>{creatorValue=b.dataset.filter;$("creatorLabel").textContent=b.textContent.trim();document.querySelectorAll("[data-filter]").forEach(x=>x.classList.toggle("active",x===b));$("episodes").scrollIntoView({behavior:"smooth"});render()}));
 window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installPrompt=e;$("installBtn").hidden=false});
 $("installBtn").addEventListener("click",async()=>{if(!installPrompt){alert("On Android, open your browser menu ⋮ and choose Install app or Add to Home screen.");return}installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;$("installBtn").hidden=true});
-if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js",{updateViaCache:"none"}).then(reg=>reg.update()).catch(()=>{}));
+if("serviceWorker" in navigator){navigator.serviceWorker.addEventListener("controllerchange",()=>location.reload());window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js",{updateViaCache:"none"}).then(reg=>reg.update()).catch(()=>{}));}
 updateProgress();render();checkUpdates();
 </script><script src="./features.js"></script>
 </body></html>
