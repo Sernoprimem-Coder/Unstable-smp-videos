@@ -204,10 +204,11 @@ function syncDropdown(root){
  const menu=root.querySelector(".selectMenu"),trigger=root.querySelector(".selectTrigger");
  if(!menu||!trigger)return;
  const source=root.querySelector("select.nativeSelectSource");
- const current=source?source.value:(trigger.dataset.value??"");
+ const label=trigger.querySelector(".dropdownLabel")||trigger.querySelector("span");
+ const current=source?source.value:(label?label.textContent.trim():"");
  const options=dropdownOptions(root);
  options.forEach(option=>{
-  const selected=source?option.dataset.value===current:option.dataset.value===current;
+  const selected=source?option.dataset.value===current:option.textContent.trim()===current;
   option.setAttribute("aria-selected",String(selected));
   option.classList.toggle("selected",selected);
  });
@@ -226,13 +227,7 @@ function enhanceExistingDropdowns(){
   trigger.setAttribute("role","combobox");trigger.setAttribute("aria-haspopup","listbox");trigger.setAttribute("aria-controls",menuId);trigger.setAttribute("aria-expanded",String(!menu.hidden));
   menu.setAttribute("role","listbox");menu.setAttribute("aria-label",trigger.textContent.trim());
   menu.querySelectorAll("button[data-value]").forEach(option=>option.setAttribute("role","option"));
-  const label=trigger.querySelector("span");
-  if(label)trigger.dataset.value=root.id==="sortPicker"?"story":"";
   syncDropdown(root);
-  trigger.addEventListener("click",()=>{
-   if(menu.hidden)dropdownOpen(root,false);
-   else dropdownClose(root);
-  });
  });
 }
 function enhanceNativeSelect(select){
@@ -310,8 +305,15 @@ function initializeArchiveDropdowns(){
  });
  document.addEventListener("click",event=>{
   document.querySelectorAll(".customSelect").forEach(root=>{
-   if(!root.contains(event.target))dropdownClose(root);
-   else syncDropdown(root);
+   if(!root.contains(event.target)){dropdownClose(root);return}
+   syncDropdown(root);
+   const menu=root.querySelector(".selectMenu"),trigger=root.querySelector(".selectTrigger");
+   if(menu&&!menu.hidden&&trigger){
+    root.classList.add("open","is-open");
+    const rect=trigger.getBoundingClientRect(),options=dropdownOptions(root),estimated=Math.min(300,options.length*46+14);
+    root.classList.toggle("opensAbove",(window.innerHeight-rect.bottom)<estimated&&rect.top>(window.innerHeight-rect.bottom));
+    trigger.setAttribute("aria-expanded","true");
+   }
   });
  });
 }
