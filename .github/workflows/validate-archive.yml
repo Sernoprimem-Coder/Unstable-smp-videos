@@ -1,0 +1,21 @@
+name: Validate archive
+on:
+  pull_request:
+  push:
+    branches-ignore: [gh-pages]
+    paths: ["src/**", "scripts/**", "package.json", "vite.config.js"]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/validate-archive.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run build

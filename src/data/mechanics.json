@@ -1,0 +1,130 @@
+[
+ {
+  "id": "orbital-strike-cannon",
+  "name": "Orbital Strike Cannon",
+  "summary": "A cannon that calls down a strike on a target location from far away. It is Wemmbu's signature weapon, and obsidian roofs were built to stop it.",
+  "points": [
+   "The strike hits a chosen spot, so a target can be hit from outside their base.",
+   "Wemmbu keeps batteries of them, and he reclaimed some in the Far Lands.",
+   "Fan sources say an obsidian roof over the Zam Empire stopped them."
+  ],
+  "keywords": [
+   "orbital"
+  ]
+ },
+ {
+  "id": "wither-cannon",
+  "name": "Wither Cannon",
+  "summary": "A machine that fires Withers at a target location. The Orbital+ mod copies it from the Unstable SMP.",
+  "points": [
+   "It launches Withers toward the spot you aim at.",
+   "The same mod also has a Boss Cannon that summons Wardens, Withers or Creakings."
+  ],
+  "keywords": [
+   "wither cannon",
+   "wither"
+  ]
+ },
+ {
+  "id": "stasis-chamber",
+  "name": "Stasis chamber",
+  "summary": "An Ender pearl hanging over the void in a bubble-column tube. If the pearl is pulled, its owner is teleported back and drops into the void.",
+  "points": [
+   "The Mafia kept every member's pearl in a hidden maze of these chambers.",
+   "A trusted player with a fishing rod could pull anyone's stasis from far away.",
+   "Destroying the chambers pulled every pearl at once and ended the Mafia."
+  ],
+  "keywords": [
+   "stasis"
+  ]
+ },
+ {
+  "id": "totem-of-null",
+  "name": "Totem of Null",
+  "summary": "A totem that sends the player to the void when it pops, instead of saving them. A fan mod copies it.",
+  "points": [
+   "Deanthebean9 died in the void when Parrot unknowingly popped his totem.",
+   "It is the opposite of a Totem of Undying."
+  ],
+  "keywords": [
+   "totem"
+  ]
+ },
+ {
+  "id": "thorns-machine",
+  "name": "Thorns machine",
+  "summary": "A fishing-rod trap that hooks players and sends them to the void. The same trick appears in the Orbital+ mod.",
+  "points": [
+   "Hooked players are dragged away and dropped into the void.",
+   "The mod adds settings for the rod's durability."
+  ],
+  "keywords": [
+   "fishing rod",
+   "hooked"
+  ]
+ },
+ {
+  "id": "chunk-ban",
+  "name": "Chunk ban",
+  "summary": "A glitch where a player disconnects and can never go back to an area of the map. It works as a one-way trap or a sacrifice.",
+  "points": [
+   "Wifies chunk-banned himself during Spoke's fake scavenger hunt.",
+   "Spoke chunk-banned himself to escape the Zam Empire."
+  ],
+  "keywords": [
+   "chunk-ban",
+   "chunk ban",
+   "chunk-banned",
+   "chunkban"
+  ]
+ },
+ {
+  "id": "pearl-cannon",
+  "name": "Pearl cannon",
+  "summary": "A machine that fires an Ender pearl to teleport anyone who uses it. It is also used as a trap.",
+  "points": [
+   "Parrot and Flame rigged one as a trap to catch the Invisible Knight."
+  ],
+  "keywords": [
+   "pearl cannon"
+  ]
+ },
+ {
+  "id": "armor-trims",
+  "name": "Mafia armor trims",
+  "summary": "The Invisible Mafia ranked its members by armor trim, from copper up to diamond.",
+  "points": [
+   "No trim is unranked, copper is initiated, gold is a full member and diamond is elite.",
+   "ClownPierce held a special netherite trim above diamond."
+  ],
+  "keywords": [
+   "trim"
+  ]
+ },
+ {
+  "id": "item-duplication",
+  "name": "Item duplication",
+  "summary": "An old glitch that copies items. Spoke and JamatoP used it to build up impossible gear at the very start.",
+  "points": [
+   "Duplicated items were hidden under the Wonders.",
+   "Spoke later hunted down every duped item on the server."
+  ],
+  "keywords": [
+   "dupe",
+   "duped",
+   "duplicat"
+  ]
+ },
+ {
+  "id": "maces",
+  "name": "Maces (Gambit and Crucible)",
+  "summary": "The maces are the server's top weapons. Wemmbu is known for two of them, Gambit and Crucible.",
+  "points": [
+   "Flame refuses to use a mace, which is part of his honor code.",
+   "Maces can be won or stolen, and Sharpness took Wemmbu's with a pot trick."
+  ],
+  "keywords": [
+   "mace"
+  ]
+ }
+]

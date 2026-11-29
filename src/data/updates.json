@@ -1,0 +1,20 @@
+[
+  {
+    "id": "archive-react-rebuild",
+    "date": "2026-11-28",
+    "type": "archive",
+    "title": "Archive rebuilt with React + Vite",
+    "description": "New project structure with routing, favorites, watch history and automated update scripts.",
+    "videoIds": []
+  },
+  {
+    "id": "videos-2026-11-28-new",
+    "date": "2026-11-28",
+    "type": "new-videos",
+    "title": "1 new video",
+    "description": "Parrot: 50,000 Player Minecraft War: Nether VS Overworld.",
+    "videoIds": [
+      "-YEo4K3UcRk"
+    ]
+  }
+]

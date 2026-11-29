@@ -1,0 +1,3558 @@
+[
+  {
+    "id": "4blaze",
+    "name": "4Blaze",
+    "description": "A commander of ClownPierce's Nether Kingdom who seizes NULL's Overworld capital in a surprise attack and presses Shelldon for Turtle Master potions. Spoke retakes the capital with wardens and NULL reinforcements, and Blaze flees into the End.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "the-interdimensional-war"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 0
+  },
+  {
+    "id": "4cvit",
+    "name": "4CVIT",
+    "description": "A redstone expert who runs Redstone Town and builds ender pearl cannons, including JamatoP's escape route and the one to the Far Lands that Wemmbu wants. He sells BAT what he knows about the Director. As mayor of Steampunk City, his orbital arrow cannons wreck Cindercrest's army in the civil war, but Cindercrest captures him, and he is later seen held in Saparata's obsidian prison.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "betrayal-arc",
+      "election-arc",
+      "far-lands-arc",
+      "invisible-mafia-arc",
+      "kingdoms-saga",
+      "kings-arc",
+      "power-arc",
+      "skill-arc",
+      "the-director-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 1
+  },
+  {
+    "id": "1-88-x",
+    "name": "_1_88_____x",
+    "description": "The first leader of NULL's hunter squad at Spawn, set apart by a redstone-trimmed chestplate. The squad chases Spoke and JumperWho across Spawn until 1 88 x runs into Spoke's arrow railgun and dies, dropping a book of 100 NULL targets.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "missing-players-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 2
+  },
+  {
+    "id": "29mxq-a",
+    "name": "__29mxq__a",
+    "description": "Leader of a weaker NULL hunter squad patrolling the Far Lands. He hunts Spoke, Jumper and Mapicc and captures PlanetLord, then is captured himself and forced to guide them to a NULL staircase, only for Spoke to kill him anyway.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "missing-players-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 3
+  },
+  {
+    "id": "underscore",
+    "name": "______",
+    "description": "A NULL commander. He saves Spoke from execution in JamatoP's Purgatory and, deciding Jamato is no longer the strongest, secretly helps Spoke raise an army and defeat him. As Spoke's second-in-command he eggs on the conquest of the End, captures Parrot and runs the End Prison, but urges Spoke to stop wasting NULL lives chasing Wemmbu through the Far Lands. When ClownPierce's Nether Kingdom attacks NULL, he builds the contraptions that help Spoke retake NULL's Overworld capital.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "end-civilization-arc",
+      "exile-arc",
+      "purgatory-arc",
+      "the-interdimensional-war"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 4
+  },
+  {
+    "id": "a",
+    "name": "____A____",
+    "description": "One of Spoke's NULL commanders, first seen guarding a tower in E154.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 5
+  },
+  {
+    "id": "c",
+    "name": "____C____",
+    "description": "One of Spoke's NULL commanders, first seen guarding a tower in E154.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 6
+  },
+  {
+    "id": "d",
+    "name": "____D____",
+    "description": "One of Spoke's NULL commanders, first seen guarding a tower in E154.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 7
+  },
+  {
+    "id": "p",
+    "name": "____P____",
+    "description": "One of Spoke's NULL commanders, first seen guarding a tower in E154.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 8
+  },
+  {
+    "id": "x",
+    "name": "____X____",
+    "description": "One of the four NULL commanders under JamatoP, guarding him in Purgatory and taking Z's mace after Spoke kills Z. Under Spoke, X is the final obstacle of the End Prison's fourth floor, and dies when MinuteTech blows up Parrot's TNT minecart.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "exile-arc",
+      "purgatory-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 9
+  },
+  {
+    "id": "y",
+    "name": "____Y____",
+    "description": "One of JamatoP's NULL commanders, with the highest kill count of the four. Y fights beside Jamato against Spoke and Underscore, who switches sides, and dies to Spoke's mace.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "purgatory-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 10
+  },
+  {
+    "id": "z",
+    "name": "____Z____",
+    "description": "The most prominent NULL commander in JamatoP's Purgatory, who executes Vixuality by fall damage. Z is about to execute JumperWho and Mapicc the same way when Spoke drops down and maces Z to death.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "purgatory-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 11
+  },
+  {
+    "id": "kenadian",
+    "name": "_Kenadian_",
+    "description": "A cautious prison-escape expert who, trapped in Proton, gives ParrotX2 the last elytra so he can break out, then escapes through her own stasis chamber. She later moves from the Far Lands Civilization to District 13 and on to the Invisible Mafia.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc",
+      "invisible-mafia-arc",
+      "pirate-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 12
+  },
+  {
+    "id": "x-6-00",
+    "name": "_x_6_00",
+    "description": "The leader of a squad of NULL Hunters sent after Spoke once their predecessor dies to his arrow cannon. They tamper with Mapicc's pearl cannon on JamatoP's orders, so that Spoke will come to Jamato himself.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "missing-players-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 13
+  },
+  {
+    "id": "ajthebold",
+    "name": "AJTHEBOLD",
+    "description": "Host of the PvP tournament in Merchant City. He sets the rules (three totems each, no elytras or mending) and stacks the Sharpness-versus-Wemmbu matchup; FlameFrags wins.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "power-arc",
+      "skill-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 14
+  },
+  {
+    "id": "antaggg",
+    "name": "Antaggg",
+    "description": "Leader of the Warriors, who believe power beats skill. He cheats to beat FlameFrags, massacres Canary's people with a warden trap, then loses a fair duel to Flame and his Warriors disband; later he sends what's left of them after Flame in Terminus, then agrees to build redstone defences for Flame's LAW against Cindercrest in exchange for his imprisoned Warriors.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "rebirth-arc",
+      "warriors-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 15
+  },
+  {
+    "id": "apexpoint",
+    "name": "ApexPoint",
+    "description": "A loud griefer who calls himself the Ruler of the Amplified and becomes a BAT target. He hounds the invisible Spoke and Mapicc until, during a truce, Spoke drops him into a dripstone trap.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 16
+  },
+  {
+    "id": "arachn1d",
+    "name": "Arachn1d_",
+    "description": "A power-hungry election candidate who, after losing, builds the huge Kingdom of the Caves, calls himself the true King, and holds Eggchan hostage to force Wemmbu to serve him, using him in the civil war while plotting against his ally Cindercrest. He throws his own people into a deadly Purge to weed out the weak, turns on Wemmbu, and is finally speared to death by yungyx.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "election-arc",
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 17
+  },
+  {
+    "id": "arcn",
+    "name": "Arcn",
+    "description": "A drifter through the server's groups: Spoke's team, which Wemmbu and PrinceZam chunk-ban (Parrot frees him, but he won't help free the others), Capital City's mines, the Skyblock and Ice Mountain civilizations, and Egg's civilization, which he betrays because Jaden pays him more than Wemmbu. He later leads pirates who beat Wemmbu in a duel. His fate is unknown.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc",
+      "invisible-mafia-arc",
+      "pirate-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 18
+  },
+  {
+    "id": "arthurtheknight2",
+    "name": "ArthurTheKnight2",
+    "description": "Leader of DanchoGold's Merchant City Vanguard, who smuggles Parrot and Theo into Capitol City. While asking Theo to train him, he is maced from behind and killed by ShoeBilly.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 19
+  },
+  {
+    "id": "ashen",
+    "name": "Ashen",
+    "description": "FlameFrags' pale wolf, the only dog to survive the toxic clan's attack on Flame's base. Ashen fights at Flame's side, is held hostage by T0X1N and rescued, and was the original wolf behind Flame's Orbital Dog Cannon.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "betrayal-arc",
+      "skill-arc",
+      "toxic-war-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 20
+  },
+  {
+    "id": "ashswagg",
+    "name": "Ashswagg",
+    "description": "Leader of the Invisible Mafia and, with ClownPierce, the main villain of Season 1. A manipulative schemer who rules through fear, he poses as Spoke's helper, frames him for wrecking the server's farms, and builds an army of invisible players held in line by stasis chambers, destroying civilizations such as the Far Lands. He even helps Wifies fake his death. When Spoke destroys the stasis chambers, he spares Ash, who claims a hidden Director pulled the strings and warns Spoke he will become worse. Much later Ash greets the conquering Spoke, glad his prediction came true.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "end-civilization-arc",
+      "exploit-arc",
+      "invisible-mafia-arc",
+      "secret-base-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 21
+  },
+  {
+    "id": "athenaeum724",
+    "name": "Athenaeum724",
+    "description": "Leader of the Scholars of Unstable, guarding a library of the server's knowledge in the Underworld's citadel. She seems to know everything, and warns Spoke about Wemmbu's orbital strike cannons and a war coming between every force on the server.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "end-civilization-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 22
+  },
+  {
+    "id": "baablu",
+    "name": "Baablu",
+    "description": "A Season 2 troublemaker living in End strongholds who helps Fantst try to send an Ender Dragon to Spawn. He joins the Avengers hunting Wemmbu, lands in the LAW's prison, and is broken out by Spoke.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "betrayal-arc",
+      "far-lands-arc",
+      "invisible-mafia-arc",
+      "kings-arc",
+      "power-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 23
+  },
+  {
+    "id": "baconnwaffles0",
+    "name": "Baconnwaffles0",
+    "description": "A player recruited to fight the Invisible Mafia who later joins it instead, after nearly exposing Spoke's infiltration. In Season 2 he steps up to lead Spoke's army after it falls apart, calling himself the Executive, then disappears.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "invisible-mafia-arc",
+      "secret-base-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 24
+  },
+  {
+    "id": "beckytronviii",
+    "name": "BeckyTronVIII",
+    "description": "iMajesticRose's brother and Quackenstein123's son. After Spoke kills Rose on Mafia orders, guilt drives Spoke to help Becky and his father, building them a wall and moving them to the Amplified.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "invisible-mafia-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 25
+  },
+  {
+    "id": "beec4n",
+    "name": "Beec4n",
+    "description": "One of the first members and true believers of Parrot's new civilization, who says Saparata took everything from him. He fights ClownPierce's guards alongside Parrot and is killed in the crossfire of Parrot's own arrow cannon.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "exile-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 26
+  },
+  {
+    "id": "block-facts",
+    "name": "Block Facts",
+    "description": "A member of Wemmbu's Civilization, seen in the crowd at Wemmbu's speech before the Zam Empire war and not seen again.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 27
+  },
+  {
+    "id": "boomie",
+    "name": "Boomie",
+    "description": "One of Boosfer's bandits, who escapes Wemmbu and learns that the Invisible Knight is Wemmbu. While Parrot and Theo try to rescue him from prison, Wemmbu kills him with a stab shot to keep the secret.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "fake-identity-arc",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 28
+  },
+  {
+    "id": "boosfer",
+    "name": "Boosfer",
+    "description": "Leader of the Treasure Hunters, a goofy bandit boss who bullies his own men, runs scams and loses a rigged election in Parrot's End Civilization. He chases Parrot and Theo for Verdaria's treasure, strings FlameFrags along with false promises about Wemmbu, ends up in the Underworld with Wemmbu and keeps the Invisible Knight's secret in exchange for safety. He runs for king on votes won by trickery, then endorses LettuceK.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "election-arc",
+      "empire-arc",
+      "fake-identity-arc",
+      "invisible-mafia-arc",
+      "kings-arc",
+      "skill-arc",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 29
+  },
+  {
+    "id": "bossstream",
+    "name": "Bossstream",
+    "description": "Chief of the Capitol City Police Force, who turns it against mayor Fymada and plans a purge of new players until Parrot, Theo and Fymada stop him. Later a Cindercrest higher-up under Saparata, he reveals that ClownPierce paid his police to frame Parrot, and fights the Nether Kingdom at Newtopia.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "dimensional-war-arc",
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 30
+  },
+  {
+    "id": "branzycraft",
+    "name": "BranzyCraft",
+    "description": "ClownPierce's good friend and his one weak spot. Parrot's team kidnaps him as leverage against Clown, then trades him back for Wifies.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 31
+  },
+  {
+    "id": "circusmaximus",
+    "name": "CircusMaximus_",
+    "description": "A LAW commander who recruits FlameFrags as an elite member. After LettuceK's fall he reforms the LAW into a force for good, until SargeLAW's Old LAW faction takes it back; his fate is unknown.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 32
+  },
+  {
+    "id": "cloudwatch",
+    "name": "Cloudwatch_",
+    "description": "A friendly Windgrove player who leads FlameFrags and NotSkrilley on a hunt for a lost king's treasure vault. It's a trap: secretly one of the Mist, he planned it to kill overpowered players and avenge his mentor Mistrul, whom Flame killed.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "rebirth-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 33
+  },
+  {
+    "id": "clownpierce",
+    "name": "ClownPierce",
+    "description": "A deadly, theatrical fighter whose one weak spot is his friend Branzy. Hired by PrinceZam to kill Parrot, he hunts him relentlessly, locks Parrot, Wemmbu and others in his prison Proton, and destroys the server's last trial vaults so no new maces can be made. As Ashswagg's Mafia enforcer he is co-villain of Season 1. Afterwards he crowns himself King of the Nether, sells to both sides of the civil war, and throws Parrot into his mining prison to find his villager. His Nether Kingdom seizes NULL's Overworld capital until Spoke retakes it, then invades the Overworld, overrunning city after city until Cindercrest and Parrot's army drive it back at Newtopia.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "dimensional-war-arc",
+      "empire-arc",
+      "exile-arc",
+      "invisible-mafia-arc",
+      "kingdoms-saga",
+      "skill-arc",
+      "the-interdimensional-war",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 34
+  },
+  {
+    "id": "coinmonke",
+    "name": "CoinMonke",
+    "description": "The warden of Capital City's diamond mines, who can't bring himself to kill. Fired by Reddoons after LuigiToan's death, he frees Parrot, Wifies and Dean from the Mafia, escapes to the Far Lands, and later runs a nautilus shop.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "election-arc",
+      "invisible-mafia-arc",
+      "kings-arc",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 35
+  },
+  {
+    "id": "conexion",
+    "name": "Conexion",
+    "description": "Known as Sharpness, a tournament fighter who steals Wemmbu's mace Crucible and flees into the Far Lands. He joins the Avengers against Wemmbu and hands the mace to FlameFrags, believing he can duplicate it, but Flame betrays the team and returns it.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "betrayal-arc",
+      "election-arc",
+      "far-lands-arc",
+      "kings-arc",
+      "power-arc",
+      "skill-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 36
+  },
+  {
+    "id": "cookiebunsquat",
+    "name": "CookieBunsquat",
+    "description": "A former BAT spy and leader of a small Far Lands village, captured by NULL. Freed after Purgatory, she founds her own kingdom, keeps her throne against Eggchan's challenge and fights NULL beside Wemmbu, but is captured again after failing to railgun Spoke.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "betrayal-arc",
+      "missing-players-arc",
+      "the-interdimensional-war"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 37
+  },
+  {
+    "id": "corporalpaul",
+    "name": "CorporalPaul",
+    "description": "Leader of the LAW members who stayed loyal to Parrot rather than SargeLAW. He arrives just in time to save Parrot at Highwater City and dies with his men stalling Cindercrest so 4CVIT can finish the arrow cannons.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 38
+  },
+  {
+    "id": "danchogold",
+    "name": "DanchoGold",
+    "description": "Head of Merchant City, to whom Theo owes 100,000 diamonds. He rescues Parrot to protect his debt, but when he tries to kidnap Parrot and Theo to collect, they kidnap him instead and find that his own Vanguard hates him.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 39
+  },
+  {
+    "id": "deanthebean9",
+    "name": "Deanthebean9",
+    "description": "A clumsy, well-meaning ex-Mafia member who joins Parrot and Wifies. He confesses the Mafia has been finding them through him, rejoins the Mafia to secretly win back Parrot's trust, and dies in the void when Parrot unknowingly pops his totem.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "invisible-mafia-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 40
+  },
+  {
+    "id": "deputy-ace",
+    "name": "Deputy Ace",
+    "description": "LettuceK's right-hand man in the LAW, loyal but troubled by Lettuce's idea of justice: he opposes using the orbital cannon on the Great Sea, executing Wemmbu and killing Parrot. He hesitates to fire the LAW's cannon, then turns on the LAW to free Parrot and Theo and is killed by SargeLAW while holding off his old comrades. Lettuce later admits that this betrayal cost him the throne.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "election-arc",
+      "kings-arc",
+      "skill-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 41
+  },
+  {
+    "id": "derapchu",
+    "name": "Derapchu",
+    "description": "A clumsy, insecure but loyal player, always on JumperWho's side. He guards one of Spoke's Wonders and his End base, is chunk-banned and freed by Parrot, then joins Parrot's prison breaks and is locked in ClownPierce's prison Proton. In Season 2 he joins the Bounty Assassin Team, where Leow0ok scolds him constantly, but he saves Parrot from the Director's assassin MrCube6 and helps hunt the Director. The Director traps him with Jumper and later forces him to guard Paragon, and drops out of sight after it falls, until he turns up in the crowd at LettuceK's emergency meeting and fights the LAW in the final battle against it.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "election-arc",
+      "empire-arc",
+      "exploit-arc",
+      "invisible-mafia-arc",
+      "kings-arc",
+      "secret-base-arc",
+      "skill-arc",
+      "the-director-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 42
+  },
+  {
+    "id": "descentofangel",
+    "name": "DescentOfAngel",
+    "description": "A royal of Arachn1d's Kingdom of the Caves, seen at its raids and meetings, fighting Wemmbu during the Purge and FlameFrags in E140.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 43
+  },
+  {
+    "id": "devmcchamp",
+    "name": "DevMCchamp",
+    "description": "A kind member of ItsAli's refugee rebels. Captured by NULL and sent to Purgatory, he covers for Spoke and tries to escape with him, but they're caught and Dev is executed, which turns Ali against Spoke.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "missing-players-arc",
+      "purgatory-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 44
+  },
+  {
+    "id": "dingus",
+    "name": "Dingus",
+    "description": "TheobaldTheBird's beloved donkey, which Theo first mistook for a horse. Dingus is taken by the Capitol City Police, later kidnapped by Cindercrest, and ends up ridden by ShoeBilly, whom he reportedly dislikes.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 45
+  },
+  {
+    "id": "dione4k",
+    "name": "Dione4K",
+    "description": "A rocket maker who mass-produces fireworks for Egg's civilization and keeps at it on his own. Wemmbu later forces him to work for Arachn1d's Kingdom, and in the Purge he teams up with InfamousJJ for revenge on Wemmbu.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc",
+      "fake-identity-arc",
+      "kingdoms-saga",
+      "pirate-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 46
+  },
+  {
+    "id": "dizzyu",
+    "name": "Dizzyu",
+    "description": "A former Capital City miner who later leads bandits hired by the Wraith to kill Wemmbu and Eggchan. Wemmbu wipes out his men and Dizzy surrenders, then escapes when the Wraith shows up.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "invisible-mafia-arc",
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 47
+  },
+  {
+    "id": "dol9hin",
+    "name": "Dol9hin",
+    "description": "A Zam Empire guard who is later trapped in ClownPierce's prison, joins Parrot's End Civilization for safety, and ends up mining in Capital City.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc",
+      "invisible-mafia-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 48
+  },
+  {
+    "id": "doomedslayer64",
+    "name": "DoomedSlayer64",
+    "description": "One of ClownPierce's Nether guards. Killed fighting FlameFrags in E076, they reappear at Clown's side in E151 without explanation, the only player known to return after being killed and banned.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "exile-arc",
+      "skill-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 49
+  },
+  {
+    "id": "dragonmc",
+    "name": "DragonMC__",
+    "description": "A player Parrot and Theo save at spawn at Puqi's request. He repays them with tips on hidden treasures, and later lets King Parrot choose a horse to carry him through his reign.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 50
+  },
+  {
+    "id": "drmae",
+    "name": "DrMae",
+    "description": "A prisoner in ClownPierce's Nether mining prison who joins SnowLicker's escape group and then Parrot's plans. Trying to buy her freedom with ancient debris, she is instead executed by being dropped into the Underworld.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "exile-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 51
+  },
+  {
+    "id": "dukevael",
+    "name": "DukeVael",
+    "description": "Owner of the Vael Company, which supplies End items to the server. He sells Parrot's mending books, then betrays him to ClownPierce; secretly working with JumperWho against Spoke, he dies when NULL destroys his base.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "end-civilization-arc",
+      "exile-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 52
+  },
+  {
+    "id": "dumbisdumb",
+    "name": "DumbIsDumb",
+    "description": "A Skyblock Civilization member and later a Warriors Council member in the Far Lands, banished from the council after Parrot beats him in a duel for his seat.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "invisible-mafia-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 53
+  },
+  {
+    "id": "dylpickleyt",
+    "name": "DylPickleYT",
+    "description": "An eager wannabe who fails to get trained by ItzRealMe, then leads three Pickle Armies and the Far Lands town of Pickletopia. He helps Spoke and Mapicc until he's captured and forced by JamatoP to try to kill Spoke.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "missing-players-arc",
+      "purgatory-arc",
+      "the-director-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 54
+  },
+  {
+    "id": "eggchan",
+    "name": "Eggchan",
+    "description": "A recurring character closely connected to Wemmbu and the Eggchan Empire storyline.",
+    "affiliations": [
+      "Wemmbu"
+    ],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "betrayal-arc",
+      "election-arc",
+      "empire-arc",
+      "end-civilization-arc",
+      "exploit-arc",
+      "fake-identity-arc",
+      "far-lands-arc",
+      "invisible-mafia-arc",
+      "kingdoms-saga",
+      "kings-arc",
+      "pirate-arc",
+      "power-arc",
+      "the-interdimensional-war",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "connection": {
+      "with": "Wemmbu",
+      "label": "Close story connection",
+      "text": "The archive’s fan-wiki summary describes Eggchan as closely connected to Wemmbu and the Eggchan Empire storyline.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Eggchan"
+    },
+    "verified": true,
+    "face": 55
+  },
+  {
+    "id": "emberrat",
+    "name": "EmberRat",
+    "description": "A Nether Kingdom commander on the front lines of ClownPierce's army at the battle for Newtopia, who retreats with the rest of the Nether forces when the Overworld holds.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "dimensional-war-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 56
+  },
+  {
+    "id": "epaxialfx",
+    "name": "Epaxialfx",
+    "description": "A Warriors District member of the Far Lands Civilization, later knocked out of a PvP tournament by Wemmbu and seen at the emergency meeting at the Northern Council.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "election-arc",
+      "invisible-mafia-arc",
+      "kings-arc",
+      "power-arc",
+      "skill-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 57
+  },
+  {
+    "id": "f1nlo",
+    "name": "F1nlo",
+    "description": "A Capital City miner, once called Finiahn, who with R4trick guides Parrot and Wifies across Mafia land, then abandons them. The pair join District 13, then defect to the Mafia; later he farms and runs for King, losing.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "election-arc",
+      "invisible-mafia-arc",
+      "the-director-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 58
+  },
+  {
+    "id": "falconu",
+    "name": "Falconu",
+    "description": "A player who turns up everywhere: attacking Wemmbu's Civilization, guarding Proton, mining in Capital City, and as the LAW's second-in-command until he quits over its beliefs. He then befriends FlameFrags, exposes Antaggg's cheating and helps defend Canary.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "betrayal-arc",
+      "empire-arc",
+      "far-lands-arc",
+      "invisible-mafia-arc",
+      "skill-arc",
+      "warriors-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 59
+  },
+  {
+    "id": "fantst",
+    "name": "Fantst",
+    "description": "A Season 1 Wonder guard turned Spoke teammate who keeps getting chunk banned, once by choice. In Season 2 he turns on Wemmbu, blowing up the Ice Mountain Civilization, plotting with Baablu to send ender dragons at Spawn, and joining the hunt for him.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "betrayal-arc",
+      "empire-arc",
+      "exploit-arc",
+      "fake-identity-arc",
+      "far-lands-arc",
+      "invisible-mafia-arc",
+      "kings-arc",
+      "power-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 60
+  },
+  {
+    "id": "ferremc",
+    "name": "FerreMC",
+    "description": "ClownPierce's closest ally and the Invisible Mafia's top diamond-tier member. He helps Clown burn ManePear's treehouse, threatens Eggchan, buys his life from Wemmbu with a mace, and later becomes Clown's second in command in the Nether Kingdom, leading its invasion of the Overworld.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "dimensional-war-arc",
+      "election-arc",
+      "empire-arc",
+      "fake-identity-arc",
+      "invisible-mafia-arc",
+      "kings-arc",
+      "power-arc",
+      "skill-arc",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 61
+  },
+  {
+    "id": "fieldsofelysium",
+    "name": "FieldsOfElysium",
+    "description": "Ruler of the Wheat Kingdom, who insists on giving Wemmbu bread. After Wemmbu chases off yungyx's group and brings him a lost mace, he rewards him with horses.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 62
+  },
+  {
+    "id": "firestar2008",
+    "name": "Firestar2008",
+    "description": "A nervous First Generation Player from the Far Lands' City of Gods who once begged Wemmbu for mace lessons. He fights Wemmbu, later helps him against NULL, and stays behind to hold NULL off so Wemmbu and Eggchan can escape, his fate unknown.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "end-civilization-arc",
+      "far-lands-arc",
+      "kings-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 63
+  },
+  {
+    "id": "flamefrags",
+    "name": "FlameFrags",
+    "description": "A proud sword fighter called the Immortal Demon, Wemmbu's rival for strongest player, who scorns maces as dishonourable. A Zam Empire guard and Mafia diamond member in Season 1, he joins Jaden's Avengers against Wemmbu, then betrays them. Exiled and hunted by the LAW, he and Wemmbu beat a thousand Lawmen and Flame wins their duel, which costs him his friendship with Lomedy until he apologizes. Later he kills the Mist's leader Mistrul, joins Cindercrest for Lomedy's sake, turns on it in the civil war and defeats the cheating warrior Antag. After escaping Cindercrest's prison Terminus, he leads the LAW to victory over Cindercrest, frees NotSkrilley, and hands the LAW to Morr0w.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "betrayal-arc",
+      "election-arc",
+      "empire-arc",
+      "exploit-arc",
+      "fake-identity-arc",
+      "far-lands-arc",
+      "invisible-mafia-arc",
+      "kingdoms-saga",
+      "kings-arc",
+      "power-arc",
+      "rebirth-arc",
+      "skill-arc",
+      "the-director-arc",
+      "toxic-war-arc",
+      "training-arc",
+      "treasure-arc",
+      "warriors-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 64
+  },
+  {
+    "id": "flowtives",
+    "name": "Flowtives",
+    "description": "A skilled fighter who poses as FlameFrags' ally but secretly works for Mistrul's Mist, luring Flame into ambushes and claiming he killed Lomedy. Spared by Flame, he hunts Wemmbu's bounty, then is hired against Flame in Terminus but ends up allying with him.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga",
+      "rebirth-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 65
+  },
+  {
+    "id": "fluffalssupreme",
+    "name": "FluffalsSupreme",
+    "description": "A Mist member who alone sees through FlameFrags' infiltration, since a friend of his died in the 1000-player battle. Stuck as Flame's partner, he tries to expose and trap him, but loses a trial by combat.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 66
+  },
+  {
+    "id": "found2",
+    "name": "Found2",
+    "description": "A Treebo Village member turned Purgatory's richest black-market dealer, with shulkers full of TNT. She offers Spoke TNT for help escaping, later slips him supplies in prison, and is assassinated on JamatoP's orders.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "election-arc",
+      "purgatory-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 67
+  },
+  {
+    "id": "fwendlys",
+    "name": "FwendlyS",
+    "description": "A former Invisible Mafia ender pearl courier who runs for King and loses after a rival calls out his Mafia past. Later he trains at District 13 and is seen in Cindercrest's attack on Steampunk City.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "election-arc",
+      "invisible-mafia-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 68
+  },
+  {
+    "id": "fymada",
+    "name": "Fymada",
+    "description": "A Capitol City citizen whose taxes Parrot and Theo secretly pay. She runs for queen, fights the LAW with District 13, and becomes Mayor of Capitol City under King Parrot. Jailed when Saparata wins the Civil War, she is freed by Parrot months later to evacuate the city as the Nether Kingdom invades.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "dimensional-war-arc",
+      "election-arc",
+      "kingdoms-saga",
+      "kings-arc",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 69
+  },
+  {
+    "id": "geegeegamer",
+    "name": "GeeGeeGamer",
+    "description": "A mic-less First Generation Player in the Far Lands who loves building and guides Wemmbu and Eggchan through his old-style city. It's a trap: he shoots Eggchan through an End portal, and Wemmbu maces him to death.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "far-lands-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 70
+  },
+  {
+    "id": "george-junior",
+    "name": "George Junior",
+    "description": "Spoke's pet salmon in a bucket, really a whole shulker of replaceable fish since Spoke keeps killing them by accident. Spoke carries one as his Mafia identifier, earning the codename Fish Bucket; JamatoP presumably burns the last of them, and Spoke later adopts a new immortal salmon, Raphael.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "end-civilization-arc",
+      "exploit-arc",
+      "invisible-mafia-arc",
+      "missing-players-arc",
+      "secret-base-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 71
+  },
+  {
+    "id": "gunter",
+    "name": "Gunter_____",
+    "description": "A comic-relief LAW soldier in FlameFrags' squad who always starts by saying his name. He ignores Flame's order to retreat and is killed by Arachn1d's forces defending a LAW base.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 72
+  },
+  {
+    "id": "hannahxxrose",
+    "name": "Hannahxxrose",
+    "description": "Leader of the Sleepy Nation. When Spoke warns them about the Mafia, the Nation reveals it is part of the Mafia and turns on him; Spoke gets revenge by sending an army against them.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "invisible-mafia-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 73
+  },
+  {
+    "id": "helios",
+    "name": "Helios",
+    "description": "FlameFrags' maxed-out horse, won by helping Lomedy win the Great Farm War, and the series' most-featured pet. In Terminus, LettuceK brings Helios out and ShoeBilly kills him with a mace to pressure Flame into joining Cindercrest.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "fake-identity-arc",
+      "rebirth-arc",
+      "skill-arc",
+      "training-arc",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 74
+  },
+  {
+    "id": "herobanenair",
+    "name": "HerobaneNair",
+    "description": "Referee of the Eight-fold game who later leads the Phantoms bandits in a failed raid on Treebo Village, ending as its only survivor.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "election-arc",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 75
+  },
+  {
+    "id": "hey-b1o",
+    "name": "Hey b1o",
+    "description": "Parrot's cheerful neighbor in ClownPierce's prison city, the best motivator around, who helps Parrot recruit prisoners. After falling into the Underworld with them, he is killed by TheOathBinder after opening the door back to the Overworld.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "exile-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 76
+  },
+  {
+    "id": "homunculus1031",
+    "name": "Homunculus1031",
+    "description": "A member of Fantst's team at the Ice Mountain who catches Wemmbu and Loppezz. He fights Wemmbu alongside Fantst and is killed by Wemmbu without a mace.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "power-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 77
+  },
+  {
+    "id": "horace-altman",
+    "name": "Horace Altman",
+    "description": "The server's master builder, whose work includes Wemmbu's Civilization, Parrot's End Civilization, Capital City, District 13 and Eggchan's tower, and who founded and led the Far Lands Civilization. Tired of the Mafia destroying his builds and of Parrot's broken promise that the Far Lands were safe, he leaves District 13 for the Invisible Mafia. In Season 2 he runs for king, befriends Parrot and Fymada during the Purge and fights the LAW. Under King Parrot he builds a castle at Spawn for new players, later becomes mayor of Newtopia, and rebuilds Parrot's civilization for a hefty fee. His Newtopia becomes the site of the Overworld's winning stand against ClownPierce's Nether Kingdom.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "dimensional-war-arc",
+      "election-arc",
+      "empire-arc",
+      "exile-arc",
+      "far-lands-arc",
+      "invisible-mafia-arc",
+      "kingdoms-saga",
+      "kings-arc",
+      "power-arc",
+      "skill-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 78
+  },
+  {
+    "id": "hpneybee",
+    "name": "Hpneybee",
+    "description": "A Treebo Village member who votes for ParrotX2 in the election for king, and is later seen with another group of players eating potatoes.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "election-arc",
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 79
+  },
+  {
+    "id": "ihavenom1c",
+    "name": "IhaveNoM1c",
+    "description": "A prisoner who talks only through signs and calls himself the biggest bird; despite his name he does have a mic, a secret only Parrot knows. He joins SnowLicker_'s escape group in the Wastelands during the mining prison, until Snowlicker executes him for a treason he didn't commit.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "exile-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 80
+  },
+  {
+    "id": "im-a-squid-kid",
+    "name": "Im a squid kid",
+    "description": "A member of the Sleepy Nation who, with Hannahxxrose, leads Spoke and Mapicc to a hidden obsidian room and reveals they belong to the Invisible Mafia. He died off-screen when the Sleepy Nation was destroyed.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "invisible-mafia-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 81
+  },
+  {
+    "id": "imajesticrose",
+    "name": "IMajesticRose",
+    "description": "A sweet, trusting new player building a cabin with her little brother BeckyTronVIII. Spoke kills her in a dripstone trap on the Mafia's orders, the death that starts his slide into madness; she is later revealed to be Quackenstein123's daughter.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "invisible-mafia-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 82
+  },
+  {
+    "id": "iqcniq",
+    "name": "Iqcniq",
+    "description": "A diamond-level Invisible Mafia member and the original owner of the mace Crucible. He leads a squad to destroy Parrot's beacon, gets trapped in an obsidian box by Wemmbu after a long fight, and is shot dead by ParrotX2.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "invisible-mafia-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 83
+  },
+  {
+    "id": "its-dev",
+    "name": "Its_Dev_",
+    "description": "One of Boosfer's Treasure Hunters with his partner Kierrrr. The pair chase ParrotX2 and Wifies to steal their quest items, and later vote against Boosfer in the End Civilization.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc",
+      "invisible-mafia-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 84
+  },
+  {
+    "id": "itsali",
+    "name": "ItsAli_",
+    "description": "Leader of an underground survivor camp hiding from NULL. He shelters Spoke, Jumper and Mapicc and stays behind so they can escape, but once in Purgatory he blames Spoke for his best friend Dev's execution and even works with NULL to get Spoke killed.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "missing-players-arc",
+      "purgatory-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 85
+  },
+  {
+    "id": "itzrealme",
+    "name": "ItzRealMe",
+    "description": "Called the best Minecraft player, a cold, quiet assassin hired by The Director to kill ParrotX2, who escapes him with the Bounty Assassin Team's help. He later trains FlameFrags in PvP, teaching him to enter \"the Zone\".",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "the-director-arc",
+      "training-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 86
+  },
+  {
+    "id": "jaden-man",
+    "name": "Jaden MAN",
+    "description": "The trident-mace-wielding founder of the Pirates, greedy, sly and deadliest when it rains. He destroys Wemmbu and Eggchan's empire and exiles them to the Great Sea, gets trapped underground by Wemmbu, then forms the Avengers with FlameFrags to kill him and later betrays Flame to the LAW. He befriends the Invisible Knight, not knowing it is Wemmbu, and shelters him from the LAW until he is captured himself. Afterwards he becomes one of Wemmbu's most loyal friends, following him into Arachn1d's caves and the fight against NULL, until the traitor Nitenly kills him.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "betrayal-arc",
+      "election-arc",
+      "empire-arc",
+      "end-civilization-arc",
+      "fake-identity-arc",
+      "far-lands-arc",
+      "kingdoms-saga",
+      "kings-arc",
+      "pirate-arc",
+      "the-interdimensional-war",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 87
+  },
+  {
+    "id": "jagle",
+    "name": "Jagle",
+    "description": "The only survivor of a village ClownPierce massacred while hunting for a clue to the lost kingdom of Verdaria. Trusting ParrotX2's good intentions, he gives him the next clue.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 88
+  },
+  {
+    "id": "jakevc42",
+    "name": "JakeVC42",
+    "description": "A quiet, reliable soldier in FlameFrags's Law team who talks only through signs. He saves the team's happy ghast escape and dies trying to retake a Law base from Arachn1d's Kingdom.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 89
+  },
+  {
+    "id": "jamatop",
+    "name": "JamatoP",
+    "description": "A recurring character connected to Spoke’s early storyline and later Far Lands events.",
+    "affiliations": [
+      "Spoke"
+    ],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "empire-arc",
+      "end-civilization-arc",
+      "exploit-arc",
+      "kings-arc",
+      "missing-players-arc",
+      "purgatory-arc"
+    ],
+    "relationships": [],
+    "connection": {
+      "with": "Spoke",
+      "label": "Story connection",
+      "text": "The archive’s fan-wiki summary connects JamatoP to Spoke’s early storyline and later Far Lands events.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/JamatoP"
+    },
+    "verified": true,
+    "face": 90
+  },
+  {
+    "id": "jepexx",
+    "name": "Jepexx",
+    "description": "An innocent villager trader whom Spoke and Mapicc keep wronging by accident: they burn his books, blow up his base with an orbital strike cannon and invade his trading hall. They come to see him as a friend and later rescue him from raiders.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "exploit-arc",
+      "secret-base-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 91
+  },
+  {
+    "id": "jumperwho",
+    "name": "JumperWho",
+    "description": "A principled spymaster with her own network of spies. She guards Spoke's Wonders, escapes ClownPierce's prison Proton with Parrot and drifts through District 13, the Mafia and BAT. In the hunt for the Director she secretly helps Parrot, until the Director blackmails her into guarding Paragon. She turns on BAT's leader Leow0ok when he throws her spies away and helps Spoke kill him. Captured by NULL with Spoke, she fights beside him in Purgatory, then frees the prisoners he is forcing into his army. Believing Spoke has gone mad, she raises them into an army against both NULL and him. Later she and her spies shelter Parrot's group, warning that Spoke wants to rule the server.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "dimensional-war-arc",
+      "election-arc",
+      "empire-arc",
+      "end-civilization-arc",
+      "exploit-arc",
+      "invisible-mafia-arc",
+      "kings-arc",
+      "missing-players-arc",
+      "purgatory-arc",
+      "secret-base-arc",
+      "skill-arc",
+      "the-director-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 92
+  },
+  {
+    "id": "kierrrr",
+    "name": "Kierrrr",
+    "description": "One of Boosfer's Treasure Hunters with his partner Its_Dev_. The pair chase ParrotX2 and Wifies to steal their quest items, and later vote against Boosfer in the End Civilization.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc",
+      "invisible-mafia-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 93
+  },
+  {
+    "id": "kingskybound",
+    "name": "KingSkybound",
+    "description": "The king of Windgrove who sends FlameFrags and NotSkrilley to search for a vault left by the first king. In truth he only poses as king, to protect Cloudwatch's secret identity as Windgrove's real ruler.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "rebirth-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 94
+  },
+  {
+    "id": "lakerek",
+    "name": "Lakerek",
+    "description": "The former leader of the First Generation Players, among the oldest players on the server, who has used the Forge. Fighting with orbital strike cannons, he brings Wemmbu down to half a heart in the Far Lands before surrendering and being killed by him.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "far-lands-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 95
+  },
+  {
+    "id": "leadercanary",
+    "name": "LeaderCanary",
+    "description": "The cheerful, war-crying leader of the Civilization of Canary. He takes in FlameFrags and Falconu to defend his kingdom against Antaggg's army, wins the battle with the mace Flame gives him, and helps the two warriors see their own best traits.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "warriors-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 96
+  },
+  {
+    "id": "leow0ok",
+    "name": "Leow0ok",
+    "description": "The relentless leader of the Bounty Assassin Team. In Season 1 he helps Parrot against ClownPierce and infiltrates the Mafia with Spoke. Hunting the Director, who killed his best friend Nufuli, he becomes convinced the culprit is Parrot and nearly kills him, then ends up forced to guard Paragon. Later he wages war on Spoke over a burned village and dead spies, throwing away his spies' and borrowed Lawmen's lives until JumperWho and his other friends leave him. He fights for the LAW at the Northern Council and, beaten afterwards, dies in the void when Spoke rigs his stasis chamber.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "election-arc",
+      "empire-arc",
+      "exploit-arc",
+      "invisible-mafia-arc",
+      "kings-arc",
+      "secret-base-arc",
+      "skill-arc",
+      "the-director-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 97
+  },
+  {
+    "id": "lettucek",
+    "name": "LettuceK",
+    "description": "A major figure in The LAW and the Kings / Election storyline.",
+    "affiliations": [
+      "The LAW"
+    ],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "betrayal-arc",
+      "dimensional-war-arc",
+      "election-arc",
+      "empire-arc",
+      "fake-identity-arc",
+      "far-lands-arc",
+      "invisible-mafia-arc",
+      "kingdoms-saga",
+      "kings-arc",
+      "pirate-arc",
+      "rebirth-arc",
+      "skill-arc"
+    ],
+    "relationships": [],
+    "connection": {
+      "with": "The LAW",
+      "label": "Faction / arc association",
+      "text": "The archive’s fan-wiki summary identifies LettuceK as a major figure in The LAW and the Kings / Election storyline.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/LettuceK"
+    },
+    "verified": true,
+    "face": 98
+  },
+  {
+    "id": "lezy",
+    "name": "Lezy",
+    "description": "A background player seen across the series: a Zam Empire guard, a miner and ticket agent in Capital City, a Warriors District member in the Far Lands, and later a worker for King ParrotX2 at Spawn.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "invisible-mafia-arc",
+      "kingdoms-saga",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 99
+  },
+  {
+    "id": "linnwyrm",
+    "name": "Linnwyrm",
+    "description": "Old Man Lynn, a retired adventurer of the Great Sea (actually 22). He gives Wemmbu a spear to fight the Law and sends him a shulker of maxed gear through Eggchan, and Jaden protects him.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga",
+      "kings-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 100
+  },
+  {
+    "id": "lomedy",
+    "name": "Lomedy",
+    "description": "FlameFrags's best friend, a peace-loving farmer who keeps sheltering Flame and helping rebuild his bases. Captured by LettuceK as leverage against Flame, he refuses to be broken out of the LAW's prison and ends their friendship over Flame's killing of a thousand Lawmen, then forgives him once Flame apologizes and promises to change. Knocked off a happy ghast in the Mist and believed dead, he turns up alive. Worried about the famine, he joins Cindercrest, dragging Flame along, but after the slaughter of the civil war he leaves to return to his farm and get away from Flame's influence, and ends up hunted by Cindercrest.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "betrayal-arc",
+      "kingdoms-saga",
+      "kings-arc",
+      "skill-arc",
+      "toxic-war-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 101
+  },
+  {
+    "id": "loppezz",
+    "name": "Loppezz",
+    "description": "A player who blames Wemmbu for abandoning the Skyblock Civilization, then founds the Ice Mountain Civilization, which raiders destroy despite Wemmbu's help. She becomes a LAW prison guard and loses the job when she fails to kill the escaping prisoners, Wemmbu among them.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "election-arc",
+      "empire-arc",
+      "far-lands-arc",
+      "invisible-mafia-arc",
+      "kings-arc",
+      "pirate-arc",
+      "power-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 102
+  },
+  {
+    "id": "lordsirwessley",
+    "name": "LordSirWessley",
+    "description": "A skilled fighter Wemmbu finds at a carnival. He agrees to reveal where the Wheat Kingdom hero's mace is hidden if Wemmbu beats his team in a 4v4, loses, and keeps his word.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 103
+  },
+  {
+    "id": "luigitoan",
+    "name": "LuigiToan",
+    "description": "A quiet Zam Empire member who helps chunk-ban Spoke and guards his prison. After leaving the empire he is forced to mine in Capital City, where Reddoons rigs a deadly game against him and kills him.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc",
+      "invisible-mafia-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 104
+  },
+  {
+    "id": "luke4472",
+    "name": "Luke4472",
+    "description": "A boastful player who thinks he's the server's best fighter. After FlameFrags rescues him from the Skullhound Bandits, he leads Flame to MinuteTech in the End and keeps him alive with totems, then later warns him that the LAW has banished him.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "election-arc",
+      "kings-arc",
+      "skill-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 105
+  },
+  {
+    "id": "manepear",
+    "name": "ManePear",
+    "description": "A guard of PrinceZam's Zam Empire turned reluctant mentor. Mane trains Wemmbu and later FlameFrags, his old teammate, and is the server's only spear master, though he tends to vanish or betray people when he gets bored.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc",
+      "exploit-arc",
+      "invisible-mafia-arc",
+      "training-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 106
+  },
+  {
+    "id": "mapicc",
+    "name": "Mapicc",
+    "description": "Spoke’s close companion whose disappearance and later discovery in the Far Lands become a major story thread.",
+    "affiliations": [
+      "Spoke"
+    ],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "election-arc",
+      "empire-arc",
+      "end-civilization-arc",
+      "exploit-arc",
+      "far-lands-arc",
+      "invisible-mafia-arc",
+      "kings-arc",
+      "missing-players-arc",
+      "purgatory-arc",
+      "secret-base-arc"
+    ],
+    "relationships": [],
+    "connection": {
+      "with": "Spoke",
+      "label": "Close companion",
+      "text": "Described in the fan-wiki summary as Spoke’s close companion. The same reference connects Mapicc’s disappearance and later discovery in the Far Lands to a major story thread.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Mapicc"
+    },
+    "verified": true,
+    "face": 107
+  },
+  {
+    "id": "marlowww",
+    "name": "Marlowww",
+    "description": "A quiet, deadly diamond-tier Mafia member who stays invisible to guard the Tomb of the Mafia, whose rigged stasis chambers would kill every former member if anything were stolen. She slaughters the bandits raiding it but spares Theo and lets ParrotX2 understand her cause.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "the-director-arc",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 108
+  },
+  {
+    "id": "merffinn",
+    "name": "Merffinn",
+    "description": "A member of PrinceZam's Zam Empire in Season 1.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 109
+  },
+  {
+    "id": "minerman",
+    "name": "MinerMan",
+    "description": "The friendly leader of an End village who owns a rare End crystal and a pet sniffer. Spoke arrives disguised with NULL, tricks him into revealing the crystal, then kills his sniffer, kills him and has the village destroyed.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "end-civilization-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 110
+  },
+  {
+    "id": "minth4ra",
+    "name": "Minth4ra",
+    "description": "The head of the Monarch Civilization, wealthy allies of ClownPierce who keep the Worms ignorant so they mine the crater beneath their castles. When Spoke arms the Worms and they kill the monarchs, Minth4ra alone escapes by stasis.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "the-interdimensional-war"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 111
+  },
+  {
+    "id": "minutetech",
+    "name": "MinuteTech",
+    "description": "A cautious, skilled loner who quits the Mafia's founding crew, helps Spoke and Mapicc against it and is forced back in as a diamond member. He becomes the End Guardian, sheltering Eggchan and keeping Wemmbu's secret, and fights the LAW with District 13. When Spoke's NULL takes the End he fights back, but is captured and imprisoned there, where he mentors ParrotX2 and gives up his own escape for him.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "election-arc",
+      "end-civilization-arc",
+      "exile-arc",
+      "fake-identity-arc",
+      "invisible-mafia-arc",
+      "kings-arc",
+      "power-arc",
+      "skill-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 112
+  },
+  {
+    "id": "mistrul",
+    "name": "Mistrul",
+    "description": "The ruthless, mace-wielding leader of the Mist who keeps every player from leaving it. Hired by the LAW to kill him, FlameFrags loses to him again and again, until Flame enters \"the Zone\" and finally kills him.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 113
+  },
+  {
+    "id": "mixiku",
+    "name": "Mixiku",
+    "description": "A bandit and pirate leader who steals BAT's supplies from ParrotX2 and Derapchu, hunts Parrot alongside Boosfer, and later joins the LAW to hunt FlameFrags.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "betrayal-arc",
+      "the-director-arc",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 114
+  },
+  {
+    "id": "morr0w",
+    "name": "Morr0w",
+    "description": "A commander of the rebuilt LAW under SargeLAW, who helps plan the breakout of FlameFrags from the Terminus prison with a wither. He challenges Flame's leadership and despises the Warriors, but comes to respect Flame after Flame saves him, and Flame steps down to make him leader of the LAW.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "rebirth-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 115
+  },
+  {
+    "id": "mrcube6",
+    "name": "MrCube6",
+    "description": "A redstone genius working for The Director, who traps ParrotX2 and BAT with ingenious machines and escapes every capture. He even poses as the Director in his armor, until BAT unmasks him and the real Director saves him.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "the-director-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 116
+  },
+  {
+    "id": "mugm",
+    "name": "Mugm_",
+    "description": "One of the server's deadliest players and one of ClownPierce's commanders, helping him and FerreMC try to kill ParrotX2. He is a leading figure in the Nether Kingdom and one of the suspects on BAT's list for the Director.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc",
+      "skill-arc",
+      "the-director-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 117
+  },
+  {
+    "id": "mxsterwu",
+    "name": "Mxsterwu",
+    "description": "A sign-talking companion living in Lakerek's Far Lands castle to avoid griefers. After Wemmbu kills Lakerek, he says they shouldn't have, and Wemmbu kills him too.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "far-lands-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 118
+  },
+  {
+    "id": "n3tm3tr1x",
+    "name": "N3tm3tr1x",
+    "description": "Matrix, one of Purgatory's richest prisoners thanks to his black-market piglin, which only gladiators may use. Spoke kills the piglin, and in Jamato's Hunger Games Matrix raises an army against Spoke and Mapicc before losing his whole team.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "purgatory-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 119
+  },
+  {
+    "id": "naparizel",
+    "name": "Naparizel",
+    "description": "A loyal player seen in Capital City, the Skyblock Civilization and the Far Lands' Warriors Council, who becomes a leading candidate for king. He dies fighting the assassins LettuceK secretly sends after the candidates, telling ParrotX2 he will make a great king.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "election-arc",
+      "invisible-mafia-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 120
+  },
+  {
+    "id": "nezoshoki",
+    "name": "Nezoshoki",
+    "description": "A background player seen as a Capital City miner, a farmer in the Far Lands Civilization who helps ParrotX2 free the Warriors from the Mafia, and later a member of LettuceK's LAW.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "betrayal-arc",
+      "invisible-mafia-arc",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 121
+  },
+  {
+    "id": "nitenly",
+    "name": "Nitenly",
+    "description": "One of the First Generation Players of the Far Lands, who warns Wemmbu away and fights him more than once. He later joins Wemmbu's hunt for the Forge, leaves in frustration, and betrays him, killing Jaden_MAN during NULL's attack.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "end-civilization-arc",
+      "far-lands-arc",
+      "kings-arc",
+      "the-interdimensional-war"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 122
+  },
+  {
+    "id": "notskrilley",
+    "name": "NotSkrilley",
+    "description": "A kind explorer trapped in the Mist who helps FlameFrags find Lomedy and becomes one of his closest friends. He talks Flame into hunting Windgrove's lost vault, a trap set by Cloudwatch, and is held in the prison Terminus until Flame and LettuceK rescue him.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga",
+      "rebirth-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 123
+  },
+  {
+    "id": "nufuli",
+    "name": "Nufuli",
+    "description": "Leow0ok's kind right-hand man in the Bounty Assassin Team, who befriends ParrotX2 while fighting the hacker TruOriginal. Tired of trying to be like Leo, he leaves the team, and the Director shoots him dead as he goes.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "skill-arc",
+      "the-director-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 124
+  },
+  {
+    "id": "only-a-squid",
+    "name": "Only A Squid",
+    "description": "A Season 1 vault guard and one of Spoke's early teammates, who fights Wemmbu and PrinceZam in a trial chamber before the pair track him down and chunk-ban him.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 125
+  },
+  {
+    "id": "orioncat",
+    "name": "OrionCat",
+    "description": "A friendly high-ranking member of the new LAW who helps FlameFrags and Lomedy build a new base, later helps plan Flame's breakout from the Terminus prison with a wither, and serves as one of Flame's commanders in the war against Cindercrest.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga",
+      "rebirth-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 126
+  },
+  {
+    "id": "ouroboroid",
+    "name": "Ouroboroid",
+    "description": "A secretive, heavily armed member of the Great Sea's Floating Market who secretly supplies slime to a trader. Wemmbu tracks him down and warns him of LettuceK's plan to destroy the Pirates, but Lettuce sneaks into his storage and kills him.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kings-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 127
+  },
+  {
+    "id": "outlawandrew",
+    "name": "OutlawAndrew",
+    "description": "The leader of the Stoneface Bandit Clan, whose warrior Ralamus ParrotX2's ReinaDrop beats in moments with an unenchanted trident. Later he agrees to smuggle Parrot's group to Spawn, though Parrot catches him hiding a Cindercrest soldier in the walls.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "dimensional-war-arc",
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 128
+  },
+  {
+    "id": "pangi",
+    "name": "Pangi",
+    "description": "An upbeat, loyal follower of PrinceZam who guards him in the Zam Empire, passes through Wemmbu's and the Skyblock Civilizations, and later gives Wemmbu and Eggchan a barrel of free experience bottles.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "election-arc",
+      "empire-arc",
+      "invisible-mafia-arc",
+      "kings-arc",
+      "pirate-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 129
+  },
+  {
+    "id": "paramountx",
+    "name": "ParamountX",
+    "description": "The mayor of Highwater City in ParrotX2's kingdom, who is assassinated by Wemmbu while boating home with his bodyguards.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 130
+  },
+  {
+    "id": "parrotx2",
+    "name": "ParrotX2",
+    "description": "The strategist among the four protagonists: weak in PvP but clever, selfless and determined to save everyone. When Spoke's scavenger hunt gets his best friend Wifies chunk-banned, Parrot breaks into PrinceZam's prisons, escapes the prison Proton and leads the resistance against the Invisible Mafia, where he believes Wifies dies. He then hunts the Director, who turns out to be Wifies, and escapes his prison Paragon. With Theo he helps bring down LettuceK's LAW and becomes the first King of Unstable, but Saparata's Cindercrest beats him in a civil war and exiles him. Rebuilding far away, he is thrown into ClownPierce's mining prison, fights his way out of the Underworld and escapes Spoke's End prison, refusing to join NULL. He then warns the Overworld of Clown's Nether invasion, helps hold Newtopia against it, and stands with Saparata and LettuceK as Unstable's three kings.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "dimensional-war-arc",
+      "election-arc",
+      "empire-arc",
+      "exile-arc",
+      "fake-identity-arc",
+      "invisible-mafia-arc",
+      "kingdoms-saga",
+      "kings-arc",
+      "missing-players-arc",
+      "secret-base-arc",
+      "skill-arc",
+      "the-director-arc",
+      "training-arc",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 131
+  },
+  {
+    "id": "pearitx2",
+    "name": "PearitX2",
+    "description": "An obvious impersonator of ParrotX2 who, during the Purge, fools TheobaldTheBird into handing him food and gear, then runs off when the real Parrot arrives.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "election-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 132
+  },
+  {
+    "id": "peentar",
+    "name": "Peentar",
+    "description": "A guard of PrinceZam's Zam Empire, taken hostage by Wemmbu and ManePear and broken out again by the empire.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 133
+  },
+  {
+    "id": "pestopasta2009",
+    "name": "PestoPasta2009",
+    "description": "A nervous new player who co-founds ParrotX2's new civilization after Parrot's exile. Afraid of dying, he finds his courage in the end, sacrificing himself with a TNT minecart to stop Cindercrest soldiers stealing their villager; the tree he planted becomes his grave.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "exile-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 134
+  },
+  {
+    "id": "pikatm",
+    "name": "PikaTM",
+    "description": "A Capital City miner freed when ParrotX2 and his friends pay his quota with stolen diamonds, later seen in the Far Lands' Warriors District.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "invisible-mafia-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 135
+  },
+  {
+    "id": "planetlord",
+    "name": "PlanetLord",
+    "description": "One of Spoke and Mapicc's teammates, first a guard of duped-item bases, then an ally against the Invisible Mafia alongside MinuteTech. Much later he leads a group in the Far Lands and helps Spoke and Jumper before being captured by NULL.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "exploit-arc",
+      "invisible-mafia-arc",
+      "missing-players-arc",
+      "secret-base-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 136
+  },
+  {
+    "id": "princetetra",
+    "name": "PrinceTetra",
+    "description": "A sceptical member of Merchant City's Vanguard who helps drive out its leader DanchoGold and takes over the Vanguard. He joins ParrotX2's army against Cindercrest, nearly blowing Parrot up during the civil war before Parrot talks him down.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 137
+  },
+  {
+    "id": "princezam",
+    "name": "PrinceZam",
+    "description": "A major early power-holder associated with the Zam Empire.",
+    "affiliations": [
+      "Zam Empire"
+    ],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "election-arc",
+      "empire-arc",
+      "kings-arc"
+    ],
+    "relationships": [],
+    "connection": {
+      "with": "Zam Empire",
+      "label": "Faction association",
+      "text": "The archive’s fan-wiki summary identifies PrinceZam as a major early power-holder associated with the Zam Empire. It does not label this as a personal alliance.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/PrinceZam"
+    },
+    "verified": true,
+    "face": 138
+  },
+  {
+    "id": "puqi",
+    "name": "Puqi",
+    "description": "A wealthy player who smuggles wool and clay to ParrotX2 and his friends in Capital City, and later, in Capitol City's black market, sends Parrot and Theo to rescue DragonMC__.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "invisible-mafia-arc",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 139
+  },
+  {
+    "id": "purpled",
+    "name": "Purpled",
+    "description": "The power-hungry leader of the Far Lands' Warriors Council, who betrays ParrotX2 by posing as the Mafia and is voted out in his favor. He later runs for king against Parrot, drops out to endorse LettuceK, and fights for the LAW.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "election-arc",
+      "invisible-mafia-arc",
+      "kings-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 140
+  },
+  {
+    "id": "pyxii",
+    "name": "Pyxii",
+    "description": "The only survivor of the Invisible Mafia's massacre of the Far Lands' Warriors District. She later turns up in the LAW and runs for king, losing in the first round.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "election-arc",
+      "invisible-mafia-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 141
+  },
+  {
+    "id": "quackenstein123",
+    "name": "Quackenstein123",
+    "description": "The father of iMajesticRose and BeckyTronVIII, secretly a diamond-tier Invisible Mafia member, which Spoke and Mapicc uncover. In exchange for their silence he hands over the locations of the Mafia's stasis chambers, and Spoke later protects his family from Leow0ok.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "invisible-mafia-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 142
+  },
+  {
+    "id": "r4trick",
+    "name": "R4trick",
+    "description": "A former Capital City miner who helps ParrotX2 and Wifies through Mafia territory, then abandons them. He later leaves District 13 for the Mafia after losing faith in Parrot, and accidentally leads TruOriginal to BAT.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "invisible-mafia-arc",
+      "the-director-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 143
+  },
+  {
+    "id": "ralamus",
+    "name": "Ralamus",
+    "description": "The Stoneface Bandits' champion, said to have single-handedly wiped out the Snow Licker Clan. ReinaDrop kills him in a duel almost at once with a dropped dripstone.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 144
+  },
+  {
+    "id": "raphael",
+    "name": "Raphael",
+    "description": "Spoke's immortal pet salmon, which he finds in a trial room in the Underworld and carries around in a bucket. Spoke shows him around NULL's End civilization and uses him as a distraction while moving NULL's bed.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "end-civilization-arc",
+      "the-interdimensional-war"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 145
+  },
+  {
+    "id": "rasplin",
+    "name": "Rasplin",
+    "description": "A gambler in a floating casino in the End who holds the key to the Tomb of the Mafia. He wins every game against ParrotX2, probably by cheating, taking his diamonds and armor, before Marlowww kills him to take the key back.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 146
+  },
+  {
+    "id": "realroyalty",
+    "name": "REALRoyalty",
+    "description": "A big spender at an auction during Parrot's reign who buys nearly everything, then gets into a bidding war with Parrot over a chicken, losing only when Theo accidentally bids 100,000 diamonds.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 147
+  },
+  {
+    "id": "reddoons",
+    "name": "Reddoons",
+    "description": "The tyrannical mayor of Capital City, allied with the Invisible Mafia, who traps Parrot's crew with impossible diamond quotas and executes LuigiToan in a rigged roulette. Later he hides in secret bases that Spoke raids, taxes Capital City 2.0 at 90%, then disappears.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "invisible-mafia-arc",
+      "secret-base-arc",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 148
+  },
+  {
+    "id": "reinadrop",
+    "name": "ReinaDrop",
+    "description": "One of the ten survivors of Cindercrest's massacre of Skymore, Reina joins Parrot and Theo to avenge her friend Zoe444. Quiet but clever, she runs the arrow cannons that kill much of Cindercrest's army. Captured in the Civil War, she is traded back and vanishes with Theo, then returns to bring the Advanced Civilization to Newtopia, forcing ClownPierce's army to retreat.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "dimensional-war-arc",
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 149
+  },
+  {
+    "id": "rejoicin",
+    "name": "Rejoicin",
+    "description": "A kind, lonely Proton guard who later guards a spire in the Abandoned Civilization, hiding from a Mafia that no longer exists. He becomes one of the few players Wemmbu truly gets along with and joins his hunt for Jaden_MAN, but dies cornered by wardens.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc",
+      "pirate-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 150
+  },
+  {
+    "id": "rekrap2",
+    "name": "Rekrap2",
+    "description": "Parrot's partner in breaking Wifies out of a chunk-ban prison, freeing Derapchu, Fantst and JumperWho on the way and accidentally freeing Spoke too. Later his base is burned and partly blown up, he is jailed in Proton, and he briefly joins District 13.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc",
+      "invisible-mafia-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 151
+  },
+  {
+    "id": "roshambogames",
+    "name": "Roshambogames",
+    "description": "A guard of one of the Wonders and leader of a small civilization. He clashes with Spoke over a vault and hires Wemmbu and Eggchan to blow up Spoke's End base, and Wemmbu later saves him when FlameFrags invades his civilization.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc",
+      "exploit-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 152
+  },
+  {
+    "id": "salvationism",
+    "name": "Salvationism",
+    "description": "The blunt, fiercely loyal leader of the Capitol City Guard Force under SirPig, who recruits the Invisible Knight (Wemmbu in disguise) and fights off Boosfer's bandits. He joins the hunt for Boosfer and is killed by FlameFrags, the last to fall in the final battle.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "fake-identity-arc",
+      "skill-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 153
+  },
+  {
+    "id": "saparata",
+    "name": "Saparata",
+    "description": "The leader of Cindercrest, an old player who blames King Parrot for his friends' deaths and wants every new player dead. Cindercrest massacres the new players of Skymore, and Saparata leads it to victory in the Civil War, beating Parrot at Spawn and crowning himself the second King of Unstable. He traps Spawn to kill newcomers, hunts the exiled Parrot, and forces LettuceK into his service as captain and warden of the prison Terminus. Facing NULL, he offers to lift his bounty on Wemmbu if Wemmbu defeats it. When ClownPierce's Nether Kingdom invades, he believes Parrot at last and stands with him and Lettuce as Unstable's three united kings.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "dimensional-war-arc",
+      "exile-arc",
+      "kingdoms-saga",
+      "rebirth-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 154
+  },
+  {
+    "id": "sargelaw",
+    "name": "SargeLAW",
+    "description": "A LAW commander under LettuceK who hunts Wemmbu relentlessly to avenge his brother SargeRaxby, often blowing up his own men with carts. He kills Deputy_Ace, defects in battle, takes over the LAW, and flees Parrot's TNT trap that wipes it out. Rebuilding the LAW, he later hands its leadership to FlameFrags for the war against Cindercrest.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "election-arc",
+      "kingdoms-saga",
+      "kings-arc",
+      "rebirth-arc",
+      "training-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 155
+  },
+  {
+    "id": "sargeraxby",
+    "name": "SargeRaxby",
+    "description": "SargeLAW's brother, a LAW commander serving as prison warden and PvP trainer, who believes his inmates can reform. Wemmbu kills him during his breakout with PrinceZam, Fantst and Baablu, setting SargeLAW on Wemmbu's trail.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kings-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 156
+  },
+  {
+    "id": "serpentbound333",
+    "name": "Serpentbound333",
+    "description": "Leader of the First Generation Players and their golden City of Gods in the Far Lands. He tricks Wemmbu and strands Eggchan in the End, but later trusts Wemmbu with the Forge's location and logs off while holding back NULL.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "end-civilization-arc",
+      "far-lands-arc",
+      "kings-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 157
+  },
+  {
+    "id": "sharooh",
+    "name": "Sharooh",
+    "description": "A fighter Spoke hires against PrinceZam, who fails to kill Zam and Wemmbu and is chunk banned. Once freed he becomes a miner in Capital City, and later joins the Far Lands Civilization's Warriors District.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc",
+      "invisible-mafia-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 158
+  },
+  {
+    "id": "shelldon",
+    "name": "Shelldon",
+    "description": "Leader of the Turtle Civilization, maker of Turtle Master potions, which NULL massacres after Spoke steals his turtle eggs. Taken captive, he cares for the turtles at Spoke's test site, then guides Spoke to his old stash and is killed in the fight there.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "the-interdimensional-war"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 159
+  },
+  {
+    "id": "shoebilly",
+    "name": "ShoeBilly_",
+    "description": "A ruthless elytra-mace assassin and TheobaldTheBird's former teacher who sides with Cindercrest and the old players. He massacres nearly 1000 new players at Skymore, becomes Theo's archenemy, and fights for Saparata through the Civil War and against NULL. He spares a weakened FlameFrags, then loses a rematch to him, and once Parrot warns him of the Nether invasion, helps the Overworld drive back ClownPierce's Nether Kingdom.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "dimensional-war-arc",
+      "end-civilization-arc",
+      "kingdoms-saga",
+      "rebirth-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 160
+  },
+  {
+    "id": "sirpig",
+    "name": "SirPig_",
+    "description": "The mayor of Capitol City, who gives Wemmbu information on FlameFrags but threatens him, so Wemmbu nukes the city. He later runs for king and loses, is replaced by Fymada, works for Merchant City, and vanishes after JumperWho kidnaps him.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "election-arc",
+      "fake-identity-arc",
+      "far-lands-arc",
+      "kingdoms-saga",
+      "kings-arc",
+      "missing-players-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 161
+  },
+  {
+    "id": "sky",
+    "name": "Sky",
+    "description": "A happy ghast that Parrot rehydrates to rescue JumperWho and Derapchu, later carrying vault treasure for him and Theo. Wemmbu kills Sky with a mace to stop their escape, one of Parrot's main reasons for wanting revenge on him.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "fake-identity-arc",
+      "the-director-arc",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 162
+  },
+  {
+    "id": "slicee",
+    "name": "Slicee",
+    "description": "A miner of the Worms, kept ignorant by the Monarchs who rule them, who distrusts \"magic\" items and insists on copper armor. Spoke stirs him to overthrow the Monarchs, NULL crowns him King of the Worms, and his army joins Spoke against ClownPierce's Nether Kingdom.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "the-interdimensional-war"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 163
+  },
+  {
+    "id": "smokebomb",
+    "name": "Smokebomb_",
+    "description": "A mace-cart fighter who reaches the final of Antaggg's PvP tournament and surrenders to FlameFrags. He becomes Antaggg's enforcer, ambushes Flame's camp, and is finally killed by Flame.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "warriors-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 164
+  },
+  {
+    "id": "snowlicker",
+    "name": "SnowLicker_",
+    "description": "Leader of the SnowLicker Clan, trapped in ClownPierce's Nether mining prison, who befriends Parrot while secretly informing for Clown, and frames and kills IhaveNoM1c. Forgiven after DrMae's death, he holds off the guards and dies setting off a TNT trap so Parrot can escape.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "exile-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 165
+  },
+  {
+    "id": "soldier73",
+    "name": "Soldier73",
+    "description": "A Cindercrest soldier Saparata sends to assassinate Parrot. Captured and waterboarded by ReinaDrop, she reveals Cindercrest's plans and is forced to feed them false information.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 166
+  },
+  {
+    "id": "soul-keepers",
+    "name": "Soul Keepers",
+    "description": "A mysterious group in the Underworld who can build there, open portals into the Far Lands and imprison players trapped below. Wemmbu kills their leader DocDespair8 and several members escaping them; they are allied with JamatoP.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "exile-arc",
+      "fake-identity-arc",
+      "kings-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 167
+  },
+  {
+    "id": "spepticle",
+    "name": "Spepticle",
+    "description": "A former member of Wemmbu's Civilization who is jailed with Wemmbu and Eggchan in Proton. Later a high-ranking LAW member, he opposes LettuceK becoming king and is secretly The Owl, the anonymous player helping Parrot, his inspiration, win the crown. He takes the blame for a guard's murder and is executed by LettuceK in Parrot's place.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "election-arc",
+      "empire-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 168
+  },
+  {
+    "id": "spokeishere",
+    "name": "SpokeIsHere",
+    "description": "A cunning, chaotic schemer. He starts the series abusing old exploits with his friend JamatoP: duping items, hiding glitched machines in the Wonders, and blowing the Wonders up when Wemmbu closes in. With his best friend Mapicc he infiltrates the Invisible Mafia as Fish Bucket and ends it by destroying its stasis chambers. In Season 2 he keeps escaping capture and wages a bloody feud with BAT, killing its leader Leow0ok. Searching for missing players, he learns that Jamato leads NULL and is locked in Jamato's prison, Purgatory. He overthrows Jamato, knocks Mapicc into the void and takes the Totem of NULL, then conquers the End and the Far Lands, drives out Wemmbu, and goes to war with ClownPierce's Nether kingdom.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "election-arc",
+      "empire-arc",
+      "end-civilization-arc",
+      "exile-arc",
+      "exploit-arc",
+      "far-lands-arc",
+      "invisible-mafia-arc",
+      "kings-arc",
+      "missing-players-arc",
+      "purgatory-arc",
+      "secret-base-arc",
+      "skill-arc",
+      "the-director-arc",
+      "the-interdimensional-war"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 169
+  },
+  {
+    "id": "spongs",
+    "name": "Spongs",
+    "description": "A chaotic, clueless troublemaker who drifts between sides: Jaden_MAN's teammate, a Proton guard, and with Willsion the farm griefer behind the Great Farm War. He later becomes FlameFrags' comic sidekick, joining his LAW team and Cindercrest and moving in with Flame and NotSkrilley.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "betrayal-arc",
+      "empire-arc",
+      "far-lands-arc",
+      "kingdoms-saga",
+      "pirate-arc",
+      "rebirth-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 170
+  },
+  {
+    "id": "straight",
+    "name": "Straight",
+    "description": "Better known as Minemanner, a member of the Skyblock Civilization who chases Wemmbu into handing over his elytra, then betrays the civilization by giving its location to the Invisible Mafia.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "election-arc",
+      "invisible-mafia-arc",
+      "kings-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 171
+  },
+  {
+    "id": "swight",
+    "name": "Swight",
+    "description": "One of the best PvP players around, a cold mercenary hired by the LAW to kill FlameFrags. He unknowingly takes the disguised Flame as his student; when Flame is unmasked they fight to a draw, and Swight lets him go with a warning.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "training-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 172
+  },
+  {
+    "id": "t0x1n",
+    "name": "T0X1N",
+    "description": "The self-styled Potion Master, leader of the potion clan FlameFrags fights through alone. Toxin beats Flame and threatens his dog Ashen, but Flame survives being launched into the sky and kills him.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "toxic-war-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 173
+  },
+  {
+    "id": "teamkalal",
+    "name": "TeamKalal",
+    "description": "One of Spoke's team in the war against the Zam Empire, who blows himself up while trying to destroy it with TNT.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 174
+  },
+  {
+    "id": "th3blurpinstein",
+    "name": "Th3Blurpinstein",
+    "description": "A childish LAW prisoner with a cursed pumpkin stuck on his head, whose unnamed crimes are hinted to be the worst in the prison. He snitches on Wemmbu's escape, later helps Parrot's, and turns up as a prisoner of the Kingdom of the Caves.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "election-arc",
+      "kingdoms-saga",
+      "kings-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 175
+  },
+  {
+    "id": "the-banditking",
+    "name": "The BanditKing",
+    "description": "Once the richest Bottom Feeder in Arachn1d's cave kingdom, he lends Wemmbu and Jaden_MAN his enchanting table and tends bar at Weave's Drop. In the Purge he hunts them and betrays their plans to FlameFrags and Arachn1d, and ends up caged forever under the Thorns curse.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 176
+  },
+  {
+    "id": "the-codmaster14",
+    "name": "The Codmaster14",
+    "description": "A timid Bottom Feeder in the Kingdom of the Caves, earlier FlameFrags' guide in the search for Luke4472, who helps Wemmbu and Jaden_MAN and survives Arachn1d's Purge with them. He settles in Highwater City with Jaden, still waiting for him, unaware he has died.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga",
+      "skill-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 177
+  },
+  {
+    "id": "the-oroboros",
+    "name": "The Oroboros",
+    "description": "A LAW commander under LettuceK and a crossbow expert whose tipped arrows trouble Wemmbu and other melee fighters. He guards the orbital strike cannon at the Great Sea and is killed by TheobaldTheBird in a TNT minecart battle, buried under a sign reading \"loser\".",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "election-arc",
+      "kings-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 178
+  },
+  {
+    "id": "theg0dofwar",
+    "name": "TheG0DofWar",
+    "description": "A Kratos-like LAW commander who lives to fight strong players. He humiliates FlameFrags in a duel, loses the rematch and is spared, later leaves the LAW, and is killed by an arrow cannon in an unfair fight set up by Antaggg.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "election-arc",
+      "kingdoms-saga",
+      "kings-arc",
+      "training-arc",
+      "warriors-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 179
+  },
+  {
+    "id": "thelobsterman",
+    "name": "TheLobsterMan",
+    "description": "Leader of Ranger Point, a base in the Great Sea, whose team hunts for treasure and briefly imprisons Parrot, Theo and Boomie. Wemmbu kills him in a duel, exposing his own disguise to Jaden_MAN.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "fake-identity-arc",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 180
+  },
+  {
+    "id": "theoathbinder",
+    "name": "TheOathBinder",
+    "description": "A Soul Keeper on a tower in the Underworld who refuses to build Parrot's thousand players a way out, then traps them in his castle and kills about half. He prophesies that only he will leave the Underworld, and later kills hey_b1o at its exit.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "exile-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 181
+  },
+  {
+    "id": "theobaldthebird",
+    "name": "TheobaldTheBird",
+    "description": "Parrot's best friend and loyal bodyguard, a hot-headed master of TNT-minecart combat who insists he is the biggest bird. A Far Lands warrior and District 13 member in Season 1, he duels Wemmbu and helps him against Jaden's pirates, then saves Parrot from withers after Paragon and joins him in Capital City, smuggling players. He kills the LAW commander The_Oroboros and guards Parrot through his reign. After Cindercrest's massacre at Skymore he becomes the archenemy of his old trainer ShoeBilly. He goes missing with ReinaDrop after the Civil War, then rescues Parrot from Cindercrest and fights beside him against ClownPierce's Nether invasion.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "dimensional-war-arc",
+      "election-arc",
+      "fake-identity-arc",
+      "invisible-mafia-arc",
+      "kingdoms-saga",
+      "kings-arc",
+      "missing-players-arc",
+      "pirate-arc",
+      "power-arc",
+      "skill-arc",
+      "training-arc",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 182
+  },
+  {
+    "id": "therealsquiddo",
+    "name": "TheRealSquiddo",
+    "description": "A kind, silly builder whose Master Builders build Spoke's Wonders, until PrinceZam chunk bans her over Spoke's duped items. Freed by Parrot, she becomes Ashswagg's closest companion, a non-killing copper trim in the Mafia, and hides with him at Point Nemo until Spoke destroys it.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc",
+      "exploit-arc",
+      "invisible-mafia-arc",
+      "secret-base-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 183
+  },
+  {
+    "id": "timedeo",
+    "name": "TimeDeo",
+    "description": "One of the richest players on the server, a negotiator in the End who keeps a menagerie of mobs and captive players with rare names. He trades Spoke an End crystal for his mace and is the only non-NULL player Spoke lets stay in the End.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "end-civilization-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 184
+  },
+  {
+    "id": "torrinthetitan",
+    "name": "TorrinTheTitan",
+    "description": "A mace-wielding commander of ClownPierce's Nether Kingdom, mocked as Triple T. He nearly kills TheobaldTheBird in a duel until a Cindercrest blimp lets Theo and Parrot escape, then joins the Nether's assaults on Capitol City and Newtopia.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "dimensional-war-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 185
+  },
+  {
+    "id": "treeleaf2021",
+    "name": "TREELEAF2021",
+    "description": "A childish player from the Amplified whose house Spoke saves; he thanks him with the trident Mjolnir. Spoke sends him to deliver a compass to Wemmbu, who kills him for being annoying.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "far-lands-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 186
+  },
+  {
+    "id": "trixxio",
+    "name": "Trixxio",
+    "description": "A royal of the Kingdom of the Caves and one of Wemmbu's rivals, who attacks him for banning six of his friends. He guards the crafting table in Arachn1d's Purge and is killed there by Wemmbu and InfamousJJ.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "kingdoms-saga"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 187
+  },
+  {
+    "id": "trucksandtrains",
+    "name": "TrucksandTrains",
+    "description": "One of Spoke's friends in Quackenstein123's family, with BeckyTronVIII. Spoke keeps them supplied until he has to evacuate the family through a Nether portal.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 188
+  },
+  {
+    "id": "truoriginal",
+    "name": "TruOriginal",
+    "description": "A hacker working for the Director, with impossible powers such as flight, shapeshifting and teleporting. Sent after Parrot, he abandons his orders to keep him alive and tries to kill the whole Bounty Assassin Team, until Nufuli kills him with BAT's orbital strike cannon.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "the-director-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 189
+  },
+  {
+    "id": "twirps",
+    "name": "Twirps",
+    "description": "One of the fighters FlameFrags hires to attack Wemmbu's Civilization; Wemmbu kills him.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 190
+  },
+  {
+    "id": "ven0m",
+    "name": "VEN0M",
+    "description": "A former diamond-trim Mafia member who goes rogue after the Mafia falls, leading bandits who steal and kill to survive. FlameFrags tracks him down and kills him in a duel, and his mace, Incinerator, passes to Lomedy.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "toxic-war-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 191
+  },
+  {
+    "id": "venthatguy",
+    "name": "Venthatguy",
+    "description": "A LAW elytra-and-mace fighter recruited by LettuceK, who repeatedly pops Wemmbu's and FlameFrags' totems in their 2 vs 1000 battle before being the last LAW player to die.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "fake-identity-arc",
+      "skill-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 192
+  },
+  {
+    "id": "vixuality",
+    "name": "Vixuality",
+    "description": "A Purgatory prisoner who befriends Spoke, showing him the black market and the gladiator arena. JamatoP reveals Vix planned an escape without Spoke, and Vix is pushed out of the dome to his death.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "purgatory-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 193
+  },
+  {
+    "id": "voidmoon",
+    "name": "VoidMoon",
+    "description": "A flippant End resident who makes Spoke win her End crystal at parkour and openly mocks his power. After he razes her village and her castle with wither cannons, she calls him insane and is killed on his orders.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "end-civilization-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 194
+  },
+  {
+    "id": "wato1876",
+    "name": "Wato1876",
+    "description": "A reserved builder of escape rooms, one of which ClownPierce uses to trap Wemmbu and PrinceZam, where Wato defies Clown to keep them safe. Close to Kenadian, he co-leads the Far Lands' farmers, joins District 13 and then the Invisible Mafia.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc",
+      "invisible-mafia-arc",
+      "pirate-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 195
+  },
+  {
+    "id": "waylonblade",
+    "name": "Waylonblade",
+    "description": "The founder and leader of the Windgrove Resistance, imprisoned in Terminus with FlameFrags. He reveals that Windgrove was secretly a branch of the Mist, explains Cloudwatch's grudge against Flame, and tries to help Flame and NotSkrilley escape.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "rebirth-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 196
+  },
+  {
+    "id": "wemmbu",
+    "name": "Wemmbu",
+    "description": "A loud, mace-loving fighter, fiercely protective of his best friend Eggchan and forever rivals with FlameFrags. He starts out hunting Spoke for PrinceZam, who betrays him; he takes revenge by destroying her Zam Empire, then fights the Invisible Mafia. Chasing his stolen mace into the Far Lands, he seizes the old players' orbital strike cannons, becoming the strongest player. Bored, he fakes his death to roam as the Invisible Knight, until he is unmasked, hunted by the LAW, and helps destroy it. To save Egg he serves Arachn1d's Kingdom of the Caves, nuking Capitol City in the civil war, then tears the kingdom down. Spoke's NULL then drives him from the End and the Far Lands, his friend Jaden is killed, and he flees into the Underworld.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "betrayal-arc",
+      "election-arc",
+      "empire-arc",
+      "end-civilization-arc",
+      "exploit-arc",
+      "fake-identity-arc",
+      "far-lands-arc",
+      "invisible-mafia-arc",
+      "kingdoms-saga",
+      "kings-arc",
+      "pirate-arc",
+      "power-arc",
+      "skill-arc",
+      "the-interdimensional-war",
+      "training-arc",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 197
+  },
+  {
+    "id": "wifies",
+    "name": "Wifies",
+    "description": "A major supporting character tied to Parrot and the Director storyline.",
+    "affiliations": [
+      "Parrot"
+    ],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc",
+      "invisible-mafia-arc",
+      "the-director-arc"
+    ],
+    "relationships": [],
+    "connection": {
+      "with": "Parrot",
+      "label": "Story connection",
+      "text": "The archive’s fan-wiki summary ties Wifies to Parrot and the Director storyline.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Wifies"
+    },
+    "verified": true,
+    "face": 198
+  },
+  {
+    "id": "willerhide",
+    "name": "Willerhide",
+    "description": "A guard in Eggchan and Wemmbu's civilization before Jaden_MAN blows it up, who later joins Spoke's Galactic Empire and is last seen gambling at the Eight-Fold building.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "pirate-arc",
+      "treasure-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 199
+  },
+  {
+    "id": "willsion",
+    "name": "Willsion",
+    "description": "Spongs' partner in mischief: a former Zam Empire prison guard who, with Spongs, griefs Lomedy's farm and starts the Great Farm War, ending with FlameFrags destroying their farm. The pair later tag along to Flame and Lomedy's new base.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "betrayal-arc",
+      "empire-arc",
+      "far-lands-arc",
+      "kingdoms-saga",
+      "power-arc",
+      "skill-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 200
+  },
+  {
+    "id": "woogiex",
+    "name": "Woogiex",
+    "description": "One of Leow0ok's original team: an End prison guard who helps Leow0ok try to kill ClownPierce and hires Wemmbu to blow up FerreMC's base.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "empire-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 201
+  },
+  {
+    "id": "wyll",
+    "name": "WyLL_",
+    "description": "A Zam Empire soldier who seizes Mafia City when the Mafia falls and wants to kill Wemmbu for the reputation. He is the invisible netherite assassin hunting Wemmbu, traps him under the void, and keeps losing to him, even alongside FlameFrags.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "betrayal-arc",
+      "empire-arc",
+      "far-lands-arc",
+      "power-arc",
+      "skill-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 202
+  },
+  {
+    "id": "yeah-jaron",
+    "name": "Yeah Jaron",
+    "description": "Ruler of the Skyblock Civilization before the Invisible Mafia takes it over, who gives Wemmbu the mace he names Gambit. Later he scams Spoke and shares secret bases with Reddoons, which Spoke raids and destroys.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "invisible-mafia-arc",
+      "secret-base-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 203
+  },
+  {
+    "id": "yungyx",
+    "name": "Yungyx",
+    "description": "A former guard of PrinceZam's who joins Arachn1d's Kingdom of the Caves purely for power. He helps claim Eggchan as a hostage to force Wemmbu into the kingdom's service, resents Wemmbu's rise to second-in-command, and leads its war parties. Thrown into Arachn1d's Purge, he teams up with Wemmbu, Jaden and Eggchan, then spears Arachn1d to death, duels Wemmbu, and becomes King of the Caves.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "bat-arc",
+      "election-arc",
+      "empire-arc",
+      "kingdoms-saga",
+      "kings-arc",
+      "training-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 204
+  },
+  {
+    "id": "z4ya",
+    "name": "Z4YA",
+    "description": "A gold-trim Mafia member who knows the Far Lands Civilization's location and wants it for himself. Fooled by Parrot's disguise, he follows Parrot into a sculk trap and falls to his death.",
+    "affiliations": [],
+    "image": "",
+    "imageSource": "",
+    "arcIds": [
+      "invisible-mafia-arc"
+    ],
+    "relationships": [],
+    "verified": true,
+    "source": "unstable-universe-wiki",
+    "face": 205
+  }
+]

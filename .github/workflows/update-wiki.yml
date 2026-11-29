@@ -1,0 +1,33 @@
+name: Update wiki
+on:
+  schedule:
+    - cron: "43 4 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: archive-data
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh wiki cache
+        env:
+          WIKI_API_URL: ${{ vars.WIKI_API_URL }}
+        run: python3 scripts/update-wiki.py
+      - name: Validate data
+        run: python3 scripts/validate-archive.py
+      - name: Commit changes
+        run: |
+          git config user.name "unstable-archive-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add src/data
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "chore(data): refresh wiki cache"
+          git pull --rebase
+          git push

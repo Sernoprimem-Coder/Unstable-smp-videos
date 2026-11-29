@@ -1,0 +1,1942 @@
+[
+ {
+  "id": "m001",
+  "num": 1,
+  "title": "Wemmbu teams with PrinceZam's Zam Empire to kill Spoke",
+  "short": "Wemmbu joins the Zam Empire to hunt Spoke",
+  "description": "After escaping SpokeIsHere's vault trap, Wemmbu is jumped by ManePear and FlameFrags, guards of PrinceZam's Zam Empire, who are also hunting Spoke. He agrees to team with PrinceZam to kill Spoke, and together they chunk-ban (trap with a disconnecting glitch) Spoke's henchmen. It's Wemmbu's first faction.",
+  "tier": "minor",
+  "day": -51.0,
+  "episodes": [
+   "E006"
+  ]
+ },
+ {
+  "id": "m002",
+  "num": 2,
+  "title": "Spoke burns down TheRealSquiddo's castle while destroying duped items",
+  "short": "Spoke burns down Squiddo's castle hunting duped items",
+  "description": "After wrecking the Wonders, Spoke and Mapicc hunt down every duped (glitch-copied) item spread across the server. At TheRealSquiddo's base Spoke sets a pile of duped netherite blocks on fire, and the flames spread until her whole castle burns down.",
+  "tier": "minor",
+  "day": -51.0,
+  "episodes": [
+   "E004"
+  ]
+ },
+ {
+  "id": "m003",
+  "num": 3,
+  "title": "Spoke chunk-bans Wifies after the chess game, then bans himself with him",
+  "short": "Spoke chunk-bans Wifies, then himself",
+  "description": "Spoke lures ParrotX2 and his friend Wifies through a scavenger hunt for a 'server secret'. It's revenge: the final chess game sends the loser into a chunk ban, and Wifies steps in when it ends in a stalemate. Cornered by Wemmbu and PrinceZam, Spoke then chunk-bans himself alongside Wifies.",
+  "tier": "notable",
+  "day": -50.0,
+  "episodes": [
+   "E005",
+   "E006"
+  ]
+ },
+ {
+  "id": "m004",
+  "num": 4,
+  "title": "Parrot breaks Wifies and Spoke out of the chunk-ban prisons",
+  "short": "Parrot breaks Wifies out of the chunk-ban prison",
+  "description": "To free Wifies, Parrot and rekrap2 break into PrinceZam's chunk-ban prisons one by one, freeing Derapchu, Fantst and JumperWho. With escape expert _Kenadian_, they chunk-ban the guards and blast open the prison holding Wifies, accidentally freeing Spoke too.",
+  "tier": "minor",
+  "day": -46.0,
+  "episodes": [
+   "E007"
+  ]
+ },
+ {
+  "id": "m005",
+  "num": 5,
+  "title": "Wemmbu founds the Wemmbu Civilization",
+  "short": "Wemmbu founds the Wemmbu Civilization",
+  "description": "PrinceZam asks Wemmbu to build a colony guarding a vault she owns, telling him never to look inside. With his friend Eggchan and builder Horace_Altman, Wemmbu grows it into the Wemmbu Civilization, his first base of his own, fending off raids from FlameFrags and Jaden_MAN.",
+  "tier": "minor",
+  "day": -44.0,
+  "episodes": [
+   "E008"
+  ]
+ },
+ {
+  "id": "m006",
+  "num": 6,
+  "title": "Ashswagg first appears and offers to team with Spoke",
+  "short": "Spoke meets Ashswagg",
+  "description": "While Spoke and Mapicc tour the server's farms to cut off Roshambogames's riches, a friendly stranger, Ashswagg, offers to team up. Mapicc distrusts him, but Spoke hands over the farm coordinates, and Ashswagg secretly blows the farms up. He will become Season 1's main villain.",
+  "tier": "minor",
+  "day": -42.0,
+  "episodes": [
+   "E011"
+  ]
+ },
+ {
+  "id": "m007",
+  "num": 7,
+  "title": "PrinceZam's Zam Empire destroys the Wemmbu Civilization",
+  "short": "Zam Empire destroys the Wemmbu Civilization",
+  "description": "Wemmbu finds PrinceZam's vault is an empty obsidian box, and FlameFrags turns out to be secretly working for her. Zam then destroys Wemmbu's civilization, saying he's too weak to be a threat. Parrot, who had sheltered there from ClownPierce, finds it in ruins. Wemmbu swears revenge on the Zam Empire.",
+  "tier": "notable",
+  "day": -41.0,
+  "episodes": [
+   "E008",
+   "E009"
+  ]
+ },
+ {
+  "id": "m008",
+  "num": 8,
+  "title": "Wemmbu and Egg bomb Spoke's End base",
+  "short": "Wemmbu and Egg bomb Spoke's End base",
+  "description": "Broke after losing his civilization, Wemmbu and Eggchan start selling griefing services. Roshambogames pays them to blow up Spoke's End base, and they succeed, catching Spoke and Mapicc by surprise. It's a paid job with no lasting consequences, but the first time their paths cross since the vault.",
+  "tier": "minor",
+  "day": -39.0,
+  "episodes": [
+   "E010",
+   "E011"
+  ]
+ },
+ {
+  "id": "m009",
+  "num": 9,
+  "title": "Wemmbu, Parrot and Wifies orbital-strike and rob the Treasure Hunters' HQ",
+  "short": "Wemmbu and Parrot orbital-strike the Treasure Hunters",
+  "description": "Boosfer's Treasure Hunters keep stealing the prized items of Parrot's missing friends, and hire Wemmbu to bomb a valley. Wemmbu teams with Parrot and Wifies instead; they build an orbital strike cannon (a giant TNT cannon that hits from the sky) and wreck the Treasure Hunters' headquarters, looting its vault.",
+  "tier": "notable",
+  "day": -37.0,
+  "episodes": [
+   "E010",
+   "E012"
+  ]
+ },
+ {
+  "id": "m010",
+  "num": 10,
+  "title": "Wemmbu destroys the Zam Empire",
+  "short": "Wemmbu destroys the Zam Empire",
+  "description": "After the Zam Empire bombs his rebuilt colony and captures Eggchan, Wemmbu lets himself be imprisoned, smuggles in gear and frees Egg. When PrinceZam lowers the obsidian shield over her empire, he fires his orbital cannon and nukes it, completing his revenge and ending the PrinceZam Empire Arc.",
+  "tier": "notable",
+  "day": -34.0,
+  "episodes": [
+   "E013"
+  ]
+ },
+ {
+  "id": "m011",
+  "num": 11,
+  "title": "ClownPierce imprisons Wemmbu and PrinceZam in Proton",
+  "short": "ClownPierce imprisons Wemmbu in Proton",
+  "description": "Moments after the Zam Empire falls, ClownPierce kidnaps both Wemmbu and PrinceZam and locks them in Proton, a walled-off mini world used as a high-security prison. Forced together with only a few totems, the old enemies alternate between fighting and uneasy truces.",
+  "tier": "minor",
+  "day": -33.0,
+  "episodes": [
+   "E013",
+   "E014"
+  ]
+ },
+ {
+  "id": "m012",
+  "num": 12,
+  "title": "Wemmbu escapes Proton and smuggles in the contraband for Parrot's breakout",
+  "short": "Wemmbu and Parrot break out of Proton",
+  "description": "Using _Kenadian_'s ender pearl cannon, Wemmbu alone launches out of Proton, leaving Eggchan behind. He comes back in through a stasis chamber (a stored ender pearl that teleports its owner) carrying contraband, and Parrot's group breaks out. Kenadian stays behind but leaves a way to pull her out.",
+  "tier": "notable",
+  "day": -28.0,
+  "episodes": [
+   "E014",
+   "E015"
+  ]
+ },
+ {
+  "id": "m013",
+  "num": 13,
+  "title": "The Mafia overruns Parrot's End civilization",
+  "short": "The Mafia overruns Parrot's End civilization",
+  "description": "Parrot and Wifies found a hidden civilization deep in the End, recruiting Mafia defector Deanthebean9 and beating Boosfer in an election for leader. But a mole switches off the chunk-ban defenses and the Invisible Mafia, a faction of invisible players, invades. Parrot blows up the civilization himself.",
+  "tier": "minor",
+  "day": -22.0,
+  "episodes": [
+   "E016"
+  ]
+ },
+ {
+  "id": "m014",
+  "num": 14,
+  "title": "Ashswagg frames Spoke and Mapicc; the Invisible Mafia hunts them",
+  "short": "Spoke uncovers the Invisible Mafia",
+  "description": "Ashswagg reveals he framed Spoke and Mapicc for destroying the server's farms. His invisible players are the Invisible Mafia, which now hunts them. Helped by ex-member MinuteTech, they keep escaping, but Mapicc is captured and Spoke learns all his old exploits have been patched.",
+  "tier": "minor",
+  "day": -21.0,
+  "episodes": [
+   "E019"
+  ]
+ },
+ {
+  "id": "m015",
+  "num": 15,
+  "title": "Reddoons hands Parrot's group to Ashswagg and the Mafia",
+  "short": "Reddoons hands Parrot to the Mafia",
+  "description": "Caught robbing Capital City, Parrot, Wifies and Dean are forced to mine diamond quotas for its ruler Reddoons, who rigs a deadly game to kill their friend LuigiToan. Reddoons then hands the trio to Ashswagg, who tries to force them into the Mafia, but a sympathetic warden, CoinMonke, helps them escape.",
+  "tier": "minor",
+  "day": -15.0,
+  "episodes": [
+   "E018"
+  ]
+ },
+ {
+  "id": "m016",
+  "num": 16,
+  "title": "Spoke infiltrates the Invisible Mafia",
+  "short": "Spoke infiltrates the Invisible Mafia",
+  "description": "Following JamatoP's last clues, Spoke teams up with PlanetLord and Leow0ok and goes undercover inside the Mafia's city, which ranks members by armor tiers. He rescues Mapicc and climbs the ranks by completing missions, even killing an innocent player, iMajesticRose, to keep his cover.",
+  "tier": "notable",
+  "day": -12.0,
+  "episodes": [
+   "E022"
+  ]
+ },
+ {
+  "id": "m017",
+  "num": 17,
+  "title": "Spoke and Mapicc, as Mafia, chase Parrot's group at a trial chamber",
+  "short": "Spoke, as Mafia, chases Parrot at a trial chamber",
+  "description": "Parrot, Wifies and Dean flee across the server and loot a trial chamber, hearing other players nearby. They are Spoke's undercover Mafia group, tasked with killing Parrot, though Spoke deliberately fails the mission. Parrot's group mines out and escapes without learning who it was.",
+  "tier": "minor",
+  "day": -11.0,
+  "episodes": [
+   "E021",
+   "E022"
+  ]
+ },
+ {
+  "id": "m018",
+  "num": 18,
+  "title": "Yeah_Jaron gives Wemmbu a mace; the Mafia destroys Sky Civilization",
+  "short": "Wemmbu gets a mace; the Mafia destroys Sky Civilization",
+  "description": "Forced into the secretive Skyblock Civilization, Wemmbu gets a mace (a rare smash-attack weapon) from leader Yeah_Jaron, then exposes Jaron for hoarding items that shouldn't exist there. Enforcer Straight turns out to be with the Mafia, who destroys the city. Wemmbu leaves with a mace and a Mafia grudge.",
+  "tier": "notable",
+  "day": -11.0,
+  "episodes": [
+   "E020"
+  ]
+ },
+ {
+  "id": "m019",
+  "num": 19,
+  "title": "deanthebean9 confesses he has led the Mafia to Parrot's group",
+  "short": "Deanthebean9 confesses he's the Mafia's tracker",
+  "description": "Near the end of their Far Lands trek, Deanthebean9 admits he has been the reason the Mafia found Parrot's group every time. Dean leaves, Wifies burns the compass guiding them, and Parrot continues alone.",
+  "tier": "minor",
+  "day": -10.0,
+  "episodes": [
+   "E021"
+  ]
+ },
+ {
+  "id": "m020",
+  "num": 20,
+  "title": "Elytra deal at the old Zam Empire; Egg revealed as Mafia",
+  "short": "Elytra deal with Spoke; Egg unmasked as Mafia",
+  "description": "Spoke, still undercover, needs elytra for a Mafia mission, so he makes a deal with Wemmbu: Wemmbu helps find elytra in the ruined Zam Empire, and Spoke helps him track Mafia members. There Wemmbu pops an invisible player's totem and discovers it's his missing friend Eggchan, now in the Mafia.",
+  "tier": "minor",
+  "day": -7.0,
+  "episodes": [
+   "E022",
+   "E023"
+  ]
+ },
+ {
+  "id": "m021",
+  "num": 21,
+  "title": "FlameFrags holds Egg hostage and takes Wemmbu's mace",
+  "short": "Flame takes Wemmbu's mace for Egg's life",
+  "description": "After ManePear betrays Eggchan to the Mafia, Wemmbu tries to rescue him and unmasks a diamond-tier member: FlameFrags. Flame threatens to kill Egg unless Wemmbu hands over his mace, wins their duel, and gives the mace to ClownPierce. This starts the long Wemmbu-Flame rivalry.",
+  "tier": "minor",
+  "day": -6.0,
+  "episodes": [
+   "E023"
+  ]
+ },
+ {
+  "id": "m022",
+  "num": 22,
+  "title": "Spoke's totem pops in the diamond duel, unmasking him to Ashswagg",
+  "short": "Ashswagg unmasks Spoke inside the Mafia",
+  "description": "To reach diamond rank, Spoke must duel a diamond player Ashswagg picks. When Spoke's totem pops, his disguise falls away and Ashswagg sees who he really is. His opponent, MinuteTech, sides with Spoke, but Ashswagg escapes by stasis chamber. Spoke's infiltration is over and his war with Ashswagg is open.",
+  "tier": "notable",
+  "day": -6.0,
+  "episodes": [
+   "E022"
+  ]
+ },
+ {
+  "id": "m023",
+  "num": 23,
+  "title": "Parrot becomes leader of the Far Lands civilization",
+  "short": "Parrot becomes leader of the Far Lands civilization",
+  "description": "Arriving alone at Horace_Altman's Far Lands city, Parrot joins its Warriors faction and wins a council seat by duel. When leader Purpled tries to have him killed, the council votes Purpled out and makes Parrot leader, and he unites the Warriors with the Farmers. It's his first real leadership.",
+  "tier": "minor",
+  "day": -5.0,
+  "episodes": [
+   "E024"
+  ]
+ },
+ {
+  "id": "m024",
+  "num": 24,
+  "title": "The Mafia destroys the Far Lands civilization; District 13 is founded",
+  "short": "Mafia razes the Far Lands city; District 13 founded",
+  "description": "Ashswagg's Mafia destroys the Far Lands civilization. Horace and the five other survivors form District 13, a hidden bunker and the last resistance against the Mafia, with Parrot and Wifies among its members.",
+  "tier": "notable",
+  "day": -3.0,
+  "episodes": [
+   "E025"
+  ]
+ },
+ {
+  "id": "m025",
+  "num": 25,
+  "title": "Parrot, Wifies, Spoke and Mapicc team up against the Mafia at spawn",
+  "short": "Parrot and Spoke team up against the Mafia",
+  "description": "At spawn, Parrot and Wifies run into Spoke and Mapicc, who reveal Spoke infiltrated the Mafia. They agree to work together to end it, following leads to the Mafia's diamond-tier member Quackenstein, who hands over a book pointing to the Mafia's stasis chambers, the tool it uses to control its members.",
+  "tier": "notable",
+  "day": -2.0,
+  "episodes": [
+   "E025",
+   "E027"
+  ]
+ },
+ {
+  "id": "m026",
+  "num": 26,
+  "title": "Horace and District 13 defect to the Mafia; Wifies joins the Mafia to protect Parrot",
+  "short": "District 13 defects; Wifies joins the Mafia for Parrot",
+  "description": "District 13 falls apart: Horace joins the Mafia, others defect or leave, until only Parrot and Wifies remain. When Ashswagg finds their hideout and orders them to join within minutes, Wifies joins the Mafia himself to buy Parrot time and gather information.",
+  "tier": "notable",
+  "day": -2.0,
+  "episodes": [
+   "E025"
+  ]
+ },
+ {
+  "id": "m027",
+  "num": 27,
+  "title": "Spawn prison break-in; Parrot recruits Wemmbu",
+  "short": "Spawn prison break-in",
+  "description": "Parrot asks Wemmbu, now out to kill ClownPierce, to join District 13; Wemmbu helps only long enough to win a mace, then leaves. He returns to distract the guards while Parrot, Spoke and Mapicc break into the Mafia's spawn prison and follow the new recruits' pearls toward the hidden stasis chambers.",
+  "tier": "minor",
+  "day": -1.0,
+  "episodes": [
+   "E025",
+   "E026",
+   "E027"
+  ]
+ },
+ {
+  "id": "m028",
+  "num": 28,
+  "title": "Ashswagg kills Wifies in front of Parrot",
+  "short": "Ashswagg kills Wifies in front of Parrot",
+  "description": "Ashswagg confronts Parrot at his and Wifies's house and demands he join the Mafia. When Parrot refuses, Ash pulls Wifies's stasis chamber and kills him in front of Parrot. Afterwards, Ash claims a mysterious player called 'The Director' was the one responsible.",
+  "tier": "notable",
+  "day": -1.0,
+  "episodes": [
+   "E025"
+  ]
+ },
+ {
+  "id": "m029",
+  "num": 29,
+  "title": "Wemmbu and Eggchan found the Eggchan Empire at ManePear's old treehouse",
+  "short": "Wemmbu and Egg found the Eggchan Empire",
+  "description": "After the Mafia falls, Wemmbu and Eggchan settle at ManePear's old treehouse and build a small empire, with Horace_Altman improving it and Wemmbu raiding other players for experience bottles to pay new citizens. It's a fresh start, but Jaden_MAN's pirates are already circling.",
+  "tier": "minor",
+  "day": 3.0,
+  "episodes": [
+   "E030"
+  ]
+ },
+ {
+  "id": "m030",
+  "num": 30,
+  "title": "Jaden destroys the Eggchan Empire and exiles Wemmbu to his Pirate Civilization",
+  "short": "Jaden exiles Wemmbu to the Pirate Civilization",
+  "description": "Pirate leader Jaden_MAN takes Eggchan hostage and forces Wemmbu to drop all his gear, then destroys the empire and exiles him to his lawless Pirate Islands. Wemmbu must scavenge, free Egg and fight his way out, starting his feud with Jaden.",
+  "tier": "notable",
+  "day": 5.0,
+  "episodes": [
+   "E030"
+  ]
+ },
+ {
+  "id": "m031",
+  "num": 31,
+  "title": "Parrot joins the Bounty Assassin Team",
+  "short": "Parrot joins the Bounty Assassin Team",
+  "description": "The fighter ItzRealMe is hired to assassinate Parrot. Leow0ok's bounty hunter team, the Bounty Assassin Team (BAT), saves him and invites him in. ItzRealMe reveals the hit was ordered by 'The Director', the same name Ashswagg blamed for Wifies's death, opening the Director Arc.",
+  "tier": "minor",
+  "day": 5.0,
+  "episodes": [
+   "E029"
+  ]
+ },
+ {
+  "id": "m032",
+  "num": 32,
+  "title": "Spoke spies inside Ashswagg's secret base",
+  "short": "Spoke hides inside Ashswagg's secret base",
+  "description": "Spoke sees Ashswagg slip into a secret base and secretly moves in, living hidden inside it for 100 days. He spies on Ashswagg and TheRealSquiddo, steals their loot and sabotages a trade, until Ashswagg reveals he gave the Dragon Egg to Reddoons, sending Spoke after it.",
+  "tier": "minor",
+  "day": 8.0,
+  "episodes": [
+   "E032"
+  ]
+ },
+ {
+  "id": "m033",
+  "num": 33,
+  "title": "Wemmbu robs Loppezz and LettuceK",
+  "short": "Wemmbu robs LettuceK, the future LAW leader",
+  "description": "Stranded on the Pirate Islands, Wemmbu and Eggchan find a house belonging to two diamond-armored players, loppezz and LettuceK, and threaten to blow it up unless they hand over their gear. It's a small robbery, and his first run-in with LettuceK.",
+  "tier": "minor",
+  "day": 8.0,
+  "episodes": [
+   "E033"
+  ]
+ },
+ {
+  "id": "m034",
+  "num": 34,
+  "title": "BAT accuses Parrot of being the Director; he flees",
+  "short": "BAT brands Parrot the Director; he flees",
+  "description": "Parrot finds a warning to run in his room, and BAT, convinced by planted evidence, accuses him of being The Director. He flees and goes into hiding, with JumperWho secretly helping him as a disguised spy. Only after BAT watches Parrot meet the real Director do they believe he's innocent.",
+  "tier": "minor",
+  "day": 11.0,
+  "episodes": [
+   "E034"
+  ]
+ },
+ {
+  "id": "m035",
+  "num": 35,
+  "title": "Wemmbu traps Jaden in the abandoned underground civilization",
+  "short": "Wemmbu traps Jaden in the abandoned civilization",
+  "description": "Wemmbu chases Jaden_MAN into an abandoned, warden-filled underground civilization. After Jaden's wardens kill their peaceful ally Rejoicin, Wemmbu pops all of Jaden's totems, strips his gear, removes every chorus fruit (an escape item) and leaves him trapped underground.",
+  "tier": "minor",
+  "day": 17.0,
+  "episodes": [
+   "E036"
+  ]
+ },
+ {
+  "id": "m036",
+  "num": 36,
+  "title": "Wemmbu-FlameFrags rematch at Flame's house ends in a disputed draw",
+  "short": "Wemmbu and Flame's rematch ends in a disputed draw",
+  "description": "Wemmbu shows up at FlameFrags's house demanding a rematch. Wemmbu's elytra-mace attacks nearly kill Flame, but Flame counters with slow-falling potions. Neither can finish the other, so they call the fight off as a draw, argue over who really won, then Flame gives Wemmbu a tour of his base.",
+  "tier": "minor",
+  "day": 19.0,
+  "episodes": [
+   "E038",
+   "E039"
+  ]
+ },
+ {
+  "id": "m037",
+  "num": 37,
+  "title": "Spoke, posing as the Director, infiltrates BAT's void base",
+  "short": "Spoke poses as the Director in BAT's base",
+  "description": "Spoke sneaks invisibly into the Bounty Assassin Team's secret void base, hides there and pranks them, stealing from them and calling himself 'The Director'. BAT catches him and locks him in an interrogation room, but he escapes with chorus fruit. It's a prank, but it muddies BAT's hunt for the real Director.",
+  "tier": "minor",
+  "day": 20.0,
+  "episodes": [
+   "E044",
+   "E045"
+  ]
+ },
+ {
+  "id": "m038",
+  "num": 38,
+  "title": "Wemmbu and MinuteTech stop Baablu's ender-dragon plot",
+  "short": "Wemmbu and MinuteTech foil Baablu's dragon plot",
+  "description": "Wemmbu helps Baablu respawn the ender dragon, then learns Baablu and Fantst plan to farm dragons and destroy spawn. He teams up with MinuteTech, guardian of the End whom he had just fought, and together they fight off the whole team, starting their friendship.",
+  "tier": "minor",
+  "day": 25.0,
+  "episodes": [
+   "E047"
+  ]
+ },
+ {
+  "id": "m039",
+  "num": 39,
+  "title": "Flame kills T0X1N and rescues Ashen",
+  "short": "Flame kills T0X1N and rescues his wolf Ashen",
+  "description": "Toxic players kidnap FlameFrags's wolf Ashen. Flame fights through their bases, then beats T0X1N's commanders. T0X1N tries to execute him with a rigged launch, but Flame survives using a hidden wind charge, kills T0X1N and frees Ashen. The toxic clan's war on him goes on until he kills its leader VEN0M.",
+  "tier": "notable",
+  "day": 27.0,
+  "episodes": [
+   "E046"
+  ]
+ },
+ {
+  "id": "m040",
+  "num": 40,
+  "title": "The Director is revealed to be Wifies",
+  "short": "The Director is revealed to be Wifies",
+  "description": "Parrot and Leow0ok rescue JumperWho and Derapchu from the Director's trap, and the Director reveals himself: he is Wifies, Parrot's best friend, who faked his death. Wifies says he did it all to protect and study Parrot, and threatens Parrot's friends unless he follows. Parrot goes with him.",
+  "tier": "key",
+  "day": 29.0,
+  "episodes": [
+   "E045"
+  ]
+ },
+ {
+  "id": "m041",
+  "num": 41,
+  "title": "Flame moves into Lomedy's base",
+  "short": "Flame moves in with Lomedy",
+  "description": "Looking for a base to stay in, FlameFrags settles at the farmer Lomedy's place. Lomedy helps him beat the mace-wielding VEN0M's clan, lending him a mace and building TNT machines, and asks to join Flame's journey. Flame says he works better alone, but this is the start of their partnership.",
+  "tier": "minor",
+  "day": 29.0,
+  "episodes": [
+   "E048"
+  ]
+ },
+ {
+  "id": "m042",
+  "num": 42,
+  "title": "FlameFrags beats Wemmbu in the final of AJTHEBOLD's PvP tournament",
+  "short": "Flame beats Wemmbu in the tournament final",
+  "description": "Wemmbu and FlameFrags both fight through AJTHEBOLD's PvP tournament, held to find the server's strongest fighter, and meet in the final. Flame narrowly outplays Wemmbu, wins the tournament and teases him about it, cementing Flame as the top fighter.",
+  "tier": "notable",
+  "day": 30.0,
+  "episodes": [
+   "E049",
+   "E050"
+  ]
+ },
+ {
+  "id": "m043",
+  "num": 43,
+  "title": "Spoke founds the 1000-player Spoke Galactic Empire",
+  "short": "Spoke founds the Spoke Galactic Empire",
+  "description": "Spoke claims a piece of land as the capital of the Spoke Galactic Empire and gathers an army of about 1000 players. He leads raids on Hannahxxrose and MinuteTech, but his own citizens keep burning houses and trying to assassinate him.",
+  "tier": "minor",
+  "day": 32.0,
+  "episodes": [
+   "E056"
+  ]
+ },
+ {
+  "id": "m044",
+  "num": 44,
+  "title": "Flame rescues Jaden from the Abandoned Civilization and forms the Avengers to hunt Wemmbu",
+  "short": "Flame rescues Jaden and forms the Avengers",
+  "description": "Searching for his missing friend Jaden_MAN, FlameFrags clashes with LettuceK's bounty hunters, The Law, and with Leow0ok's help finds Jaden in the Abandoned Civilization where Wemmbu trapped him. Jaden asks Flame to kill Wemmbu, and they recruit Wemmbu's old enemies into a team called the Avengers.",
+  "tier": "notable",
+  "day": 33.0,
+  "episodes": [
+   "E052",
+   "E055"
+  ]
+ },
+ {
+  "id": "m045",
+  "num": 45,
+  "title": "Flame betrays the Avengers and returns Wemmbu's mace",
+  "short": "Flame betrays the Avengers, returns Wemmbu's mace",
+  "description": "The Avengers hunt Wemmbu in the Far Lands, the glitched edge of the world, while FlameFrags tricks Sharpness out of the mace he stole from Wemmbu. At the showdown Flame betrays the team, kills them with that mace and hands it back to Wemmbu.",
+  "tier": "notable",
+  "day": 35.0,
+  "episodes": [
+   "E054",
+   "E055"
+  ]
+ },
+ {
+  "id": "m046",
+  "num": 46,
+  "title": "Spoke's 1000-player army turns on him",
+  "short": "Spoke's 1000-player army turns on him",
+  "description": "Spoke loses control of his 1000-player army, which turns on him. Led by a masked figure calling himself 'The Executive', they overrun Spoke and Mapicc's bases and chase them through the Nether to Leow0ok's base, where Leo helps them fight off the hunters.",
+  "tier": "minor",
+  "day": 36.0,
+  "episodes": [
+   "E063"
+  ]
+ },
+ {
+  "id": "m047",
+  "num": 47,
+  "title": "Jaden betrays Flame at the LAW base",
+  "short": "Jaden betrays Flame at the LAW base",
+  "description": "FlameFrags tries to get netherite armor for Jaden_MAN and helps him rob a town, but Jaden won't help when the Law attacks. When the two raid the Law's base, Jaden betrays Flame and leaves him to die; LettuceK reveals Jaden set him up. Flame survives, and Jaden becomes his enemy.",
+  "tier": "notable",
+  "day": 37.0,
+  "episodes": [
+   "E057"
+  ]
+ },
+ {
+  "id": "m048",
+  "num": 48,
+  "title": "Parrot escapes Paragon, killing Wifies, and Theo saves him at spawn",
+  "short": "Parrot escapes Paragon; Wifies dies",
+  "description": "Imprisoned by Wifies in Paragon, a prison guarded by Parrot's blackmailed friends, Parrot ends up in a final standoff on a TNT-rigged floor. He drops the spyglass from their friendship; Wifies steps off to grab it and the trap kills him. Parrot escapes to a ruined spawn, where TheobaldTheBird saves him from a wither.",
+  "tier": "key",
+  "day": 38.0,
+  "episodes": [
+   "E051",
+   "E062"
+  ]
+ },
+ {
+  "id": "m049",
+  "num": 49,
+  "title": "Jaden attacks Lomedy and steals one of his maces",
+  "short": "Jaden steals Lomedy's mace",
+  "description": "Jaden_MAN watches FlameFrags and Lomedy rebuild Flame's base, then ambushes Lomedy and steals one of his two maces. Flame chases him, but when rain lets Jaden combine his mace with a trident, Flame is forced into hiding. The mace theft deepens the feud between the former friends.",
+  "tier": "notable",
+  "day": 38.0,
+  "episodes": [
+   "E059"
+  ]
+ },
+ {
+  "id": "m050",
+  "num": 50,
+  "title": "Wemmbu finds the orbital strike cannons beyond the Far Lands",
+  "short": "Wemmbu gets the orbital strike cannons",
+  "description": "Searching the Far Lands, the glitched edge of the world, Wemmbu and Eggchan reach a hidden city in the void and find its repeating orbital strike cannons: redstone superweapons that rain TNT on any chosen spot. The locals trick them into an end portal, but Wemmbu now has the weapon he will be known for.",
+  "tier": "key",
+  "day": 40.0,
+  "episodes": [
+   "E060"
+  ]
+ },
+ {
+  "id": "m051",
+  "num": 51,
+  "title": "Spoke and Mapicc join Leow0ok's Bounty Assassin Team",
+  "short": "Spoke joins the Bounty Assassin Team",
+  "description": "Leow0ok, leader of the Bounty Assassin Team (BAT), an elite group of assassins and bounty hunters, ambushes Spoke and Mapicc. Instead of killing them he makes them try out for BAT, and Spoke bluffs and schemes his way through the missions, starting his long, dangerous double life inside the team.",
+  "tier": "minor",
+  "day": 40.0,
+  "episodes": [
+   "E069"
+  ]
+ },
+ {
+  "id": "m052",
+  "num": 52,
+  "title": "Spoke, invisible, sends Flame on quests",
+  "short": "Invisible Spoke sends Flame on errands",
+  "description": "Broke and desperate, FlameFrags runs errands for a mysterious invisible player who promises riches: recovering stolen potions, finding a ghast, wiping out the Skullhound bandits. The stranger turns out to be Spoke, who is using Flame to clear his own BAT tryout missions and is quietly steering him into a trap.",
+  "tier": "minor",
+  "day": 41.0,
+  "episodes": [
+   "E065",
+   "E069"
+  ]
+ },
+ {
+  "id": "m053",
+  "num": 53,
+  "title": "Wemmbu's orbital strikes defeat Flame at the Mafia stash",
+  "short": "Wemmbu's orbital strikes crush Flame",
+  "description": "Spoke's final errand sends Flame to an old Mafia stash, where Wemmbu is waiting with his new orbital strike cannons. The TNT strikes overwhelm Flame and break his prized chestplate, and Wemmbu claims the title of strongest player. An invisible Spoke slips Flame potions and totems, and uses the fight to fake a kill for BAT.",
+  "tier": "notable",
+  "day": 42.0,
+  "episodes": [
+   "E064",
+   "E065",
+   "E069"
+  ]
+ },
+ {
+  "id": "m054",
+  "num": 54,
+  "title": "Wemmbu fakes his death; Flame is told at Capital City",
+  "short": "Wemmbu fakes his death",
+  "description": "Tired of endless fights, Wemmbu fakes his death and starts over in disguise: invisible, using a voice changer, serving in Capital City's guard force. Word spreads that he is dead, and that is what Flame is told at Capital City. But Boosfer and Boomie learn the truth, so Wemmbu vows to silence them.",
+  "tier": "key",
+  "day": 44.0,
+  "episodes": [
+   "E066",
+   "E070"
+  ]
+ },
+ {
+  "id": "m055",
+  "num": 55,
+  "title": "Wemmbu, as the Invisible Knight, kills Boomie in front of Parrot",
+  "short": "Wemmbu kills Boomie in front of Parrot",
+  "description": "Still in disguise, Wemmbu joins Jaden_MAN's pirates in the Great Sea and hunts down Boomie, who knows his secret. He kills Boomie with an orbital strike right after ParrotX2 has rescued him. Parrot doesn't know who the invisible killer is, but vows to stop him.",
+  "tier": "notable",
+  "day": 45.0,
+  "episodes": [
+   "E071",
+   "E072"
+  ]
+ },
+ {
+  "id": "m056",
+  "num": 56,
+  "title": "Desert void-trap battle; Flame turns on Boosfer",
+  "short": "Flame turns on Boosfer at the desert void trap",
+  "description": "Flame has been working for Boosfer, who promised news of Wemmbu. The disguised Wemmbu and Capital City's guards lure them into a desert void trap, which fails. Then Wemmbu, still unrecognised, convinces Flame that Boosfer has been lying all along. Flame turns on Boosfer, who flees into the Nether.",
+  "tier": "minor",
+  "day": 46.0,
+  "episodes": [
+   "E073",
+   "E074"
+  ]
+ },
+ {
+  "id": "m057",
+  "num": 57,
+  "title": "Wemmbu escapes the Underworld with Boosfer",
+  "short": "Wemmbu escapes the Underworld",
+  "description": "Chasing Boosfer into the Nether, Wemmbu falls with him through a void trap into the Underworld, a hidden dimension below the Nether where blocks can't be broken. Jailed by its Soul Keepers, the enemies team up to escape. Wemmbu spares Boosfer in exchange for keeping his identity secret.",
+  "tier": "notable",
+  "day": 46.0,
+  "episodes": [
+   "E075"
+  ]
+ },
+ {
+  "id": "m058",
+  "num": 58,
+  "title": "Flame and Parrot's Nether alliance against ClownPierce",
+  "short": "Flame and Parrot raid ClownPierce's Nether",
+  "description": "Flame enters the Nether to kill its ruler ClownPierce and teams up with Parrot and Theo, who are after Clown's vault. When he overhears Parrot admit he is only using him, Flame sells them out to Clown, then turns on Clown to save them. Parrot loots the vault and agrees to find out what happened to Wemmbu.",
+  "tier": "notable",
+  "day": 46.0,
+  "episodes": [
+   "E076",
+   "E077"
+  ]
+ },
+ {
+  "id": "m059",
+  "num": 59,
+  "title": "Spoke finds a full-invisibility exploit",
+  "short": "Spoke finds a full-invisibility exploit",
+  "description": "Mapicc discovers a glitch that makes a player truly invisible, even in armour. He and Spoke use it to prank a new player and wage a prank war on the griefer ApexPoint's team, ending with Spoke tricking ApexPoint into a dripstone trap. The exploit gives Spoke a new trick for later schemes.",
+  "tier": "minor",
+  "day": 47.0,
+  "episodes": [
+   "E078"
+  ]
+ },
+ {
+  "id": "m060",
+  "num": 60,
+  "title": "Parrot impersonates the Invisible Knight; Wemmbu kills Sky at Boosfer's trials",
+  "short": "Parrot poses as the Invisible Knight; Wemmbu kills Sky",
+  "description": "Parrot and Theo dress exactly like the invisible guard everyone now calls the Invisible Knight, to draw him out. At Boosfer's base, where Boosfer can't tell the 'Wemmbus' apart and sets them trials, the real Wemmbu attacks and kills Sky, Parrot and Theo's Happy Ghast. The two impostors escape, but the hunt is on.",
+  "tier": "minor",
+  "day": 47.0,
+  "episodes": [
+   "E079",
+   "E081"
+  ]
+ },
+ {
+  "id": "m061",
+  "num": 61,
+  "title": "Parrot and Flame unmask Wemmbu in the dome trap",
+  "short": "Parrot and Flame unmask Wemmbu",
+  "description": "Working with Flame, Parrot lures the Invisible Knight through trap after trap into a TNT dome far from spawn. Trying to escape, the Knight sets off the TNT himself, and the death messages of the wolves it kills show his real name: Wemmbu. His faked death is exposed, and Flame demands a rematch.",
+  "tier": "notable",
+  "day": 48.0,
+  "episodes": [
+   "E081",
+   "E082",
+   "E083"
+  ]
+ },
+ {
+  "id": "m062",
+  "num": 62,
+  "title": "The LAW breaks up the Wemmbu-Flame rematch; deal at LAW HQ",
+  "short": "LAW interrupts the Wemmbu-Flame rematch",
+  "description": "Flame and Wemmbu's rematch keeps getting ambushed by the LAW, LettuceK's police force, so the rivals team up and corner Lettuce at LAW HQ. Killing him would turn the server against them, so they make a deal: they will fight his entire army, and if they win, the LAW leaves them alone.",
+  "tier": "minor",
+  "day": 49.0,
+  "episodes": [
+   "E083",
+   "E086"
+  ]
+ },
+ {
+  "id": "m063",
+  "num": 63,
+  "title": "Parrot finds the Tomb of the Mafia and leaves it untouched",
+  "short": "Parrot reaches the Tomb of the Mafia",
+  "description": "Parrot and Theo reach the Invisible Mafia's treasure tomb far out in the End, guarded by the invisible Marlowww. Her journals show she guards it to protect others, because looting it would kill the surviving Mafia members. Parrot takes nothing, gives up treasure hunting, and wonders what to do next.",
+  "tier": "notable",
+  "day": 51.0,
+  "episodes": [
+   "E087"
+  ]
+ },
+ {
+  "id": "m064",
+  "num": 64,
+  "title": "Wemmbu and Flame win 2 vs 1000 at the statue",
+  "short": "Wemmbu and Flame win 2 vs 1000 at the statue",
+  "description": "Wemmbu and Flame face LettuceK's 1,000-player LAW army at a giant statue and wipe it out with orbital strikes, TNT minecarts and maces. Then Flame turns on the exhausted Wemmbu and makes him admit that Flame is the strongest player. Lettuce, watching, hints that this was part of a bigger plan.",
+  "tier": "minor",
+  "day": 52.0,
+  "episodes": [
+   "E085",
+   "E086"
+  ]
+ },
+ {
+  "id": "m065",
+  "num": 65,
+  "title": "LettuceK arrests Wemmbu",
+  "short": "LettuceK arrests Wemmbu",
+  "description": "Drained after the battle and his duel with Flame, Wemmbu is easy prey for LettuceK, who takes him prisoner. Stripped of his gear, he is locked in the LAW's prison with old enemies Baablu and Fantst, and Lettuce plans to use him as a trophy to show the server what the LAW can do.",
+  "tier": "notable",
+  "day": 52.0,
+  "episodes": [
+   "E086",
+   "E090"
+  ]
+ },
+ {
+  "id": "m066",
+  "num": 66,
+  "title": "Leow0ok hands Spoke to the LAW; Spoke escapes during LettuceK's speech",
+  "short": "Leo hands Spoke to the LAW; Spoke escapes",
+  "description": "Leow0ok suspects Spoke of crimes he can't prove, so he hands him over to the LAW. At the Northern Council, Spoke slips into the crowd during LettuceK's speech and escapes, already planning to get Wemmbu to kill Leo for him. His break with BAT is now open war.",
+  "tier": "notable",
+  "day": 53.0,
+  "episodes": [
+   "E094"
+  ]
+ },
+ {
+  "id": "m067",
+  "num": 67,
+  "title": "LettuceK announces an election for King at the Northern Council",
+  "short": "LettuceK announces an election for King",
+  "description": "At the Northern Council, LettuceK, leader of the LAW, tells the server it needs a king and announces an election: anyone with 100 votes can run. He parades the captive Wemmbu and promises to execute him if elected. Flame watches in secret, Parrot decides to run, and Spoke sees an opening.",
+  "tier": "notable",
+  "day": 53.0,
+  "episodes": [
+   "E089",
+   "E090",
+   "E091",
+   "E094"
+  ]
+ },
+ {
+  "id": "m068",
+  "num": 68,
+  "title": "Spoke splashes Wemmbu with invisibility and offers him a deal in prison",
+  "short": "Spoke offers the jailed Wemmbu a deal",
+  "description": "After the speech, an invisible Spoke splashes the prisoner Wemmbu with invisibility so he can run, but Wemmbu is recaptured and thrown into solitary. Spoke sneaks in and offers to free him in return for using his orbital strike cannons. Wemmbu refuses, fearing he would become Spoke's servant.",
+  "tier": "minor",
+  "day": 53.0,
+  "episodes": [
+   "E090",
+   "E094"
+  ]
+ },
+ {
+  "id": "m069",
+  "num": 69,
+  "title": "LettuceK exiles FlameFrags from Capital City",
+  "short": "LettuceK exiles Flame",
+  "description": "LettuceK turns the server against Flame: Capital City drives him out, and after he saves his friend Lomedy from the LAW, Lettuce's hidden army of netherite-armoured soldiers beats him. With his base taken and his name ruined, Flame rides into exile, vowing not to return until he has mastered combat.",
+  "tier": "key",
+  "day": 54.0,
+  "episodes": [
+   "E089"
+  ]
+ },
+ {
+  "id": "m070",
+  "num": 70,
+  "title": "Treebo Village's votes put Parrot in the election",
+  "short": "Treebo Village's votes get Parrot into the race",
+  "description": "Following notes from a mysterious 'Owl', Parrot and Theo travel to remote Treebo Village, rescue a hostage from the Phantom bandits and defend the village. The grateful villagers give Parrot just over 100 votes, enough to make him a candidate for king, though he starts at the very bottom.",
+  "tier": "minor",
+  "day": 55.0,
+  "episodes": [
+   "E091"
+  ]
+ },
+ {
+  "id": "m071",
+  "num": 71,
+  "title": "The LAW arrests Lomedy",
+  "short": "The LAW arrests Lomedy",
+  "description": "In exile, Flame hides at Lomedy's farm and practises a new wind-charge and ender pearl technique. LAW officers led by Deputy_Ace attack and destroy the farm, and with Flame about to die, Lomedy surrenders to the LAW to save him. Flame sets off to find people who can train him.",
+  "tier": "minor",
+  "day": 55.0,
+  "episodes": [
+   "E092"
+  ]
+ },
+ {
+  "id": "m072",
+  "num": 72,
+  "title": "ItzRealMe trains Flame and teaches him the Zone",
+  "short": "ItzRealMe teaches Flame the Zone",
+  "description": "Flame finds ItzRealMe, the retired former best PvP player in Minecraft, who tests him with every weapon, teaches him advanced mace tricks and shows him 'the zone', a state of total focus. Flame uses it to wipe out a LAW patrol, then beats Itz in a final duel.",
+  "tier": "minor",
+  "day": 62.0,
+  "episodes": [
+   "E104"
+  ]
+ },
+ {
+  "id": "m073",
+  "num": 73,
+  "title": "Spoke breaks Wemmbu and the prisoners out of the LAW prison",
+  "short": "Spoke breaks Wemmbu out of the LAW prison",
+  "description": "After weeks of failed escape attempts, and facing execution, Wemmbu finally accepts Spoke's deal. Spoke kills the guards and breaks him out along with PrinceZam, Baablu and Fantst, though Lomedy chooses to stay. In return, Wemmbu owes Spoke a favour: helping kill BAT leader Leow0ok.",
+  "tier": "notable",
+  "day": 65.0,
+  "episodes": [
+   "E093",
+   "E094",
+   "E095"
+  ]
+ },
+ {
+  "id": "m074",
+  "num": 74,
+  "title": "Ambush on Leow0ok at his stasis in the old BAT base",
+  "short": "Spoke and Wemmbu ambush Leow0ok's stasis",
+  "description": "Spoke, Wemmbu, Mapicc and PrinceZam find Leow0ok's stasis chamber, an ender pearl setup that can teleport him, in an old BAT base, and use it to pull him into an ambush. Leo survives, and when Spoke's invisibility runs out, Leo finally has proof against him and teleports away.",
+  "tier": "minor",
+  "day": 66.0,
+  "episodes": [
+   "E094",
+   "E095"
+  ]
+ },
+ {
+  "id": "m075",
+  "num": 75,
+  "title": "Leow0ok tells Spoke he killed Mapicc",
+  "short": "Leow0ok tells Spoke he killed Mapicc",
+  "description": "Mapicc vanishes on a supply run, and Spoke finds signs of a fight. Leow0ok then ambushes him carrying Mapicc's shield and claims he killed Mapicc. Grieving and furious, Spoke sets out to make the server pay.",
+  "tier": "minor",
+  "day": 67.0,
+  "episodes": [
+   "E098"
+  ]
+ },
+ {
+  "id": "m076",
+  "num": 76,
+  "title": "Jaden saves Wemmbu and Egg from Deputy_Ace; Wemmbu joins Jaden's Pirates against the LAW",
+  "short": "Jaden saves Wemmbu; they ally against the LAW",
+  "description": "On the run from the LAW, Wemmbu and Eggchan are cornered by Deputy_Ace's lawmen until Jaden_MAN, Wemmbu's old pirate rival, saves them with his Pirates. Jaden offers them safety in the Great Sea if they help fight the LAW, which is building a giant cannon to destroy the Pirates, and Wemmbu agrees.",
+  "tier": "notable",
+  "day": 67.0,
+  "episodes": [
+   "E095",
+   "E097"
+  ]
+ },
+ {
+  "id": "m077",
+  "num": 77,
+  "title": "Parrot talks Spoke out of blowing up Capitol City at the first debate",
+  "short": "Parrot talks Spoke out of blowing up Capitol City",
+  "description": "Sure Mapicc is dead, Spoke rigs Capitol City with TNT while the first election debate is going on. Parrot sneaks up, breaks his cannon and talks him down, then points out that the shield Leo showed him has the same pattern as JumperWho's, so Mapicc may still be alive. Spoke sets out to find him.",
+  "tier": "notable",
+  "day": 69.0,
+  "episodes": [
+   "E098",
+   "E099"
+  ]
+ },
+ {
+  "id": "m078",
+  "num": 78,
+  "title": "Spoke finds Mapicc alive with JamatoP",
+  "short": "Spoke finds Mapicc alive with JamatoP",
+  "description": "Following a trail, Spoke finds Mapicc alive with JamatoP, Spoke's first friend, long thought gone. Rather than feel grateful, Spoke feels betrayed. He confronts Jamato, then secretly fakes Jamato's death and blames Leo, so he keeps Mapicc and Zam to himself.",
+  "tier": "notable",
+  "day": 73.0,
+  "episodes": [
+   "E105"
+  ]
+ },
+ {
+  "id": "m079",
+  "num": 79,
+  "title": "Parrot survives the election purge with Fymada and Horace",
+  "short": "Parrot allies with Fymada and Horace in the purge",
+  "description": "After a candidate is assassinated, LettuceK declares 'The Purge': 24 hours in which candidates may attack each other for vote books. Parrot refuses to fight dirty and instead rescues candidates Horace and Fymada. Impressed, they hand him their votes and back him, lifting him into the final four.",
+  "tier": "minor",
+  "day": 75.0,
+  "episodes": [
+   "E103"
+  ]
+ },
+ {
+  "id": "m080",
+  "num": 80,
+  "title": "Wemmbu and Jaden's pirates destroy the LAW's orbital cannon in the Great Sea",
+  "short": "Wemmbu destroys the LAW's orbital cannon",
+  "description": "The LAW finishes a giant orbital cannon aimed at Pirate City, and LettuceK launches Wemmbu far out to sea. Re-armed by the hermit Linnwyrm, Wemmbu returns with Eggchan and blows the cannon up, saving the Great Sea, but Jaden is captured and Pirate City is left nearly empty.",
+  "tier": "minor",
+  "day": 78.0,
+  "episodes": [
+   "E101"
+  ]
+ },
+ {
+  "id": "m081",
+  "num": 81,
+  "title": "Parrot finds Wemmbu at Pirate City and brings him to the second debate",
+  "short": "Parrot brings Wemmbu to the second debate",
+  "description": "Parrot finds Wemmbu at abandoned Pirate City, apologises for exposing him, and sneaks him across LAW territory. They burst into the final-four debate, proving LettuceK lost his prized prisoner. Wemmbu escapes, and the exposed Lettuce puts the election on hold and reveals he holds Theo hostage.",
+  "tier": "minor",
+  "day": 80.0,
+  "episodes": [
+   "E106",
+   "E107"
+  ]
+ },
+ {
+  "id": "m082",
+  "num": 82,
+  "title": "Deputy_Ace betrays LettuceK to save Parrot and is banned",
+  "short": "Deputy_Ace dies saving Parrot from LettuceK",
+  "description": "After LettuceK declares himself king and jails Parrot, his own deputy, Deputy_Ace, secretly frees him. When Lettuce orders Parrot and Theo executed, Ace kills the guards instead and holds Lettuce off so they can escape, dying with the words 'I'd rather die standing than live kneeling.' Parrot decides to fight.",
+  "tier": "notable",
+  "day": 82.0,
+  "episodes": [
+   "E112"
+  ]
+ },
+ {
+  "id": "m083",
+  "num": 83,
+  "title": "Wemmbu reclaims his orbital cannons in the Far Lands",
+  "short": "Wemmbu reclaims his orbital cannons",
+  "description": "Wemmbu and Eggchan trick JamatoP into guiding them across the Far Lands, then turn on him. After fighting off the void city's Nitenly and Serpentbound, Wemmbu reloads his orbital strike cannons and jumps through an end portal, once again the most heavily armed player on the server.",
+  "tier": "notable",
+  "day": 83.0,
+  "episodes": [
+   "E108"
+  ]
+ },
+ {
+  "id": "m084",
+  "num": 84,
+  "title": "MinuteTech sides with Wemmbu; LettuceK reveals he holds Jaden's life hostage",
+  "short": "LettuceK holds Jaden hostage over Wemmbu",
+  "description": "Wemmbu convinces MinuteTech, guardian of the End, that LettuceK is corrupt, and Minute helps him escape the LAW-occupied End. Wemmbu then wipes out Lettuce's army at the Northern Council with orbital strikes, but Lettuce stops him cold: one pull of his fishing rod will kill Wemmbu's captive ally Jaden_MAN.",
+  "tier": "minor",
+  "day": 85.0,
+  "episodes": [
+   "E111"
+  ]
+ },
+ {
+  "id": "m085",
+  "num": 85,
+  "title": "JumperWho saves PrinceZam from Leow0ok and breaks with BAT to side with Spoke",
+  "short": "JumperWho breaks with Leo and allies with Spoke",
+  "description": "With Leow0ok's LAW army closing in, BAT spymaster JumperWho, who left the team over Leo using her spies as soldiers, saves PrinceZam from him with buried charged creepers. Spoke distrusts her, but after Leo's railguns blast his base, he accepts her alliance.",
+  "tier": "notable",
+  "day": 85.0,
+  "episodes": [
+   "E110"
+  ]
+ },
+ {
+  "id": "m086",
+  "num": 86,
+  "title": "Spoke kills Leow0ok with his rigged stasis; Mapicc goes missing",
+  "short": "Spoke kills Leow0ok; Mapicc goes missing",
+  "description": "During the battle at the Northern Council, where the LAW is defeated, Mapicc goes missing. Afterwards JumperWho's spies find the weakened Leow0ok, and Spoke and Jumper break his armour. Leo pulls his stasis to escape, not knowing Spoke has rigged it, and it drops him into the void.",
+  "tier": "notable",
+  "day": 86.0,
+  "episodes": [
+   "E113"
+  ]
+ },
+ {
+  "id": "m087",
+  "num": 87,
+  "title": "Flame returns Lomedy's mace and promises to change",
+  "short": "Flame gives Lomedy his mace back and makes peace",
+  "description": "Flame helps defeat LettuceK, and the jailed Lettuce urges him to prove he can change. Flame goes to the ruined LAW prison, apologises to Lomedy for the farm, the mace and everything else, and hands his mace back. Lomedy forgives him on one condition: that he really does change.",
+  "tier": "notable",
+  "day": 86.0,
+  "episodes": [
+   "E115"
+  ]
+ },
+ {
+  "id": "m088",
+  "num": 88,
+  "title": "Parrot is crowned King of the Unstable SMP",
+  "short": "Parrot is crowned King",
+  "description": "With the LAW defeated, Parrot resumes the election and wins it, becoming the first elected King of the Unstable SMP. Booed by players who wanted LettuceK, he vows to make spawn safe within 100 days or resign, clears it of withers and feeds the server, yet many older players still resent him.",
+  "tier": "key",
+  "day": 88.0,
+  "episodes": [
+   "E112",
+   "E118"
+  ]
+ },
+ {
+  "id": "m089",
+  "num": 89,
+  "title": "Wemmbu recovers the Wheat Kingdom's lost mace",
+  "short": "Wemmbu recovers the Wheat Kingdom's lost mace",
+  "description": "Now living peacefully, Wemmbu agrees to recover a lost mace for a wheat-farming village. He wins a 4v4 tournament with Eggchan and Jaden_MAN to learn where its tomb is and gets through its traps. A mysterious invisible fighter grabs the mace first, but Wemmbu beats them, and the village gets its mace back.",
+  "tier": "minor",
+  "day": 90.0,
+  "episodes": [
+   "E116"
+  ]
+ },
+ {
+  "id": "m090",
+  "num": 90,
+  "title": "Flame joins the LAW for 100 days to keep his Megabase",
+  "short": "Flame joins the LAW",
+  "description": "The LAW, now without Lettuce, wants back the megabase it built Flame. To keep it, he must serve 100 days as a LAW elite with Lomedy and Spongs, fighting Arachn1d's gang. Flame, who the LAW once exiled, refuses to join Arachn1d's new kingdom and visits the jailed LettuceK.",
+  "tier": "notable",
+  "day": 91.0,
+  "episodes": [
+   "E120"
+  ]
+ },
+ {
+  "id": "m091",
+  "num": 91,
+  "title": "Capital City Police frame Parrot; he clears his name",
+  "short": "Parrot is framed by Capital City Police",
+  "description": "King Parrot is framed for 43 murders in Capitol City and sentenced to death by the city's corrupt police, mercenaries working for whoever pays most. Merchant City's guards free him, and with Theo and Fymada he exposes the police's plot to kill new players, but whoever is really behind it remains hidden.",
+  "tier": "minor",
+  "day": 92.0,
+  "episodes": [
+   "E122"
+  ]
+ },
+ {
+  "id": "m092",
+  "num": 92,
+  "title": "The Kingdom of the Caves captures Egg; Wemmbu gets him back",
+  "short": "Wemmbu rescues Egg from the Kingdom of the Caves",
+  "description": "An army working with Arachn1d, whose underground Kingdom of the Caves wants Wemmbu, kidnaps his best friend Eggchan. Wemmbu trails them to the allied Sculk Kingdom, beats its leader driftop99 in a duel, routs Yungyx's army and frees Egg, though Egg's journal of server lore ends up in an invisible stranger's hands.",
+  "tier": "minor",
+  "day": 94.0,
+  "episodes": [
+   "E121"
+  ]
+ },
+ {
+  "id": "m093",
+  "num": 93,
+  "title": "Flame kills Mistrul in the Zone and destroys the Mist",
+  "short": "Flame kills Mistrul and wipes out the Mist",
+  "description": "Hired to kill Mistrul, the feared leader of the hidden Mist civilization, Flame is betrayed by Flowtives and told Lomedy is dead. In grief he enters 'the zone', kills Mistrul in a duel and blasts his fighters with TNT, breaking the Mist's grip. Then he finds Lomedy alive, hiding the whole time.",
+  "tier": "key",
+  "day": 99.0,
+  "episodes": [
+   "E127"
+  ]
+ },
+ {
+  "id": "m094",
+  "num": 94,
+  "title": "Reina joins Parrot after Cindercrest wipes out Skymore",
+  "short": "Cindercrest wipes out Skymore; Reina joins Parrot",
+  "description": "Parrot finds that all 1,000 settlers of Skymore, the colony he sent far from spawn, have vanished. Following survivor Zoe's clues, he learns that Cindercrest, a kingdom of old players, and its killer ShoeBilly took them and plan to retake spawn. Zoe's friend Reina, the last survivor, joins him.",
+  "tier": "minor",
+  "day": 100.0,
+  "episodes": [
+   "E125"
+  ]
+ },
+ {
+  "id": "m095",
+  "num": 95,
+  "title": "NULL begins hunting Spoke",
+  "short": "NULL begins hunting Spoke",
+  "description": "While searching for the missing Mapicc, Spoke is hunted by NULL: skinless bounty hunters with jumbled names who seem impossible to kill and carry Mapicc's shield pattern. With JumperWho he traces the bounty to SirPig_ and kills their leader with an arrow railgun, finding a book titled 'mission: null'.",
+  "tier": "notable",
+  "day": 104.0,
+  "episodes": [
+   "E119"
+  ]
+ },
+ {
+  "id": "m096",
+  "num": 96,
+  "title": "Parrot wins over Merchant City and the LAW's soldiers; SargeLAW sides with Cindercrest",
+  "short": "Parrot absorbs the LAW; SargeLAW sides with Cindercrest",
+  "description": "With Cindercrest days from invading, Parrot recruits bandits, takes DanchoGold hostage so Merchant City's guards join him, and buys TNT from ClownPierce. At the LAW's base, SargeLAW sides with Cindercrest, but many lawmen join Parrot, who blows up the rest and takes their gear.",
+  "tier": "minor",
+  "day": 104.0,
+  "episodes": [
+   "E129"
+  ]
+ },
+ {
+  "id": "m097",
+  "num": 97,
+  "title": "Flame joins Cindercrest to protect Lomedy",
+  "short": "Flame joins Cindercrest to protect Lomedy",
+  "description": "Lomedy believes Parrot's open spawn is starving old players and wants to join Cindercrest, Saparata's kingdom of old players sworn to overthrow him. Flame thinks it's a terrible idea and wants no part of the war, but joins anyway to keep his best friend safe.",
+  "tier": "notable",
+  "day": 104.0,
+  "episodes": [
+   "E132"
+  ]
+ },
+ {
+  "id": "m098",
+  "num": 98,
+  "title": "Parrot raises an army of tens of thousands as Cindercrest's blimp marches on spawn",
+  "short": "Parrot raises tens of thousands as Cindercrest marches",
+  "description": "Parrot opens spawn to recruits and builds an army of tens of thousands of players, with Fymada bringing her own forces. Meanwhile Theo and Reina, scouting, see Cindercrest's huge blimp, with Flame and ShoeBilly on top and thousands of netherite soldiers below, marching on spawn. War is a day away.",
+  "tier": "minor",
+  "day": 105.0,
+  "episodes": [
+   "E129",
+   "E132"
+  ]
+ },
+ {
+  "id": "m099",
+  "num": 99,
+  "title": "Spoke asks King Parrot for help with the missing players and is turned away",
+  "short": "King Parrot turns away Spoke's plea for help",
+  "description": "Spoke and JumperWho show King ParrotX2 a NULL book listing missing players, mostly trappers and griefers from his own kingdom. Parrot doubts NULL even exists, says the vanished players were bad anyway, and offers only some supplies, so Spoke has to look for help elsewhere.",
+  "tier": "minor",
+  "day": 105.0,
+  "episodes": [
+   "E123"
+  ]
+ },
+ {
+  "id": "m100",
+  "num": 100,
+  "title": "Parrot rescues Wemmbu from the Wraith; Wemmbu kills Cytharam",
+  "short": "Wemmbu kills the Wraith agent Cytharam",
+  "description": "An invisible Wraith assassin hunting Eggchan captures Wemmbu in a flying machine, but ParrotX2 sneaks aboard and frees him. Refusing to hide, Wemmbu goes back and kills the assassin, Cytharam, then hears his name called by another player wearing the exact same armor trims.",
+  "tier": "minor",
+  "day": 105.0,
+  "episodes": [
+   "E128"
+  ]
+ },
+ {
+  "id": "m101",
+  "num": 101,
+  "title": "NULL wipes out Jumper's spies; Mapicc returns to Spoke after a month missing",
+  "short": "NULL wipes out Jumper's spies; Mapicc returns",
+  "description": "Spoke and JumperWho rally her spies to reach a pearl cannon (an ender pearl launcher for long-distance teleports) toward the missing players, but NULL's hunters blow it up and kill the spies Jumper swore to protect. Back at Spoke's hidden base, an invisible visitor drinks milk: it's Mapicc, missing for a month.",
+  "tier": "notable",
+  "day": 106.0,
+  "episodes": [
+   "E123"
+  ]
+ },
+ {
+  "id": "m102",
+  "num": 102,
+  "title": "Spoke, Mapicc and JumperWho reach JamatoP in the Far Lands",
+  "short": "Spoke's party finds JamatoP in the Far Lands",
+  "description": "Mapicc, who says he escaped NULL, leads Spoke and Jumper 12 million blocks out into the Far Lands, the glitched terrain at the world's edge where captives are taken. Dodging NULL's hunters through strange biomes, they find a hidden stairway, and at its bottom JamatoP, whom they thought dead, offers to help.",
+  "tier": "notable",
+  "day": 106.0,
+  "episodes": [
+   "E126"
+  ]
+ },
+ {
+  "id": "m103",
+  "num": 103,
+  "title": "Battle for Fort Feather: the Civil War begins",
+  "short": "Fort Feather falls: the Civil War begins",
+  "description": "Cindercrest, a kingdom of old players who blame King Parrot's open spawn for famine and bandits, attacks Fort Feather, his army's training ground. FlameFrags, who joined only to protect his friend Lomedy, drops in from a redstone blimp, and Parrot's mostly new-player army flees, starting the Civil War.",
+  "tier": "notable",
+  "day": 106.0,
+  "episodes": [
+   "E132",
+   "E133"
+  ]
+ },
+ {
+  "id": "m104",
+  "num": 104,
+  "title": "Egg is auctioned on the Wraith's island; Flame betrays Wemmbu",
+  "short": "Egg auctioned to Arachn1d; Flame betrays Wemmbu",
+  "description": "Seeking Wemmbu's orbital strike cannons (huge TNT launchers that one-shot armored players), Flame and an invisible assassin kidnap Eggchan. The assassin betrays them and auctions Egg on his island; Flame, now helping Wemmbu, bids for Cindercrest instead, and Arachn1d wins Egg with his caves' whole treasury.",
+  "tier": "notable",
+  "day": 107.0,
+  "episodes": [
+   "E131",
+   "E132"
+  ]
+ },
+ {
+  "id": "m105",
+  "num": 105,
+  "title": "Battle for Merchant City",
+  "short": "Battle for Merchant City",
+  "description": "Parrot fakes a surrender at Merchant City. Expecting a trap at the gate, Cindercrest's leader Saparata attacks with the blimp instead, exactly as Parrot planned: a new arrow cannon shreds the soldiers dropping from it and the Merchant City Vanguard finishes them, giving Parrot his first victory of the war.",
+  "tier": "minor",
+  "day": 107.0,
+  "episodes": [
+   "E132",
+   "E133"
+  ]
+ },
+ {
+  "id": "m106",
+  "num": 106,
+  "title": "Wemmbu kills Paramount; Arachn1d makes him a royal and his second-in-command",
+  "short": "Wemmbu becomes Arachn1d's second-in-command",
+  "description": "Forced to serve Arachn1d's underground Kingdom of the Caves to keep Eggchan alive, Wemmbu climbs its ranks fast. Sent to assassinate ParamountX, leader of Highwater City, the kingdom's main food source, he kills him with one mace hit, and Arachn1d makes him royalty and his second-in-command.",
+  "tier": "minor",
+  "day": 108.0,
+  "episodes": [
+   "E134"
+  ]
+ },
+ {
+  "id": "m107",
+  "num": 107,
+  "title": "Mapicc learns the truth from JamatoP, turns on Spoke and crits him out",
+  "short": "Mapicc turns on Spoke after Jamato's reveal",
+  "description": "JamatoP secretly blackmails Spoke as he guides the group. Spoke, disguised as NULL, tries to kill him and fails, and Jamato tells Mapicc that Spoke, not Leow0ok, was behind an old attempt on Jamato's life. Feeling manipulated, Mapicc turns on Spoke and crits him down, breaking Alt, his long-held exploited armor piece.",
+  "tier": "notable",
+  "day": 109.0,
+  "episodes": [
+   "E130"
+  ]
+ },
+ {
+  "id": "m108",
+  "num": 108,
+  "title": "JamatoP strips Spoke of everything and sends him to Purgatory",
+  "short": "Jamato exposes Spoke and sends him to Purgatory",
+  "description": "Alone with Spoke, Jamato reveals he leads NULL, which captures 'bad' players, and that Spoke unknowingly led NULL to every rebel camp. After NULL seizes Mapicc, Jamato makes Spoke drop and burn all his gear and ender chest, then sends him through a portal to Purgatory, NULL's Nether prison.",
+  "tier": "key",
+  "day": 109.0,
+  "episodes": [
+   "E130"
+  ]
+ },
+ {
+  "id": "m109",
+  "num": 109,
+  "title": "Battle for Highwater City; Wemmbu nukes it but spares Parrot",
+  "short": "Highwater City falls; Wemmbu spares Parrot",
+  "description": "Cindercrest targets Highwater City, source of 80% of Parrot's food. Arrow cannons wreck their army, but Saparata uses it as cover while Flame and ShoeBilly destroy the cannons, then Wemmbu and Arachn1d's army arrive. Wemmbu pops Parrot's last totem (an extra life) but, remembering Parrot saved him, lets him go.",
+  "tier": "notable",
+  "day": 109.0,
+  "episodes": [
+   "E133",
+   "E134",
+   "E137"
+  ]
+ },
+ {
+  "id": "m110",
+  "num": 110,
+  "title": "Spoke knocks JamatoP down and starts a riot in Purgatory",
+  "short": "Spoke starts a riot in Purgatory",
+  "description": "In Purgatory, Spoke's escapes fail, fellow prisoner Vixuality is killed, and Mapicc and Jumper are set for execution. Spoke swims through lava out of solitary, steals a mace, knocks Jamato off his platform and rallies the prisoners. The riot is crushed, but everyone now knows Jamato, not Spoke, is behind NULL.",
+  "tier": "notable",
+  "day": 110.0,
+  "episodes": [
+   "E135"
+  ]
+ },
+ {
+  "id": "m111",
+  "num": 111,
+  "title": "Battle for Steampunk City",
+  "short": "Battle for Steampunk City",
+  "description": "With Arachn1d's Kingdom of the Caves now allied to Cindercrest, the combined forces take Parrot's Steampunk City with little trouble. Wemmbu and Flame, on the same side for once, banter through the battle and try to steal each other's kills.",
+  "tier": "minor",
+  "day": 110.0,
+  "episodes": [
+   "E137",
+   "E138"
+  ]
+ },
+ {
+  "id": "m112",
+  "num": 112,
+  "title": "Parrot blows up Cindercrest's blimps, turns soldier73 into a mole and routs Cindercrest",
+  "short": "Parrot's blimp raid and mole rout Cindercrest",
+  "description": "Parrot's soldiers rig Cindercrest's blimps with TNT and blow them up, escaping with the supplies despite a mace ambush by ShoeBilly. Parrot then turns soldier73, a captured Cindercrest assassin, into a mole, and his legions overrun Cindercrest's base, earning a festival from grateful new players.",
+  "tier": "notable",
+  "day": 111.0,
+  "episodes": [
+   "E138"
+  ]
+ },
+ {
+  "id": "m113",
+  "num": 113,
+  "title": "Flame and Lomedy ambush Parrot, then defect from Cindercrest",
+  "short": "Flame ambushes Parrot, then quits Cindercrest",
+  "description": "Doubting Cindercrest after Saparata sacrificed his own army at Highwater, Flame and Lomedy plan to kill Parrot, then Saparata. They jump Parrot at the Northern Council, but he breaks down, admits the starvation is his fault and dares them to kill him. They don't, and switch to his side.",
+  "tier": "notable",
+  "day": 112.0,
+  "episodes": [
+   "E137",
+   "E138"
+  ]
+ },
+ {
+  "id": "m114",
+  "num": 114,
+  "title": "Saparata defeats Parrot, exiles him and crowns himself king",
+  "short": "Saparata overthrows and exiles Parrot",
+  "description": "At Capitol City, Parrot corners Saparata, until Wemmbu nukes the crowd and the city. Parrot's own army turns on him. At Spawn, Saparata reveals he means to kill every new player, outfights Parrot and watches him flee with a water-bucket clutch. Saparata crowns himself king, and Parrot is exiled.",
+  "tier": "key",
+  "day": 112.0,
+  "episodes": [
+   "E138"
+  ]
+ },
+ {
+  "id": "m115",
+  "num": 115,
+  "title": "Arachn1d betrays Wemmbu and drops him into the Purge",
+  "short": "Arachn1d betrays Wemmbu into the Purge",
+  "description": "After Wemmbu massacres both sides at Capitol City on his orders, Arachn1d drops him into the Purge instead of freeing Eggchan: a free-for-all where cave citizens hunt him as a prize. Wemmbu gets out with his friends, but Egg's stasis is pulled, teleporting him back to captivity, and Wemmbu vows to kill Arachn1d.",
+  "tier": "notable",
+  "day": 112.0,
+  "episodes": [
+   "E136",
+   "E139"
+  ]
+ },
+ {
+  "id": "m116",
+  "num": 116,
+  "title": "Spoke survives JamatoP's Hunger Games in Purgatory",
+  "short": "Spoke survives Jamato's Hunger Games",
+  "description": "Jamato forces Purgatory's prisoners into a Hunger Games where the last survivor supposedly goes free. Spoke teams with Mapicc, DylPickle and Found2, but Jamato rigs it, has Found2 killed and turns Dylan against him. Spoke still maces Jamato, then fakes leaving by Jamato's pearl cannon and hides in the arena.",
+  "tier": "notable",
+  "day": 112.0,
+  "episodes": [
+   "E141"
+  ]
+ },
+ {
+  "id": "m117",
+  "num": 117,
+  "title": "Lomedy leaves Flame after the Civil War",
+  "short": "Lomedy leaves Flame after the Civil War",
+  "description": "After Wemmbu's massacre at Capitol City, Lomedy tells Flame he's going back to his farm to help any friends still alive, and that being around someone obsessed with combat is wearing down his morals. Flame lets him go with his blessing, and is left on his own once again.",
+  "tier": "minor",
+  "day": 112.0,
+  "episodes": [
+   "E137"
+  ]
+ },
+ {
+  "id": "m118",
+  "num": 118,
+  "title": "Flame and Wemmbu fight over Egg's pearls, then truce",
+  "short": "Flame and Wemmbu fight, then call a truce",
+  "description": "Hungry for a rematch, Flame guards the stasis pearls that keep Eggchan captive and forces Wemmbu to fight for them. Wemmbu barely tries, so Flame calls a truce: he was always going to hand over the pearls, because friends don't take each other's friends away. Wemmbu promises him a real duel later.",
+  "tier": "minor",
+  "day": 114.0,
+  "episodes": [
+   "E140",
+   "E150"
+  ]
+ },
+ {
+  "id": "m119",
+  "num": 119,
+  "title": "Wemmbu frees Eggchan from Arachn1d; Yungyx becomes king of the Caves",
+  "short": "Wemmbu frees Egg; Yungy kills Arachn1d",
+  "description": "Wemmbu pulls Eggchan free with his own pearl setup and beats Arachn1d in a duel. Arachn1d briefly forces the kingdom back to his side with a hidden thorns machine until Wemmbu shuts it down. As Arachn1d bargains, Yungyx kills him, then beats a worn-out Wemmbu in a duel to become king of the Caves.",
+  "tier": "notable",
+  "day": 114.0,
+  "episodes": [
+   "E150"
+  ]
+ },
+ {
+  "id": "m120",
+  "num": 120,
+  "title": "JumperWho frees the Purgatory army Spoke was raising and leaves him",
+  "short": "JumperWho frees Spoke's army behind his back",
+  "description": "Hiding in the arena with help from a rebel NULL commander, Spoke builds an army of prisoners to overthrow Jamato. JumperWho decides escaping matters more than fighting and leads the recruits out through the mines past the wall, calling Spoke insane and leaving him.",
+  "tier": "minor",
+  "day": 114.0,
+  "episodes": [
+   "E143"
+  ]
+ },
+ {
+  "id": "m121",
+  "num": 121,
+  "title": "Spoke defeats JamatoP and takes control of NULL",
+  "short": "Spoke takes control of NULL",
+  "description": "Spoke challenges Jamato for the Totem of NULL, the enchanted totem that controls the group, and the rebel commander sides with Spoke. When Jamato threatens Mapicc, Spoke knocks his friend into the void rather than back down. Beaten, Jamato surrenders the totem, and Spoke becomes NULL's new leader.",
+  "tier": "key",
+  "day": 115.0,
+  "episodes": [
+   "E143"
+  ]
+ },
+ {
+  "id": "m122",
+  "num": 122,
+  "title": "Parrot founds a new civilization in exile",
+  "short": "Parrot founds a new civilization in exile",
+  "description": "Exiled from Spawn by Saparata, ParrotX2 travels thousands of blocks out to build a civilization strong enough to take him down. He settles in a small jungle and recruits his friendly neighbor PestoPasta2009, starting over from a single house and a wheat farm.",
+  "tier": "notable",
+  "day": 137.0,
+  "episodes": [
+   "E147"
+  ]
+ },
+ {
+  "id": "m123",
+  "num": 123,
+  "title": "In exile, Parrot finds and cures Leow0ok's hidden villager",
+  "short": "Parrot finds Leow0ok's hidden villager",
+  "description": "Pesto tells Parrot that his long-missing friend Leow0ok hid villagers across the server, most since killed by Nether king ClownPierce. Recalling Leo's figure-eight base, Parrot finds one zombified under a lake, wins it back from thieves with TNT minecarts and cures it. Its mending-book trades fund his civilization.",
+  "tier": "notable",
+  "day": 138.0,
+  "episodes": [
+   "E147"
+  ]
+ },
+ {
+  "id": "m124",
+  "num": 124,
+  "title": "The LAW gives Flame a certificate and rebuilds his base; TheG0dofWar challenges him",
+  "short": "Flame allies with the LAW; G0dofWar returns",
+  "description": "With his base in ruins, Flame asks SargeLAW of the LAW, the server's law-enforcement group, for help. A LAW certificate convinces the jailed LettuceK to reveal an old stash, and the LAW rebuilds Flame's base. Rival TheG0dofWar keeps returning for a rematch; Flame beats him, spares him and asks to be trained.",
+  "tier": "minor",
+  "day": 138.0,
+  "episodes": [
+   "E142"
+  ]
+ },
+ {
+  "id": "m125",
+  "num": 125,
+  "title": "TheG0dofWar is killed; Antaggg cheats Flame and claims the win",
+  "short": "TheG0dofWar is killed; Antag cheats Flame",
+  "description": "G0dofWar trains Flame in return for help retaking his old civilization of LAW elites from Antaggg, who exiled him. They beat its champions, but G0dofWar is killed by an arrow cannon. Flame then duels Antag, who cheats with henchmen and potion effects, runs off and claims the win anyway.",
+  "tier": "notable",
+  "day": 140.0,
+  "episodes": [
+   "E144"
+  ]
+ },
+ {
+  "id": "m126",
+  "num": 126,
+  "title": "Falconu exposes Antaggg's cheating and allies with Flame",
+  "short": "Falconu exposes Antag and allies with Flame",
+  "description": "Flame enters Antaggg's tournament to avenge G0dofWar and reaches the final, only to be drained and forced to surrender. Falconu, LettuceK's old second-in-command, reveals Antag cheated by secretly swapping places with other players, and offers Flame a fair fight with him in exchange for help.",
+  "tier": "minor",
+  "day": 141.0,
+  "episodes": [
+   "E145"
+  ]
+ },
+ {
+  "id": "m127",
+  "num": 127,
+  "title": "Flame beats Antaggg in a fair 1v1",
+  "short": "Flame finally beats Antag in a fair 1v1",
+  "description": "Flame and Falconu help the Canary civilization fight Antaggg's Warriors, who keep outsmarting them. During the final assault, Flame pulls Antag's hidden stasis pearl to drag him into a 1v1. Antag's own arrow cannon backfires on him, he concedes and flies off, and his Warriors join the Canary. G0dofWar is avenged.",
+  "tier": "notable",
+  "day": 144.0,
+  "episodes": [
+   "E149"
+  ]
+ },
+ {
+  "id": "m128",
+  "num": 128,
+  "title": "Spoke leads NULL into the End; MinuteTech kills the dragon",
+  "short": "Spoke leads NULL into the End",
+  "description": "Now leading NULL, Spoke invades the End, overpowers its guardian MinuteTech and wipes out villages to build an empire. Minute destroys the End's exit portal, trapping everyone, so Spoke hunts for the end crystals needed to respawn the dragon. When it returns, Minute kills it himself and leaves to find help.",
+  "tier": "notable",
+  "day": 145.0,
+  "episodes": [
+   "E146"
+  ]
+ },
+ {
+  "id": "m129",
+  "num": 129,
+  "title": "Cloudwatch's fake vault traps Flame in Terminus",
+  "short": "Cloudwatch traps Flame in the Terminus prison",
+  "description": "Cloudwatch recruits Flame and NotSkrilley to find a legendary vault that could help the server's weaker players. After battling a rival Resistance and ClownPierce's guards to reach it, Cloud reveals there is no vault: it's a trap to eliminate overpowered players like Flame. He teleports away as TNT rains down.",
+  "tier": "notable",
+  "day": 150.0,
+  "episodes": [
+   "E153"
+  ]
+ },
+ {
+  "id": "m130",
+  "num": 130,
+  "title": "LettuceK returns as a Rank 3 captain of Cindercrest, running Terminus",
+  "short": "LettuceK returns as a Cindercrest captain",
+  "description": "Trapped in Terminus, Cindercrest's maximum-security prison, Flame meets LettuceK, the LAW's former leader, now a Rank 3 captain of Cindercrest sent to oversee him. Lettuce warns that the harder Flame tries to escape, the worse it gets for everyone, while Cindercrest broadcasts his capture as a show of strength.",
+  "tier": "notable",
+  "day": 152.0,
+  "episodes": [
+   "E157"
+  ]
+ },
+ {
+  "id": "m131",
+  "num": 131,
+  "title": "Flame escapes Terminus as ten factions raid it",
+  "short": "Flame escapes Terminus as ten factions raid it",
+  "description": "Lettuce's offer to let Flame out by joining Cindercrest turns into a trap set by Cloudwatch, who wants him dead. Then ten factions, including the LAW, raid Terminus. Someone spawns a wither that breaks Flame's obsidian cell, and he walks out amid the battle, though Skrilley is left behind.",
+  "tier": "notable",
+  "day": 154.0,
+  "episodes": [
+   "E157"
+  ]
+ },
+ {
+  "id": "m132",
+  "num": 132,
+  "title": "FlameFrags takes temporary command of the LAW; LettuceK declares Cindercrest's war on it",
+  "short": "Flame leads the LAW; Cindercrest declares war",
+  "description": "Moments after escaping Terminus, Flame is hunted by around 2,000 Cindercrest players and flees to LAW headquarters. SargeLAW hands him temporary command of the LAW, and Flame asks its members to fight with him. LettuceK, on Cindercrest's front line, then formally declares war on the LAW and its allies.",
+  "tier": "notable",
+  "day": 154.0,
+  "episodes": [
+   "E160"
+  ]
+ },
+ {
+  "id": "m133",
+  "num": 133,
+  "title": "JamatoP escapes Spoke's custody; Spoke trades his mace for an end crystal",
+  "short": "Jamato escapes Spoke; Spoke trades away his mace",
+  "description": "Spoke forces his prisoner Jamato to build Wither Cannons (machines that launch wither skulls) by threatening to burn his history books. Jamato then vanishes along with his guards. Meanwhile, Spoke gets the third end crystal from the trader TimeDeo by giving up his mace, a sign of how badly he needs out.",
+  "tier": "minor",
+  "day": 155.0,
+  "episodes": [
+   "E146"
+  ]
+ },
+ {
+  "id": "m134",
+  "num": 134,
+  "title": "Flame's LAW raids the Northern Council and frees LettuceK from Cindercrest's stasis",
+  "short": "Flame frees LettuceK from Cindercrest",
+  "description": "Guessing that Cindercrest controls LettuceK through his stasis chamber at the Northern Council, Flame leads a TNT-minecart distraction while the LAW fights its way in. Lettuce's stasis is pulled, but Flame saves him from the void with slow falling. Freed, Lettuce gives the LAW the coordinates of his loot stash and leaves Cindercrest.",
+  "tier": "notable",
+  "day": 156.0,
+  "episodes": [
+   "E160"
+  ]
+ },
+ {
+  "id": "m135",
+  "num": 135,
+  "title": "The LAW crushes Cindercrest's invasion of LAW HQ",
+  "short": "The LAW crushes Cindercrest's invasion",
+  "description": "Back from the Great Sea with fresh loot, Flame lets Lettuce position most of the army. Cindercrest's huge army storms LAW headquarters, lagging the whole server, but arrow cannons, the new gear and Lettuce's strategy tear it apart, and the LAW wins the war.",
+  "tier": "notable",
+  "day": 158.0,
+  "episodes": [
+   "E160"
+  ]
+ },
+ {
+  "id": "m136",
+  "num": 136,
+  "title": "Flame breaks NotSkrilley out of Terminus and hands the LAW to Morr0w",
+  "short": "Flame frees Skrilley and hands the LAW to Morr0w",
+  "description": "Disguised as Cindercrest recruits, Flame and Lettuce walk into Terminus and pull out NotSkrilley. ShoeBilly chases them through the prison, but Flame refuses to kill him. At the LAW's victory parade Flame declares himself a solo player and steps down, making Morr0w the LAW's leader.",
+  "tier": "minor",
+  "day": 158.0,
+  "episodes": [
+   "E160"
+  ]
+ },
+ {
+  "id": "m137",
+  "num": 137,
+  "title": "NULL invades the Overworld and seizes its End portals",
+  "short": "NULL invades the Overworld",
+  "description": "Spoke leads NULL through the End's exit portal into the Overworld, blows up Cindercrest's spawn trap and starts seizing every End portal stronghold, killing all defenders. Jamato warns him an army stronger than NULL already exists, and NULL builds a huge Purgatory-style city as its new base.",
+  "tier": "notable",
+  "day": 161.0,
+  "episodes": [
+   "E148"
+  ]
+ },
+ {
+  "id": "m138",
+  "num": 138,
+  "title": "Parrot defeats Saparata, then ClownPierce captures him",
+  "short": "Parrot beats Saparata, then ClownPierce captures him",
+  "description": "Tipped off by a jealous resident, Saparata attacks Parrot's new civilization, but Parrot's 'immortality machines' (stasis rigs that save a player when their totem pops) crush his army. Pesto dies winning back the stolen villager. Later, Nether king ClownPierce seizes Parrot and demands the villager's location.",
+  "tier": "notable",
+  "day": 167.0,
+  "episodes": [
+   "E147",
+   "E151"
+  ]
+ },
+ {
+  "id": "m139",
+  "num": 139,
+  "title": "JumperWho's invisible army turns on NULL; she escapes Spoke through a portal",
+  "short": "JumperWho turns on Spoke and escapes",
+  "description": "Invisible players claiming to be from Purgatory ambush NULL and capture six of its strongholds. JumperWho, who had turned up at his base, confronts him at the Vael Company stronghold and begs him to pop the Totem of NULL and stop. Spoke orders her killed; she escapes through a portal, saying he never had a good heart.",
+  "tier": "notable",
+  "day": 168.0,
+  "episodes": [
+   "E148"
+  ]
+ },
+ {
+  "id": "m140",
+  "num": 140,
+  "title": "Spoke traps Mapicc in the Underworld",
+  "short": "Spoke traps Mapicc in the Underworld",
+  "description": "Spoke drops into the Underworld, a dimension below the Nether where blocks can't be placed, to decode Jamato's book about 'The Tomb'. Forced into a truce with Mapicc, whom he knocked there, he clears puzzle dungeons to reach the Citadel library, then escapes alone and seals Mapicc in behind him.",
+  "tier": "notable",
+  "day": 169.0,
+  "episodes": [
+   "E152"
+  ]
+ },
+ {
+  "id": "m141",
+  "num": 141,
+  "title": "Saparata puts an 80,000-diamond bounty on Wemmbu; Flowtives hunts him",
+  "short": "Saparata puts 80k diamonds on Wemmbu's head",
+  "description": "With King Saparata banning new players amid famine, master assassin Flowtives finds Wemmbu at his ruined base: Saparata has put an 80,000-diamond bounty on him. Flow's slow-falling arrows blunt Wemmbu's mace until MinuteTech re-gears him, then Minute warns them Spoke's NULL has taken over the End.",
+  "tier": "minor",
+  "day": 169.0,
+  "episodes": [
+   "E154"
+  ]
+ },
+ {
+  "id": "m142",
+  "num": 142,
+  "title": "NULL besieges the Far Lands; Wemmbu's orbital cannons blow up as Spoke loads them",
+  "short": "Wemmbu's orbital cannons destroyed",
+  "description": "After Wemmbu refuses to join NULL, Spoke tracks down his orbital cannons deep in the Far Lands with a shulker tracker and besieges them. Despite Wemmbu's barrages, NULL reaches the cannons, and they blow up as Spoke tries to load them, stripping Wemmbu of his greatest weapon. Spoke then turns every Wither Cannon on Wemmbu, who survives.",
+  "tier": "key",
+  "day": 170.0,
+  "episodes": [
+   "E154",
+   "E155"
+  ]
+ },
+ {
+  "id": "m143",
+  "num": 143,
+  "title": "NULL wither-cannons the OG players' city; Serpentbound logs off",
+  "short": "NULL wither-cannons the City of Gods",
+  "description": "Wemmbu reaches the hidden city of the First Generation (OG) players. NULL's Wither Cannons level it, but leader Serpentbound333 destroys its valuables so NULL can't have them, tells Wemmbu to travel to The Forge to find a way to beat NULL, gives him a compass, and logs off for months.",
+  "tier": "minor",
+  "day": 171.0,
+  "episodes": [
+   "E154",
+   "E155"
+  ]
+ },
+ {
+  "id": "m144",
+  "num": 144,
+  "title": "MinuteTech holds off NULL at the Far Lands entrance and is captured by Spoke's Wraiths",
+  "short": "NULL captures MinuteTech",
+  "description": "When NULL reaches the Far Lands entrance, MinuteTech stays behind to hold them off so Wemmbu's group can push on. Spoke's newly recruited Wraith assassins capture him, and Spoke strips him of his elytra, armor and mace and has him escorted to the End as a prisoner.",
+  "tier": "notable",
+  "day": 171.0,
+  "episodes": [
+   "E154",
+   "E155"
+  ]
+ },
+ {
+  "id": "m145",
+  "num": 145,
+  "title": "Nitenly bans Jaden; Wemmbu escapes NULL into the Underworld",
+  "short": "Jaden is banned; Wemmbu flees NULL",
+  "description": "Following Serpentbound's compass, Wemmbu clashes with OG player Firestar over his recklessness, and Nitenly splits off and joins NULL. At CookieBunsquat's city, Nitenly bans Jaden_MAN as he covers Wemmbu. Firestar holds NULL back so Wemmbu and Eggchan can escape through a portal into the Underworld.",
+  "tier": "notable",
+  "day": 172.0,
+  "episodes": [
+   "E154"
+  ]
+ },
+ {
+  "id": "m146",
+  "num": 146,
+  "title": "SnowLicker is exposed as Clown's informer; Parrot learns Clown plans to invade the Overworld",
+  "short": "SnowLicker betrays Parrot; Clown plans an invasion",
+  "description": "In ClownPierce's Nether mining prison, Parrot joins SnowLicker's escape crew. When hidden ancient debris (the prison's currency) vanishes and Snow kills a teammate as the thief, Parrot exposes Snow as Clown's informer, then overhears Clown promise him freedom once he invades the Overworld in six weeks.",
+  "tier": "notable",
+  "day": 172.0,
+  "episodes": [
+   "E151"
+  ]
+ },
+ {
+  "id": "m147",
+  "num": 147,
+  "title": "ClownPierce's Nether Kingdom attacks NULL's capital; Spoke retreats into the End",
+  "short": "Clown's Nether Kingdom drives NULL from its capital",
+  "description": "As NULL celebrates its Far Lands victory, ClownPierce, king of the Nether, comes through a portal and orders Spoke to stop using the Nether to move his armies. Spoke laughs him off, and the Nether Kingdom's soldiers pour out of portals and bomb the city with TNT minecarts until Spoke pulls NULL back into the End. It starts a war between the rulers of the two dimensions.",
+  "tier": "notable",
+  "day": 172.0,
+  "episodes": [
+   "E159"
+  ]
+ },
+ {
+  "id": "m148",
+  "num": 148,
+  "title": "Spoke and ClownPierce agree that neither the End Empire nor the Nether Kingdom will invade the Overworld",
+  "short": "Spoke and Clown agree to leave the Overworld alone",
+  "description": "Mid-way through an arms race between the two empires, Clown calls Spoke to a parley at a Nether portal, with invisible NULL soldiers hidden around them. Clown demands that NULL stay out of his territory and proposes that neither empire invade the Overworld; Spoke agrees. Parrot had learned that Clown planned to invade the Overworld, and MinuteTech that NULL did.",
+  "tier": "minor",
+  "day": 174.0,
+  "episodes": [
+   "E159"
+  ]
+ },
+ {
+  "id": "m149",
+  "num": 149,
+  "title": "Parrot escapes ClownPierce's mining prison into the Underworld; NULL captures him on his return to the Overworld",
+  "short": "Parrot escapes Clown's prison; NULL captures him",
+  "description": "Finding only more wastelands beyond the walls, Parrot notices void deaths show as fall damage, so something lies below. He leads the prisoners down into the Underworld while SnowLicker sacrifices himself to stop Clown's guards. When Parrot finally steps back into the Overworld, NULL seizes him and sends him to the End.",
+  "tier": "notable",
+  "day": 176.0,
+  "episodes": [
+   "E151",
+   "E156"
+  ]
+ },
+ {
+  "id": "m150",
+  "num": 150,
+  "title": "NULL and the freed Worms retake NULL's capital from the Nether Kingdom",
+  "short": "NULL and the Worms retake Spoke's capital",
+  "description": "Spoke stumbles into a mining pit whose ignorant workers, the Worms, dig for ten monarchs above. He arms them, lends their leader slicee his mace Vengeance, and they overthrow the monarchs. Together with NULL and a rod linked to two hundred Wardens, the Worms march on the capital the Nether Kingdom took and win it back.",
+  "tier": "notable",
+  "day": 176.0,
+  "episodes": [
+   "E159"
+  ]
+ },
+ {
+  "id": "m151",
+  "num": 151,
+  "title": "TheOathBinder hunts down the 1,000 prisoners Parrot led into the Underworld",
+  "short": "OathBinder kills the 1000; Parrot alone survives",
+  "description": "In the Underworld, TheOathBinder, who can build where no one else can, traps Parrot's 1,000 prisoners and starts killing them, predicting only Parrot will escape. Through mazes, wardens and a lava sea, the group dwindles until his last companions push him through a one-person portal and OathBinder kills them.",
+  "tier": "minor",
+  "day": 178.0,
+  "episodes": [
+   "E156"
+  ]
+ },
+ {
+  "id": "m152",
+  "num": 152,
+  "title": "Parrot kills ____X____ for his first mace; MinuteTech betrays his plan, then yields",
+  "short": "Parrot wins a mace; MinuteTech betrays, then yields",
+  "description": "Parrot must clear five floors of Spoke's prison. Fellow prisoner MinuteTech trains him to sword-fight; together they crack a door code and kill the guard ____X____, earning Parrot his first mace. On the last floor, where partners must fight, Minute admits he used Parrot to get through, but can't kill him and yields.",
+  "tier": "notable",
+  "day": 185.0,
+  "episodes": [
+   "E158"
+  ]
+ },
+ {
+  "id": "m153",
+  "num": 153,
+  "title": "Parrot escapes Spoke's End prison and refuses to join NULL",
+  "short": "Parrot escapes Spoke's prison and refuses NULL",
+  "description": "Free of the prison, Parrot confronts Spoke, who asks him to join NULL against Cindercrest and reminds him he once turned Spoke away. Parrot refuses, cuts ties, warns Spoke not to invade his kingdom, and drops through the End portal back to the Overworld.",
+  "tier": "notable",
+  "day": 187.0,
+  "episodes": [
+   "E158"
+  ]
+ },
+ {
+  "id": "m154",
+  "num": 154,
+  "title": "Parrot allies with JumperWho's spies, who warn that Spoke wants to rule the server",
+  "short": "Parrot allies with JumperWho's spies",
+  "description": "On the run with the villager, Parrot, Theo and Reina hide in the warehouse where Parrot once confronted the Director and find JumperWho and her spies beneath it. They agree to work together. Jumper warns that Spoke is trying to take over the server and tells Parrot that Spoke killed Leow0ok.",
+  "tier": "minor",
+  "day": 190.0,
+  "episodes": [
+   "E161"
+  ]
+ },
+ {
+  "id": "m155",
+  "num": 155,
+  "title": "ClownPierce's Nether Kingdom invades the Overworld; Highwater City, LAW City and Capitol City fall",
+  "short": "The Nether Kingdom invades the Overworld",
+  "description": "While Parrot is persuading Saparata to ally against the Nether, ClownPierce steps out of a Nether portal at Spawn, a week ahead of schedule. Highwater City falls in thirty seconds, then LAW City, and after a long defence Clown's army, led by commanders like TorrinTheTitan and FerreMC, takes Capitol City.",
+  "tier": "key",
+  "day": 192.0,
+  "episodes": [
+   "E161"
+  ]
+ },
+ {
+  "id": "m156",
+  "num": 156,
+  "title": "Bossstream reveals ClownPierce paid the Capitol City police to frame Parrot",
+  "short": "Clown was behind Parrot's framing",
+  "description": "As the Overworld's leaders debate in Newtopia whether to fight or evacuate, Bossstream reveals that ClownPierce paid the Capitol City Police Force to frame Parrot for the murder of 43 old players. Clown had been weakening the Overworld by turning its rulers against each other.",
+  "tier": "minor",
+  "day": 193.0,
+  "episodes": [
+   "E161"
+  ]
+ },
+ {
+  "id": "m157",
+  "num": 157,
+  "title": "Battle of Newtopia: Reina's army drives back the Nether Kingdom and the Overworld's three kings unite",
+  "short": "Newtopia holds; the three kings unite",
+  "description": "Clown's army breaches Newtopia's walls one by one, until ReinaDrop arrives with the Advanced Civilization's army and the Nether retreats. In the aftermath LettuceK, Saparata and Parrot, three generations of kings, each give a speech and stand together, naming ClownPierce as the true enemy.",
+  "tier": "notable",
+  "day": 194.0,
+  "episodes": [
+   "E161"
+  ]
+ }
+]

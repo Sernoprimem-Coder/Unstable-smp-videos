@@ -1,0 +1,131 @@
+{
+  "wifies": {
+    "status": "dead",
+    "diedIn": [
+      "E025",
+      "E051",
+      "E062"
+    ],
+    "note": "Killed by Ashswagg, came back as the Director, then died in Paragon."
+  },
+  "deputy-ace": {
+    "status": "dead",
+    "diedIn": [
+      "E112"
+    ],
+    "note": "Killed by SargeLAW while freeing Parrot and Theo."
+  },
+  "leow0ok": {
+    "status": "dead",
+    "diedIn": [
+      "E113"
+    ],
+    "note": "Killed by Spoke with a rigged stasis."
+  },
+  "mistrul": {
+    "status": "dead",
+    "diedIn": [
+      "E127"
+    ],
+    "note": "Killed by FlameFrags in the Zone."
+  },
+  "theg0dofwar": {
+    "status": "dead",
+    "diedIn": [
+      "E144"
+    ]
+  },
+  "boomie": {
+    "status": "dead",
+    "diedIn": [
+      "E071",
+      "E072"
+    ],
+    "note": "Killed by the Invisible Knight."
+  },
+  "sky": {
+    "status": "dead",
+    "diedIn": [
+      "E079",
+      "E081"
+    ]
+  },
+  "t0x1n": {
+    "status": "dead",
+    "diedIn": [
+      "E046"
+    ],
+    "note": "Killed by FlameFrags."
+  },
+  "x": {
+    "status": "dead",
+    "diedIn": [
+      "E158"
+    ],
+    "note": "Killed by Parrot for his first mace."
+  },
+  "lakerek": {
+    "status": "dead",
+    "note": "Killed by Wemmbu in the Far Lands."
+  },
+  "naparizel": {
+    "status": "dead",
+    "note": "Died fighting the assassins LettuceK sent after the candidates."
+  },
+  "deanthebean9": {
+    "status": "dead",
+    "note": "Died in the void when Parrot unknowingly popped his totem."
+  },
+  "spepticle": {
+    "status": "dead",
+    "note": "Executed by LettuceK after taking the blame for a guard's murder."
+  },
+  "parrotx2": {
+    "status": "alive"
+  },
+  "wemmbu": {
+    "status": "alive"
+  },
+  "spokeishere": {
+    "status": "alive"
+  },
+  "eggchan": {
+    "status": "alive"
+  },
+  "theobaldthebird": {
+    "status": "alive"
+  },
+  "horace-altman": {
+    "status": "alive"
+  },
+  "minutetech": {
+    "status": "alive"
+  },
+  "derapchu": {
+    "status": "alive"
+  },
+  "lettucek": {
+    "status": "alive",
+    "note": "Freed from Cindercrest's stasis in E160."
+  },
+  "flamefrags": {
+    "status": "reformed",
+    "note": "Started as the Zam Empire's enforcer and a Mafia diamond. Known as the Immortal Demon; E039 \"I Became Immortal on a Hardcore Minecraft Server\".",
+    "immortal": true
+  },
+  "princezam": {
+    "status": "reformed",
+    "note": "Became an ally of Spoke."
+  },
+  "mapicc": {
+    "status": "unknown",
+    "note": "Found alive with JamatoP, then went missing."
+  },
+  "jamatop": {
+    "status": "unknown"
+  },
+  "raphael": {
+    "immortal": true,
+    "note": "Spoke's immortal pet salmon."
+  }
+}

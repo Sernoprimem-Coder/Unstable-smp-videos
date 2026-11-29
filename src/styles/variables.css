@@ -1,0 +1,40 @@
+:root {
+  --bg: #09080F;
+  --bg-2: #0D0B14;
+  --card: #13111D;
+  --elevated: #1A1726;
+  --gold: #D6AE63;
+  --gold-bright: #F0CD83;
+  --text: #F5F1FA;
+  --text-2: #AAA4B8;
+  --muted: #777184;
+  --border: rgba(214, 174, 99, 0.14);
+  --border-strong: rgba(214, 174, 99, 0.34);
+  --danger: #E5736B;
+  --success: #7CC98A;
+
+  --radius-sm: 4px;
+  --radius: 8px;
+  --radius-lg: 14px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --font-body: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+
+  --sidebar-w: 72px;
+  --header-h: 64px;
+  --bottom-nav-h: 64px;
+  --page-pad: 16px;
+  --shadow: 0 10px 28px rgba(0, 0, 0, 0.4);
+}
+
+@media (min-width: 768px) { :root { --page-pad: 24px; } }
+@media (min-width: 1200px) { :root { --sidebar-w: 256px; } }
+@media (min-width: 1280px) { :root { --page-pad: 32px; } }

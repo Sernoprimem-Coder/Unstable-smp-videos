@@ -1,0 +1,46 @@
+[
+  {
+    "id": "wemmbu",
+    "name": "Wemmbu",
+    "channelId": "",
+    "channelUrl": "https://www.youtube.com/@wemmbumc",
+    "description": "",
+    "avatar": "avatars/wemmbu.png",
+    "verified": true,
+    "handle": "@wemmbumc",
+    "banner": "banners/wemmbu.webp"
+  },
+  {
+    "id": "parrot",
+    "name": "Parrot",
+    "channelId": "",
+    "channelUrl": "https://www.youtube.com/@ParrotX2",
+    "description": "",
+    "avatar": "avatars/parrot.png",
+    "verified": true,
+    "handle": "@ParrotX2",
+    "banner": "banners/parrot.webp"
+  },
+  {
+    "id": "spoke",
+    "name": "Spoke",
+    "channelId": "",
+    "channelUrl": "https://www.youtube.com/@Spokeishere",
+    "description": "",
+    "avatar": "avatars/spoke.png",
+    "verified": true,
+    "handle": "@Spokeishere",
+    "banner": "banners/spoke.webp"
+  },
+  {
+    "id": "flamefrags",
+    "name": "FlameFrags",
+    "channelId": "",
+    "channelUrl": "https://www.youtube.com/@FlameFragsMC",
+    "description": "",
+    "avatar": "avatars/flamefrags.png",
+    "verified": true,
+    "handle": "@FlameFragsMC",
+    "banner": "banners/flamefrags.webp"
+  }
+]

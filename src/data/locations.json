@@ -1,0 +1,191 @@
+[
+  {
+    "id": "overworld-far-lands-west",
+    "name": "Far Lands — west",
+    "description": "Very distant western region",
+    "mapId": "overworld",
+    "landmarks": [
+      "JamatoP Base",
+      "Portal to the Underworld"
+    ],
+    "arcIds": [],
+    "characterIds": [],
+    "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP"
+  },
+  {
+    "id": "overworld-great-sea-region",
+    "name": "Great Sea region",
+    "description": "Large water region shown in the community map overview",
+    "mapId": "overworld",
+    "landmarks": [
+      "The Great Sea",
+      "The Amplified",
+      "The Mist"
+    ],
+    "arcIds": [],
+    "characterIds": [],
+    "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP"
+  },
+  {
+    "id": "overworld-far-lands-east",
+    "name": "Far Lands — east",
+    "description": "Far Lands region on the eastern side of the overview",
+    "mapId": "overworld",
+    "landmarks": [
+      "Far Lands"
+    ],
+    "arcIds": [],
+    "characterIds": [],
+    "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP"
+  },
+  {
+    "id": "overworld-spawn-west",
+    "name": "Spawn — west",
+    "description": "Spawn-adjacent region in the community map table",
+    "mapId": "overworld",
+    "landmarks": [
+      "Lomedy’s Farm",
+      "The LAW’s old base"
+    ],
+    "arcIds": [],
+    "characterIds": [],
+    "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP"
+  },
+  {
+    "id": "overworld-spawn-region",
+    "name": "Spawn region",
+    "description": "Central region of the overview",
+    "mapId": "overworld",
+    "landmarks": [
+      "Spawn",
+      "Parrot’s Kingdom",
+      "LAW City",
+      "FlameFrags Base"
+    ],
+    "arcIds": [],
+    "characterIds": [],
+    "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP"
+  },
+  {
+    "id": "overworld-spawn-east",
+    "name": "Spawn — east",
+    "description": "Spawn-adjacent region in the community map table",
+    "mapId": "overworld",
+    "landmarks": [
+      "Mafia City",
+      "The Withered",
+      "Zam Empire"
+    ],
+    "arcIds": [],
+    "characterIds": [],
+    "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP"
+  },
+  {
+    "id": "overworld-outer-regions",
+    "name": "Outer regions",
+    "description": "Farther region band in the community map overview",
+    "mapId": "overworld",
+    "landmarks": [
+      "Verdaria",
+      "Mafia Stasis Chambers",
+      "Proton",
+      "Paragon"
+    ],
+    "arcIds": [],
+    "characterIds": [],
+    "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP"
+  },
+  {
+    "id": "overworld-far-lands-outer",
+    "name": "Far Lands — outer",
+    "description": "Far Lands region in the outer map band",
+    "mapId": "overworld",
+    "landmarks": [
+      "Far Lands Civilization",
+      "Orbital Strike Cannon array",
+      "Far Lands Temple",
+      "NULL Base"
+    ],
+    "arcIds": [],
+    "characterIds": [],
+    "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP"
+  },
+  {
+    "id": "overworld-outer-void",
+    "name": "Outer void",
+    "description": "Edge region named in the community map overview",
+    "mapId": "overworld",
+    "landmarks": [
+      "Void",
+      "Serpentbound’s Kingdom"
+    ],
+    "arcIds": [],
+    "characterIds": [],
+    "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP"
+  },
+  {
+    "id": "nether-nether-civilization",
+    "name": "Nether Civilization",
+    "description": "Named Nether region in the community map overview",
+    "mapId": "nether",
+    "landmarks": [
+      "Nether Civilization",
+      "Null Hunters"
+    ],
+    "arcIds": [],
+    "characterIds": [],
+    "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP"
+  },
+  {
+    "id": "end-central-island",
+    "name": "Central Island",
+    "description": "Central island area in the community End map overview",
+    "mapId": "end",
+    "landmarks": [
+      "Central Island"
+    ],
+    "arcIds": [],
+    "characterIds": [],
+    "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP"
+  },
+  {
+    "id": "end-outer-islands",
+    "name": "Outer Islands",
+    "description": "Outer island region in the community End map overview",
+    "mapId": "end",
+    "landmarks": [
+      "End Civilization",
+      "MinuteTech’s stash"
+    ],
+    "arcIds": [],
+    "characterIds": [],
+    "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP"
+  },
+  {
+    "id": "end-outer-end-ring",
+    "name": "Outer End ring",
+    "description": "Area between the first and second End rings in the community map overview",
+    "mapId": "end",
+    "landmarks": [
+      "Tomb of Mafia",
+      "End Station"
+    ],
+    "arcIds": [],
+    "characterIds": [],
+    "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP"
+  },
+  {
+    "id": "underworld-underworld-region",
+    "name": "Underworld region",
+    "description": "Underworld layer listed in the community dimension map",
+    "mapId": "underworld",
+    "landmarks": [
+      "Soul Keepers",
+      "Null Hunters",
+      "Portals to Far Lands"
+    ],
+    "arcIds": [],
+    "characterIds": [],
+    "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP"
+  }
+]

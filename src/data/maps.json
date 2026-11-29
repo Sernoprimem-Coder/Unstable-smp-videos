@@ -1,0 +1,30 @@
+[
+  {
+    "id": "overworld",
+    "name": "Overworld",
+    "description": "Regions and landmarks of the Overworld from the community map overview.",
+    "image": "",
+    "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP"
+  },
+  {
+    "id": "nether",
+    "name": "Nether",
+    "description": "Regions and landmarks of the Nether.",
+    "image": "",
+    "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP"
+  },
+  {
+    "id": "end",
+    "name": "The End",
+    "description": "Islands and rings of the End dimension.",
+    "image": "",
+    "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP"
+  },
+  {
+    "id": "underworld",
+    "name": "Underworld",
+    "description": "The Underworld layer listed in the community dimension map.",
+    "image": "",
+    "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP"
+  }
+]

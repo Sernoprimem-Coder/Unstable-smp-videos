@@ -1,0 +1,346 @@
+[
+ {
+  "id": "spawn",
+  "name": "Spawn",
+  "mapId": "overworld",
+  "x": 0,
+  "y": null,
+  "z": 0,
+  "note": "Centre of the world. The Spawn Kingdom is centred here.",
+  "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Spawn_Kingdom",
+  "wikiUrl": "https://unstable-universe-mc.fandom.com/wiki/Spawn_Kingdom"
+ },
+ {
+  "id": "capital-city",
+  "name": "Capital City",
+  "mapId": "overworld",
+  "x": -1334,
+  "y": 66,
+  "z": 16,
+  "note": "Capitol City: the capital and largest city of the Spawn Kingdom.",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w",
+  "wikiUrl": "https://unstable-universe-mc.fandom.com/wiki/Spawn_Kingdom"
+ },
+ {
+  "id": "black-market",
+  "name": "Black Market",
+  "mapId": "overworld",
+  "x": -1672,
+  "y": -25,
+  "z": -21,
+  "note": "",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w"
+ },
+ {
+  "id": "northern-council",
+  "name": "Northern Council",
+  "mapId": "overworld",
+  "x": 7,
+  "y": 73,
+  "z": -2264,
+  "note": "One of the largest builds made by the Law, now the seat of the king.",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w",
+  "wikiUrl": "https://unstable-universe-mc.fandom.com/wiki/Northern_Council"
+ },
+ {
+  "id": "law-hq",
+  "name": "LAW Headquarters",
+  "mapId": "overworld",
+  "x": 5166,
+  "y": 67,
+  "z": 8194,
+  "note": "Headquarters and prison of The Law.",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w",
+  "wikiUrl": "https://unstable-universe-mc.fandom.com/wiki/Landmarks_of_Unstable"
+ },
+ {
+  "id": "flame-base",
+  "name": "Flame's base",
+  "mapId": "overworld",
+  "x": 5767,
+  "y": 80,
+  "z": 8726,
+  "note": "",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w"
+ },
+ {
+  "id": "fishing-civ",
+  "name": "Fishing Civilization",
+  "mapId": "overworld",
+  "x": 6939,
+  "y": 59,
+  "z": 3785,
+  "note": "",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w"
+ },
+ {
+  "id": "steampunk-city",
+  "name": "Steampunk City",
+  "mapId": "overworld",
+  "x": -7133,
+  "y": 32,
+  "z": -6771,
+  "note": "Led by 4CVIT. Site of a battle that Cindercrest won.",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w",
+  "wikiUrl": "https://unstable-universe-mc.fandom.com/wiki/Spawn_Kingdom"
+ },
+ {
+  "id": "merchant-city",
+  "name": "Merchant City",
+  "mapId": "overworld",
+  "x": 10559,
+  "y": null,
+  "z": 11,
+  "note": "Part of the Spawn Kingdom.",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w",
+  "wikiUrl": "https://unstable-universe-mc.fandom.com/wiki/Spawn_Kingdom"
+ },
+ {
+  "id": "merchant-arena",
+  "name": "Merchant Arena",
+  "mapId": "overworld",
+  "x": 10965,
+  "y": 105,
+  "z": 1542,
+  "note": "",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w"
+ },
+ {
+  "id": "fort-feather",
+  "name": "Fort Feather",
+  "mapId": "overworld",
+  "x": 12597,
+  "y": 85,
+  "z": -97,
+  "note": "Part of the Spawn Kingdom.",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w",
+  "wikiUrl": "https://unstable-universe-mc.fandom.com/wiki/Spawn_Kingdom"
+ },
+ {
+  "id": "smugglers-pass",
+  "name": "Smuggler's Pass",
+  "mapId": "overworld",
+  "x": -18383,
+  "y": null,
+  "z": 15999,
+  "note": "",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w"
+ },
+ {
+  "id": "theo-prison",
+  "name": "Theo's prison",
+  "mapId": "overworld",
+  "x": -18798,
+  "y": 14,
+  "z": 15942,
+  "note": "",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w"
+ },
+ {
+  "id": "zam-empire",
+  "name": "Zam Empire",
+  "mapId": "overworld",
+  "x": 20000,
+  "y": null,
+  "z": 20000,
+  "note": "",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w"
+ },
+ {
+  "id": "law-castle",
+  "name": "LAW Castle",
+  "mapId": "overworld",
+  "x": 19279,
+  "y": null,
+  "z": -10199,
+  "note": "",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w"
+ },
+ {
+  "id": "wheat-civ",
+  "name": "Wheat Civilization",
+  "mapId": "overworld",
+  "x": 23400,
+  "y": null,
+  "z": 25000,
+  "note": "",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w"
+ },
+ {
+  "id": "egg-wemmbu-base",
+  "name": "Egg and Wemmbu base",
+  "mapId": "overworld",
+  "x": 22955,
+  "y": 118,
+  "z": 21474,
+  "note": "",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w"
+ },
+ {
+  "id": "battle-arena",
+  "name": "2v1000 battle arena",
+  "mapId": "overworld",
+  "x": 30000,
+  "y": 63,
+  "z": -29600,
+  "note": "",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w"
+ },
+ {
+  "id": "redstone-town",
+  "name": "Redstone Town",
+  "mapId": "overworld",
+  "x": 30044,
+  "y": null,
+  "z": -32270,
+  "note": "",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w"
+ },
+ {
+  "id": "yungy-civ",
+  "name": "Yungy's Civ",
+  "mapId": "overworld",
+  "x": 35000,
+  "y": -56,
+  "z": 23500,
+  "note": "",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w"
+ },
+ {
+  "id": "mafia-mesa",
+  "name": "Mafia Mesa",
+  "mapId": "overworld",
+  "x": -37000,
+  "y": null,
+  "z": -50000,
+  "note": "",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w"
+ },
+ {
+  "id": "mane-tree",
+  "name": "Mane's tree",
+  "mapId": "overworld",
+  "x": -35338,
+  "y": null,
+  "z": -62526,
+  "note": "",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w"
+ },
+ {
+  "id": "bat-hq",
+  "name": "Bat Headquarters (infinity)",
+  "mapId": "overworld",
+  "x": 79559,
+  "y": null,
+  "z": 79524,
+  "note": "",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w"
+ },
+ {
+  "id": "mafia-city",
+  "name": "Mafia City",
+  "mapId": "overworld",
+  "x": 11966,
+  "y": null,
+  "z": 80909,
+  "note": "",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w"
+ },
+ {
+  "id": "mist-civ",
+  "name": "Mist civilization",
+  "mapId": "overworld",
+  "x": 739,
+  "y": 81,
+  "z": -105599,
+  "note": "",
+  "sourceUrl": "https://www.youtube.com/watch?v=gOzgVwODI6w"
+ },
+ {
+  "id": "old-capital",
+  "name": "Old Capital City",
+  "mapId": "overworld",
+  "x": -27500,
+  "y": null,
+  "z": 40300,
+  "note": "Community-listed position of the old capital.",
+  "sourceUrl": "https://www.tiktok.com/discover/unstable-smp-map-coordinates-for-all-structures"
+ },
+ {
+  "id": "far-lands",
+  "name": "Far Lands",
+  "mapId": "overworld",
+  "x": null,
+  "y": null,
+  "z": null,
+  "note": "Corrupted terrain that starts about 12.5 million blocks from 0, 0. Too far out to show on this map.",
+  "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Far_Lands",
+  "wikiUrl": "https://unstable-universe-mc.fandom.com/wiki/Far_Lands"
+ },
+ {
+  "id": "great-sea",
+  "name": "The Great Sea",
+  "mapId": "overworld",
+  "x": null,
+  "y": null,
+  "z": null,
+  "note": "A huge body of water spanning millions of blocks.",
+  "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Landmarks_of_Unstable",
+  "wikiUrl": "https://unstable-universe-mc.fandom.com/wiki/Landmarks_of_Unstable"
+ },
+ {
+  "id": "purgatory",
+  "name": "Purgatory",
+  "mapId": "nether",
+  "x": null,
+  "y": null,
+  "z": null,
+  "note": "Prison and former NULL base, millions of blocks from the Nether spawn. Destroyed by orbital wither cannons.",
+  "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Purgatory",
+  "wikiUrl": "https://unstable-universe-mc.fandom.com/wiki/Purgatory"
+ },
+ {
+  "id": "mining-prison",
+  "name": "Mining Prison",
+  "mapId": "nether",
+  "x": null,
+  "y": null,
+  "z": null,
+  "note": "Built by ClownPierce to make prisoners mine ancient debris. The prisoners escaped into the Underworld.",
+  "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/Nether",
+  "wikiUrl": "https://unstable-universe-mc.fandom.com/wiki/Nether"
+ },
+ {
+  "id": "end-prison",
+  "name": "End Prison",
+  "mapId": "end",
+  "x": 0,
+  "y": null,
+  "z": 0,
+  "note": "Built by NULL on a huge obsidian platform at End spawn, to trap anyone who enters the End.",
+  "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/End_Prison",
+  "wikiUrl": "https://unstable-universe-mc.fandom.com/wiki/End_Prison"
+ },
+ {
+  "id": "null-civ",
+  "name": "NULL Civilization",
+  "mapId": "end",
+  "x": null,
+  "y": null,
+  "z": null,
+  "note": "Main headquarters of NULL and Spoke.",
+  "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/The_End",
+  "wikiUrl": "https://unstable-universe-mc.fandom.com/wiki/The_End"
+ },
+ {
+  "id": "portal-room",
+  "name": "Portal room",
+  "mapId": "underworld",
+  "x": null,
+  "y": null,
+  "z": null,
+  "note": "A hall of twenty portals. Only two destinations are known: a forest in the Far Lands and Serpentbound's kingdom. Coordinates are broken in the Underworld.",
+  "sourceUrl": "https://unstable-universe-mc.fandom.com/wiki/The_Underworld",
+  "wikiUrl": "https://unstable-universe-mc.fandom.com/wiki/The_Underworld"
+ }
+]
