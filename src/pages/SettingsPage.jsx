@@ -32,6 +32,7 @@ export default function SettingsPage() {
   const { spoilerMode, setSpoilerMode, language, setLanguage, accent, textSize, sky, setSetting } = useSettings();
   const { online } = usePwa();
   const notif = useNewVideoNotifications();
+  const [testLater, setTestLater] = useState(false);
   const { stats } = useArchive();
   const [view, setViewState] = useState(() => { try { return JSON.parse(localStorage.getItem(APP_CONFIG.storageKeys.view)) || 'grid'; } catch { return 'grid'; } });
   const setView = (v) => { setViewState(v); try { localStorage.setItem(APP_CONFIG.storageKeys.view, JSON.stringify(v)); } catch { /* ignore */ } };
@@ -116,7 +117,9 @@ export default function SettingsPage() {
                   ? <Button icon={BellOff} onClick={notif.disable}>{t('Turn off notifications')}</Button>
                   : <Button variant="primary" icon={Bell} onClick={notif.enable}>{t('Turn on notifications')}</Button>}
                 {notif.on && <Button onClick={notif.test}>{t('Send a test notification')}</Button>}
+                {notif.on && <Button onClick={() => { notif.testLater(); setTestLater(true); setTimeout(() => setTestLater(false), 8000); }}>{t('Send a test in 1 minute')}</Button>}
               </div>
+              {testLater && <p className="small gold" role="status">{t('A test notification will arrive in 1 minute. You can close the app now, but keep your browser open.')}</p>}
               <p className="small gold" role="status">{notif.on ? t('Notifications are on.') : t('Notifications are off.')}</p>
               <p className="muted small">{notif.push ? t('You get the notification even when the app is closed. On iPhone, install the app to your home screen first.') : t('The app checks for new videos whenever it is open, and in the background when your browser allows it (installed app on Android). On iPhone, install the app first.')}</p>
             </>
