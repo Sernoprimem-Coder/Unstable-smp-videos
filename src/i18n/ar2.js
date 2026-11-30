@@ -107,4 +107,6 @@ export const AR2 = {
   'The app checks for new videos whenever it is open, and in the background when your browser allows it (installed app on Android). On iPhone, install the app first.': 'يتحقق التطبيق من الفيديوهات الجديدة كلما كان مفتوحاً، وفي الخلفية عندما يسمح المتصفح (التطبيق المثبّت على أندرويد). على الآيفون ثبّت التطبيق أولاً.',
   'New Unstable video!': 'فيديو جديد من Unstable!', 'Watch now': 'شاهد الآن', 'Mini player': 'مشغّل مصغّر',
   'Playing in the mini player.': 'يعمل في المشغّل المصغّر.', 'Bring it back here': 'أعده إلى هنا',
+  'Send a test in 1 minute': 'أرسل إشعاراً تجريبياً بعد دقيقة',
+  'A test notification will arrive in 1 minute. You can close the app now, but keep your browser open.': 'سيصلك إشعار تجريبي بعد دقيقة. يمكنك إغلاق التطبيق الآن لكن أبقِ المتصفح مفتوحاً.',
 };
