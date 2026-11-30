@@ -35,6 +35,7 @@ self.addEventListener('message', (event) => {
   else if (d.type === 'SET_LANG') event.waitUntil(getState().then((st) => setState({ ...st, lang: d.lang === 'ar' ? 'ar' : 'en' })));
   else if (d.type === 'CHECK_NEW') event.waitUntil(checkNew(d.lang));
   else if (d.type === 'TEST_NOTIFY') event.waitUntil(testNotify(d.video, d.lang));
+  else if (d.type === 'TEST_NOTIFY_LATER') event.waitUntil(new Promise((resolve) => setTimeout(resolve, Math.min(Math.max(+d.delay || 60000, 1000), 240000))).then(() => testNotify(d.video, d.lang)));
 });
 
 /* ---- New-video notifications ----
@@ -52,7 +53,7 @@ function show(v, lang) {
   const ar = lang === 'ar';
   return self.registration.showNotification(v.title, {
     body: ar ? `رفعه ${v.creator}` : `Uploaded by ${v.creator}`,
-    icon: new URL('icons/icon-192.png', scope).href,
+    icon: new URL('icons/notify-icon-192.png', scope).href,
     badge: new URL('icons/badge-96.png', scope).href,
     image: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`,
     tag: `video-${v.id}`,
@@ -92,7 +93,7 @@ self.addEventListener('push', (event) => {
     const ar = state.lang === 'ar';
     await self.registration.showNotification(d.title || n.title || 'Unstable Archive', {
       body: (ar ? d.body_ar : d.body_en) || d.body || n.body || '',
-      icon: d.icon || new URL('icons/icon-192.png', scope).href,
+      icon: new URL('icons/notify-icon-192.png', scope).href,
       badge: d.badge || new URL('icons/badge-96.png', scope).href,
       image: d.image || undefined,
       tag: d.tag || undefined,
