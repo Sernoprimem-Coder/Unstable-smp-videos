@@ -72,6 +72,13 @@ export default function useNewVideoNotifications() {
     reg.active?.postMessage({ type: 'TEST_NOTIFY', video: v, lang: language });
   }, [language]);
 
+  // asks the worker to show the same sample notification after one minute, so you can close the app and watch it arrive
+  const testLater = useCallback(async () => {
+    const reg = await worker();
+    const v = (await latest())[0];
+    reg.active?.postMessage({ type: 'TEST_NOTIFY_LATER', delay: 60 * 1000, video: v, lang: language });
+  }, [language]);
+
   // local mode only: while the app is open, check on load, when you come back to the tab, and every few minutes
   useEffect(() => {
     if (push || !on || permission !== 'granted' || !supported()) return undefined;
@@ -83,5 +90,5 @@ export default function useNewVideoNotifications() {
     return () => { clearInterval(id); document.removeEventListener('visibilitychange', vis); };
   }, [push, on, permission, language]);
 
-  return { supported: supported(), push, permission, on: on && permission === 'granted', busy, enable, disable, test };
+  return { supported: supported(), push, permission, on: on && permission === 'granted', busy, enable, disable, test, testLater };
 }
