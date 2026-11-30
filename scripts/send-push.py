@@ -31,7 +31,7 @@ def data_for(site, v):
         "body_en": f"Uploaded by {v['creator']}",
         "body_ar": f"رفعه {v['creator']}",
         "url": f"{site}#/videos/{v['id']}",
-        "icon": f"{site}icons/icon-192.png",
+        "icon": f"{site}icons/notify-icon-192.png",
         "badge": f"{site}icons/badge-96.png",
         "image": f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg",
         "tag": f"video-{v['id']}",
