@@ -23,6 +23,7 @@ const FavoritesPage = lazy(() => import('../pages/FavoritesPage'));
 const WatchHistoryPage = lazy(() => import('../pages/WatchHistoryPage'));
 const StatsPage = lazy(() => import('../pages/StatsPage'));
 const SettingsPage = lazy(() => import('../pages/SettingsPage'));
+const AdminPage = lazy(() => import('../pages/AdminPage'));
 const NotFoundPage = lazy(() => import('../pages/NotFoundPage'));
 
 export default function AppRoutes() {
@@ -50,6 +51,7 @@ export default function AppRoutes() {
         <Route path="/history" element={<WatchHistoryPage />} />
         <Route path="/stats" element={<StatsPage />} />
         <Route path="/settings" element={<SettingsPage />} />
+        <Route path="/admin" element={<AdminPage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
     </Suspense>
