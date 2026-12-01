@@ -34,19 +34,27 @@ function withArcDates(arcs, videos) {
   });
 }
 
-export function buildArchive(overrides = null) {
-  // Owner changes made in the app (see services/adminService.js): videos added, removed or edited on top of videos.json.
-  const ov = overrides || {};
-  const removed = new Set(ov.removed || []);
-  const edited = ov.edited || {};
+export const BASE_DATA = {
+  videos: videosRaw, creators: creatorsRaw, arcs: arcsRaw, characters: charactersRaw, events: eventsRaw,
+  locations: locationsRaw, maps: mapsRaw, wiki: wikiRaw, summaries: summariesRaw, updates: updatesRaw,
+};
+
+// The owner's changes (services/adminService.js) on top of one data file: records removed, edited (merged over the original) or added.
+export function applyCollection(base, c) {
+  if (!c) return base;
+  const removed = new Set(c.removed || []);
+  const edited = c.edited || {};
   const patch = (v) => (edited[v.id] ? { ...v, ...edited[v.id] } : v);
-  const base = videosRaw.filter((v) => !removed.has(v.id)).map(patch);
-  const have = new Set(base.map((v) => v.id));
-  const extra = (ov.added || []).filter((v) => v && v.id && !removed.has(v.id) && !have.has(v.id)).map(patch);
-  const raw = {
-    videos: [...base, ...extra], creators: creatorsRaw, arcs: arcsRaw, characters: charactersRaw, events: eventsRaw,
-    locations: locationsRaw, maps: mapsRaw, wiki: wikiRaw, summaries: summariesRaw, updates: updatesRaw,
-  };
+  const kept = base.filter((v) => !removed.has(v.id)).map(patch);
+  const have = new Set(kept.map((v) => v.id));
+  const extra = (c.added || []).filter((v) => v && v.id && !removed.has(v.id) && !have.has(v.id)).map(patch);
+  return [...kept, ...extra];
+}
+
+export function buildArchive(overrides = null) {
+  const colOf = (name) => overrides?.c?.[name] || (name === 'videos' && overrides?.added ? overrides : null);   // old, videos-only shape
+  const raw = Object.fromEntries(Object.entries(BASE_DATA).map(([k, v]) => [k, applyCollection(v, colOf(k))]));
+
   Object.entries(raw).forEach(([k, v]) => { if (!Array.isArray(v)) throw new Error(`src/data/${k}.json must be an array`); });
 
   const { errors, warnings } = validateArchive(raw);

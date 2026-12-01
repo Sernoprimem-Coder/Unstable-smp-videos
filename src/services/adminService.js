@@ -6,18 +6,28 @@ import { extractVideoId, getWatchUrl } from './youtubeService';
 
 const CFG = APP_CONFIG.push?.firebase || {};
 export const adminAvailable = () => !!(CFG.apiKey && CFG.projectId && CFG.appId);
-export const EMPTY = { added: [], removed: [], edited: {} };
+export const COLS = ['videos', 'creators', 'arcs', 'characters', 'events', 'locations', 'maps', 'wiki', 'summaries', 'updates'];
+export const emptyCol = () => ({ added: [], removed: [], edited: {} });
 const CACHE_KEY = 'ua:overrides';
 
 const docUrl = () => `https://firestore.googleapis.com/v1/projects/${CFG.projectId}/databases/(default)/documents/archive/overrides?key=${CFG.apiKey}`;
 
-export function normalize(o) {
+function normCol(o) {
   return {
     added: Array.isArray(o?.added) ? o.added.filter((v) => v && v.id) : [],
     removed: Array.isArray(o?.removed) ? o.removed.filter((x) => typeof x === 'string') : [],
     edited: o?.edited && typeof o.edited === 'object' && !Array.isArray(o.edited) ? o.edited : {},
   };
 }
+// { c: { videos: {added, removed, edited}, arcs: {...}, ... } }. The first version only handled videos at the top level; still understood.
+export function normalize(o) {
+  const src = o?.c && typeof o.c === 'object' ? o.c : {};
+  const c = {};
+  COLS.forEach((k) => { c[k] = normCol(src[k]); });
+  if (!o?.c && (o?.added || o?.removed || o?.edited)) c.videos = normCol(o);
+  return { c };
+}
+export const EMPTY = normalize(null);
 
 export function cachedOverrides() {
   try { return normalize(JSON.parse(localStorage.getItem(CACHE_KEY) || 'null')); } catch { return EMPTY; }
@@ -39,10 +49,12 @@ export async function loadOverrides() {
 }
 
 export async function saveOverrides(overrides, idToken) {
+  const body = JSON.stringify(overrides);
+  if (body.length > 900000) throw new Error('Too many saved changes for one document. Export a backup and ask for help.');
   const res = await fetch(docUrl(), {
     method: 'PATCH',
     headers: { 'content-type': 'application/json', Authorization: `Bearer ${idToken}` },
-    body: JSON.stringify({ fields: { data: { stringValue: JSON.stringify(overrides) }, updatedAt: { timestampValue: new Date().toISOString() } } }),
+    body: JSON.stringify({ fields: { data: { stringValue: body }, updatedAt: { timestampValue: new Date().toISOString() } } }),
   });
   if (res.status === 401 || res.status === 403) throw new Error('This Google account is not allowed to change the archive.');
   if (!res.ok) throw new Error(`Could not save (${res.status}).`);
