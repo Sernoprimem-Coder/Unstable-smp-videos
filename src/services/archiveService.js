@@ -34,9 +34,17 @@ function withArcDates(arcs, videos) {
   });
 }
 
-export function buildArchive() {
+export function buildArchive(overrides = null) {
+  // Owner changes made in the app (see services/adminService.js): videos added, removed or edited on top of videos.json.
+  const ov = overrides || {};
+  const removed = new Set(ov.removed || []);
+  const edited = ov.edited || {};
+  const patch = (v) => (edited[v.id] ? { ...v, ...edited[v.id] } : v);
+  const base = videosRaw.filter((v) => !removed.has(v.id)).map(patch);
+  const have = new Set(base.map((v) => v.id));
+  const extra = (ov.added || []).filter((v) => v && v.id && !removed.has(v.id) && !have.has(v.id)).map(patch);
   const raw = {
-    videos: videosRaw, creators: creatorsRaw, arcs: arcsRaw, characters: charactersRaw, events: eventsRaw,
+    videos: [...base, ...extra], creators: creatorsRaw, arcs: arcsRaw, characters: charactersRaw, events: eventsRaw,
     locations: locationsRaw, maps: mapsRaw, wiki: wikiRaw, summaries: summariesRaw, updates: updatesRaw,
   };
   Object.entries(raw).forEach(([k, v]) => { if (!Array.isArray(v)) throw new Error(`src/data/${k}.json must be an array`); });
