@@ -3,10 +3,12 @@
 
 Uses yt-dlp (no API key needed). Channel handles come from creators.json ("handle").
 Only the Videos and Streams tabs are scanned, so Shorts are excluded. A video counts as an
-Unstable SMP video when its title or description mentions Unstable SMP / Server / Universe.
+Unstable SMP video when its title or description mentions Unstable SMP / Server / Universe, or when other evidence adds up
+(USMP tag/hashtag, community timeline, creator's Unstable playlist, arc and character names), or (optional, needs the
+GEMINI_API_KEY secret) when Gemini with Google Search confirms it belongs to the Unstable SMP.
 Existing records (arcs, summaries, tags) are never overwritten; new ones start with no arc.
 """
-import json, os, re, subprocess, sys
+import json, os, re, subprocess, sys, time, urllib.error, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -64,6 +66,171 @@ def details(ids):
     return out
 
 
+# ---- evidence checks (no AI needed) ----------------------------------------------------------------------------
+# Each check adds points. 6 or more = clearly an Unstable video. Less = not enough, so the optional AI check decides.
+STRONG = 6
+SHORT = re.compile(r"(?<![a-z0-9])(?:usmp|u[\s-]smp)(?![a-z0-9])", re.I)      # "USMP", "U SMP", "U-SMP"
+UNSTABLE_WORD = re.compile(r"unstable", re.I)                                   # in the video's tags / #hashtags / playlist names
+TIMELINE_URL = "https://raw.githubusercontent.com/unstable-atlas/timeline/main/data/poster.json"
+
+
+class Context:
+    """Things the checks need. Slow ones are fetched only when a video is not already clear, and only once per run."""
+
+    def __init__(self):
+        self._timeline = None
+        self._playlists = {}
+        self.chars = sorted({c.get("name", "").strip() for c in load("characters") if len(c.get("name", "").strip()) >= 4})
+        arcs = set()
+        for a in load("arcs"):
+            t = (a.get("title") or "").strip()
+            for name in (t, re.sub(r"\s+arc$", "", t, flags=re.I)):
+                if len(name) >= 5:
+                    arcs.add(name)
+        self.arcs = sorted(arcs)
+
+    def timeline_ids(self):
+        """Video ids listed by the community timeline project (the one the archive already imports from)."""
+        if self._timeline is None:
+            self._timeline = set()
+            try:
+                req = urllib.request.Request(TIMELINE_URL, headers={"User-Agent": "unstable-archive-updater"})
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    self._timeline = set(re.findall(r'"youtube"\s*:\s*"([\w-]{11})"', r.read().decode("utf-8", "replace")))
+            except Exception as err:  # noqa: BLE001
+                print("timeline check unavailable:", str(err)[:100])
+        return self._timeline
+
+    def playlist_ids(self, handle):
+        """Video ids inside this creator's playlists whose name contains 'Unstable'."""
+        if handle not in self._playlists:
+            ids = set()
+            try:
+                data = json.loads(ytdlp(["--dump-single-json", "--flat-playlist", f"https://www.youtube.com/{handle}/playlists"], 120))
+                for e in data.get("entries") or []:
+                    if UNSTABLE_WORD.search((e or {}).get("title") or "") and (e or {}).get("id"):
+                        sub = json.loads(ytdlp(["--dump-single-json", "--flat-playlist",
+                                                f"https://www.youtube.com/playlist?list={e['id']}"], 120))
+                        ids |= {x["id"] for x in (sub.get("entries") or []) if x and x.get("id")}
+            except Exception as err:  # noqa: BLE001
+                print(f"playlist check unavailable for {handle}:", str(err)[:100])
+            self._playlists[handle] = ids
+        return self._playlists[handle]
+
+
+def evidence(vid, m, creator, ctx):
+    """Returns (points, reasons). Cheap checks first; slow ones only if the video is not clear yet."""
+    text = f"{m.get('title', '')} {m.get('description', '')}"
+    if STORY.search(text):
+        return 10, ["title or description says Unstable SMP"]
+    points, why = 0, []
+    tags = " ".join(m.get("tags") or [])
+    if SHORT.search(f"{text} {tags}"):
+        points += 6; why.append("uses the short name (USMP / U SMP)")
+    if UNSTABLE_WORD.search(tags) or re.search(r"#unstable\w*", text, re.I):
+        points += 6; why.append("has an Unstable tag or hashtag")
+    if points < STRONG and vid in ctx.timeline_ids():
+        points += 10; why.append("listed in the community timeline")
+    if points < STRONG and creator.get("handle") and vid in ctx.playlist_ids(creator["handle"]):
+        points += 10; why.append("is in the creator's Unstable playlist")
+    if points < STRONG:                      # weak hints: only count together with other evidence or the AI
+        low = text.lower()
+        arc = [a for a in ctx.arcs if a.lower() in low]
+        names = [n for n in ctx.chars if re.search(rf"(?<!\w){re.escape(n.lower())}(?!\w)", low)]
+        if arc:
+            points += 3; why.append(f"mentions the arc {arc[0]}")
+        if names:
+            points += min(2 * len(names), 4); why.append("mentions Unstable characters: " + ", ".join(names[:3]))
+    return points, why
+
+
+# ---- optional AI check (Gemini + Google Search) --------------------------------------------------
+# A video whose title/description does not say "Unstable SMP" can still be an Unstable video. When the GitHub secret
+# GEMINI_API_KEY is set, Gemini is asked (with Google Search switched on) whether the video belongs to the Unstable SMP.
+# Only a clear YES adds the video. Without the key, or on any error, nothing changes. Answers are remembered in
+# .ai-checked.json (kept between runs by the workflow's cache step) so each video is only checked once. The same file
+# remembers which videos were already looked at, so a 5-minute schedule does not re-read every channel video each time.
+GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip()
+AI_MAX = int(os.environ.get("AI_MAX", "30") or 30)      # most AI checks per run
+CACHE = Path(__file__).resolve().parent.parent / ".ai-checked.json"
+VERDICT = re.compile(r"VERDICT:\s*(YES|NO|UNSURE)", re.I)
+_ai = {"calls": 0, "stop": False}
+
+
+RECHECK = int(os.environ.get("RECHECK_HOURS", "3") or 3) * 3600   # a video that was not added is looked at again after this long
+
+
+def load_cache():
+    """{"ai": {video id: "yes"/"no"}, "seen": {video id: time it was last looked at}}"""
+    try:
+        d = json.loads(CACHE.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        d = {}
+    now = time.time()
+    return {"ai": d.get("ai", {}), "seen": {k: t for k, t in d.get("seen", {}).items() if now - t < 14 * 86400}}
+
+
+def gemini(parts, search):
+    """One Gemini call. Returns the answer text, or None on any problem."""
+    body = {"contents": [{"parts": parts}], "generationConfig": {"temperature": 0}}
+    if search:
+        body["tools"] = [{"google_search": {}}]
+    req = urllib.request.Request(
+        f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent",
+        data=json.dumps(body).encode(), method="POST",
+        headers={"Content-Type": "application/json", "x-goog-api-key": GEMINI_KEY})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            data = json.loads(r.read().decode())
+        return "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
+    except urllib.error.HTTPError as e:
+        print(f"AI check: Gemini answered HTTP {e.code}")
+        if e.code in (400, 401, 403, 429):      # bad key / quota used up: stop asking for this run
+            _ai["stop"] = True
+        return None
+    except Exception as err:  # noqa: BLE001
+        print("AI check failed:", str(err)[:150])
+        return None
+
+
+def verdict_of(text):
+    m = VERDICT.findall(text or "")
+    return m[-1].upper() if m else None
+
+
+def ask_ai(vid, m, creator, why):
+    url = f"https://www.youtube.com/watch?v={vid}"
+    facts = (f"Channel: {creator}\nTitle: {m.get('title', '')}\nUpload date: {m.get('upload_date', '')}\n"
+             f"URL: {url}\nDescription: {(m.get('description') or '')[:700]}\n"
+             f"Hints found so far (may be weak): {'; '.join(why) or 'none'}")
+    rules = ("The Unstable SMP is a Minecraft story server (also called Unstable Server or Unstable Universe) played by "
+             "several YouTube creators, each uploading their own point of view. Decide if this video is an episode, stream "
+             "or clip from that server. A video about another Minecraft world, another game or general content is NO. "
+             "Answer YES only when you have clear evidence. If you cannot tell, answer UNSURE. "
+             "Write one short reason, then a final line exactly like: VERDICT: YES  or  VERDICT: NO  or  VERDICT: UNSURE")
+    v = verdict_of(gemini([{"text": f"{rules}\n\nUse Google Search to check.\n\n{facts}"}], True))
+    if v == "UNSURE" and not _ai["stop"]:      # second look: let Gemini watch the video itself
+        v = verdict_of(gemini([{"file_data": {"file_uri": url}}, {"text": f"{rules}\n\nWatch this video.\n\n{facts}"}], False))
+    return {"YES": True, "NO": False}.get(v)
+
+
+def ai_is_unstable(vid, m, creator, cache, why=()):
+    if not GEMINI_KEY or _ai["stop"]:
+        return False
+    if vid in cache:
+        return cache[vid] == "yes"
+    if _ai["calls"] >= AI_MAX:
+        return False                            # checked on a later run
+    _ai["calls"] += 1
+    verdict = ask_ai(vid, m, creator, list(why))
+    if verdict is None:
+        return False                            # no clear answer: not added, asked again next run
+    cache[vid] = "yes" if verdict else "no"
+    print(f"AI check {vid} ({creator}): {'YES, adding' if verdict else 'no'} - {m.get('title', '')[:70]}")
+    return verdict
+
+
 def fmt(sec):
     h, r = divmod(int(sec), 3600)
     m, s = divmod(r, 60)
@@ -79,6 +246,8 @@ def main():
     videos, creators = load("videos"), load("creators")
     known = {v["id"] for v in videos}
     added, problems = [], []
+    cache = load_cache()
+    ctx = Context()
 
     for c in creators:
         handle = c.get("handle")
@@ -88,14 +257,22 @@ def main():
         found, errors = scan(handle)
         if errors:
             problems.append(f"{c['id']}: {errors}")
-        new_ids = [v for v in found if v not in known]
+        now = time.time()
+        new_ids = [v for v in found if v not in known and now - cache["seen"].get(v, 0) > RECHECK]
         meta = details(new_ids)
         for vid in new_ids:
             m = meta.get(vid)
             if not m:
                 continue
-            if not STORY.search(f"{m.get('title', '')} {m.get('description', '')}"):
-                continue
+            points, why = evidence(vid, m, c, ctx)
+            if points < STRONG:
+                ok = ai_is_unstable(vid, m, c.get("name", c["id"]), cache["ai"], why)
+                if not GEMINI_KEY or vid in cache["ai"]:
+                    cache["seen"][vid] = now          # a final answer: look again only after RECHECK
+                if not ok:
+                    continue
+                why.append("AI (Gemini + Google Search) confirmed it")
+            print(f"  + {vid}: {'; '.join(why)}")
             date = iso_date(m)
             if not date:
                 continue
@@ -106,6 +283,9 @@ def main():
             known.add(vid)
             added.append(vid)
         print(f"{c['id']}: scanned {len(found)}, new story videos so far {len(added)}")
+
+    CACHE.write_text(json.dumps(cache), encoding="utf-8")
+    print(f"AI checks this run: {_ai['calls']}")
 
     if added:
         # remembered for scripts/send-push.py (not committed: .gitignore)
