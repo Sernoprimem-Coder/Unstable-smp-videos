@@ -1,27 +1,30 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Download, LogIn, LogOut, RotateCcw, ShieldCheck, Upload } from 'lucide-react';
+import { BookOpen, Bell, CalendarDays, Download, Film, FileText, History as HistoryIcon, Layers, LayoutDashboard, LogIn, LogOut, Map as MapIcon, MapPin, RotateCcw, Search, ShieldCheck, Upload, UserRound, Users, Youtube } from 'lucide-react';
 import PageContainer from '../components/layout/PageContainer';
 import Button from '../components/common/Button';
 import useDocumentTitle from '../hooks/useDocumentTitle';
 import AdminVideos from './AdminVideos';
 import AdminCollection from './AdminCollection';
 import AdminYouTube from './AdminYouTube';
-import { CSS } from './adminUi';
-import { SCHEMAS, TAB_ORDER } from './adminSchema';
+import { CSS, Empty, Panel, Toast } from './adminUi';
+import { SCHEMAS, TAB_ORDER, labelOf } from './adminSchema';
 import { changeSummary } from './adminOps';
 import { BASE_DATA, applyCollection } from '../services/archiveService';
 import { COLS, EMPTY, adminAvailable, getIdToken, loadOverrides, normalize, saveOverrides, signIn, signOutUser, watchUser } from '../services/adminService';
 
 const today = () => new Date().toISOString().slice(0, 10);
+const ICONS = { videos: Film, arcs: Layers, characters: Users, creators: UserRound, wiki: BookOpen, locations: MapPin, maps: MapIcon, summaries: FileText, updates: Bell, events: CalendarDays };
 
 export default function AdminPage() {
   useDocumentTitle('Owner tools');
   const [user, setUser] = useState(undefined);        // undefined = checking, null = signed out
   const [ov, setOv] = useState(EMPTY);
   const [tab, setTab] = useState('overview');
-  const [msg, setMsg] = useState('');
+  const [toast, setToast] = useState(null);           // { text, undo? }
   const [busy, setBusy] = useState(false);
   const [autoRun, setAutoRun] = useState(false);
+  const [gq, setGq] = useState('');
+  const [open, setOpen] = useState(null);             // { k, id }: open this record's editor
 
   useEffect(() => {
     let off = () => {};
@@ -30,21 +33,37 @@ export default function AdminPage() {
     return () => off();
   }, []);
   useEffect(() => {
-    if (!msg) return undefined;
-    const id = setTimeout(() => setMsg(''), 6000);
+    if (!toast) return undefined;
+    const id = setTimeout(() => setToast(null), toast.undo ? 10000 : 6000);
     return () => clearTimeout(id);
-  }, [msg]);
+  }, [toast]);
 
+  const setMsg = (text) => setToast(text ? { text } : null);
   const lists = useMemo(() => Object.fromEntries(COLS.map((k) => [k, applyCollection(BASE_DATA[k], ov.c[k])])), [ov]);
   const baseIds = useMemo(() => Object.fromEntries(COLS.map((k) => [k, new Set(BASE_DATA[k].map((r) => r.id))])), []);
   const changes = useMemo(() => changeSummary(ov), [ov]);
+  const changed = (k) => changes.find((c) => c.name === k);
 
-  const commit = async (next, ok) => {
-    setBusy(true); setMsg('');
-    try { await saveOverrides(next, await getIdToken()); setOv(next); setMsg(ok); return true; }
-    catch (e) { setMsg(e.message || 'Could not save.'); return false; }
+  const commit = async (next, ok, noUndo) => {
+    const prev = ov;
+    setBusy(true); setToast(null);
+    try { await saveOverrides(next, await getIdToken()); setOv(next); setToast({ text: ok, undo: noUndo ? null : prev }); return true; }
+    catch (e) { setToast({ text: e.message || 'Could not save.' }); return false; }
     finally { setBusy(false); }
   };
+  const undoLast = () => { const prev = toast?.undo; if (prev) commit(prev, 'Undone.', true); };
+
+  const hits = useMemo(() => {
+    const n = gq.trim().toLowerCase();
+    if (n.length < 2) return [];
+    const out = [];
+    for (const k of TAB_ORDER) {
+      for (const r of lists[k]) {
+        if (`${labelOf(k, r)} ${r.id}`.toLowerCase().includes(n)) { out.push({ k, r }); if (out.length >= 12) return out; }
+      }
+    }
+    return out;
+  }, [gq, lists]);
 
   const exportBackup = () => {
     const blob = new Blob([JSON.stringify(ov, null, 2)], { type: 'application/json' });
@@ -66,74 +85,109 @@ export default function AdminPage() {
   const resetAll = async () => {
     if (window.confirm('Undo EVERY change you made in the panel and go back to the built-in data?')) await commit(EMPTY, 'Everything is back to the original.');
   };
+  const go = (k) => { setAutoRun(false); setTab(k); window.scrollTo?.({ top: 0 }); };
 
   if (!adminAvailable()) return <PageContainer title="Owner tools"><p className="muted">Firebase is not set up in AppConfig.js yet.</p></PageContainer>;
+
+  const totalChanges = changes.reduce((n, c) => n + c.added + c.edited + c.removed, 0);
+  const openFor = (k) => (open?.k === k ? open.id : null);
 
   return (
     <PageContainer title="Owner tools" description="Change anything in the app from here. Every change is saved at once and shows up for everyone right away.">
       <style>{CSS}</style>
-      <section className="card stack">
-        {user === undefined && <p className="muted">Checking sign-in…</p>}
-        {user === null && (
-          <>
-            <p className="muted">Sign in with the Google account you set as the owner. Only that account can change anything.</p>
-            <div><Button variant="primary" icon={LogIn} onClick={() => signIn().catch((e) => setMsg(e.message || 'Sign-in failed.'))}>Sign in with Google</Button></div>
-          </>
-        )}
+      <div className="adm">
+        <div className="adm-top">
+          {user ? (
+            <>
+              <div className="adm-user">
+                <div className="adm-avatar" aria-hidden="true">{(user.email || '?')[0].toUpperCase()}</div>
+                <div style={{ minWidth: 0 }}><b>Owner</b><span><ShieldCheck size={13} aria-hidden="true" style={{ verticalAlign: '-2px' }} /> {user.email}</span></div>
+              </div>
+              <Button size="sm" icon={LogOut} onClick={() => signOutUser()}>Sign out</Button>
+            </>
+          ) : (
+            <>
+              <div className="adm-user"><div className="adm-avatar" aria-hidden="true"><ShieldCheck size={20} /></div><div><b>Owner sign-in</b><span>{user === undefined ? 'Checking…' : 'Only the owner’s Google account can change anything.'}</span></div></div>
+              {user === null && <Button variant="primary" icon={LogIn} onClick={() => signIn().catch((e) => setMsg(e.message || 'Sign-in failed.'))}>Sign in with Google</Button>}
+            </>
+          )}
+        </div>
+
         {user && (
-          <div className="row" style={{ justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
-            <span className="small"><ShieldCheck size={16} aria-hidden="true" style={{ verticalAlign: '-3px' }} /> Signed in as {user.email}</span>
-            <Button size="sm" icon={LogOut} onClick={() => signOutUser()}>Sign out</Button>
+          <div className="adm-layout">
+            <nav className="adm-rail" aria-label="Owner tools sections">
+              <button type="button" className={`adm-nav${tab === 'overview' ? ' on' : ''}`} onClick={() => go('overview')}><LayoutDashboard size={17} aria-hidden="true" />Overview</button>
+              <button type="button" className={`adm-nav${tab === 'youtube' ? ' on' : ''}`} onClick={() => go('youtube')}><Youtube size={17} aria-hidden="true" />YouTube check</button>
+              <div className="adm-sep" />
+              {TAB_ORDER.map((k) => {
+                const Icon = ICONS[k];
+                return <button key={k} type="button" className={`adm-nav${tab === k ? ' on' : ''}`} onClick={() => go(k)}><Icon size={17} aria-hidden="true" />{SCHEMAS[k].label}<span className="n">{lists[k].length}</span></button>;
+              })}
+            </nav>
+
+            <div className="adm-main">
+              {tab === 'overview' && (
+                <>
+                  <Panel title="What is in the app now" sub="Press a box to open it.">
+                    <div className="adm-stats">
+                      {TAB_ORDER.map((k) => {
+                        const Icon = ICONS[k]; const c = changed(k);
+                        return (
+                          <button key={k} type="button" className="adm-stat" onClick={() => go(k)}>
+                            <span className="ic"><Icon size={18} aria-hidden="true" /></span>
+                            <strong>{lists[k].length}</strong>
+                            <small>{SCHEMAS[k].label}</small>
+                            {c && <em>{[c.added && `+${c.added} new`, c.edited && `${c.edited} edited`, c.removed && `${c.removed} removed`].filter(Boolean).join(' · ')}</em>}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </Panel>
+
+                  <Panel icon={Search} title="Find anything" sub="Search every video, category, character, wiki page and more. Press a result to edit it.">
+                    <input className="adm-input" placeholder="Type at least 2 letters…" value={gq} onChange={(e) => setGq(e.target.value)} aria-label="Find anything" />
+                    {hits.length > 0 && (
+                      <div className="adm-picklist">
+                        {hits.map(({ k, r }) => <button key={`${k}-${r.id}`} type="button" className="adm-hit" onClick={() => { setTab(k); setOpen({ k, id: r.id }); setGq(''); }}>{labelOf(k, r)}<small>{SCHEMAS[k].single}</small></button>)}
+                      </div>
+                    )}
+                    {gq.trim().length >= 2 && !hits.length && <p className="adm-sub">Nothing found.</p>}
+                  </Panel>
+
+                  <Panel title="Quick actions">
+                    <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+                      <Button variant="primary" icon={Youtube} onClick={() => { setAutoRun(true); setTab('youtube'); }}>Check YouTube now</Button>
+                      <Button onClick={() => go('videos')}>Add a video</Button>
+                      <Button onClick={() => go('arcs')}>Add a category</Button>
+                      <Button onClick={() => go('characters')}>Add a character</Button>
+                      <Button onClick={() => go('wiki')}>Add a wiki page</Button>
+                    </div>
+                  </Panel>
+
+                  <Panel icon={HistoryIcon} title="Your changes" sub={totalChanges ? `${totalChanges} changes saved on top of the built-in data.` : undefined}>
+                    {!changes.length && <Empty icon={HistoryIcon} title="No changes yet">Everything you add, edit or remove will be listed here.</Empty>}
+                    {changes.map((r) => (
+                      <div key={r.name} className="adm-row">
+                        <span style={{ flex: 1, fontWeight: 600 }}>{SCHEMAS[r.name].label}</span>
+                        <span className="adm-meta">{r.added} added · {r.edited} edited · {r.removed} removed</span>
+                      </div>
+                    ))}
+                    <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+                      <Button icon={Download} onClick={exportBackup}>Download a backup</Button>
+                      <label className="btn btn-outline" style={{ cursor: 'pointer' }}><Upload size={17} aria-hidden="true" />Restore a backup<input type="file" accept="application/json,.json" hidden onChange={importBackup} /></label>
+                      <Button icon={RotateCcw} disabled={busy || !changes.length} onClick={resetAll}>Undo all changes</Button>
+                    </div>
+                  </Panel>
+                </>
+              )}
+              {tab === 'youtube' && <AdminYouTube key={String(autoRun)} ov={ov} lists={lists} baseIds={baseIds} commit={commit} busy={busy} setMsg={setMsg} autoRun={autoRun} />}
+              {tab === 'videos' && <AdminVideos ov={ov} lists={lists} baseIds={baseIds} commit={commit} busy={busy} setMsg={setMsg} openId={openFor('videos')} onOpened={() => setOpen(null)} />}
+              {tab !== 'overview' && tab !== 'videos' && tab !== 'youtube' && <AdminCollection key={tab} name={tab} ov={ov} lists={lists} baseIds={baseIds} commit={commit} busy={busy} openId={openFor(tab)} onOpened={() => setOpen(null)} />}
+            </div>
           </div>
         )}
-      </section>
-
-      {user && (
-        <>
-          <nav className="adm-tabs" aria-label="Owner tools sections">
-            <button type="button" className={`adm-tab${tab === 'overview' ? ' on' : ''}`} onClick={() => setTab('overview')}>Overview</button>
-            <button type="button" className={`adm-tab${tab === 'youtube' ? ' on' : ''}`} onClick={() => { setAutoRun(false); setTab('youtube'); }}>YouTube check</button>
-            {TAB_ORDER.map((k) => (
-              <button key={k} type="button" className={`adm-tab${tab === k ? ' on' : ''}`} onClick={() => setTab(k)}>{SCHEMAS[k].label}<b>{lists[k].length}</b></button>
-            ))}
-          </nav>
-
-          {tab === 'overview' && (
-            <div className="stack">
-              <section className="card stack">
-                <h3 className="card-title">What is in the app now</h3>
-                <div className="adm-stats">
-                  {TAB_ORDER.map((k) => (
-                    <button key={k} type="button" className="adm-stat" onClick={() => setTab(k)}><strong>{lists[k].length}</strong>{SCHEMAS[k].label}</button>
-                  ))}
-                </div>
-                <div className="row" style={{ gap: 8, flexWrap: 'wrap' }}>
-                  <Button variant="primary" onClick={() => { setAutoRun(true); setTab('youtube'); }}>Check YouTube now</Button>
-                  <Button onClick={() => setTab('videos')}>Add a video</Button>
-                  <Button onClick={() => setTab('arcs')}>Add a category</Button>
-                  <Button onClick={() => setTab('characters')}>Add a character</Button>
-                </div>
-              </section>
-              <section className="card stack">
-                <h3 className="card-title">Your changes</h3>
-                {!changes.length && <p className="muted small">You have not changed anything yet.</p>}
-                {changes.map((r) => (
-                  <div key={r.name} className="small">{SCHEMAS[r.name].label}: {r.added} added, {r.edited} edited, {r.removed} removed</div>
-                ))}
-                <div className="row" style={{ gap: 8, flexWrap: 'wrap' }}>
-                  <Button icon={Download} onClick={exportBackup}>Download a backup</Button>
-                  <label className="btn btn-outline" style={{ cursor: 'pointer' }}><Upload size={17} aria-hidden="true" />Restore a backup<input type="file" accept="application/json,.json" hidden onChange={importBackup} /></label>
-                  <Button icon={RotateCcw} disabled={busy || !changes.length} onClick={resetAll}>Undo all changes</Button>
-                </div>
-              </section>
-            </div>
-          )}
-          {tab === 'youtube' && <AdminYouTube key={String(autoRun)} ov={ov} lists={lists} baseIds={baseIds} commit={commit} busy={busy} setMsg={setMsg} autoRun={autoRun} />}
-          {tab === 'videos' && <AdminVideos ov={ov} lists={lists} baseIds={baseIds} commit={commit} busy={busy} setMsg={setMsg} />}
-          {tab !== 'overview' && tab !== 'videos' && tab !== 'youtube' && <AdminCollection key={tab} name={tab} ov={ov} lists={lists} baseIds={baseIds} commit={commit} busy={busy} />}
-        </>
-      )}
-      {msg && <div className="adm-toast" role="status">{msg}</div>}
+      </div>
+      <Toast toast={toast} onUndo={undoLast} />
     </PageContainer>
   );
 }

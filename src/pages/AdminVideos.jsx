@@ -1,18 +1,17 @@
-import { useMemo, useState } from 'react';
-import { Link2, Pencil, Plus, Trash2, Undo2 } from 'lucide-react';
+import { useEffect, useMemo, useState } from 'react';
+import { Check, ExternalLink, Film, LayoutGrid, Link2, List, Pencil, Plus, Search, Trash2, Undo2 } from 'lucide-react';
 import Button from '../components/common/Button';
-import SearchInput from '../components/common/SearchInput';
 import AdminRecordEditor from './AdminRecordEditor';
-import { Modal, field } from './adminUi';
+import { Empty, Modal, Panel, field } from './adminUi';
 import { SCHEMAS } from './adminSchema';
 import { BASE_DATA } from '../services/archiveService';
 import { deleteRecord, restoreRecord, saveRecord } from './adminOps';
 import { fetchVideoInfo } from '../services/adminService';
 import { getWatchUrl } from '../services/youtubeService';
 
-const thumb = (v) => v.thumbnail && /^https?:/.test(v.thumbnail) ? v.thumbnail : `https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`;
+const thumb = (v) => (v.thumbnail && /^https?:/.test(v.thumbnail) ? v.thumbnail : `https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`);
 
-export default function AdminVideos({ ov, lists, baseIds, commit, busy, setMsg }) {
+export default function AdminVideos({ ov, lists, baseIds, commit, busy, setMsg, openId, onOpened }) {
   const schema = SCHEMAS.videos;
   const vc = ov.c.videos;
   const [q, setQ] = useState('');
@@ -20,6 +19,7 @@ export default function AdminVideos({ ov, lists, baseIds, commit, busy, setMsg }
   const [arc, setArc] = useState('all');
   const [source, setSource] = useState('all');
   const [sort, setSort] = useState('new');
+  const [view, setView] = useState('grid');
   const [limit, setLimit] = useState(30);
   const [sel, setSel] = useState(() => new Set());
   const [editing, setEditing] = useState(null);
@@ -28,6 +28,13 @@ export default function AdminVideos({ ov, lists, baseIds, commit, busy, setMsg }
   const [showRemoved, setShowRemoved] = useState(false);
   const [bulkArc, setBulkArc] = useState('');
   const [bulkCreator, setBulkCreator] = useState('');
+
+  useEffect(() => {
+    if (!openId) return;
+    const rec = lists.videos.find((v) => v.id === openId);
+    if (rec) setEditing({ isNew: false, rec });
+    onOpened?.();
+  }, [openId]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const creatorName = (id) => lists.creators.find((c) => c.id === id)?.name || id || '—';
   const arcName = (id) => lists.arcs.find((a) => a.id === id)?.title || id;
@@ -49,9 +56,11 @@ export default function AdminVideos({ ov, lists, baseIds, commit, busy, setMsg }
     return [...list].sort(cmp);
   }, [lists.videos, q, creator, arc, source, sort, vc.edited]);
 
+  const noCategory = useMemo(() => lists.videos.filter((v) => !(v.arcIds || []).length).length, [lists.videos]);
+  const page = shown.slice(0, limit);
   const toggle = (id) => setSel((p) => { const n = new Set(p); if (n.has(id)) n.delete(id); else n.add(id); return n; });
-  const allShownSelected = shown.length > 0 && shown.slice(0, limit).every((v) => sel.has(v.id));
-  const toggleAll = () => setSel(allShownSelected ? new Set() : new Set(shown.slice(0, limit).map((v) => v.id)));
+  const allShownSelected = page.length > 0 && page.every((v) => sel.has(v.id));
+  const toggleAll = () => setSel(allShownSelected ? new Set() : new Set(page.map((v) => v.id)));
 
   const bulk = async (fn, ok) => {
     const byId = new Map(lists.videos.map((v) => [v.id, v]));
@@ -86,38 +95,62 @@ export default function AdminVideos({ ov, lists, baseIds, commit, busy, setMsg }
     finally { setFetching(false); }
   };
 
-  return (
-    <div className="stack">
-      <section className="card stack">
-        <h3 className="card-title"><Link2 size={18} aria-hidden="true" />Add a video from its link</h3>
-        <div className="row" style={{ gap: 8, flexWrap: 'wrap' }}>
-          <input style={{ ...field, flex: '1 1 240px', width: 'auto' }} placeholder="Paste the YouTube link" value={link} onChange={(e) => setLink(e.target.value)} />
-          <Button variant="primary" icon={Plus} disabled={fetching || busy || !link.trim()} onClick={fromLink}>{fetching ? 'Looking…' : 'Get video'}</Button>
-        </div>
-      </section>
+  const badges = (v) => (
+    <>
+      {(v.arcIds || []).slice(0, 2).map((a) => <span key={a} className="adm-chip">{arcName(a)}</span>)}
+      {(v.arcIds || []).length > 2 && <span className="adm-chip">+{v.arcIds.length - 2}</span>}
+      {!(v.arcIds || []).length && <span className="adm-chip warn">no category</span>}
+      {v.manual && <span className="adm-chip gold">added by you</span>}
+      {v.autoAdded && <span className="adm-chip green">auto</span>}
+      {vc.edited[v.id] && <span className="adm-chip gold">edited</span>}
+    </>
+  );
 
-      <section className="card stack">
-        <div className="row" style={{ justifyContent: 'space-between', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-          <h3 className="card-title" style={{ margin: 0 }}>All videos <span className="muted small">({shown.length} of {lists.videos.length})</span></h3>
-          {vc.removed.length > 0 && <Button size="sm" icon={Undo2} onClick={() => setShowRemoved(true)}>Removed ({vc.removed.length})</Button>}
+  return (
+    <>
+      <Panel icon={Link2} title="Add a video from its link" sub="Paste a YouTube link. The title is filled in for you; you pick the category.">
+        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+          <input style={{ ...field, flex: '1 1 260px', width: 'auto', padding: '11px 14px', borderRadius: 12 }} placeholder="https://www.youtube.com/watch?v=…" value={link} onChange={(e) => setLink(e.target.value)} onKeyDown={(e) => { if (e.key === 'Enter' && link.trim() && !fetching) fromLink(); }} />
+          <Button variant="primary" icon={Plus} disabled={fetching || busy || !link.trim()} onClick={fromLink}>{fetching ? 'Looking…' : 'Get video'}</Button>
+          <Button onClick={() => setEditing({ isNew: true, rec: schema.blank() })}>Add by hand</Button>
         </div>
-        <SearchInput value={q} onChange={setQ} placeholder="Search title, tag or id" />
-        <div style={{ display: 'grid', gap: 8, gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))' }}>
+      </Panel>
+
+      <Panel
+        icon={Film}
+        title={`All videos · ${shown.length === lists.videos.length ? lists.videos.length : `${shown.length} of ${lists.videos.length}`}`}
+        actions={(
+          <>
+            {vc.removed.length > 0 && <Button size="sm" icon={Undo2} onClick={() => setShowRemoved(true)}>Removed ({vc.removed.length})</Button>}
+            <div className="adm-seg" role="group" aria-label="View">
+              <button type="button" className={view === 'grid' ? 'on' : ''} onClick={() => setView('grid')}><LayoutGrid size={14} />Cards</button>
+              <button type="button" className={view === 'list' ? 'on' : ''} onClick={() => setView('list')}><List size={14} />List</button>
+            </div>
+          </>
+        )}
+      >
+        <div className="adm-search">
+          <Search size={17} aria-hidden="true" />
+          <input className="adm-input" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search title, tag, description or id…" aria-label="Search videos" />
+        </div>
+        <div className="adm-filters">
           <select style={field} value={creator} onChange={(e) => setCreator(e.target.value)} aria-label="Creator">
             <option value="all">All creators</option>{lists.creators.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
           </select>
           <select style={field} value={arc} onChange={(e) => setArc(e.target.value)} aria-label="Category">
-            <option value="all">All categories</option><option value="none">No category yet</option>{lists.arcs.map((a) => <option key={a.id} value={a.id}>{a.title}</option>)}
+            <option value="all">All categories</option><option value="none">No category yet ({noCategory})</option>{lists.arcs.map((a) => <option key={a.id} value={a.id}>{a.title}</option>)}
           </select>
           <select style={field} value={source} onChange={(e) => setSource(e.target.value)} aria-label="Source">
             <option value="all">Every source</option><option value="mine">Added by me</option><option value="edited">Edited by me</option><option value="auto">Added automatically</option>
           </select>
           <select style={field} value={sort} onChange={(e) => setSort(e.target.value)} aria-label="Sort">
-            <option value="new">Newest first</option><option value="old">Oldest first</option><option value="title">By title</option>
+            <option value="new">Newest first</option><option value="old">Oldest first</option><option value="title">By title (A–Z)</option>
           </select>
         </div>
-        <label className="small" style={{ display: 'flex', gap: 8, alignItems: 'center' }}><input type="checkbox" checked={allShownSelected} onChange={toggleAll} />Select all shown ({Math.min(limit, shown.length)})</label>
-      </section>
+        <label className="adm-toggle" style={{ fontSize: 13.5 }}>
+          <input type="checkbox" checked={allShownSelected} onChange={toggleAll} /><i aria-hidden="true" /><span>Select all shown ({page.length})</span>
+        </label>
+      </Panel>
 
       {sel.size > 0 && (
         <div className="adm-bar" role="region" aria-label="Actions for the selected videos">
@@ -132,29 +165,43 @@ export default function AdminVideos({ ov, lists, baseIds, commit, busy, setMsg }
         </div>
       )}
 
-      <div className="adm-grid">
-        {shown.slice(0, limit).map((v) => (
-          <article key={v.id} className={`adm-vcard${sel.has(v.id) ? ' sel' : ''}`}>
-            <img src={thumb(v)} alt="" loading="lazy" />
-            <div className="adm-vbody">
-              <label className="small" style={{ display: 'flex', gap: 8, alignItems: 'center' }}><input type="checkbox" checked={sel.has(v.id)} onChange={() => toggle(v.id)} />Select</label>
-              <div className="adm-vtitle">{v.title}</div>
-              <div className="small muted">{creatorName(v.creatorId)} · {v.uploadDate || 'no date'}{v.duration ? ` · ${v.duration}` : ''}</div>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4 }}>
-                {(v.arcIds || []).map((a) => <span key={a} className="adm-chip">{arcName(a)}</span>)}
-                {!(v.arcIds || []).length && <span className="adm-chip">no category</span>}
-                {v.manual && <span className="adm-chip x">added by you</span>}
-                {vc.edited[v.id] && <span className="adm-chip x">edited</span>}
+      {view === 'grid' && page.length > 0 && (
+        <div className="adm-grid">
+          {page.map((v) => (
+            <article key={v.id} className={`adm-vcard${sel.has(v.id) ? ' sel' : ''}`}>
+              <div className="adm-thumb">
+                <img src={thumb(v)} alt="" loading="lazy" />
+                {v.duration && <span className="adm-dur">{v.duration}</span>}
+                <button type="button" className={`adm-check${sel.has(v.id) ? ' on' : ''}`} aria-label={`Select ${v.title}`} aria-pressed={sel.has(v.id)} onClick={() => toggle(v.id)}>{sel.has(v.id) && <Check size={16} />}</button>
               </div>
-              <div className="row" style={{ gap: 6, marginTop: 'auto' }}>
-                <Button size="sm" icon={Pencil} disabled={busy} onClick={() => setEditing({ isNew: false, rec: v })}>Edit</Button>
-                <Button size="sm" icon={Trash2} disabled={busy} onClick={() => removeOne(v)}>Remove</Button>
+              <div className="adm-vbody">
+                <div className="adm-vtitle">{v.title}</div>
+                <div className="adm-meta">{creatorName(v.creatorId)} · {v.uploadDate || 'no date'}</div>
+                <div className="adm-chips">{badges(v)}</div>
+                <div className="adm-actions">
+                  <Button size="sm" icon={Pencil} disabled={busy} onClick={() => setEditing({ isNew: false, rec: v })}>Edit</Button>
+                  <Button size="sm" icon={Trash2} disabled={busy} onClick={() => removeOne(v)}>Remove</Button>
+                </div>
               </div>
+            </article>
+          ))}
+        </div>
+      )}
+      {view === 'list' && page.length > 0 && (
+        <div className="adm-list">
+          {page.map((v) => (
+            <div key={v.id} className={`adm-item${sel.has(v.id) ? ' sel' : ''}`}>
+              <input type="checkbox" aria-label={`Select ${v.title}`} checked={sel.has(v.id)} onChange={() => toggle(v.id)} />
+              <img className="adm-vthumb" src={thumb(v)} alt="" loading="lazy" />
+              <div className="t"><b>{v.title}</b><span>{creatorName(v.creatorId)} · {v.uploadDate || 'no date'}{v.duration ? ` · ${v.duration}` : ''}</span></div>
+              <a className="btn btn-outline btn-sm" href={getWatchUrl(v.id)} target="_blank" rel="noreferrer noopener" aria-label="Open on YouTube"><ExternalLink size={15} /></a>
+              <Button size="sm" icon={Pencil} disabled={busy} onClick={() => setEditing({ isNew: false, rec: v })}>Edit</Button>
+              <Button size="sm" icon={Trash2} disabled={busy} onClick={() => removeOne(v)} aria-label="Remove" />
             </div>
-          </article>
-        ))}
-      </div>
-      {!shown.length && <p className="muted">No videos match these filters.</p>}
+          ))}
+        </div>
+      )}
+      {!shown.length && <Panel><Empty icon={Film} title="No videos match">Change the search or the filters above.</Empty></Panel>}
       {shown.length > limit && <div><Button onClick={() => setLimit(limit + 30)}>Show more ({shown.length - limit} left)</Button></div>}
 
       {editing && <AdminRecordEditor name="videos" schema={schema} initial={editing.rec} isNew={editing.isNew} lists={lists} busy={busy} onSave={onSave} onClose={() => setEditing(null)} />}
@@ -166,9 +213,9 @@ export default function AdminVideos({ ov, lists, baseIds, commit, busy, setMsg }
               <Button size="sm" icon={Undo2} disabled={busy} onClick={() => commit(restoreRecord(ov, 'videos', id), 'Restored.')}>Restore</Button>
             </div>
           ))}
-          {!vc.removed.length && <p className="muted small">Nothing removed.</p>}
+          {!vc.removed.length && <Empty icon={Film} title="Nothing removed" />}
         </Modal>
       )}
-    </div>
+    </>
   );
 }

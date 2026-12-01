@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Plus, RefreshCw } from 'lucide-react';
+import { ExternalLink, KeyRound, Plus, RefreshCw, Radio, Youtube } from 'lucide-react';
 import Button from '../components/common/Button';
-import { field } from './adminUi';
+import { Empty, Panel, Toggle, field } from './adminUi';
 import { SCHEMAS } from './adminSchema';
 import { restoreRecord, saveRecord } from './adminOps';
 import { channelsFrom, checkChannels, getKey, loadChannelPrefs, resolveChannel, saveChannelPrefs, setKey } from '../services/youtubeCheck';
@@ -69,83 +69,94 @@ export default function AdminYouTube({ ov, lists, baseIds, commit, busy, setMsg,
 
   if (!key) {
     return (
-      <section className="card stack">
-        <h3 className="card-title">Set up “Check YouTube now” (one time)</h3>
-        <ol className="steps">
-          <li>Open <a href="https://console.cloud.google.com/apis/library/youtube.googleapis.com" target="_blank" rel="noreferrer noopener">Google Cloud: YouTube Data API v3</a>, choose the project <strong>unstable-archi</strong> and press <strong>Enable</strong>.</li>
-          <li>Open <strong>APIs &amp; Services → Credentials → Create credentials → API key</strong>.</li>
-          <li>On that key press <strong>Edit</strong>. Under <strong>Application restrictions</strong> choose <strong>Websites</strong> and add <code>https://unstable-archive.netlify.app/*</code>. Under <strong>API restrictions</strong> choose <strong>YouTube Data API v3</strong>. Save.</li>
-          <li>Paste the key here:</li>
-        </ol>
-        <div className="row" style={{ gap: 8, flexWrap: 'wrap' }}>
-          <input style={{ ...field, flex: '1 1 260px', width: 'auto' }} placeholder="Paste the API key" value={keyInput} onChange={(e) => setKeyInput(e.target.value)} />
+      <Panel icon={KeyRound} title="Set up “Check YouTube now” (one time)" sub="Needs a free YouTube API key. It takes about two minutes.">
+        <div className="adm-ytsetup">
+          <ol>
+            <li>Open <a href="https://console.cloud.google.com/apis/library/youtube.googleapis.com" target="_blank" rel="noreferrer noopener">Google Cloud: YouTube Data API v3</a>, choose the project <strong>unstable-archi</strong> and press <strong>Enable</strong>.</li>
+            <li>Open <strong>APIs &amp; Services → Credentials → Create credentials → API key</strong>.</li>
+            <li>On that key press <strong>Edit</strong>. Under <strong>Application restrictions</strong> choose <strong>Websites</strong> and add <code>https://unstable-archive.netlify.app/*</code>. Under <strong>API restrictions</strong> choose <strong>YouTube Data API v3</strong>. Save.</li>
+            <li>Paste the key here:</li>
+          </ol>
+        </div>
+        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+          <input style={{ ...field, flex: '1 1 260px', width: 'auto', padding: '11px 14px', borderRadius: 12 }} placeholder="Paste the API key" value={keyInput} onChange={(e) => setKeyInput(e.target.value)} />
           <Button variant="primary" disabled={!keyInput.trim()} onClick={() => { setKey(keyInput); setKeyState(keyInput.trim()); setKeyInput(''); }}>Save key on this device</Button>
         </div>
-        <p className="small muted">The key stays in this browser only. Because it is limited to your website and to YouTube, it is safe even if someone sees it.</p>
-      </section>
+        <p className="adm-sub">The key stays in this browser only. Because it is limited to your website and to YouTube, it is safe even if someone sees it.</p>
+      </Panel>
     );
   }
 
   return (
-    <div className="stack">
-      <section className="card stack">
-        <div className="row" style={{ justifyContent: 'space-between', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-          <h3 className="card-title" style={{ margin: 0 }}>Newest videos on {active.length} channel{active.length === 1 ? '' : 's'}</h3>
-          <Button variant="primary" icon={RefreshCw} disabled={loading} onClick={run}>{loading ? 'Checking…' : 'Check YouTube now'}</Button>
-        </div>
-        {results && <p className="small muted">Checked at {checkedAt}. {rows.length ? `${rows.length} not in the app yet.` : 'Everything new is already in the app.'}</p>}
-        {!results && !loading && <p className="small muted">Press the button to see which new videos are not in the app yet. Videos that mention Unstable SMP are ticked for you.</p>}
-        <p className="small"><button type="button" className="adm-chip x" onClick={() => { setKey(''); setKeyState(''); setResults(null); }}>Change API key</button></p>
-      </section>
+    <>
+      <Panel
+        icon={Youtube}
+        title={`Newest videos on ${active.length} channel${active.length === 1 ? '' : 's'}`}
+        sub={results ? `Checked at ${checkedAt}. ${rows.length ? `${rows.length} not in the app yet.` : 'Everything new is already in the app.'}` : 'Press the button to see which new videos are not in the app yet. Videos that mention Unstable SMP are ticked for you.'}
+        actions={(
+          <>
+            <Button size="sm" onClick={() => { setKey(''); setKeyState(''); setResults(null); }}>Change API key</Button>
+            <Button variant="primary" icon={RefreshCw} disabled={loading} onClick={run}>{loading ? 'Checking…' : 'Check YouTube now'}</Button>
+          </>
+        )}
+      >
+        {loading && <div style={{ display: 'grid', gap: 10 }}><div className="adm-skel" style={{ width: '60%' }} /><div className="adm-skel" style={{ width: '85%' }} /><div className="adm-skel" style={{ width: '45%' }} /></div>}
+      </Panel>
 
-      <section className="card stack">
-        <h3 className="card-title" style={{ margin: 0 }}>Channels to check</h3>
-        <p className="small muted">Tick the channels you want. Add any other YouTube channel with its link or @handle.</p>
-        {channels.map((c) => (
-          <div key={c.id} className="adm-row" style={{ paddingTop: 8 }}>
-            <label style={{ display: 'flex', gap: 8, alignItems: 'center', flex: '1 1 200px' }}>
-              <input type="checkbox" checked={!prefs.off.includes(c.id)} onChange={() => toggleChannel(c.id)} />
-              <span><strong>{c.name}</strong> <span className="small muted">{c.handle}</span></span>
-            </label>
-            {c.extra && (
-              <>
-                <select style={{ ...field, width: 'auto' }} value={c.creatorId} onChange={(e) => fileUnder(c.id, e.target.value)} aria-label={`Creator for ${c.name}`}>
-                  {lists.creators.map((cr) => <option key={cr.id} value={cr.id}>File under {cr.name}</option>)}
-                </select>
-                <Button size="sm" onClick={() => removeChannel(c.id)}>Remove</Button>
-              </>
-            )}
-          </div>
-        ))}
-        <div className="row" style={{ gap: 8, flexWrap: 'wrap' }}>
-          <input style={{ ...field, flex: '1 1 220px', width: 'auto' }} placeholder="@handle or channel link" value={addInput} onChange={(e) => setAddInput(e.target.value)} />
+      <Panel icon={Radio} title="Channels to check" sub="Switch on the channels you want. Add any other YouTube channel with its link or @handle.">
+        <div className="adm-list">
+          {channels.map((c) => (
+            <div key={c.id} className="adm-item">
+              <Toggle checked={!prefs.off.includes(c.id)} onChange={() => toggleChannel(c.id)} label="" />
+              <div className="t"><b>{c.name}</b><span>{c.handle || (c.extra ? 'added by you' : '')}</span></div>
+              {c.extra && (
+                <>
+                  <select style={{ ...field, width: 'auto', maxWidth: 200 }} value={c.creatorId} onChange={(e) => fileUnder(c.id, e.target.value)} aria-label={`Creator for ${c.name}`}>
+                    {lists.creators.map((cr) => <option key={cr.id} value={cr.id}>File under {cr.name}</option>)}
+                  </select>
+                  <Button size="sm" onClick={() => removeChannel(c.id)}>Remove</Button>
+                </>
+              )}
+            </div>
+          ))}
+        </div>
+        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+          <input style={{ ...field, flex: '1 1 220px', width: 'auto', padding: '11px 14px', borderRadius: 12 }} placeholder="@handle or channel link" value={addInput} onChange={(e) => setAddInput(e.target.value)} />
           <select style={{ ...field, width: 'auto' }} value={addCreator} onChange={(e) => setAddCreator(e.target.value)} aria-label="Creator to file its videos under">
             {lists.creators.map((cr) => <option key={cr.id} value={cr.id}>File under {cr.name}</option>)}
           </select>
           <Button icon={Plus} disabled={adding || !addInput.trim()} onClick={addChannel}>{adding ? 'Looking…' : 'Add channel'}</Button>
         </div>
-      </section>
+      </Panel>
 
+      {results && !rows.length && <Panel><Empty icon={Youtube} title="You are up to date">Every video found on these channels is already in the app.</Empty></Panel>}
       {rows.length > 0 && (
-        <section className="card stack">
-          <div className="row" style={{ gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
-            <Button variant="primary" icon={Plus} disabled={busy || !picked.size} onClick={addPicked}>Add {picked.size || ''} selected to the app</Button>
-            <Button size="sm" onClick={() => setPicked(new Set(rows.map((r) => r.id)))}>Select all</Button>
-            <Button size="sm" onClick={() => setPicked(new Set())}>Select none</Button>
-          </div>
-          {rows.map((r) => (
-            <div key={r.id} className="adm-row">
-              <input type="checkbox" aria-label={`Select ${r.title}`} checked={picked.has(r.id)} onChange={() => toggle(r.id)} />
-              <img src={`https://i.ytimg.com/vi/${r.id}/mqdefault.jpg`} alt="" width="112" height="63" loading="lazy" style={{ borderRadius: 6, objectFit: 'cover' }} />
-              <div style={{ flex: '1 1 220px', minWidth: 0 }}>
-                <div style={{ fontWeight: 600 }}>{r.title}</div>
-                <div className="small muted">{creatorName(r.creatorId)}{r.channelName && r.channelName !== creatorName(r.creatorId) ? ` (${r.channelName})` : ''} · {r.uploadDate}{r.duration ? ` · ${r.duration}` : ''} · <a href={getWatchUrl(r.id)} target="_blank" rel="noreferrer noopener">open on YouTube</a></div>
-                <span className={`adm-chip${r.likely ? ' x' : ''}`}>{r.likely ? 'mentions Unstable SMP' : 'not sure it is Unstable'}</span>
+        <Panel
+          title={`New videos · ${rows.length}`}
+          actions={(
+            <>
+              <Button size="sm" onClick={() => setPicked(new Set(rows.map((r) => r.id)))}>Select all</Button>
+              <Button size="sm" onClick={() => setPicked(new Set())}>Select none</Button>
+              <Button variant="primary" icon={Plus} disabled={busy || !picked.size} onClick={addPicked}>Add {picked.size || ''} selected</Button>
+            </>
+          )}
+        >
+          <div className="adm-list">
+            {rows.map((r) => (
+              <div key={r.id} className={`adm-item${picked.has(r.id) ? ' sel' : ''}`}>
+                <input type="checkbox" aria-label={`Select ${r.title}`} checked={picked.has(r.id)} onChange={() => toggle(r.id)} />
+                <img className="adm-vthumb" src={`https://i.ytimg.com/vi/${r.id}/mqdefault.jpg`} alt="" loading="lazy" />
+                <div className="t" style={{ whiteSpace: 'normal' }}>
+                  <b style={{ whiteSpace: 'normal' }}>{r.title}</b>
+                  <span style={{ whiteSpace: 'normal' }}>{creatorName(r.creatorId)}{r.channelName && r.channelName !== creatorName(r.creatorId) ? ` (${r.channelName})` : ''} · {r.uploadDate}{r.duration ? ` · ${r.duration}` : ''}</span>
+                  <span className={`adm-chip${r.likely ? ' green' : ' warn'}`} style={{ marginTop: 6 }}>{r.likely ? 'mentions Unstable SMP' : 'not sure it is Unstable'}</span>
+                </div>
+                <a className="btn btn-outline btn-sm" href={getWatchUrl(r.id)} target="_blank" rel="noreferrer noopener" aria-label="Open on YouTube"><ExternalLink size={15} /></a>
               </div>
-            </div>
-          ))}
-        </section>
+            ))}
+          </div>
+        </Panel>
       )}
-    </div>
+    </>
   );
 }

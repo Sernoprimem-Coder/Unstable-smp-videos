@@ -1,25 +1,39 @@
-import { useMemo, useState } from 'react';
-import { Pencil, Plus, Trash2, Undo2 } from 'lucide-react';
+import { useEffect, useMemo, useState } from 'react';
+import { Copy, Inbox, Pencil, Plus, Search, Trash2, Undo2 } from 'lucide-react';
 import Button from '../components/common/Button';
-import SearchInput from '../components/common/SearchInput';
 import AdminRecordEditor from './AdminRecordEditor';
-import { Modal } from './adminUi';
-import { SCHEMAS, labelOf } from './adminSchema';
+import { Avatar, Empty, Modal, Panel } from './adminUi';
+import { SCHEMAS, imageOf, labelOf } from './adminSchema';
 import { BASE_DATA } from '../services/archiveService';
-import { deleteRecord, restoreRecord, saveRecord } from './adminOps';
+import { deleteRecord, restoreRecord, saveRecord, slug, uniqueId } from './adminOps';
 
 // List + add / edit / remove for any kind of data except videos (those have their own screen).
-export default function AdminCollection({ name, ov, lists, baseIds, commit, busy }) {
+export default function AdminCollection({ name, ov, lists, baseIds, commit, busy, openId, onOpened }) {
   const schema = SCHEMAS[name];
   const [q, setQ] = useState('');
+  const [filter, setFilter] = useState('all');
   const [editing, setEditing] = useState(null);     // { rec, isNew }
   const [showRemoved, setShowRemoved] = useState(false);
   const [limit, setLimit] = useState(40);
   const col = ov.c[name];
+  const isMine = (r) => col.added.some((a) => a.id === r.id);
+  const isEdited = (r) => !!col.edited[r.id];
+
+  useEffect(() => {
+    if (!openId) return;
+    const rec = lists[name].find((r) => r.id === openId);
+    if (rec) setEditing({ rec, isNew: false });
+    onOpened?.();
+  }, [openId]); // eslint-disable-line react-hooks/exhaustive-deps
+
   const rows = useMemo(() => {
     const n = q.trim().toLowerCase();
-    return lists[name].filter((r) => !n || `${labelOf(name, r)} ${r.id}`.toLowerCase().includes(n));
-  }, [lists, name, q]);
+    return lists[name].filter((r) => {
+      if (filter === 'mine' && !col.added.some((a) => a.id === r.id)) return false;
+      if (filter === 'edited' && !col.edited[r.id]) return false;
+      return !n || `${labelOf(name, r)} ${r.id}`.toLowerCase().includes(n);
+    });
+  }, [lists, name, q, filter, col]);
 
   const usedBy = (id) => (name === 'arcs' ? lists.videos.filter((v) => (v.arcIds || []).includes(id)).length : 0);
   const onSave = async (rec) => {
@@ -35,31 +49,64 @@ export default function AdminCollection({ name, ov, lists, baseIds, commit, busy
     await commit(next, 'Removed. It is gone from the app now.');
   };
   const startNew = () => setEditing({ rec: schema.blank(), isNew: true });
+  const duplicate = (r) => {
+    const copy = JSON.parse(JSON.stringify(r));
+    const key = schema.title;
+    if (copy[key]) copy[key] = `${copy[key]} (copy)`;
+    copy.id = uniqueId(slug(copy[key] || r.id), new Set(lists[name].map((x) => x.id)));
+    delete copy.autoAdded;
+    setEditing({ rec: copy, isNew: true });
+  };
+
+  const mineCount = col.added.length;
+  const editedCount = Object.keys(col.edited).length;
+  const hasImage = ['characters', 'creators', 'maps'].includes(name);
 
   return (
-    <section className="card stack">
-      <div className="row" style={{ justifyContent: 'space-between', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-        <h3 className="card-title" style={{ margin: 0 }}>{schema.label} <span className="muted small">({lists[name].length})</span></h3>
-        <div className="row" style={{ gap: 8 }}>
+    <Panel
+      title={`${schema.label} · ${lists[name].length}`}
+      actions={(
+        <>
           {col.removed.length > 0 && <Button size="sm" icon={Undo2} onClick={() => setShowRemoved(true)}>Removed ({col.removed.length})</Button>}
           <Button variant="primary" icon={Plus} onClick={startNew}>New {schema.single}</Button>
-        </div>
+        </>
+      )}
+    >
+      <div className="adm-search">
+        <Search size={17} aria-hidden="true" />
+        <input className="adm-input" value={q} onChange={(e) => setQ(e.target.value)} placeholder={`Search ${schema.label.toLowerCase()}…`} aria-label={`Search ${schema.label}`} />
       </div>
-      <SearchInput value={q} onChange={setQ} placeholder={`Search ${schema.label.toLowerCase()}`} />
-      <div>
-        {rows.slice(0, limit).map((r) => (
-          <div key={r.id} className="adm-row">
-            <div style={{ flex: '1 1 220px', minWidth: 0 }}>
-              <div style={{ fontWeight: 600 }}>{labelOf(name, r)}</div>
-              <div className="small muted">{schema.sub(r, lists)}{col.edited[r.id] ? ' · edited' : ''}{col.added.some((a) => a.id === r.id) ? ' · added by you' : ''}</div>
+      <div className="adm-chips">
+        <button type="button" className={`adm-pill${filter === 'all' ? ' on' : ''}`} onClick={() => setFilter('all')}>All</button>
+        <button type="button" className={`adm-pill${filter === 'mine' ? ' on' : ''}`} onClick={() => setFilter('mine')}>Added by me ({mineCount})</button>
+        <button type="button" className={`adm-pill${filter === 'edited' ? ' on' : ''}`} onClick={() => setFilter('edited')}>Edited by me ({editedCount})</button>
+      </div>
+
+      {rows.length > 0 && (
+        <div className="adm-list">
+          {rows.slice(0, limit).map((r) => (
+            <div key={r.id} className="adm-item">
+              {hasImage && <Avatar src={imageOf(name, r)} label={labelOf(name, r)} />}
+              <div className="t">
+                <b>{labelOf(name, r)}</b>
+                <span>{schema.sub(r, lists) || r.id}</span>
+              </div>
+              {isMine(r) && <span className="adm-chip gold">added by you</span>}
+              {isEdited(r) && <span className="adm-chip gold">edited</span>}
+              <Button size="sm" icon={Pencil} disabled={busy} onClick={() => setEditing({ rec: r, isNew: false })} aria-label={`Edit ${labelOf(name, r)}`}>Edit</Button>
+              <Button size="sm" icon={Copy} disabled={busy} onClick={() => duplicate(r)} aria-label="Duplicate" title="Duplicate" />
+              <Button size="sm" icon={Trash2} disabled={busy} onClick={() => remove(r)} aria-label="Remove" title="Remove" />
             </div>
-            <Button size="sm" icon={Pencil} disabled={busy} onClick={() => setEditing({ rec: r, isNew: false })}>Edit</Button>
-            <Button size="sm" icon={Trash2} disabled={busy} onClick={() => remove(r)}>Remove</Button>
-          </div>
-        ))}
-        {!rows.length && <p className="muted small">Nothing found.</p>}
-        {rows.length > limit && <div style={{ paddingTop: 10 }}><Button onClick={() => setLimit(limit + 40)}>Show more ({rows.length - limit} left)</Button></div>}
-      </div>
+          ))}
+        </div>
+      )}
+      {!rows.length && (
+        <Empty icon={Inbox} title={lists[name].length ? 'Nothing found' : `No ${schema.label.toLowerCase()} yet`}>
+          {lists[name].length ? 'Try other words or another filter.' : `Press “New ${schema.single}” to add the first one.`}
+        </Empty>
+      )}
+      {rows.length > limit && <div><Button onClick={() => setLimit(limit + 40)}>Show more ({rows.length - limit} left)</Button></div>}
+
       {editing && <AdminRecordEditor name={name} schema={schema} initial={editing.rec} isNew={editing.isNew} lists={lists} busy={busy} onSave={onSave} onClose={() => setEditing(null)} />}
       {showRemoved && (
         <Modal title={`Removed ${schema.label.toLowerCase()}`} onClose={() => setShowRemoved(false)}>
@@ -72,9 +119,9 @@ export default function AdminCollection({ name, ov, lists, baseIds, commit, busy
               </div>
             );
           })}
-          {!col.removed.length && <p className="muted small">Nothing removed.</p>}
+          {!col.removed.length && <Empty icon={Inbox} title="Nothing removed" />}
         </Modal>
       )}
-    </section>
+    </Panel>
   );
 }
