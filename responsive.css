@@ -1,0 +1,93 @@
+@media (min-width: 560px) {
+  .video-grid:not(.is-list) { grid-template-columns: repeat(2, 1fr); }
+  .card-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 900px) {
+  .video-grid:not(.is-list) { grid-template-columns: repeat(3, 1fr); }
+  .card-grid { grid-template-columns: repeat(3, 1fr); }
+  .split { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+}
+@media (min-width: 1280px) {
+  .video-grid:not(.is-list) { grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 559px) {
+  .video-grid.is-list .video-card { grid-template-columns: 120px 1fr; }
+  .hide-mobile { display: none !important; }
+}
+@media (max-width: 767px) {
+  .header { gap: var(--space-3); }
+  .header .brand-name { display: none; }
+  .header-search { max-width: none; }
+  .hero-icon { width: 64px; height: 64px; border-radius: 16px; }
+  .modal-panel { padding-bottom: calc(var(--space-4) + env(safe-area-inset-bottom)); }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+  .page-header h1 { font-size: clamp(1.9rem, 4.2vw, 2.4rem); }
+}
+@media (min-width: 1600px) { .page { max-width: 1560px; } }
+@media (display-mode: standalone) { .main { padding-bottom: calc(var(--bottom-nav-h) + var(--space-5)); } }
+@media (display-mode: standalone) and (min-width: 768px) { .main { padding-bottom: var(--space-6); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
+
+/* ---- mobile polish: new-video banner, video meta pills, action buttons ---- */
+@media (max-width: 559px) {
+  .app-body .new-video-banner { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 6px 10px; padding: var(--space-3) var(--page-pad); }
+  .app-body .new-video-banner > svg { grid-column: 1; grid-row: 1; }
+  .app-body .new-video-banner > strong { grid-column: 2; grid-row: 1; font-size: 0.92rem; }
+  .app-body .new-video-banner .nvb-close { grid-column: 3; grid-row: 1; margin: 0; justify-self: end; margin-inline-end: -8px; }
+  .app-body .new-video-banner .nvb-title { grid-column: 1 / -1; grid-row: 2; font-size: 0.98rem; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .app-body .new-video-banner .nvb-creator { grid-column: 1 / 3; grid-row: 3; }
+  .app-body .new-video-banner .btn { grid-column: 3; grid-row: 3; justify-self: end; }
+
+  .video-meta { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2); }
+  .video-meta .meta-creator { min-width: 0; }
+  .video-meta .meta-pill { justify-content: center; padding: 0 12px; }
+  .video-meta .meta-pill:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
+  .video-actions { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2); }
+  .video-actions .btn { width: 100%; min-height: 48px; padding: 0 var(--space-2); font-size: 0.88rem; white-space: normal; text-align: center; }
+  .video-actions .btn:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+
+/* ---- mobile home hero ---- */
+.hero-meta .hero-stat + .hero-stat::before { content: "\00b7"; margin: 0 8px; }
+@media (max-width: 559px) {
+  .hero { padding: var(--space-4); }
+  .hero-top { flex-wrap: nowrap; gap: var(--space-3); margin-bottom: var(--space-3); }
+  .hero-top .hero-icon { flex: none; }
+  .hero-top .eyebrow { font-size: 0.68rem; line-height: 1.5; letter-spacing: 0.14em; }
+  .hero-copy { font-size: 0.95rem; line-height: 1.6; }
+  .hero > .row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2); }
+  .hero > .row > .btn { width: 100%; min-height: 48px; padding: 0 var(--space-2); }
+  .hero > .row > :first-child { grid-column: 1 / -1; min-height: 52px; font-size: 1rem; }
+  .hero > .row > :last-child:nth-child(even) { grid-column: 1 / -1; }
+  .hero > .hero-meta { display: grid; gap: 4px; padding-top: var(--space-3); border-top: 1px solid var(--border); }
+  .hero-meta .hero-stat + .hero-stat::before { content: none; }
+}
+
+/* ---- creator page banner (YouTube-style: banner behind the avatar) ---- */
+.creator-title { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; min-width: 0; }
+.creator-banner { position: relative; height: clamp(110px, 21vw, 260px); border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-strong); background: var(--elevated); }
+.creator-banner img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+.creator-banner::after { content: ""; position: absolute; inset: auto 0 0 0; height: 45%; background: linear-gradient(180deg, transparent, rgba(9, 8, 15, 0.5)); pointer-events: none; }
+.creator-head.has-banner { flex-wrap: nowrap; align-items: flex-start; gap: var(--space-4); padding: 0 var(--space-4); }
+.creator-head.has-banner .avatar { margin-top: -48px; width: 96px; height: 96px; font-size: 40px; border: 0; box-shadow: 0 0 0 4px var(--bg), 0 0 0 5.5px var(--gold), 0 10px 28px rgba(0, 0, 0, 0.55); position: relative; z-index: 2; }
+.creator-head.has-banner .creator-title { padding-top: var(--space-2); }
+.creator-head.has-banner h1 { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 559px) {
+  .creator-banner { height: auto; aspect-ratio: 4 / 1; }
+  .creator-head.has-banner { gap: var(--space-3); padding: 0 var(--space-2); }
+  .creator-head.has-banner .avatar { margin-top: -34px; width: 76px; height: 76px; font-size: 32px; }
+  .creator-head.has-banner .creator-title { display: grid; gap: 6px; justify-items: start; padding-top: 6px; }
+  .creator-head.has-banner h1 { font-size: 1.6rem; }
+}
+
+/* ---- sidebar header: logo + name + toggle must never overlap ---- */
+.sidebar-top .sidebar-brand { gap: 10px; min-width: 0; overflow: hidden; }
+.sidebar-top .sidebar-brand img { flex: none; }
+.sidebar-top .sidebar-brand .nav-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sidebar-top .sidebar-toggle { flex: none; }
+@media (min-width: 1200px) {
+  .sidebar-top .sidebar-brand { padding: 0 var(--space-3); font-size: 0.98rem; }
+  .sidebar-top { padding-right: var(--space-3); gap: var(--space-2); }
+}

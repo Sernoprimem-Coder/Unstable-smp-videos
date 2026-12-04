@@ -5,5 +5,5 @@
 [build.environment]
   NODE_VERSION = "20"
   # The Firebase web API key is public by design (it ships in every Firebase web app). Tell Netlify's scanner it is not a secret.
-  SECRETS_SCAN_SMART_DETECTION_OMIT_VALUES = "AIzaSyDrIHvzKTELt3f5AuCfV37XjUZK3-tGvzw"
+  SECRETS_SCAN_SMART_DETECTION_OMIT_VALUES = "AIzaSyDrIHvzKTELt3f5AuCfV37XjUZK3-tGvzw,AIzaSyDNUjIFjFvzh7-fuUweOo42KJWX1D8cDLM"
   SECRETS_SCAN_OMIT_PATHS = "node_modules/**"

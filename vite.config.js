@@ -40,7 +40,7 @@ function serviceWorkerPlugin() {
         if (e.isDirectory()) walk(p); else files.push(path.relative(outDir, p).split(path.sep).join('/'));
       });
       walk(path.resolve(outDir));
-      const precache = files.filter((f) => f !== 'sw.js' && f !== 'latest.json' && !/\.map$/.test(f) && !/icons\/(icon-48|favicon-32)|og-image/.test(f));
+      const precache = files.filter((f) => f !== 'sw.js' && f !== 'latest.json' && f !== 'comments-config.json' && !/\.map$/.test(f) && !/icons\/(icon-48|favicon-32)|og-image/.test(f));
       const build = Date.now().toString(36);
       const src = fs.readFileSync(sw, 'utf8')
         .replace("'__BUILD_ID__'", JSON.stringify(build))

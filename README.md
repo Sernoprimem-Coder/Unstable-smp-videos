@@ -77,3 +77,8 @@ Key = moment id (from `moments.json`), then the video's episode id (its `episode
 { "m048": { "E051": "3:23-3:44" } }
 ```
 The range shows next to the moment, and clicking it opens the video at the start time.
+
+## Video comments
+Comments come live from the YouTube Data API. Put your key in `comments-config.json` (`public/` before building, or directly in `dist/` before uploading):
+`{ "apiKey": "YOUR_KEY" }`
+Create the key in Google Cloud with **YouTube Data API v3** enabled, restricted to that API and to the website `https://unstable-archive.netlify.app/*`. The key is public in the browser, so keep both restrictions.
