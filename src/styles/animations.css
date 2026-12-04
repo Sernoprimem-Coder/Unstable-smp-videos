@@ -134,7 +134,10 @@
 .meta-creator:hover .avatar { transform: scale(1.08) rotate(-4deg); }
 .verified-tick { flex: none; color: var(--gold-bright); }
 .meta-pill { box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 18px; border: 1px solid var(--border); border-radius: 999px; background: var(--card); color: var(--text-2); font-size: 0.92rem; font-variant-numeric: tabular-nums; }
-.meta-pill svg { color: var(--gold); }
+.meta-pill svg { color: var(--gold); flex: none; }
+button.meta-views { cursor: pointer; justify-content: center; transition: border-color 0.2s; }
+button.meta-views:hover { border-color: var(--gold); }
+.video-meta > :nth-child(4) { animation-delay: 0.24s; }
 [dir="rtl"] .meta-creator { padding: 0 8px 0 18px; }
 
 /* ---------- collapsible sidebar (desktop) ---------- */

@@ -40,9 +40,9 @@
   .app-body .new-video-banner .btn { grid-column: 3; grid-row: 3; justify-self: end; }
 
   .video-meta { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2); }
-  .video-meta .meta-creator { grid-column: 1 / -1; }
+  .video-meta .meta-creator { min-width: 0; }
   .video-meta .meta-pill { justify-content: center; padding: 0 12px; }
-  .video-meta .meta-pill:last-child:nth-child(even) { grid-column: 1 / -1; }
+  .video-meta .meta-pill:last-child:nth-child(odd) { grid-column: 1 / -1; }
 
   .video-actions { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2); }
   .video-actions .btn { width: 100%; min-height: 48px; padding: 0 var(--space-2); font-size: 0.88rem; white-space: normal; text-align: center; }
