@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { BadgeCheck, CalendarDays, Check, Clock, ExternalLink, Heart, PictureInPicture2 } from 'lucide-react';
 import CreatorAvatar from '../creators/CreatorAvatar';
+import VideoViews from './VideoViews';
 import Button from '../common/Button';
 import useArchive from '../../hooks/useArchive';
 import useFavorites from '../../hooks/useFavorites';
@@ -33,6 +34,7 @@ export default function VideoDetails({ video }) {
           <span>{creatorName(archive, video.creatorId)}</span>
           {creator.verified && <BadgeCheck size={16} className="verified-tick" aria-label={t('Verified channel')} />}
         </Link>
+        <VideoViews videoId={video.id} />
         <span className="meta-pill"><CalendarDays size={14} aria-hidden="true" />{formatDate(video.uploadDate)}</span>
         {video.duration && <span className="meta-pill"><Clock size={14} aria-hidden="true" />{formatDuration(video.duration)}</span>}
       </div>
