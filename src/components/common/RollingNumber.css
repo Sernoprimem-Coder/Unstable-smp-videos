@@ -1,0 +1,5 @@
+.roll { display: inline-flex; line-height: 1.4em; height: 1.4em; overflow: hidden; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.roll-digit { display: inline-block; height: 1.4em; }
+.roll-strip { display: flex; flex-direction: column; transition: transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.roll-strip > span { height: 1.4em; text-align: center; }
+@media (prefers-reduced-motion: reduce) { .roll-strip { transition: none; } }
