@@ -143,7 +143,7 @@ self.addEventListener('fetch', (event) => {
 
   if (url.origin === self.location.origin) {
     if (!url.href.startsWith(scope)) return;
-    if (url.pathname.endsWith('/latest.json')) { event.respondWith(fetch(req, { cache: 'no-store' }).catch(() => Response.error())); return; }
+    if (url.pathname.endsWith('/latest.json') || url.pathname.endsWith('/comments-config.json')) { event.respondWith(fetch(req, { cache: 'no-store' }).catch(() => Response.error())); return; }
     event.respondWith((async () => {
       const hit = await caches.match(req, MATCH);
       if (hit) return hit;
@@ -156,7 +156,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  if (req.destination === 'image') {
+  if (req.destination === 'image' && !url.hostname.endsWith('ggpht.com')) { // comment avatars would push thumbnails out
     event.respondWith((async () => {
       const cache = await caches.open(IMAGES);
       const hit = await cache.match(req);
