@@ -15,6 +15,7 @@ import { ROUTES } from '../config/routes';
 import T from '../components/common/T';
 import VideoNotes from '../components/videos/VideoNotes';
 import BestMoments from '../components/videos/BestMoments';
+import VideoComments from '../components/videos/VideoComments';
 import useMiniPlayer from '../hooks/useMiniPlayer';
 
 export default function VideoPage() {
@@ -32,6 +33,7 @@ export default function VideoPage() {
           ? <div className="player"><div className="mini-hint"><p><T>Playing in the mini player.</T></p><Button onClick={mini.closeMini}><T>Bring it back here</T></Button></div></div>
           : <VideoPlayer key={`${video.id}-${state?.start ?? ''}`} video={video} autoplay={!!state?.autoplay} start={state?.start ?? null} />}
         <VideoDetails video={video} />
+        <VideoComments video={video} />
       </div>
       <StoryLine video={video} />
       <div className="section"><VideoSummary video={video} /></div>
