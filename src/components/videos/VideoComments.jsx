@@ -48,6 +48,14 @@ const identities = new WeakMap();
 const identityOf = (archive) => { if (!identities.has(archive)) identities.set(archive, buildIdentity(archive)); return identities.get(archive); };
 
 
+// The video creator gets the channel picture used across the app; everyone else gets their YouTube picture.
+function Avatar({ c, creator, size = 40 }) {
+  const [broken, setBroken] = useState(false);
+  if (c.isOwner && creator) return <CreatorAvatar creator={creator} size={size} className="yt-creator-icon" />;
+  if (broken || !c.icon) return <span className="yt-avatar" aria-hidden="true">{c.name.replace('@', '').charAt(0).toUpperCase()}</span>;
+  return <img className="yt-avatar" src={c.icon} alt="" width="40" height="40" loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setBroken(true)} />;
+}
+
 const Comment = memo(function Comment({ c, videoId, creator, reply = false }) {
   const t = useT();
   const { language } = useSettings();
