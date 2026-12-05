@@ -35,18 +35,41 @@ DEPTH = "12" if os.environ.get("QUICK") else "100"
 
 
 def scan(handle):
-    found, errors = {}, {}
+    found, errors, channel_id = {}, {}, ""
     for tab in ("videos", "streams"):
         try:
             data = json.loads(ytdlp(["--dump-single-json", "--flat-playlist", "--playlist-end", DEPTH,
                                      f"https://www.youtube.com/{handle}/{tab}"], 240))
+            cid = data.get("channel_id") or data.get("uploader_id") or ""
+            if re.fullmatch(r"UC[\w-]{22}", cid or ""):
+                channel_id = cid
             for e in data.get("entries") or []:
                 vid = (e or {}).get("id")
                 if vid and len(vid) == 11:
                     found[vid] = e
         except Exception as err:  # noqa: BLE001
             errors[tab] = str(err).replace("\n", " ")[:200]
-    return found, errors
+    return found, errors, channel_id
+
+
+def rss_details(channel_id):
+    """Title, date and description of a channel's newest videos from its public RSS feed. YouTube's bot check does not block
+    this, so it is the fallback when yt-dlp cannot open a video page. No duration there (filled in later from the timeline)."""
+    import xml.etree.ElementTree as ET
+    ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
+    req = urllib.request.Request(f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}",
+                                 headers={"User-Agent": "Mozilla/5.0 (unstable-archive-updater)"})
+    out = {}
+    with urllib.request.urlopen(req, timeout=30) as r:
+        root = ET.fromstring(r.read())
+    for e in root.findall("a:entry", ns):
+        vid = (e.findtext("yt:videoId", "", ns) or "").strip()
+        pub = (e.findtext("a:published", "", ns) or "")[:10].replace("-", "")
+        if vid and len(pub) == 8:
+            out[vid] = {"id": vid, "title": (e.findtext("a:title", "", ns) or "").strip(),
+                        "description": e.findtext("m:group/m:description", "", ns) or "",
+                        "upload_date": pub, "tags": [], "from_rss": True}
+    return out
 
 
 def details(ids):
@@ -259,12 +282,25 @@ def main():
         if not handle:
             print(f"Skipping {c['id']}: no handle")
             continue
-        found, errors = scan(handle)
+        found, errors, channel_id = scan(handle)
+        channel_id = c.get("channelId") or channel_id
         if errors:
             problems.append(f"{c['id']}: {errors}")
         now = time.time()
         new_ids = [v for v in found if v not in known and now - cache["seen"].get(v, 0) > RECHECK]
         meta = details(new_ids)
+        missing = [v for v in new_ids if v not in meta]
+        if missing and channel_id:
+            try:
+                feed = rss_details(channel_id)
+                for v in missing:
+                    if v in feed:
+                        meta[v] = feed[v]
+                        print(f"  ~ {v}: YouTube blocked its page, using the channel's RSS feed instead")
+            except Exception as err:  # noqa: BLE001
+                print(f"warning: RSS feed for {c['id']} failed: {str(err)[:150]}")
+        elif missing:
+            print(f"warning: {c['id']}: no channel id, so the RSS fallback could not run")
         for vid in new_ids:
             m = meta.get(vid)
             if not m:
