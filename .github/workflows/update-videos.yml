@@ -4,6 +4,10 @@ on:
     # Every 5 minutes (the shortest GitHub allows). GitHub may delay scheduled runs by a few minutes when it is busy.
     - cron: "*/5 * * * *"
   workflow_dispatch:
+    inputs:
+      quick:
+        description: Only check the newest uploads
+        default: "false"
 permissions:
   contents: write
   actions: write
@@ -14,8 +18,8 @@ jobs:
   update:
     runs-on: ubuntu-latest
     env:
-      # The schedule only checks each channel's newest uploads (fast). "Run workflow" does a deep scan.
-      QUICK: ${{ github.event_name == 'schedule' && '1' || '' }}
+      # The schedule and the Cloudflare timer only check each channel's newest uploads (fast). "Run workflow" does a deep scan.
+      QUICK: ${{ (github.event_name == 'schedule' || inputs.quick == 'true') && '1' || '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
