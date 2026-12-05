@@ -14,6 +14,8 @@ import useSettings from '../../hooks/useSettings';
 import useLocalStorage from '../../hooks/useLocalStorage';
 import { APP_CONFIG } from '../../app/AppConfig';
 import useNewVideoNotifications from '../../hooks/useNewVideoNotifications';
+import useArchive from '../../hooks/useArchive';
+import { loadSeen } from '../../utils/newVideos';
 
 const isTyping = (el) => !!el && (el.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(el.tagName));
 
@@ -21,6 +23,8 @@ export default function AppLayout({ children }) {
   const { pathname } = useLocation();
   const { language } = useSettings();
   useNewVideoNotifications(); // keeps checking for new uploads while the app is open (when notifications are on)
+  const { videos } = useArchive();
+  useEffect(() => { loadSeen(videos); }, [videos]); // remembers what is new for the creator and arc badges
   // Desktop sidebar can be closed and reopened (remembered on this device). Phones use the bottom bar instead.
   const [sidebarOpen, setSidebarOpen] = useLocalStorage(APP_CONFIG.storageKeys.sidebarOpen, true);
   const toggleSidebar = useCallback(() => setSidebarOpen((open) => !open), [setSidebarOpen]);

@@ -25,13 +25,39 @@ function sdk() {
 
 const docUrl = (token) => `https://firestore.googleapis.com/v1/projects/${CFG.projectId}/databases/(default)/documents/tokens/${encodeURIComponent(token)}?key=${CFG.apiKey}`;
 
+// The creators this device wants to hear about. null = all of them.
+export function chosenCreators() {
+  try {
+    const list = JSON.parse(localStorage.getItem(APP_CONFIG.storageKeys.notifyCreators) || 'null');
+    return Array.isArray(list) && list.length ? list : null;
+  } catch { return null; }
+}
+
+// The PATCH replaces the whole record, so leaving "creators" out means "all creators".
+function put(token, lang, creators) {
+  const fields = { lang: { stringValue: lang === 'ar' ? 'ar' : 'en' }, updatedAt: { timestampValue: new Date().toISOString() } };
+  if (creators) fields.creators = { arrayValue: { values: creators.map((id) => ({ stringValue: id })) } };
+  return fetch(docUrl(token), { method: 'PATCH', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ fields }) });
+}
+
+// Returns false when the database rules do not accept the creator choice yet (the device then gets every creator).
 async function save(token, lang) {
-  const res = await fetch(docUrl(token), {
-    method: 'PATCH',
-    headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ fields: { lang: { stringValue: lang === 'ar' ? 'ar' : 'en' }, updatedAt: { timestampValue: new Date().toISOString() } } }),
-  });
+  const creators = chosenCreators();
+  let res = await put(token, lang, creators);
+  let kept = true;
+  if (res.status === 403 && creators) { res = await put(token, lang, null); kept = false; }
   if (!res.ok) throw new Error(`could not save the device (${res.status})`);
+  return kept;
+}
+
+export async function saveCreatorChoice(list, lang) {
+  try {
+    if (list) localStorage.setItem(APP_CONFIG.storageKeys.notifyCreators, JSON.stringify(list));
+    else localStorage.removeItem(APP_CONFIG.storageKeys.notifyCreators);
+  } catch { /* storage blocked */ }
+  const token = await currentToken();
+  if (!token) throw new Error('no token');
+  return save(token, lang);
 }
 
 async function currentToken() {

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Check, ExternalLink, Film, LayoutGrid, Link2, List, Pencil, Plus, Search, Trash2, Undo2 } from 'lucide-react';
+import { Bell, Check, ExternalLink, Film, LayoutGrid, Link2, List, Pencil, Plus, Search, Trash2, Undo2 } from 'lucide-react';
 import Button from '../components/common/Button';
 import AdminRecordEditor from './AdminRecordEditor';
 import { Empty, Modal, Panel, field } from './adminUi';
@@ -80,6 +80,14 @@ export default function AdminVideos({ ov, lists, baseIds, commit, busy, setMsg, 
   const onSave = async (rec) => {
     const isNew = editing.isNew;
     if (await commit(saveRecord(ov, 'videos', rec, baseIds.videos), isNew ? 'Added. It is live now.' : 'Saved. It is live now.')) { setEditing(null); if (isNew) setLink(''); }
+  };
+
+  // Queued in the saved changes; the "Update videos" job on GitHub sends it on its next run.
+  const notifyAll = async (v) => {
+    if (!window.confirm(`Send a notification for "${v.title}" to everyone who turned notifications on?`)) return;
+    const recent = (ov.notify || []).filter((n) => Date.now() - n.at < 24 * 60 * 60 * 1000);
+    const request = { rid: `${v.id}-${Date.now()}`, id: v.id, title: v.title, creatorId: v.creatorId, creator: creatorName(v.creatorId), at: Date.now() };
+    await commit({ ...ov, notify: [...recent, request].slice(-20) }, 'Notification queued. It usually goes out within 5 to 10 minutes.', true);
   };
 
   const fromLink = async () => {
@@ -181,6 +189,7 @@ export default function AdminVideos({ ov, lists, baseIds, commit, busy, setMsg, 
                 <div className="adm-actions">
                   <Button size="sm" icon={Pencil} disabled={busy} onClick={() => setEditing({ isNew: false, rec: v })}>Edit</Button>
                   <Button size="sm" icon={Trash2} disabled={busy} onClick={() => removeOne(v)}>Remove</Button>
+                  <Button size="sm" icon={Bell} disabled={busy} onClick={() => notifyAll(v)}>Notify</Button>
                 </div>
               </div>
             </article>
@@ -197,6 +206,7 @@ export default function AdminVideos({ ov, lists, baseIds, commit, busy, setMsg, 
               <a className="btn btn-outline btn-sm" href={getWatchUrl(v.id)} target="_blank" rel="noreferrer noopener" aria-label="Open on YouTube"><ExternalLink size={15} /></a>
               <Button size="sm" icon={Pencil} disabled={busy} onClick={() => setEditing({ isNew: false, rec: v })}>Edit</Button>
               <Button size="sm" icon={Trash2} disabled={busy} onClick={() => removeOne(v)} aria-label="Remove" />
+              <Button size="sm" icon={Bell} disabled={busy} onClick={() => notifyAll(v)} aria-label="Send notification" />
             </div>
           ))}
         </div>

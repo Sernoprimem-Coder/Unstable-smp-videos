@@ -14,6 +14,7 @@ import useNewVideoNotifications from '../hooks/useNewVideoNotifications';
 import useDocumentTitle from '../hooks/useDocumentTitle';
 import { APP_CONFIG } from '../app/AppConfig';
 import T from '../components/common/T';
+import CreatorChoices from '../components/pwa/CreatorChoices';
 
 const BACKUP_KEYS = () => Object.values(APP_CONFIG.storageKeys);
 
@@ -119,6 +120,7 @@ export default function SettingsPage() {
                 {notif.on && <Button onClick={notif.test}>{t('Send a test notification')}</Button>}
                 {notif.on && <Button onClick={() => { notif.testLater(); setTestLater(true); setTimeout(() => setTestLater(false), 8000); }}>{t('Send a test in 1 minute')}</Button>}
               </div>
+              {notif.on && notif.push && <CreatorChoices />}
               {testLater && <p className="small gold" role="status">{t('A test notification will arrive in 1 minute. You can close the app now, but keep your browser open.')}</p>}
               <p className="small gold" role="status">{notif.on ? t('Notifications are on.') : t('Notifications are off.')}</p>
               <p className="muted small">{notif.push ? t('You get the notification even when the app is closed. On iPhone, install the app to your home screen first.') : t('The app checks for new videos whenever it is open, and in the background when your browser allows it (installed app on Android). On iPhone, install the app first.')}</p>

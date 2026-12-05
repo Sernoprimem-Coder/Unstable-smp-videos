@@ -19,9 +19,10 @@ import useSettings from '../../hooks/useSettings';
 import { getStats, getTitles } from '../../services/commentsService';
 import useVideoStats from '../../hooks/useVideoStats';
 import { getIdentity } from '../../utils/commenterIdentity';
+import { TIME_TOKEN, seekVideo, timeToSeconds, urlSeconds } from '../../utils/timestamps';
 import '../videos/VideoComments.css';
 
-const PART_RE = /(https?:\/\/[^\s<>"')]+|#[\p{L}\p{N}_]+|@[\p{L}\p{N}_.-]+)/gu;
+const PART_RE = new RegExp(`(https?://[^\\s<>"')]+|#[\\p{L}\\p{N}_]+|@[\\p{L}\\p{N}_.-]+|${TIME_TOKEN})`, 'gu');
 
 // One @mention: opens the creator or character page in the app, or the YouTube channel when the archive doesn't know it.
 function Mention({ text, who }) {
@@ -42,26 +43,32 @@ const YT_ID = /(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:[^\s#]*&)?v=|shorts\/|l
 const videoIdOf = (url) => url.match(YT_ID)?.[1] || '';
 
 // A linked YouTube video: a pill with the red icon and the video's title. Videos that are in the archive open inside the app.
-function VideoLink({ url, id, title, inApp }) {
+function VideoLink({ url, id, title, inApp, currentId, onTime }) {
+  const at = urlSeconds(url);
   const label = <><Youtube size={15} className="vd-yt-icon" aria-hidden="true" /><span>{title ? `• ${title}` : url.replace(/^https?:\/\/(www\.)?/, '')}</span></>;
+  if (at && id === currentId && onTime) return <button type="button" className="vd-yt" onClick={() => onTime(at)}>{label}</button>;
   return inApp
-    ? <Link to={ROUTES.video(id)} className="vd-yt">{label}</Link>
+    ? <Link to={ROUTES.video(id)} state={at ? { start: at, autoplay: true } : undefined} className="vd-yt">{label}</Link>
     : <a href={url} target="_blank" rel="noopener noreferrer" className="vd-yt">{label}</a>;
 }
 
 // Description text: links, hashtags and @mentions are blue and clickable, like YouTube.
-export function Rich({ text, identify, titles = {}, videos }) {
+export function Rich({ text, identify, titles = {}, videos, currentId, onTime }) {
   return text.split(PART_RE).map((part, i) => {
     if (i % 2 === 0) return part;
+    if (/^\d/.test(part)) {
+      const seconds = timeToSeconds(part);
+      return seconds == null || !onTime ? part : <button key={i} type="button" className="vd-time" dir="ltr" onClick={() => onTime(seconds)}>{part}</button>;
+    }
     if (part.startsWith('#')) return <span key={i} className="vd-tag">{part}</span>;
     if (part.startsWith('@')) return <Mention key={i} text={part} who={identify({ name: part.replace(/[.-]+$/, '') })} />;
     const id = videoIdOf(part);
-    if (id) return <VideoLink key={i} url={part} id={id} title={titles[id] || videos[id]?.title} inApp={!!videos[id]} />;
+    if (id) return <VideoLink key={i} url={part} id={id} title={titles[id] || videos[id]?.title} inApp={!!videos[id]} currentId={currentId} onTime={onTime} />;
     return <a key={i} href={part} target="_blank" rel="noopener noreferrer">{part}</a>;
   });
 }
 
-function Description({ text, views, date }) {
+function Description({ videoId, text, views, date }) {
   const t = useT();
   const { language } = useSettings();
   const archive = useArchive();
@@ -83,7 +90,7 @@ function Description({ text, views, date }) {
         {date && <span className="vd-chip"><CalendarDays size={14} aria-hidden="true" />{formatDate(date)}</span>}
         {tags.map((x) => <span key={x} className="vd-tag vd-chip is-tag">{x}</span>)}
       </div>
-      <p className={`vd-text${long && !full ? ' is-clamped' : ''}`} dir="auto"><Rich text={text} identify={getIdentity(archive)} titles={titles} videos={archive.index.videos} /></p>
+      <p className={`vd-text${long && !full ? ' is-clamped' : ''}`} dir="auto"><Rich text={text} identify={getIdentity(archive)} titles={titles} videos={archive.index.videos} currentId={videoId} onTime={(s) => seekVideo(videoId, s)} /></p>
       {long && <button type="button" className="vd-more" onClick={() => setFull(!full)}>{t(full ? 'Show less' : '...more')}</button>}
     </div>
   );
@@ -132,7 +139,7 @@ export default function VideoDetails({ video }) {
         <Button icon={ExternalLink} href={video.sourceUrl || getWatchUrl(video.id)}><T>YouTube</T></Button>
       </div>
       {arcs.length > 0 && <div className="tag-list">{arcs.map((a) => <Link key={a.id} to={ROUTES.arc(a.id)} className="badge badge-gold">{a.title}</Link>)}</div>}
-      {showDesc && description && <Description text={description} views={stats.views} date={info.published || video.uploadDate} />}
+      {showDesc && description && <Description videoId={video.id} text={description} views={stats.views} date={info.published || video.uploadDate} />}
       {(video.tags || []).length > 0 && <div className="tag-list">{video.tags.map((t) => <Link key={t} to={`${ROUTES.videos}?q=${encodeURIComponent(t)}`} className="badge">{t}</Link>)}</div>}
     </div>
   );

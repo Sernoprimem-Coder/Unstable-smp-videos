@@ -1,7 +1,7 @@
 import { memo, useCallback, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { createPortal } from 'react-dom';
-import { BadgeCheck, ChevronRight, ExternalLink, MessageSquare, RefreshCw, ThumbsUp, User, X } from 'lucide-react';
+import { BadgeCheck, ChevronRight, ExternalLink, MessageSquare, EyeOff, Maximize2, Minimize2, RefreshCw, ThumbsUp, User, X } from 'lucide-react';
 import useT from '../../hooks/useT';
 import useSettings from '../../hooks/useSettings';
 import useArchive from '../../hooks/useArchive';
@@ -12,9 +12,12 @@ import { getReplies, getThreads } from '../../services/commentsService';
 import { getWatchUrl } from '../../services/youtubeService';
 import { ROUTES } from '../../config/routes';
 import { Rich } from './VideoDetails';
+import useLocalStorage from '../../hooks/useLocalStorage';
+import { seekVideo } from '../../utils/timestamps';
 import './VideoComments.css';
 
 const CREATOR_SCAN = 300; // how many top comments the Creator tab looks through
+const SPOILER = /spoiler|حرق للأحداث|حرق الأحداث/i; // these stay blurred until pressed
 
 const MESSAGES = {
   disabled: 'Comments are turned off for this video.',
@@ -57,13 +60,15 @@ function Avatar({ c, creator, size = 40 }) {
   return <img className="yt-avatar" src={c.icon} alt="" width="40" height="40" loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setBroken(true)} />;
 }
 
-const Comment = memo(function Comment({ c, videoId, creator, reply = false }) {
+const Comment = memo(function Comment({ c, videoId, creator, onTime, reply = false }) {
   const t = useT();
   const { language } = useSettings();
   const archive = useArchive();
   const who = c.isOwner && creator ? { kind: 'creator', to: ROUTES.creator(creator.id) } : identityOf(archive)(c);
   const [open, setOpen] = useState(false);
   const [full, setFull] = useState(false);
+  const [revealed, setRevealed] = useState(false);
+  const hidden = !revealed && SPOILER.test(c.text);
   const [replies, setReplies] = useState({ items: [], next: '', busy: false, error: false, loaded: false });
   const url = `${getWatchUrl(videoId)}&lc=${c.id}`;
   const long = c.text.length > 350 || c.text.split('\n').length > 5;
@@ -95,8 +100,13 @@ const Comment = memo(function Comment({ c, videoId, creator, reply = false }) {
           )}
           <a className="yt-date" href={url} target="_blank" rel="noopener noreferrer">{ago(c.date, language)}{c.edited && ` (${t('edited')})`}</a>
         </div>
-        <p className={`yt-text${long && !full ? ' is-clamped' : ''}`} dir="auto"><Rich text={c.text} identify={identityOf(archive)} videos={archive.index.videos} /></p>
-        {long && <button type="button" className="yt-link" onClick={() => setFull(!full)}>{t(full ? 'Show less' : 'Read more')}</button>}
+        {hidden ? (
+          <button type="button" className="yt-spoiler" onClick={() => setRevealed(true)}>
+            <span className="yt-spoiler-text" aria-hidden="true" dir="auto">{c.text}</span>
+            <span className="yt-spoiler-label"><EyeOff size={14} aria-hidden="true" />{t('Spoiler. Tap to show')}</span>
+          </button>
+        ) : <p className={`yt-text${long && !full ? ' is-clamped' : ''}`} dir="auto"><Rich text={c.text} identify={identityOf(archive)} videos={archive.index.videos} currentId={videoId} onTime={onTime} /></p>}
+        {long && !hidden && <button type="button" className="yt-link" onClick={() => setFull(!full)}>{t(full ? 'Show less' : 'Read more')}</button>}
         <div className="yt-foot">
           <a className="yt-action" href={url} target="_blank" rel="noopener noreferrer" title={t('Like on YouTube')}>
             <ThumbsUp size={14} aria-hidden="true" />{c.likes > 0 ? compact(c.likes, language) : t('Like')}
@@ -108,7 +118,7 @@ const Comment = memo(function Comment({ c, videoId, creator, reply = false }) {
             </button>
           )}
         </div>
-        {shown.length > 0 && <ul className="yt-list yt-replies">{shown.map((r) => <Comment key={r.id} c={r} videoId={videoId} creator={creator} reply />)}</ul>}
+        {shown.length > 0 && <ul className="yt-list yt-replies">{shown.map((r) => <Comment key={r.id} c={r} videoId={videoId} creator={creator} onTime={onTime} reply />)}</ul>}
         {open && replies.busy && <p className="yt-note">{t('Loading...')}</p>}
         {open && replies.error && <button type="button" className="yt-link" onClick={more}>{t('Try again')}</button>}
         {open && !replies.busy && !replies.error && replies.next && <button type="button" className="yt-link" onClick={more}>{t('More replies')}</button>}
@@ -164,6 +174,9 @@ function Panel({ video, creator, open, onClose, tab, setTab, feed, run, isStale 
   const { items, next, total, busy, error } = feed;
   const list = tab === 'creator' ? items.filter(fromCreator) : items;
   const scanning = tab === 'creator' && !!next && !error && items.length < CREATOR_SCAN;
+  const [wide, setWide] = useLocalStorage('ua:comments-wide', false);
+  // A time in a comment: close the panel so the player is visible, then play from there.
+  const jump = useCallback((s) => { onClose(); setTimeout(() => seekVideo(video.id, s), 80); }, [onClose, video.id]);
 
   useEffect(() => {
     if (!open) return undefined;
@@ -183,7 +196,7 @@ function Panel({ video, creator, open, onClose, tab, setTab, feed, run, isStale 
       document.removeEventListener('keydown', onKey);
       document.body.style.overflow = overflow;
       if (root) root.inert = false;
-      opener?.focus?.();
+      opener?.focus?.({ preventScroll: true });
     };
   }, [open, onClose, run, isStale]);
 
@@ -201,11 +214,12 @@ function Panel({ video, creator, open, onClose, tab, setTab, feed, run, isStale 
   return createPortal(
     <div className={`yt-layer${open ? ' is-open' : ''}`}>
       <div className="yt-backdrop" onClick={onClose} />
-      <aside className="yt-panel" role="dialog" aria-modal="true" aria-label={t('Comments')}>
+      <aside className={`yt-panel${wide ? ' is-wide' : ''}`} role="dialog" aria-modal="true" aria-label={t('Comments')}>
         <header className="yt-top">
           <div className="yt-title">
             <h3>{t('Comments')}{total > 0 && <span>{total.toLocaleString(language)}</span>}</h3>
             <button type="button" className="yt-icon" aria-label={t('Refresh')} title={t('Refresh')} disabled={busy} onClick={() => run(items.length ? 'refresh' : 'reset')}><RefreshCw size={17} className={busy ? 'yt-spin' : ''} aria-hidden="true" /></button>
+            <button type="button" className="yt-icon" aria-label={t(wide ? 'Shrink' : 'Expand')} title={t(wide ? 'Shrink' : 'Expand')} aria-pressed={wide} onClick={() => setWide(!wide)}>{wide ? <Minimize2 size={17} aria-hidden="true" /> : <Maximize2 size={17} aria-hidden="true" />}</button>
             <button type="button" className="yt-icon" ref={closeRef} aria-label={t('Close')} onClick={onClose}><X size={19} aria-hidden="true" /></button>
           </div>
           <div className="yt-tabs">
@@ -217,7 +231,7 @@ function Panel({ video, creator, open, onClose, tab, setTab, feed, run, isStale 
           </div>
         </header>
         <div className="yt-scroll" ref={scrollRef}>
-          <ul className="yt-list">{list.map((c) => <Comment key={c.id} c={c} videoId={video.id} creator={creator} />)}</ul>
+          <ul className="yt-list">{list.map((c) => <Comment key={c.id} c={c} videoId={video.id} creator={creator} onTime={jump} />)}</ul>
           {busy && !list.length && [0, 1, 2, 3, 4].map((i) => <div key={i} className="yt-skeleton" aria-hidden="true"><i /><b /></div>)}
           {busy && list.length > 0 && <p className="yt-note" role="status">{t('Loading...')}</p>}
           {error && <div className="yt-empty"><p>{t(MESSAGES[error])}</p>{error !== 'disabled' && <button type="button" className="yt-tab" onClick={() => run(items.length ? 'more' : 'reset')}>{t('Try again')}</button>}</div>}
@@ -256,7 +270,7 @@ function OpenButton({ t, language, total = 0, preview, creator, onClick }) {
       <span className="yt-open-main">
         <strong>{t('Comments')}{total > 0 && <em>{compact(total, language)}</em>}</strong>
         <span className="yt-open-preview">
-          {preview ? <><Avatar key={preview.id} c={preview} creator={creator} size={20} />{preview.isOwner && <BadgeCheck size={14} aria-label={t('Video creator')} />}<span dir="auto">{preview.text}</span></> : t('Open comments')}
+          {preview ? <><Avatar key={preview.id} c={preview} creator={creator} size={20} />{preview.isOwner && <BadgeCheck size={14} aria-label={t('Video creator')} />}<span dir="auto">{SPOILER.test(preview.text) ? t('Spoiler comment') : preview.text}</span></> : t('Open comments')}
         </span>
       </span>
       <ChevronRight size={20} className="yt-chevron" aria-hidden="true" />

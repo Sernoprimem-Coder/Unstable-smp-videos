@@ -1,10 +1,11 @@
 import { Link } from 'react-router-dom';
-import { Clock, Star } from 'lucide-react';
+import { Star } from 'lucide-react';
 import useMoments from '../../hooks/useMoments';
 import useMomentTimes from '../../hooks/useMomentTimes';
 import useT from '../../hooks/useT';
 import MomentTimeEditor from './MomentTimeEditor';
 import CustomEvents from './CustomEvents';
+import TimeChip from './TimeChip';
 import { momentsForVideo, momentRange, momentTimeKey } from '../../utils/moments';
 import { ROUTES } from '../../config/routes';
 
@@ -26,7 +27,7 @@ export default function BestMoments({ video }) {
               <div className="bm-line">
                 <Link className="link spoiler-item" to={ROUTES.moment(m.id)}>#{m.num} · {m.short}</Link>
                 {m.tier === 'key' && <span className="badge badge-gold">{t('Key')}</span>}
-                {range && <span className="mm-time"><Clock size={12} aria-hidden="true" />{range.label}</span>}
+                {range && <TimeChip videoId={video.id} seconds={range.start} label={range.label} />}
               </div>
               <MomentTimeEditor current={range ? range.label.replace(' – ', '-') : ''} onSave={(val) => setTime(momentTimeKey(m, video), val)} />
             </li>

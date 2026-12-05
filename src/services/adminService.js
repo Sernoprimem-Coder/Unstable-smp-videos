@@ -25,7 +25,9 @@ export function normalize(o) {
   const c = {};
   COLS.forEach((k) => { c[k] = normCol(src[k]); });
   if (!o?.c && (o?.added || o?.removed || o?.edited)) c.videos = normCol(o);
-  return { c };
+  // "send a notification" requests from Owner tools; scripts/send-push.py sends them
+  const notify = Array.isArray(o?.notify) ? o.notify.filter((n) => n && n.rid && n.id) : [];
+  return { c, notify };
 }
 export const EMPTY = normalize(null);
 

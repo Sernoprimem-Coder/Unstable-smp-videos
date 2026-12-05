@@ -98,3 +98,19 @@ a.yt-badge:hover { filter: brightness(1.15); transform: translateY(-1px); }
 @media (prefers-reduced-motion: reduce) { .vd-box { animation: none; } }
 .meta-subs { display: inline-flex; align-items: center; gap: 5px; font-size: 14px; font-weight: 600; color: var(--gold-bright); }
 .meta-subs small { font-weight: 400; color: var(--muted); font-size: 12px; }
+
+/* Times that jump the player */
+.vd-time { padding: 0; border: 0; background: none; color: #3ea6ff; font: inherit; font-weight: 700; cursor: pointer; unicode-bidi: isolate; }
+.vd-time:hover { text-decoration: underline; }
+button.vd-yt { border: 0; font: inherit; font-size: 14px; cursor: pointer; }
+button.mm-jump { cursor: pointer; font-family: inherit; line-height: 1.6; }
+button.mm-jump:hover { background: var(--gold); color: var(--bg); }
+
+/* Spoiler comments */
+.yt-spoiler { position: relative; align-self: stretch; min-height: 44px; padding: 0; overflow: hidden; border: 0; border-radius: var(--radius); background: var(--elevated); color: var(--text); text-align: start; cursor: pointer; }
+.yt-spoiler-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; padding: 8px; font-size: 14px; filter: blur(6px); user-select: none; pointer-events: none; }
+.yt-spoiler-label { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 13px; font-weight: 700; color: var(--gold-bright); }
+
+/* Expanded panel */
+.yt-panel.is-wide { height: 100vh; height: 100dvh; border-radius: 0; }
+@media (min-width: 768px) { .yt-panel.is-wide { height: auto; width: max(460px, 72vw); } }

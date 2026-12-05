@@ -7,9 +7,10 @@ import EmptyState from '../components/common/EmptyState';
 import Button from '../components/common/Button';
 import useArchive from '../hooks/useArchive';
 import useDocumentTitle from '../hooks/useDocumentTitle';
-import { getCreatorStats } from '../services/archiveService';
+import { getCreatorStats, getVideosForCreator } from '../services/archiveService';
 import { ROUTES } from '../config/routes';
 import T from '../components/common/T';
+import NewSince from '../components/videos/NewSince';
 
 export default function CreatorPage() {
   const { creatorId } = useParams();
@@ -21,6 +22,7 @@ export default function CreatorPage() {
   return (
     <PageContainer>
       <CreatorProfile creator={creator} />
+      <NewSince key={creator.id} seenKey={`creator:${creator.id}`} videos={getVideosForCreator(archive, creator.id)} />
       {arcs.length > 0 && <section className="section"><div className="section-head"><h2><T>Story arcs</T></h2></div><div className="card-grid">{arcs.map((a) => <ArcCard key={a.id} arc={a} />)}</div></section>}
       <CreatorVideoList creatorId={creator.id} />
     </PageContainer>

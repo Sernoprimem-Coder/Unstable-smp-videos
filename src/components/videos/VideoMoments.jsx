@@ -9,6 +9,7 @@ import { momentsForVideo, momentRange, momentTimeKey } from '../../utils/moments
 import { ROUTES } from '../../config/routes';
 import T from '../common/T';
 import MomentTimeEditor from './MomentTimeEditor';
+import TimeChip from './TimeChip';
 import useMomentTimes from '../../hooks/useMomentTimes';
 
 // Story moments this episode shows; each one opens the side-by-side creator view.
@@ -30,7 +31,7 @@ export default function VideoMoments({ video }) {
               <Link className="link spoiler-item mech-moment" to={ROUTES.moment(m.id)}>
                 {v && <span className="mm-thumb"><Thumbnail video={v} alt="" /></span>}
                 <span className="mm-info">
-                  <span className="mm-title">#{m.num} · {m.short}{range && <span className="mm-time"><Clock size={12} aria-hidden="true" />{range.label}</span>}{m.viewpoints > 1 && <span className="muted small"> · {m.viewpoints} <T>viewpoints</T></span>}</span>
+                  <span className="mm-title">#{m.num} · {m.short}{range && v.id !== video.id && <span className="mm-time"><Clock size={12} aria-hidden="true" />{range.label}</span>}{m.viewpoints > 1 && <span className="muted small"> · {m.viewpoints} <T>viewpoints</T></span>}</span>
                   {ids.length > 0 && (
                     <span className="mm-creators">
                       {ids.map((id) => (
@@ -43,6 +44,7 @@ export default function VideoMoments({ video }) {
                   )}
                 </span>
               </Link>
+              {range && v.id === video.id && <TimeChip videoId={video.id} seconds={range.start} label={range.label} />}
               {v?.legacyId && <MomentTimeEditor current={range ? range.label.replace(' – ', '-') : ''} onSave={(val) => setTime(momentTimeKey(m, v), val)} />}
             </li>
           );

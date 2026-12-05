@@ -1,8 +1,9 @@
 import { useState } from 'react';
-import { Clock, Pencil, Plus, Trash2 } from 'lucide-react';
+import { Pencil, Plus, Trash2 } from 'lucide-react';
 import useCustomMoments from '../../hooks/useCustomMoments';
 import useT from '../../hooks/useT';
 import { VALID } from './MomentTimeEditor';
+import TimeChip from './TimeChip';
 
 const startOf = (time) => String(time || '').split(/\s*[-–]\s*/)[0].split(':').reduce((a, n) => a * 60 + (parseInt(n, 10) || 0), 0);
 const pretty = (time) => String(time || '').replace(/\s*-\s*/, ' – ');
@@ -32,7 +33,7 @@ export default function CustomEvents({ videoId, hasOfficial }) {
           {sorted.map((ev) => (
             <li key={ev.id} className="bm-line">
               <span className="ce-name">{ev.name}</span>
-              {ev.time && <span className="mm-time"><Clock size={12} aria-hidden="true" />{pretty(ev.time)}</span>}
+              {ev.time && <TimeChip videoId={videoId} seconds={startOf(ev.time)} label={pretty(ev.time)} />}
               <button type="button" className="icon-btn ce-btn" aria-label={t('Edit event')} onClick={() => { setForm({ id: ev.id, name: ev.name, time: ev.time || '' }); setBad(''); }}><Pencil size={14} aria-hidden="true" /></button>
               <button type="button" className="icon-btn ce-btn" aria-label={t('Delete event')} onClick={() => remove(ev.id)}><Trash2 size={14} aria-hidden="true" /></button>
             </li>

@@ -7,10 +7,12 @@ Firebase service account (Firebase console > Project settings > Service accounts
 repo secret. Device tokens are read from the Firestore collection "tokens" (the app writes them when someone turns
 notifications on). Tokens FCM reports as gone are deleted.
 Does nothing (and succeeds) when the secret is missing, so the workflow never fails because push is not set up.
+Devices can choose creators (field "creators" on their token); devices without it get everything.
+--admin sends the notifications asked for in Owner tools; --admin-pending only checks (exit 0 = there is something).
 Use --dry-run to print what would be sent (no secret or network needed).
 Needs: pip install google-auth requests
 """
-import json, os, re, sys, urllib.error, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -52,21 +54,142 @@ def call(method, url, token, body=None):
 
 
 def list_tokens(project, token):
-    out, page = [], ""
+    """{device token: set of chosen creator ids, or None for all}."""
+    out, page = {}, ""
     while True:
-        q = "pageSize=300&mask.fieldPaths=lang" + (f"&pageToken={urllib.parse.quote(page)}" if page else "")
+        q = "pageSize=300&mask.fieldPaths=lang&mask.fieldPaths=creators" + (f"&pageToken={urllib.parse.quote(page)}" if page else "")
         status, body = call("GET", f"https://firestore.googleapis.com/v1/projects/{project}/databases/(default)/documents/tokens?{q}", token)
         if status != 200:
             print("could not read the device list:", status, str(body)[:200])
             break
-        out += [urllib.parse.unquote(d["name"].rsplit("/", 1)[1]) for d in body.get("documents", [])]
+        for d in body.get("documents", []):
+            values = d.get("fields", {}).get("creators", {}).get("arrayValue", {}).get("values", [])
+            out[urllib.parse.unquote(d["name"].rsplit("/", 1)[1])] = {x.get("stringValue") for x in values} or None
         page = body.get("nextPageToken", "")
         if not page:
             break
     return out
 
 
+def creator_ids():
+    """{creator name: id} from the built-in data."""
+    creators = json.loads((ROOT / "src/data/creators.json").read_text(encoding="utf-8"))
+    return {c.get("name", c["id"]): c["id"] for c in creators}
+
+
+def wanted(videos, chosen, known):
+    """The videos one device asked for. A creator the choice list never offered is always included."""
+    if not chosen:
+        return videos
+    out = []
+    for v in videos:
+        cid = v.get("creatorId") or known.get(v["creator"])
+        if cid in chosen or cid not in known.values():
+            out.append(v)
+    return out
+
+
+def collapse(videos):
+    if len(videos) <= MAX_SEPARATE:
+        return videos
+    return [{**videos[-1], "title": f"{len(videos)} new Unstable videos", "creator": ", ".join(sorted({v["creator"] for v in videos}))}]
+
+
+def sign_in():
+    raw = os.environ.get("FIREBASE_SERVICE_ACCOUNT", "").strip()
+    if not raw:
+        print("Push not set up (secret FIREBASE_SERVICE_ACCOUNT missing). Skipping.")
+        return None
+    try:
+        from google.oauth2 import service_account
+        from google.auth.transport.requests import Request
+        info = json.loads(raw)
+        creds = service_account.Credentials.from_service_account_info(info, scopes=SCOPES)
+        creds.refresh(Request())
+    except Exception as e:  # noqa: BLE001
+        print("Could not sign in with the service account:", e)   # never fail the data update because of a notification
+        return None
+    return info["project_id"], creds.token
+
+
+def deliver(project, access, vids, site):
+    """Send each device the videos it asked for."""
+    tokens = list_tokens(project, access)
+    print(f"{len(tokens)} device(s) subscribed.")
+    known = creator_ids()
+    send_url = f"https://fcm.googleapis.com/v1/projects/{project}/messages:send"
+    ok = gone = skipped = 0
+    for t, chosen in tokens.items():
+        items = collapse(wanted(vids, chosen, known))
+        if not items:
+            skipped += 1
+        for v in items:
+            msg = {"message": {"token": t, "data": data_for(site, v), "webpush": {"headers": {"Urgency": "high", "TTL": "86400"}}}}
+            status, body = call("POST", send_url, access, msg)
+            if status == 200:
+                ok += 1
+            elif status == 404 or "UNREGISTERED" in json.dumps(body):
+                gone += 1   # the browser removed this subscription: forget the device
+                call("DELETE", f"https://firestore.googleapis.com/v1/projects/{project}/databases/(default)/documents/tokens/{urllib.parse.quote(t, safe='')}", access)
+                break
+            else:
+                print("send failed:", status, str(body)[:200])
+    titles = ", ".join(f"'{v['title']}'" for v in vids)
+    print(f"sent {titles}: {ok} delivered, {gone} removed, {skipped} device(s) did not choose these creators")
+
+
+def admin_requests():
+    """Requests saved by Owner tools in the public document archive/overrides, from the last 24 hours."""
+    cfg = (ROOT / "src/app/AppConfig.js").read_text(encoding="utf-8")
+    project = re.search(r"projectId:\s*'([^']+)'", cfg).group(1)
+    key = re.search(r"apiKey:\s*'([^']+)'", cfg).group(1)
+    url = f"https://firestore.googleapis.com/v1/projects/{project}/databases/(default)/documents/archive/overrides?key={key}"
+    try:
+        with urllib.request.urlopen(url, timeout=30) as r:
+            data = json.loads(json.loads(r.read().decode())["fields"]["data"]["stringValue"])
+    except Exception as e:  # noqa: BLE001
+        print("Could not read Owner tools requests:", e)
+        return []
+    cutoff = (time.time() - 86400) * 1000
+    return [n for n in data.get("notify") or []
+            if isinstance(n, dict) and n.get("rid") and re.fullmatch(r"[\w-]{11}", str(n.get("id", "")))
+            and n.get("title") and n.get("at", 0) > cutoff]
+
+
+def send_admin():
+    requests_ = admin_requests()
+    if not requests_:
+        return 0
+    signed = sign_in()
+    if not signed:
+        return 0
+    project, access = signed
+    state_url = f"https://firestore.googleapis.com/v1/projects/{project}/databases/(default)/documents/archive/notify-state"
+    status, body = call("GET", state_url, access)
+    if status not in (200, 404):
+        print("Could not read what was already sent:", status, str(body)[:200])
+        return 0
+    sent = json.loads(body.get("fields", {}).get("sent", {}).get("stringValue", "[]")) if status == 200 else []
+    todo = [n for n in requests_ if n["rid"] not in sent]
+    if not todo:
+        print("Owner tools: nothing new to send.")
+        return 0
+    # mark first, then send: a crash must never send the same notification again every 5 minutes
+    status, body = call("PATCH", state_url, access, {"fields": {"sent": {"stringValue": json.dumps((sent + [n["rid"] for n in todo])[-100:])}}})
+    if status != 200:
+        print("Could not mark the request as sent, so nothing was sent:", status, str(body)[:200])
+        return 0
+    site = live_url()
+    for n in todo:   # one at a time: the owner asked for each of these
+        deliver(project, access, [{"id": n["id"], "title": str(n["title"]), "creatorId": n.get("creatorId"), "creator": str(n.get("creator", ""))}], site)
+    return 0
+
+
 def main():
+    if "--admin-pending" in sys.argv:
+        return 0 if admin_requests() else 1
+    if "--admin" in sys.argv:
+        return send_admin()
     dry = "--dry-run" in sys.argv
     f = ROOT / ".added-videos.json"
     if not f.exists():
@@ -77,42 +200,14 @@ def main():
         return 0
     site = live_url()
     vids.sort(key=lambda v: v["uploadDate"])
-    items = vids if len(vids) <= MAX_SEPARATE else [{**vids[-1], "title": f"{len(vids)} new Unstable videos", "creator": ", ".join(sorted({v['creator'] for v in vids}))}]
     if dry:
-        for v in items:
+        for v in collapse(vids):
             print(json.dumps({"message": {"token": "<device token>", "data": data_for(site, v), "webpush": {"headers": {"Urgency": "high", "TTL": "86400"}}}}, ensure_ascii=False, indent=1))
         return 0
-    raw = os.environ.get("FIREBASE_SERVICE_ACCOUNT", "").strip()
-    if not raw:
-        print("Push not set up (secret FIREBASE_SERVICE_ACCOUNT missing). Skipping.")
+    signed = sign_in()
+    if not signed:
         return 0
-    try:
-        from google.oauth2 import service_account
-        from google.auth.transport.requests import Request
-        info = json.loads(raw)
-        creds = service_account.Credentials.from_service_account_info(info, scopes=SCOPES)
-        creds.refresh(Request())
-    except Exception as e:  # noqa: BLE001
-        print("Could not sign in with the service account:", e)   # never fail the data update because of a notification
-        return 0
-    project, access = info["project_id"], creds.token
-    tokens = list_tokens(project, access)
-    print(f"{len(tokens)} device(s) subscribed.")
-    send_url = f"https://fcm.googleapis.com/v1/projects/{project}/messages:send"
-    for v in items:
-        ok = gone = 0
-        for t in tokens:
-            msg = {"message": {"token": t, "data": data_for(site, v), "webpush": {"headers": {"Urgency": "high", "TTL": "86400"}}}}
-            status, body = call("POST", send_url, access, msg)
-            if status == 200:
-                ok += 1
-            elif status == 404 or "UNREGISTERED" in json.dumps(body):
-                gone += 1   # the browser removed this subscription: forget the device
-                call("DELETE", f"https://firestore.googleapis.com/v1/projects/{project}/databases/(default)/documents/tokens/{urllib.parse.quote(t, safe='')}", access)
-            else:
-                print("send failed:", status, str(body)[:200])
-        print(f"sent '{v['title']}': {ok} delivered, {gone} removed")
-        tokens = [t for t in tokens]  # tokens removed above simply fail the same way next time, which is harmless
+    deliver(*signed, vids, site)
     f.unlink(missing_ok=True)
     return 0
 

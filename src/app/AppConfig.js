@@ -15,6 +15,8 @@ export const APP_CONFIG = {
     momentTimes: 'ua:moment-times',
     customMoments: 'ua:custom-moments',
     notify: 'ua:notify',
+    notifyCreators: 'ua:notify-creators',
+    seen: 'ua:seen',
   },
   // Real push (works with the app closed) goes through Firebase Cloud Messaging (free). Paste your Firebase web app settings and
   // the Web Push key (VAPID) here; all of these are public. Leave them empty to keep the simple mode (checks only while the app is open).
