@@ -81,12 +81,18 @@ a.yt-badge:hover { filter: brightness(1.15); transform: translateY(-1px); }
 .vd-chip.is-tag { background: rgba(62, 166, 255, 0.14); }
 .vd-text { margin: 0; color: var(--text); font-size: 15px; line-height: 1.85; white-space: pre-wrap; overflow-wrap: anywhere; }
 .vd-text.is-clamped { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 9; overflow: hidden; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
-.vd-tag, .vd-text a { color: #3ea6ff; }
-.vd-text a { text-decoration: underline; text-underline-offset: 3px; }
+.vd-tag, .vd-text a, .yt-text a { color: #3ea6ff; }
+.vd-text a, .yt-text a { text-decoration: underline; text-underline-offset: 3px; }
 .vd-mention { display: inline-flex; align-items: center; gap: 4px; margin-block: 1px; padding: 0 9px 0 7px; border-radius: 999px; background: rgba(62, 166, 255, 0.13); color: #3ea6ff; font-weight: 600; text-decoration: none; line-height: 1.6; transition: background 0.15s, transform 0.15s; }
 .vd-mention:hover { background: rgba(62, 166, 255, 0.28); transform: translateY(-1px); }
 .vd-mention:not(:has(svg)) { padding-inline-start: 9px; }
 .vd-mention.is-creator, .vd-mention.is-character { box-shadow: inset 0 0 0 1px rgba(62, 166, 255, 0.55); }
+.vd-yt { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; margin-block: 2px; padding: 2px 12px 2px 8px; border-radius: 999px; background: var(--elevated); color: var(--text); font-size: 14px; text-decoration: none !important; vertical-align: middle; transition: background 0.15s; }
+.vd-yt:hover { background: color-mix(in srgb, var(--gold) 22%, var(--elevated)); }
+.vd-yt span { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.vd-yt-icon { flex: none; color: #ff0033; }
+.vd-text a.vd-yt, .yt-text a.vd-yt { color: var(--text); }
+.yt-text a.vd-mention { text-decoration: none; }
 .vd-more { display: block; margin: var(--space-3) auto 0; padding: 7px 22px; border: 1px solid var(--border-strong); border-radius: 999px; background: var(--elevated); color: var(--gold-bright); font-weight: 700; cursor: pointer; }
 .vd-more:hover { border-color: var(--gold); }
 @media (prefers-reduced-motion: reduce) { .vd-box { animation: none; } }

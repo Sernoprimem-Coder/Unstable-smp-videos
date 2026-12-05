@@ -11,6 +11,7 @@ import { buildIdentity } from '../../utils/commenterIdentity';
 import { getReplies, getThreads } from '../../services/commentsService';
 import { getWatchUrl } from '../../services/youtubeService';
 import { ROUTES } from '../../config/routes';
+import { Rich } from './VideoDetails';
 import './VideoComments.css';
 
 const CREATOR_SCAN = 300; // how many top comments the Creator tab looks through
@@ -94,7 +95,7 @@ const Comment = memo(function Comment({ c, videoId, creator, reply = false }) {
           )}
           <a className="yt-date" href={url} target="_blank" rel="noopener noreferrer">{ago(c.date, language)}{c.edited && ` (${t('edited')})`}</a>
         </div>
-        <p className={`yt-text${long && !full ? ' is-clamped' : ''}`} dir="auto">{c.text}</p>
+        <p className={`yt-text${long && !full ? ' is-clamped' : ''}`} dir="auto"><Rich text={c.text} identify={identityOf(archive)} videos={archive.index.videos} /></p>
         {long && <button type="button" className="yt-link" onClick={() => setFull(!full)}>{t(full ? 'Show less' : 'Read more')}</button>}
         <div className="yt-foot">
           <a className="yt-action" href={url} target="_blank" rel="noopener noreferrer" title={t('Like on YouTube')}>

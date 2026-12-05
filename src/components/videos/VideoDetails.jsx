@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { BadgeCheck, CalendarDays, Check, Clock, ExternalLink, FileText, Heart, PictureInPicture2 } from 'lucide-react';
+import { BadgeCheck, CalendarDays, Check, Clock, ExternalLink, Eye, FileText, Heart, PictureInPicture2, User, Youtube } from 'lucide-react';
 import CreatorAvatar from '../creators/CreatorAvatar';
 import VideoViews from './VideoViews';
 import Button from '../common/Button';
@@ -16,32 +16,75 @@ import { ROUTES } from '../../config/routes';
 import T from '../common/T';
 import useT from '../../hooks/useT';
 import useSettings from '../../hooks/useSettings';
-import { getStats } from '../../services/commentsService';
+import { getStats, getTitles } from '../../services/commentsService';
 import useVideoStats from '../../hooks/useVideoStats';
+import { getIdentity } from '../../utils/commenterIdentity';
 import '../videos/VideoComments.css';
 
-const PART_RE = /(https?:\/\/[^\s<>"')]+|#[\p{L}\p{N}_]+)/gu;
-// Description text with clickable links and blue hashtags, like YouTube.
-const linkify = (text) => text.split(PART_RE).map((part, i) => {
-  if (i % 2 === 0) return part;
-  return part.startsWith('#') ? <span key={i} className="vd-tag">{part}</span> : <a key={i} href={part} target="_blank" rel="noopener noreferrer">{part}</a>;
-});
+const PART_RE = /(https?:\/\/[^\s<>"')]+|#[\p{L}\p{N}_]+|@[\p{L}\p{N}_.-]+)/gu;
+
+// One @mention: opens the creator or character page in the app, or the YouTube channel when the archive doesn't know it.
+function Mention({ text, who }) {
+  const name = text.replace(/[.-]+$/, '');
+  const rest = text.slice(name.length);
+  const body = <>{who?.kind === 'creator' ? <BadgeCheck size={13} aria-hidden="true" /> : who ? <User size={13} aria-hidden="true" /> : null}{name}</>;
+  return (
+    <>
+      {who
+        ? <Link to={who.to} className={`vd-mention is-${who.kind}`}>{body}</Link>
+        : <a href={`https://www.youtube.com/${name}`} target="_blank" rel="noopener noreferrer" className="vd-mention">{body}</a>}
+      {rest}
+    </>
+  );
+}
+
+const YT_ID = /(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:[^\s#]*&)?v=|shorts\/|live\/|embed\/))([\w-]{11})/;
+const videoIdOf = (url) => url.match(YT_ID)?.[1] || '';
+
+// A linked YouTube video: a pill with the red icon and the video's title. Videos that are in the archive open inside the app.
+function VideoLink({ url, id, title, inApp }) {
+  const label = <><Youtube size={15} className="vd-yt-icon" aria-hidden="true" /><span>{title ? `• ${title}` : url.replace(/^https?:\/\/(www\.)?/, '')}</span></>;
+  return inApp
+    ? <Link to={ROUTES.video(id)} className="vd-yt">{label}</Link>
+    : <a href={url} target="_blank" rel="noopener noreferrer" className="vd-yt">{label}</a>;
+}
+
+// Description text: links, hashtags and @mentions are blue and clickable, like YouTube.
+export function Rich({ text, identify, titles = {}, videos }) {
+  return text.split(PART_RE).map((part, i) => {
+    if (i % 2 === 0) return part;
+    if (part.startsWith('#')) return <span key={i} className="vd-tag">{part}</span>;
+    if (part.startsWith('@')) return <Mention key={i} text={part} who={identify({ name: part.replace(/[.-]+$/, '') })} />;
+    const id = videoIdOf(part);
+    if (id) return <VideoLink key={i} url={part} id={id} title={titles[id] || videos[id]?.title} inApp={!!videos[id]} />;
+    return <a key={i} href={part} target="_blank" rel="noopener noreferrer">{part}</a>;
+  });
+}
 
 function Description({ text, views, date }) {
   const t = useT();
   const { language } = useSettings();
+  const archive = useArchive();
   const [full, setFull] = useState(false);
-  const long = text.length > 500 || text.split('\n').length > 8;
+  const [titles, setTitles] = useState({});
+  const ids = [...new Set((text.match(/https?:\/\/[^\s<>"')]+/g) || []).map(videoIdOf).filter(Boolean))];
+  const idKey = ids.join(',');
+  useEffect(() => {
+    let alive = true;
+    if (idKey) getTitles(idKey.split(',')).then((r) => { if (alive) setTitles(r); }).catch(() => {});
+    return () => { alive = false; };
+  }, [idKey]);
+  const long = text.length > 600 || text.split('\n').length > 10;
   const tags = [...new Set(text.match(/#[\p{L}\p{N}_]+/gu) || [])].slice(0, 3);
   return (
     <div className="vd-box" id="video-description">
       <div className="vd-head" dir="auto">
-        {views != null && <span>{views.toLocaleString(language)} {t('views')}</span>}
-        {date && <span>{formatDate(date)}</span>}
-        {tags.map((x) => <span key={x} className="vd-tag">{x}</span>)}
+        {views != null && <span className="vd-chip"><Eye size={14} aria-hidden="true" />{views.toLocaleString(language)} {t('views')}</span>}
+        {date && <span className="vd-chip"><CalendarDays size={14} aria-hidden="true" />{formatDate(date)}</span>}
+        {tags.map((x) => <span key={x} className="vd-tag vd-chip is-tag">{x}</span>)}
       </div>
-      <p className={`vd-text${long && !full ? ' is-clamped' : ''}`} dir="auto">{linkify(text)}</p>
-      {long && <button type="button" className="yt-link" onClick={() => setFull(!full)}>{t(full ? 'Show less' : '...more')}</button>}
+      <p className={`vd-text${long && !full ? ' is-clamped' : ''}`} dir="auto"><Rich text={text} identify={getIdentity(archive)} titles={titles} videos={archive.index.videos} /></p>
+      {long && <button type="button" className="vd-more" onClick={() => setFull(!full)}>{t(full ? 'Show less' : '...more')}</button>}
     </div>
   );
 }
