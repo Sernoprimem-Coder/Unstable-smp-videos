@@ -136,7 +136,7 @@ export const AR2 = {
   'Send a test in 1 minute': 'أرسل إشعاراً تجريبياً بعد دقيقة',
   'A test notification will arrive in 1 minute. You can close the app now, but keep your browser open.': 'سيصلك إشعار تجريبي بعد دقيقة. يمكنك إغلاق التطبيق الآن لكن أبقِ المتصفح مفتوحاً.',
   'Play from this time': 'شغّل من هذا الوقت', 'Expand': 'توسيع', 'Shrink': 'تصغير',
-  'Spoiler. Tap to show': 'حرق للأحداث. اضغط للعرض', 'Spoiler comment': 'تعليق فيه حرق للأحداث',
+  'Tap to show': 'اضغط للعرض',
   'new': 'جديد', 'New since your last visit': 'الجديد منذ زيارتك الأخيرة',
   'Notify me about videos from:': 'أرسل لي إشعارات فيديوهات:', 'Saving...': 'جارٍ الحفظ...', 'Saved.': 'تم الحفظ.',
   'Your choice could not be saved yet, so you still get every creator.': 'تعذّر حفظ اختيارك حالياً، لذلك ستصلك إشعارات كل صنّاع المحتوى.',

@@ -17,7 +17,6 @@ import { seekVideo } from '../../utils/timestamps';
 import './VideoComments.css';
 
 const CREATOR_SCAN = 300; // how many top comments the Creator tab looks through
-const SPOILER = /spoiler|حرق للأحداث|حرق الأحداث/i; // these stay blurred until pressed
 
 const MESSAGES = {
   disabled: 'Comments are turned off for this video.',
@@ -68,7 +67,7 @@ const Comment = memo(function Comment({ c, videoId, creator, onTime, reply = fal
   const [open, setOpen] = useState(false);
   const [full, setFull] = useState(false);
   const [revealed, setRevealed] = useState(false);
-  const hidden = !revealed && SPOILER.test(c.text);
+  const hidden = !revealed && who?.kind !== 'creator'; // only creators' comments start readable
   const [replies, setReplies] = useState({ items: [], next: '', busy: false, error: false, loaded: false });
   const url = `${getWatchUrl(videoId)}&lc=${c.id}`;
   const long = c.text.length > 350 || c.text.split('\n').length > 5;
@@ -103,7 +102,7 @@ const Comment = memo(function Comment({ c, videoId, creator, onTime, reply = fal
         {hidden ? (
           <button type="button" className="yt-spoiler" onClick={() => setRevealed(true)}>
             <span className="yt-spoiler-text" aria-hidden="true" dir="auto">{c.text}</span>
-            <span className="yt-spoiler-label"><EyeOff size={14} aria-hidden="true" />{t('Spoiler. Tap to show')}</span>
+            <span className="yt-spoiler-label"><EyeOff size={14} aria-hidden="true" />{t('Tap to show')}</span>
           </button>
         ) : <p className={`yt-text${long && !full ? ' is-clamped' : ''}`} dir="auto"><Rich text={c.text} identify={identityOf(archive)} videos={archive.index.videos} currentId={videoId} onTime={onTime} /></p>}
         {long && !hidden && <button type="button" className="yt-link" onClick={() => setFull(!full)}>{t(full ? 'Show less' : 'Read more')}</button>}
@@ -270,7 +269,7 @@ function OpenButton({ t, language, total = 0, preview, creator, onClick }) {
       <span className="yt-open-main">
         <strong>{t('Comments')}{total > 0 && <em>{compact(total, language)}</em>}</strong>
         <span className="yt-open-preview">
-          {preview ? <><Avatar key={preview.id} c={preview} creator={creator} size={20} />{preview.isOwner && <BadgeCheck size={14} aria-label={t('Video creator')} />}<span dir="auto">{SPOILER.test(preview.text) ? t('Spoiler comment') : preview.text}</span></> : t('Open comments')}
+          {preview ? <><Avatar key={preview.id} c={preview} creator={creator} size={20} />{preview.isOwner && <BadgeCheck size={14} aria-label={t('Video creator')} />}<span dir="auto">{preview.isOwner ? preview.text : t('Open comments')}</span></> : t('Open comments')}
         </span>
       </span>
       <ChevronRight size={20} className="yt-chevron" aria-hidden="true" />

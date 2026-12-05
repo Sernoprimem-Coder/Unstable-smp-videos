@@ -106,7 +106,7 @@ button.vd-yt { border: 0; font: inherit; font-size: 14px; cursor: pointer; }
 button.mm-jump { cursor: pointer; font-family: inherit; line-height: 1.6; }
 button.mm-jump:hover { background: var(--gold); color: var(--bg); }
 
-/* Spoiler comments */
+/* Blurred comments (everyone except creators) */
 .yt-spoiler { position: relative; align-self: stretch; min-height: 44px; padding: 0; overflow: hidden; border: 0; border-radius: var(--radius); background: var(--elevated); color: var(--text); text-align: start; cursor: pointer; }
 .yt-spoiler-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; padding: 8px; font-size: 14px; filter: blur(6px); user-select: none; pointer-events: none; }
 .yt-spoiler-label { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 13px; font-weight: 700; color: var(--gold-bright); }
