@@ -43,6 +43,13 @@ export const getStats = (videoId, force) => get('videos', { part: 'snippet,stati
   published: d.items?.[0]?.snippet?.publishedAt || '',
 }));
 
+// Titles of YouTube videos linked from a description, by id (up to 50 per request).
+export const getTitles = (ids) => {
+  const list = [...new Set(ids)].slice(0, 50);
+  if (!list.length) return Promise.resolve({});
+  return get('videos', { part: 'snippet', id: list.join(',') }).then((d) => Object.fromEntries((d.items || []).map((i) => [i.id, i.snippet?.title || ''])));
+};
+
 // Subscriber count of a channel, by channel id or by @handle. subs is null when the channel hides it.
 export const getChannel = ({ id, handle }, force = false) => {
   const h = (handle || '').replace(/^@/, '');
