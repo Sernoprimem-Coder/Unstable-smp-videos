@@ -1,6 +1,6 @@
 import { ROUTES } from '../config/routes';
 
-const norm = (s) => String(s || '').toLowerCase().replace(/^@/, '').replace(/[^\p{L}\p{N}]/gu, '');
+const norm = (s) => String(s || '').toLowerCase().replace(/^@/, '').replace(/[^\p{L}\p{N}]/gu, '').replace(/0/g, 'o');
 
 // Who is this commenter in the archive? A creator (by channel id, handle or name) or a character (by name).
 export function buildIdentity(archive) {
@@ -19,3 +19,7 @@ export function buildIdentity(archive) {
     return null;
   };
 }
+
+const cache = new WeakMap();
+// Same as buildIdentity, built once per archive.
+export const getIdentity = (archive) => { if (!cache.has(archive)) cache.set(archive, buildIdentity(archive)); return cache.get(archive); };
