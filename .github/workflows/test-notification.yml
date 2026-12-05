@@ -1,0 +1,31 @@
+name: Test notification
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: python -m pip install google-auth requests
+      - name: Send a real push for the newest video (changes nothing in the repo)
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          d = Path("src/data")
+          videos = json.loads((d / "videos.json").read_text(encoding="utf-8"))
+          creators = {c["id"]: c.get("name", c["id"]) for c in json.loads((d / "creators.json").read_text(encoding="utf-8"))}
+          v = sorted(videos, key=lambda x: (x["uploadDate"], x["id"]))[-1]
+          Path(".added-videos.json").write_text(json.dumps([{"id": v["id"], "title": v["title"],
+              "creator": creators.get(v["creatorId"], v["creatorId"]), "uploadDate": v["uploadDate"]}], ensure_ascii=False), encoding="utf-8")
+          print("Testing with:", v["title"])
+          PY
+          python3 scripts/send-push.py
