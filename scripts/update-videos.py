@@ -268,6 +268,7 @@ def main():
         for vid in new_ids:
             m = meta.get(vid)
             if not m:
+                print(f"  - {vid}: SKIPPED, YouTube gave no details for it (premiere, live stream, members-only or bot check)")
                 continue
             points, why = evidence(vid, m, c, ctx)
             if points < STRONG:
@@ -275,11 +276,13 @@ def main():
                 if not GEMINI_KEY or vid in cache["ai"]:
                     cache["seen"][vid] = now          # a final answer: look again only after RECHECK
                 if not ok:
+                    print(f"  - {vid}: SKIPPED, not enough proof it is Unstable SMP ({points} points, needs {STRONG}). Title: {m.get('title','')[:70]}")
                     continue
                 why.append("AI (Gemini + Google Search) confirmed it")
             print(f"  + {vid}: {'; '.join(why)}")
             date = iso_date(m)
             if not date:
+                print(f"  - {vid}: SKIPPED, no upload date from YouTube (live or premiere not finished)")
                 continue
             videos.append({"id": vid, "legacyId": "", "title": m["title"].strip(), "creatorId": c["id"], "uploadDate": date,
                            "duration": fmt(m["duration"]) if m.get("duration") else "", "thumbnail": "", "arcIds": [],
@@ -287,7 +290,7 @@ def main():
                            "sourceUrl": f"https://www.youtube.com/watch?v={vid}", "verified": True, "autoAdded": True})
             known.add(vid)
             added.append(vid)
-        print(f"{c['id']}: scanned {len(found)}, new story videos so far {len(added)}")
+        print(f"{c['id']}: scanned {len(found)}, new to us {len(new_ids)}: {', '.join(new_ids[:6]) or 'none'}, story videos added so far {len(added)}")
 
     CACHE.write_text(json.dumps(cache), encoding="utf-8")
     print(f"AI checks this run: {_ai['calls']}")
