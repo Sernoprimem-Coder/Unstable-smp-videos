@@ -2,7 +2,7 @@ name: Apply changes
 on:
   push:
     branches: [main]
-    paths: ['changes.zip']
+    paths: ['changes*.zip']
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,11 +14,24 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Unzip into the right folders
+      - name: Unzip the newest changes zip into the right folders
         run: |
-          test -f changes.zip
-          unzip -o changes.zip
-          rm changes.zip
+          shopt -s nullglob
+          zips=(changes*.zip)
+          test ${#zips[@]} -gt 0
+          # the newest upload wins, whatever the browser named it ("changes (2).zip" etc.)
+          newest=""; best=0
+          for f in "${zips[@]}"; do
+            t=$(git log -1 --format=%ct -- "$f")
+            if [ "${t:-0}" -ge "$best" ]; then best=${t:-0}; newest="$f"; fi
+          done
+          echo "Using: $newest"
+          unzip -o "$newest"
+          rm -f changes*.zip
+          # loose copies from earlier phone uploads that the app never reads
+          rm -f AdminCollection.jsx AdminPage.jsx AdminRecordEditor.jsx AdminVideos.jsx AdminYouTube.jsx adminSchema.js adminUi.jsx \
+                RollingNumber.css RollingNumber.jsx VideoComments.css VideoComments.jsx VideoDetails.jsx VideoPage.jsx VideoViews.jsx \
+                ar2.js commentsService.js comments-config.json responsive.css sw.js useVideoStats.js
       - name: Commit (Netlify skipped)
         run: |
           git config user.name "github-actions"
