@@ -1,4 +1,4 @@
-import { ExternalLink } from 'lucide-react';
+import { ExternalLink, Users } from 'lucide-react';
 import { useState } from 'react';
 import CreatorAvatar from './CreatorAvatar';
 import Button from '../common/Button';
@@ -7,9 +7,16 @@ import useArchive from '../../hooks/useArchive';
 import { getCreatorStats } from '../../services/archiveService';
 import { formatDate } from '../../utils/formatDate';
 import T from '../common/T';
+import useT from '../../hooks/useT';
+import useSettings from '../../hooks/useSettings';
+import useChannelSubs from '../../hooks/useChannelSubs';
+import RollingNumber from '../common/RollingNumber';
 
 export default function CreatorProfile({ creator }) {
   const archive = useArchive();
+  const t = useT();
+  const { language } = useSettings();
+  const subs = useChannelSubs(creator.channelId, creator.handle);
   const s = getCreatorStats(archive, creator.id);
   const [bannerOk, setBannerOk] = useState(true);
   const banner = creator.banner && bannerOk ? (/^(https?:|data:|\/)/.test(creator.banner) ? creator.banner : `${import.meta.env.BASE_URL}${creator.banner}`) : null;
@@ -20,7 +27,7 @@ export default function CreatorProfile({ creator }) {
           <img src={banner} alt="" onError={() => setBannerOk(false)} />
         </div>
       )}
-      <div className={`creator-head${banner ? ' has-banner' : ''}`}><CreatorAvatar creator={creator} size={banner ? 96 : 84} className="creator-avatar-lg" /><div className="creator-title"><h1>{creator.name}</h1>{creator.verified ? <Badge variant="success"><T>Verified channel</T></Badge> : null}</div></div>
+      <div className={`creator-head${banner ? ' has-banner' : ''}`}><CreatorAvatar creator={creator} size={banner ? 96 : 84} className="creator-avatar-lg" /><div className="creator-title"><h1>{creator.name}</h1>{creator.verified ? <Badge variant="success"><T>Verified channel</T></Badge> : null}{subs != null && <span className="meta-subs"><Users size={15} aria-hidden="true" /><RollingNumber value={subs} language={language} /><small>{t('subscribers')}</small></span>}</div></div>
       {creator.description && <p className="prose">{creator.description}</p>}
       {creator.channelUrl && <div><Button icon={ExternalLink} href={creator.channelUrl}><T>Open channel</T></Button></div>}
       <div className="stat-grid">

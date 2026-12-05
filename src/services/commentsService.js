@@ -34,12 +34,25 @@ function get(path, params, force = false) {
   return promise;
 }
 
-// The channel that uploaded the video (to mark its comments), the view count and the total comment count.
+// The channel that uploaded the video (to mark its comments), the view count, the comment count and the description.
 export const getStats = (videoId, force) => get('videos', { part: 'snippet,statistics', id: videoId }, force).then((d) => ({
   owner: d.items?.[0]?.snippet?.channelId || '',
   total: Number(d.items?.[0]?.statistics?.commentCount) || 0,
   views: d.items?.[0] ? Number(d.items[0].statistics?.viewCount) || 0 : null,
+  description: d.items?.[0]?.snippet?.description || '',
+  published: d.items?.[0]?.snippet?.publishedAt || '',
 }));
+
+// Subscriber count of a channel, by channel id or by @handle. subs is null when the channel hides it.
+export const getChannel = ({ id, handle }, force = false) => {
+  const h = (handle || '').replace(/^@/, '');
+  if (!id && !h) return Promise.resolve(null);
+  return get('channels', { part: 'statistics', ...(id ? { id } : { forHandle: `@${h}` }) }, force).then((d) => {
+    const s = d.items?.[0]?.statistics;
+    if (!s) return null;
+    return { id: d.items[0].id, subs: s.hiddenSubscriberCount ? null : Number(s.subscriberCount) || 0 };
+  });
+};
 
 function shape(c, owner) {
   const s = c.snippet;
@@ -48,6 +61,7 @@ function shape(c, owner) {
     name: s.authorDisplayName || '',
     icon: s.authorProfileImageUrl || '',
     channel: s.authorChannelUrl || '',
+    channelId: s.authorChannelId?.value || '',
     text: s.textDisplay || '',
     likes: s.likeCount || 0,
     date: s.publishedAt,

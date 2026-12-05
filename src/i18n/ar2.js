@@ -1,6 +1,7 @@
 // Extra Arabic strings (merged into AR in ar.js). Keys are the exact English UI text.
 export const AR2 = {
   // comments
+  'subscribers': 'مشترك', 'Character': 'شخصية', 'Open creator page': 'افتح صفحة صانع المحتوى', 'Open character page': 'افتح صفحة الشخصية', 'Description': 'الوصف', '...more': '...المزيد', 'Hide description': 'إخفاء الوصف',
   'views': 'مشاهدة',
   "Comments": 'التعليقات',
   "Open comments": 'افتح التعليقات',

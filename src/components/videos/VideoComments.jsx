@@ -1,13 +1,16 @@
 import { memo, useCallback, useEffect, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { createPortal } from 'react-dom';
-import { BadgeCheck, ChevronRight, ExternalLink, MessageSquare, RefreshCw, ThumbsUp, X } from 'lucide-react';
+import { BadgeCheck, ChevronRight, ExternalLink, MessageSquare, RefreshCw, ThumbsUp, User, X } from 'lucide-react';
 import useT from '../../hooks/useT';
 import useSettings from '../../hooks/useSettings';
 import useArchive from '../../hooks/useArchive';
 import CreatorAvatar from '../creators/CreatorAvatar';
 import useVideoStats, { REFRESH_MS } from '../../hooks/useVideoStats';
+import { buildIdentity } from '../../utils/commenterIdentity';
 import { getReplies, getThreads } from '../../services/commentsService';
 import { getWatchUrl } from '../../services/youtubeService';
+import { ROUTES } from '../../config/routes';
 import './VideoComments.css';
 
 const CREATOR_SCAN = 300; // how many top comments the Creator tab looks through
@@ -40,17 +43,16 @@ function ago(date, lang) {
 
 const compact = (n, lang) => new Intl.NumberFormat(lang, { notation: 'compact', maximumFractionDigits: 1 }).format(n);
 
-// The video creator gets the channel picture used across the app; everyone else gets their YouTube picture.
-function Avatar({ c, creator, size = 40 }) {
-  const [broken, setBroken] = useState(false);
-  if (c.isOwner && creator) return <CreatorAvatar creator={creator} size={size} className="yt-creator-icon" />;
-  if (broken || !c.icon) return <span className="yt-avatar" aria-hidden="true">{c.name.replace('@', '').charAt(0).toUpperCase()}</span>;
-  return <img className="yt-avatar" src={c.icon} alt="" width="40" height="40" loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setBroken(true)} />;
-}
+// Who a commenter is in the archive (creator or character). Built once per archive.
+const identities = new WeakMap();
+const identityOf = (archive) => { if (!identities.has(archive)) identities.set(archive, buildIdentity(archive)); return identities.get(archive); };
+
 
 const Comment = memo(function Comment({ c, videoId, creator, reply = false }) {
   const t = useT();
   const { language } = useSettings();
+  const archive = useArchive();
+  const who = c.isOwner && creator ? { kind: 'creator', to: ROUTES.creator(creator.id) } : identityOf(archive)(c);
   const [open, setOpen] = useState(false);
   const [full, setFull] = useState(false);
   const [replies, setReplies] = useState({ items: [], next: '', busy: false, error: false, loaded: false });
@@ -71,12 +73,17 @@ const Comment = memo(function Comment({ c, videoId, creator, reply = false }) {
   const shown = open ? replies.items : c.creatorReplies || [];
 
   return (
-    <li className={`yt-comment${c.isOwner ? ' is-owner' : ''}`}>
+    <li className={`yt-comment${c.isOwner ? ' is-owner' : ''}${who?.kind === 'creator' && !c.isOwner ? ' is-known' : ''}`}>
       <Avatar c={c} creator={creator} size={reply ? 28 : 40} />
       <div className="yt-body">
         <div className="yt-head">
           <a className="yt-name" href={c.channel || url} target="_blank" rel="noopener noreferrer" dir="auto">{c.name}</a>
-          {c.isOwner && <span className="yt-badge"><BadgeCheck size={12} aria-hidden="true" />{t('Creator')}</span>}
+          {who && (
+            <Link to={who.to} className={`yt-badge is-${who.kind}`} title={t(who.kind === 'creator' ? 'Open creator page' : 'Open character page')}>
+              {who.kind === 'creator' ? <BadgeCheck size={12} aria-hidden="true" /> : <User size={12} aria-hidden="true" />}
+              {t(who.kind === 'creator' ? 'Creator' : 'Character')}
+            </Link>
+          )}
           <a className="yt-date" href={url} target="_blank" rel="noopener noreferrer">{ago(c.date, language)}{c.edited && ` (${t('edited')})`}</a>
         </div>
         <p className={`yt-text${long && !full ? ' is-clamped' : ''}`} dir="auto">{c.text}</p>
