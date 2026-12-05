@@ -55,7 +55,12 @@ def details(ids):
         urls = [f"https://www.youtube.com/watch?v={v}" for v in ids[i:i + 20]]
         try:
             raw = ytdlp(["--dump-json", "--skip-download", "--no-playlist", *urls], 300)
-        except Exception:  # noqa: BLE001
+        except subprocess.CalledProcessError as err:
+            # One bad video (premiere, members only) makes yt-dlp exit with an error: keep the ones it did read.
+            raw = err.output or ""
+            print("warning: some videos could not be read:", str(err.stderr or "").strip()[-600:])
+        except Exception as err:  # noqa: BLE001
+            print("warning: could not read video details:", str(err)[:200])
             continue
         for line in raw.splitlines():
             try:
