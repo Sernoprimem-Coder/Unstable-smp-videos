@@ -1,18 +1,17 @@
-// YouTube comments, read straight from the YouTube Data API (works on any static host, including a dragged dist folder).
-// The key is read at runtime from comments-config.json, so it can be changed without rebuilding.
-const API = 'https://www.googleapis.com/youtube/v3/';
+// YouTube comments, read through a small proxy (Cloudflare Worker) that keeps the API key secret.
+// The proxy address is read at runtime from comments-config.json: { "proxy": "https://....workers.dev" }
 const TTL = 55 * 1000; // a little under the 1-minute refresh, so each refresh gets new data
 const cache = new Map();
-let keyPromise;
+let proxyPromise;
 
 const fail = (code) => Object.assign(new Error(code), { code });
 
-function getKey() {
-  keyPromise ||= fetch(`${import.meta.env.BASE_URL}comments-config.json`, { cache: 'no-store' })
+function getProxy() {
+  proxyPromise ||= fetch(`${import.meta.env.BASE_URL}comments-config.json`, { cache: 'no-store' })
     .then((r) => r.json())
-    .then((c) => { if (!c.apiKey?.trim()) throw fail('no_key'); return c.apiKey.trim(); })
-    .catch((e) => { keyPromise = null; throw e.code ? e : fail('no_key'); });
-  return keyPromise;
+    .then((c) => { if (!/^https:\/\//.test(c.proxy || '')) throw fail('no_key'); return c.proxy.trim().replace(/\/+$/, ''); })
+    .catch((e) => { proxyPromise = null; throw e.code ? e : fail('no_key'); });
+  return proxyPromise;
 }
 
 // Same request within a minute = instant, from memory. Identical requests in flight are shared.
@@ -20,8 +19,8 @@ function get(path, params, force = false) {
   const id = `${path}?${new URLSearchParams(params)}`;
   const hit = cache.get(id);
   if (hit && !force && Date.now() - hit.at < TTL) return hit.promise;
-  const promise = getKey().then(async (key) => {
-    const res = await fetch(`${API}${id}&key=${encodeURIComponent(key)}`).catch(() => { throw fail('failed'); });
+  const promise = getProxy().then(async (base) => {
+    const res = await fetch(`${base}/${id}`).catch(() => { throw fail('failed'); });
     const data = await res.json().catch(() => ({}));
     if (res.ok) return data;
     const reason = data.error?.errors?.[0]?.reason;
