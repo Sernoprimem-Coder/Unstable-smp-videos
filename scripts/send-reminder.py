@@ -82,6 +82,12 @@ def main():
         if s != 200:
             print("could not save reminder progress:", s, str(b)[:200])
 
+    if os.environ.get("FORCE") == "1":   # manual test run: send one reminder right now, ignore the schedule
+        tokens = push.list_tokens(project, access)
+        send_url = f"https://fcm.googleapis.com/v1/projects/{project}/messages:send"
+        ok = sum(1 for t in tokens if push.call("POST", send_url, access, {"message": {"token": t, "data": reminder_data(push, site, v, 0), "webpush": {"headers": {"Urgency": "high", "TTL": "3600"}}}})[0] == 200)
+        print(f"TEST: sent to {ok} of {len(tokens)} device(s).")
+        return 0
     if state["videoId"] != v["id"]:   # a new newest video: start its 12-hour reminder window now
         age = (datetime.now(timezone.utc).date() - datetime.fromisoformat(v["uploadDate"]).date()).days
         state = {"videoId": v["id"], "startedAt": now, "sent": len(OFFSETS_MIN) if age > MAX_AGE_DAYS else 0}
