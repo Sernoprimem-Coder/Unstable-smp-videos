@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Send a test reminder right now"
+        type: boolean
+        default: true
 permissions:
   contents: read
 jobs:
@@ -17,4 +22,5 @@ jobs:
       - name: Send the next reminder if one is due
         env:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.force && '1' || '' }}
         run: python3 scripts/send-reminder.py
