@@ -1,7 +1,7 @@
 import { memo, useCallback, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { createPortal } from 'react-dom';
-import { BadgeCheck, ChevronRight, ExternalLink, MessageSquare, EyeOff, Maximize2, Minimize2, RefreshCw, ThumbsUp, User, X } from 'lucide-react';
+import { BadgeCheck, ChevronRight, ExternalLink, MessageSquare, Clock, EyeOff, Maximize2, Minimize2, RefreshCw, ThumbsUp, User, X } from 'lucide-react';
 import useT from '../../hooks/useT';
 import useSettings from '../../hooks/useSettings';
 import useArchive from '../../hooks/useArchive';
@@ -26,6 +26,9 @@ const MESSAGES = {
   failed: "Couldn't load comments.",
 };
 
+// First time written in a comment (1:23 or 1:02:03), in seconds. null when there is none.
+const TIME_RE = /(?:^|[^\d:])(?:(\d{1,2}):)?([0-5]?\d):([0-5]\d)(?!\d)/;
+const firstTime = (c) => { const m = TIME_RE.exec(c.text || ''); return m ? (Number(m[1] || 0) * 3600) + (Number(m[2]) * 60) + Number(m[3]) : null; };
 const fromCreator = (c) => c.isOwner || c.creatorReplies?.length > 0;
 const rank = (c) => (c.isOwner ? 2 : c.creatorReplies?.length ? 1 : 0);
 // Refresh: update likes in place so the list doesn't jump. New comments go on top in Newest; in Top only the creator's do.
@@ -171,8 +174,11 @@ function Panel({ video, creator, open, onClose, tab, setTab, feed, run, isStale 
   const scrollRef = useRef(null);
   const endRef = useRef(null);
   const { items, next, total, busy, error } = feed;
-  const list = tab === 'creator' ? items.filter(fromCreator) : items;
-  const scanning = tab === 'creator' && !!next && !error && items.length < CREATOR_SCAN;
+  const timed = tab === 'moment';
+  const list = tab === 'creator' ? items.filter(fromCreator)
+    : timed ? items.filter((c) => firstTime(c) !== null).sort((a, b) => firstTime(a) - firstTime(b))
+    : items;
+  const scanning = (tab === 'creator' || timed) && !!next && !error && items.length < CREATOR_SCAN;
   const [wide, setWide] = useLocalStorage('ua:comments-wide', false);
   // A time in a comment: close the panel so the player is visible, then play from there.
   const jump = useCallback((s) => { onClose(); setTimeout(() => seekVideo(video.id, s), 80); }, [onClose, video.id]);
@@ -201,7 +207,7 @@ function Panel({ video, creator, open, onClose, tab, setTab, feed, run, isStale 
 
   // Scrolling near the end loads the next page by itself.
   useEffect(() => {
-    if (!open || busy || error || !next || tab === 'creator' || !endRef.current) return undefined;
+    if (!open || busy || error || !next || tab === 'creator' || tab === 'moment' || !endRef.current) return undefined;
     const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) run('more'); }, { root: scrollRef.current, rootMargin: '600px' });
     io.observe(endRef.current);
     return () => io.disconnect();
@@ -222,9 +228,9 @@ function Panel({ video, creator, open, onClose, tab, setTab, feed, run, isStale 
             <button type="button" className="yt-icon" ref={closeRef} aria-label={t('Close')} onClick={onClose}><X size={19} aria-hidden="true" /></button>
           </div>
           <div className="yt-tabs">
-            {[['relevance', 'Top'], ['time', 'Newest'], ['creator', 'Creator']].map(([value, label]) => (
+            {[['relevance', 'Top'], ['time', 'Newest'], ['moment', 'Timeline'], ['creator', 'Creator']].map(([value, label]) => (
               <button type="button" key={value} className="yt-tab" aria-pressed={tab === value} onClick={() => setTab(value)}>
-                {value === 'creator' && <BadgeCheck size={14} aria-hidden="true" />}{t(label)}
+                {value === 'creator' && <BadgeCheck size={14} aria-hidden="true" />}{value === 'moment' && <Clock size={14} aria-hidden="true" />}{t(label)}
               </button>
             ))}
           </div>
@@ -234,7 +240,7 @@ function Panel({ video, creator, open, onClose, tab, setTab, feed, run, isStale 
           {busy && !list.length && [0, 1, 2, 3, 4].map((i) => <div key={i} className="yt-skeleton" aria-hidden="true"><i /><b /></div>)}
           {busy && list.length > 0 && <p className="yt-note" role="status">{t('Loading...')}</p>}
           {error && <div className="yt-empty"><p>{t(MESSAGES[error])}</p>{error !== 'disabled' && <button type="button" className="yt-tab" onClick={() => run(items.length ? 'more' : 'reset')}>{t('Try again')}</button>}</div>}
-          {!busy && !error && !list.length && !scanning && <p className="yt-empty">{t(tab === 'creator' ? 'No creator comments found in the top comments.' : 'No comments yet.')}</p>}
+          {!busy && !error && !list.length && !scanning && <p className="yt-empty">{t(tab === 'creator' ? 'No creator comments found in the top comments.' : timed ? 'No comments with a time in the video were found.' : 'No comments yet.')}</p>}
           <div ref={endRef} />
         </div>
         <footer className="yt-bottom">
