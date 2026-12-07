@@ -14,13 +14,31 @@ ROOT = Path(__file__).resolve().parent.parent
 OFFSETS_MIN = [60, 180, 360, 540, 720]   # 5 reminders inside 12 hours
 MAX_AGE_DAYS = 2                         # never remind about an old video (e.g. the first time this runs)
 
-BODIES = [
-    ("Out now: the newest video from {c}. Watch it!", "نزل الآن: أحدث فيديو من {c}. شاهده!"),
-    ("Have you watched {c}'s newest video yet?", "هل شاهدت أحدث فيديو من {c}؟"),
-    ("Still waiting for you: the newest video from {c}.", "ما زال بانتظارك: أحدث فيديو من {c}."),
-    ("Everyone is talking about this one. {c}'s newest video.", "الكل يتكلم عنه: أحدث فيديو من {c}."),
-    ("Last reminder: don't miss {c}'s newest video!", "آخر تذكير: لا تفوّت أحدث فيديو من {c}!"),
+# Emoji, short text (English, Arabic). Emojis are only for reminders, not for the first "new video" push.
+REMINDERS = [
+    ("🔥", "Out now. Watch it!", "نزل الآن. شاهده!"),
+    ("⏰", "Have you watched it yet?", "هل شاهدته؟"),
+    ("👀", "Still waiting for you.", "ما زال بانتظارك."),
+    ("🎬", "Everyone is talking about this one.", "الكل يتكلم عنه."),
+    ("⏳", "Don't miss it!", "لا تفوّته!"),
 ]
+
+
+def ar_hours(h):
+    return "ساعة" if h == 1 else "ساعتين" if h == 2 else f"{h} ساعات" if h <= 10 else f"{h} ساعة"
+
+
+def image_for(vid):
+    """The sharpest thumbnail that exists (maxres is missing for some videos), else the normal one."""
+    import urllib.request
+    try:
+        r = urllib.request.Request(f"https://i.ytimg.com/vi/{vid}/maxresdefault.jpg", method="HEAD")
+        with urllib.request.urlopen(r, timeout=10) as resp:
+            if resp.status == 200:
+                return f"https://i.ytimg.com/vi/{vid}/maxresdefault.jpg"
+    except Exception:  # noqa: BLE001
+        pass
+    return f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
 
 
 def load_push():
@@ -38,10 +56,15 @@ def newest():
 
 
 def reminder_data(push, site, v, n):
-    en, ar = BODIES[n]
+    emoji, en, ar = REMINDERS[n]
+    hours = OFFSETS_MIN[n] // 60   # the reminder is sent about this long after the video appeared
     d = push.data_for(site, v)
-    d["body_en"], d["body_ar"] = en.format(c=v["creator"]), ar.format(c=v["creator"])
-    d["tag"] = f"remind-{v['id']}-{n + 1}"   # a new tag each time, so every reminder pops up again
+    d["title"] = f"{emoji} {v['creator']} · {v['title']}"
+    d["body_en"] = f"{en} Posted {hours}h ago"
+    d["body_ar"] = f"{ar} نُشر قبل {ar_hours(hours)}"
+    d["image"] = image_for(v["id"])
+    d["url"] = d["url"] + "?play=1"   # the app starts the video when it opens from a reminder
+    d["tag"] = f"remind-{v['id']}"   # same tag: each reminder replaces the one before instead of stacking
     return d
 
 
