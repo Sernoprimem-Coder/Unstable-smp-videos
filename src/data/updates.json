@@ -36,5 +36,15 @@
     "videoIds": [
       "XbNyc7Azh7A"
     ]
+  },
+  {
+    "id": "videos-2026-12-11-4",
+    "date": "2026-12-11",
+    "type": "new-videos",
+    "title": "1 new videos",
+    "description": "Found on the creators' channels. Arc, characters and summary are filled in automatically.",
+    "videoIds": [
+      "FZcTjE_PdBU"
+    ]
   }
 ]
