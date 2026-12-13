@@ -103,8 +103,8 @@ function agoText(at, ar) {
 // The notification a video push turns into: picture, creator picture as the icon, "Uploaded 3 hours ago", Watch now / Later buttons.
 function videoOptions(d, ar) {
   const at = Number(d.at) || 0;
-  const lines = [ar ? d.body_ar : d.body_en];
-  if (at && d.creator) lines.push(ar ? `${d.creator} · نُشر ${agoText(at, true)}` : `${d.creator} · Uploaded ${agoText(at, false)}`);
+  // A video notification is just: the title (with the creator's name next to it) and under it how long ago it came out.
+  const lines = at && d.creator && d.videoId ? [ar ? `نُشر ${agoText(at, true)}` : `Uploaded ${agoText(at, false)}`] : [ar ? d.body_ar : d.body_en];
   const o = {
     body: lines.filter(Boolean).join('\n') || d.body || '',
     icon: d.icon || new URL('icons/notify-icon-192.png', scope).href,
@@ -158,7 +158,8 @@ self.addEventListener('push', (event) => {
     const d = (p && p.data) || p || {};
     const n = (p && p.notification) || {};
     const st = await getState();
-    const title = d.title || n.title || 'Unstable Archive';
+    const base = d.title || n.title || 'Unstable Archive';
+    const title = d.creator && d.videoId && d.at ? `${d.creator} · ${base}` : base;   // creator name next to the title
     await self.registration.showNotification(title, videoOptions({ body: n.body, ...d }, st.lang === 'ar'));
     if (d.videoId && (d.kind === 'video' || d.kind === 'reminder' || !d.kind)) await rememberLast(d, title);
   })());
