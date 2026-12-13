@@ -1,4 +1,4 @@
-name: Remind newest video
+name: Remind newest video (reminders, nudges, weekly digest)
 on:
   schedule:
     - cron: "*/30 * * * *"
@@ -10,6 +10,9 @@ on:
         default: true
 permissions:
   contents: read
+concurrency:
+  group: reminders
+  cancel-in-progress: false
 jobs:
   remind:
     runs-on: ubuntu-latest
