@@ -23,6 +23,7 @@ self.addEventListener('activate', (event) => {
     const keys = await caches.keys();
     await Promise.all(keys.filter((k) => k.startsWith('ua-') && k !== SHELL && k !== IMAGES).map((k) => caches.delete(k)));
     await self.clients.claim();
+    try { await keepVisible(); } catch { /* ignore */ }
   })());
 });
 
@@ -33,7 +34,9 @@ self.addEventListener('message', (event) => {
   if (d.type === 'NOTIFY_ENABLE') event.waitUntil(setState({ enabled: true, lang: d.lang || 'en', seen: d.seen || [] }));
   else if (d.type === 'NOTIFY_DISABLE') event.waitUntil(setState({ enabled: false, seen: [] }));
   else if (d.type === 'SET_LANG') event.waitUntil(getState().then((st) => setState({ ...st, lang: d.lang === 'ar' ? 'ar' : 'en' })));
-  else if (d.type === 'CHECK_NEW') event.waitUntil(checkNew(d.lang));
+  else if (d.type === 'CHECK_NEW') event.waitUntil(checkNew(d.lang).then(keepVisible));
+  else if (d.type === 'KEEP') event.waitUntil(keepVisible());
+  else if (d.type === 'ACTED') event.waitUntil(markActed(d.id));
   else if (d.type === 'TEST_NOTIFY') event.waitUntil(testNotify(d.video, d.lang));
   else if (d.type === 'TEST_NOTIFY_LATER') event.waitUntil(new Promise((resolve) => setTimeout(resolve, Math.min(Math.max(+d.delay || 60000, 1000), 240000))).then(() => testNotify(d.video, d.lang)));
 });
@@ -81,35 +84,102 @@ async function testNotify(video, lang) {
 }
 
 /* ---- Real push (Firebase Cloud Messaging) ----
-   The sender (scripts/send-push.py) sends a data-only message: title, body_en, body_ar, url, icon, badge, image, tag.
-   This worker shows it, even when the app is closed, in the language saved by the page. */
+   The sender (scripts/send-push.py and scripts/send-reminder.py) sends a data-only message: title, body_en, body_ar, url, icon, badge,
+   image, tag, and for videos also videoId, creator, at (when it came out, in ms) and kind (video | reminder | nudge | digest).
+   This worker shows it, even when the app is closed, in the language saved by the page.
+   The line "Creator . Uploaded 3 hours ago" is worked out here, when the notification is shown, so it is always right. */
+const HOUR = 3600000;
+const arCount = (n, one, two, few) => (n === 1 ? one : n === 2 ? two : n <= 10 ? `${n} ${few}` : `${n} ${one}`);
+function agoText(at, ar) {
+  const min = Math.max(0, Math.round((Date.now() - at) / 60000));
+  if (min < 1) return ar ? 'الآن' : 'just now';
+  if (min < 60) return ar ? `قبل ${arCount(min, 'دقيقة', 'دقيقتين', 'دقائق')}` : `${min} minute${min === 1 ? '' : 's'} ago`;
+  const h = Math.round(min / 60);
+  if (h < 48) return ar ? `قبل ${arCount(h, 'ساعة', 'ساعتين', 'ساعات')}` : `${h} hour${h === 1 ? '' : 's'} ago`;
+  const days = Math.round(h / 24);
+  return ar ? `قبل ${arCount(days, 'يوم', 'يومين', 'أيام')}` : `${days} days ago`;
+}
+
+// The notification a video push turns into: picture, creator picture as the icon, "Uploaded 3 hours ago", Watch now / Later buttons.
+function videoOptions(d, ar) {
+  const at = Number(d.at) || 0;
+  const lines = [ar ? d.body_ar : d.body_en];
+  if (at && d.creator) lines.push(ar ? `${d.creator} · نُشر ${agoText(at, true)}` : `${d.creator} · Uploaded ${agoText(at, false)}`);
+  const o = {
+    body: lines.filter(Boolean).join('\n') || d.body || '',
+    icon: d.icon || new URL('icons/notify-icon-192.png', scope).href,
+    badge: d.badge || new URL('icons/badge-96.png', scope).href,
+    image: d.image || undefined,
+    tag: d.tag || undefined,
+    dir: ar ? 'rtl' : 'ltr',
+    lang: ar ? 'ar' : 'en',
+    vibrate: [200, 100, 200],
+    data: { url: d.url || scope, id: d.videoId || '', kind: d.kind || '' },
+  };
+  if (at) o.timestamp = at;                          // Android shows the real time the video came out
+  if (o.tag) o.renotify = d.renotify !== '0';        // a reminder with the same tag still makes a sound
+  if (d.videoId) {
+    o.requireInteraction = true;                     // stays on screen until you act on it (desktop)
+    o.actions = [{ action: 'watch', title: ar ? 'شاهد الآن' : 'Watch now' }, { action: 'later', title: ar ? 'لاحقاً' : 'Later' }];
+  }
+  return o;
+}
+
+async function markActed(id) {
+  if (!id) return;
+  const st = await getState();
+  await setState({ ...st, acted: [...new Set([...(st.acted || []), id])].slice(-50) });
+}
+async function rememberLast(d, title) {
+  const st = await getState();
+  await setState({ ...st, last: { id: d.videoId, title, creator: d.creator || '', at: Number(d.at) || Date.now(), image: d.image, icon: d.icon, badge: d.badge, url: d.url, tag: d.tag } });
+}
+
+// Android and other systems forget notifications when the device restarts. Whenever this worker wakes up (a push, a background sync,
+// the app opening) and the newest video's notification is no longer on screen and you have not acted on it, show it again, quietly.
+// Browsers cannot see a restart, so this is the closest to YouTube: it comes back at the next wake-up (the reminders are one).
+async function keepVisible() {
+  if (typeof Notification !== 'undefined' && Notification.permission !== 'granted') return;
+  const st = await getState();
+  const l = st.last;
+  if (!l || (st.acted || []).includes(l.id) || Date.now() - (l.at || 0) > 24 * HOUR) return;
+  const shown = await self.registration.getNotifications();
+  if (shown.some((n) => n.data && n.data.id === l.id)) return;
+  const ar = st.lang === 'ar';
+  const o = videoOptions({ ...l, videoId: l.id, kind: 'again', body_en: 'Still waiting for you', body_ar: 'ما زال بانتظارك' }, ar);
+  delete o.renotify; delete o.vibrate;
+  await self.registration.showNotification(l.title, { ...o, silent: true });
+}
+
 self.addEventListener('push', (event) => {
   event.waitUntil((async () => {
     let p = {};
     try { p = event.data ? event.data.json() : {}; } catch { try { p = { data: { title: event.data.text() } }; } catch { /* ignore */ } }
     const d = (p && p.data) || p || {};
     const n = (p && p.notification) || {};
-    const state = await getState();
-    const ar = state.lang === 'ar';
-    await self.registration.showNotification(d.title || n.title || 'Unstable Archive', {
-      body: (ar ? d.body_ar : d.body_en) || d.body || n.body || '',
-      icon: new URL('icons/notify-icon-192.png', scope).href,
-      badge: d.badge || new URL('icons/badge-96.png', scope).href,
-      image: d.image || undefined,
-      tag: d.tag || undefined,
-      dir: ar ? 'rtl' : 'ltr',
-      lang: ar ? 'ar' : 'en',
-      data: { url: d.url || scope },
-    });
+    const st = await getState();
+    const title = d.title || n.title || 'Unstable Archive';
+    await self.registration.showNotification(title, videoOptions({ body: n.body, ...d }, st.lang === 'ar'));
+    if (d.videoId && (d.kind === 'video' || d.kind === 'reminder' || !d.kind)) await rememberLast(d, title);
   })());
 });
 
-self.addEventListener('periodicsync', (event) => { if (event.tag === 'ua-new-videos') event.waitUntil(checkNew()); });
+self.addEventListener('periodicsync', (event) => {
+  if (event.tag === 'ua-new-videos') event.waitUntil(checkNew().then(keepVisible));
+  else if (event.tag === 'ua-keep') event.waitUntil(keepVisible());
+});
 
+// Swiping a notification away counts as "seen": it is not shown again (the next reminder from the server still arrives).
+self.addEventListener('notificationclose', (event) => { event.waitUntil(markActed(event.notification.data && event.notification.data.id)); });
+
+const withPlay = (url) => (url.includes('#/videos/') && !url.includes('play=') ? `${url}${url.includes('?') ? '&' : '?'}play=1` : url);
 self.addEventListener('notificationclick', (event) => {
   event.notification.close();
-  const url = (event.notification.data && event.notification.data.url) || scope;
+  const data = event.notification.data || {};
+  const url = withPlay(data.url || scope);
   event.waitUntil((async () => {
+    await markActed(data.id);
+    if (event.action === 'later') return;
     const all = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
     const mine = all.find((c) => c.url.startsWith(scope));
     if (mine) { await mine.focus(); if ('navigate' in mine) { try { await mine.navigate(url); } catch { /* ignore */ } } return; }
