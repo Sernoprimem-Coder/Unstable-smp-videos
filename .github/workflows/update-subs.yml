@@ -20,6 +20,8 @@ jobs:
           python-version: "3.12"
       - run: python -m pip install --upgrade yt-dlp
       - name: Read the subscriber counts
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
         run: python3 scripts/fetch-subs.py
       - name: Save
         run: |
