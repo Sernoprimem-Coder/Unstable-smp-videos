@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { useLocation, useParams } from 'react-router-dom';
 import PageContainer from '../components/layout/PageContainer';
 import VideoPlayer from '../components/videos/VideoPlayer';
@@ -26,13 +27,15 @@ export default function VideoPage() {
   const mini = useMiniPlayer();
   const video = archive.index.videos[videoId];
   useDocumentTitle(video?.title || 'Video not found');
+  // Opening a video counts as acting on its notification: it is not brought back after a restart.
+  useEffect(() => { navigator.serviceWorker?.controller?.postMessage({ type: 'ACTED', id: videoId }); }, [videoId]);
   if (!video) return <PageContainer><EmptyState title="Video not found" message="This video isn't in the archive." action={<Button to={ROUTES.videos}><T>Browse videos</T></Button>} /></PageContainer>;
   return (
     <PageContainer>
       <div className="stack">
         {mini.video?.id === video.id
           ? <div className="player"><div className="mini-hint"><p><T>Playing in the mini player.</T></p><Button onClick={mini.closeMini}><T>Bring it back here</T></Button></div></div>
-          : <VideoPlayer key={`${video.id}-${state?.start ?? ''}`} video={video} autoplay={play} start={state?.start ?? null} />}
+          : <VideoPlayer key={`${video.id}-${state?.start ?? ''}`} video={video} autoplay={play} start={state?.start ?? null} seekable />}
         <VideoDetails video={video} />
         <VideoComments video={video} />
       </div>
