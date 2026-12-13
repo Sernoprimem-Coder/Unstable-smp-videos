@@ -1,0 +1,4 @@
+/* Keeps the video length badge inside its thumbnail, bottom corner, whatever the page or language. */
+.video-card .thumb { position: relative !important; display: block; overflow: hidden !important; }
+.video-card .thumb .duration { position: absolute !important; top: auto !important; right: 6px !important; bottom: 6px !important; left: auto !important; z-index: 2; margin: 0 !important; transform: none !important; width: auto !important; height: auto !important; line-height: 1.4; font-size: 0.75rem; white-space: nowrap; }
+[dir="rtl"] .video-card .thumb .duration { right: auto !important; left: 6px !important; }
