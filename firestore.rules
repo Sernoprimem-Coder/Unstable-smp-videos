@@ -1,11 +1,18 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    // Device tokens for push notifications. The app can add, refresh and remove its own token, but nobody can read or list them.
+    match /archive/{doc} {
+      allow read: if true;
+      allow write: if request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.email == 'amiareltabbakh@gmail.com';
+    }
     match /tokens/{token} {
       allow create, update: if token.size() < 400
-        && request.resource.data.keys().hasOnly(['lang', 'updatedAt'])
-        && request.resource.data.lang is string && request.resource.data.lang.size() < 8;
+        && request.resource.data.keys().hasOnly(['lang', 'updatedAt', 'creators'])
+        && request.resource.data.lang is string && request.resource.data.lang.size() < 8
+        && (!('creators' in request.resource.data)
+            || (request.resource.data.creators is list && request.resource.data.creators.size() <= 10));
       allow delete: if true;
       allow read: if false;
     }
