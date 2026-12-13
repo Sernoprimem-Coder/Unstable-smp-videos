@@ -26,17 +26,30 @@ def live_url():
     return (m.group(1) if m else LIVE).rstrip("/") + "/"
 
 
-def data_for(site, v):
-    """FCM data messages only carry strings. The service worker (public/sw.js) turns this into the notification."""
+def creator_icon(site, v):
+    """The creator's picture as the notification icon (like YouTube), or the app icon when there is none."""
+    cid = v.get("creatorId") or ""
+    if cid and (ROOT / "public" / "avatars" / f"{cid}.png").exists():
+        return f"{site}avatars/{cid}.png"
+    return f"{site}icons/notify-icon-192.png"
+
+
+def data_for(site, v, kind="video", at_ms=None):
+    """FCM data messages only carry strings. The service worker (public/sw.js) turns this into the notification:
+    the creator picture, the video picture, the title and the line "Creator . Uploaded 3 hours ago" (worked out from `at`)."""
     return {
         "title": v["title"],
-        "body_en": f"Uploaded by {v['creator']}",
-        "body_ar": f"رفعه {v['creator']}",
-        "url": f"{site}#/videos/{v['id']}",
-        "icon": f"{site}icons/notify-icon-192.png",
+        "body_en": f"New video from {v['creator']}",
+        "body_ar": f"فيديو جديد من {v['creator']}",
+        "url": f"{site}#/videos/{v['id']}?play=1",
+        "icon": creator_icon(site, v),
         "badge": f"{site}icons/badge-96.png",
         "image": f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg",
         "tag": f"video-{v['id']}",
+        "videoId": v["id"],
+        "creator": v["creator"],
+        "kind": kind,
+        "at": str(at_ms or v.get("publishedAt") or int(time.time() * 1000)),   # when the video really came out (ms)
     }
 
 
@@ -138,6 +151,16 @@ def deliver(project, access, vids, site):
     print(f"sent {titles}: {ok} delivered, {gone} removed, {skipped} device(s) did not choose these creators")
 
 
+def mark_started(project, access, v):
+    """Tells scripts/send-reminder.py the exact moment this video was announced, so its reminders count from here."""
+    doc = f"https://firestore.googleapis.com/v1/projects/{project}/databases/(default)/documents/meta/reminders"
+    fields = {"videoId": {"stringValue": v["id"]}, "startedAt": {"integerValue": str(int(time.time()))}, "sent": {"integerValue": "0"},
+              "publishedAt": {"integerValue": str(int(v.get("publishedAt") or time.time() * 1000))}}
+    status, body = call("PATCH", doc, access, {"fields": fields})
+    if status != 200:
+        print("could not start the reminder window:", status, str(body)[:200])
+
+
 def admin_requests():
     """Requests saved by Owner tools in the public document archive/overrides, from the last 24 hours."""
     cfg = (ROOT / "src/app/AppConfig.js").read_text(encoding="utf-8")
@@ -208,6 +231,7 @@ def main():
     if not signed:
         return 0
     deliver(*signed, vids, site)
+    mark_started(*signed, max(vids, key=lambda v: (v["uploadDate"], v["id"])))
     f.unlink(missing_ok=True)
     return 0
 

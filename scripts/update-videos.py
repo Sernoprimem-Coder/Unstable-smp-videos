@@ -64,11 +64,16 @@ def rss_details(channel_id):
         root = ET.fromstring(r.read())
     for e in root.findall("a:entry", ns):
         vid = (e.findtext("yt:videoId", "", ns) or "").strip()
-        pub = (e.findtext("a:published", "", ns) or "")[:10].replace("-", "")
+        full = e.findtext("a:published", "", ns) or ""
+        pub = full[:10].replace("-", "")
+        try:
+            stamp = int(datetime.fromisoformat(full.replace("Z", "+00:00")).timestamp())
+        except ValueError:
+            stamp = 0
         if vid and len(pub) == 8:
             out[vid] = {"id": vid, "title": (e.findtext("a:title", "", ns) or "").strip(),
                         "description": e.findtext("m:group/m:description", "", ns) or "",
-                        "upload_date": pub, "tags": [], "from_rss": True}
+                        "upload_date": pub, "timestamp": stamp, "tags": [], "from_rss": True}
     return out
 
 
@@ -274,6 +279,7 @@ def main():
     videos, creators = load("videos"), load("creators")
     known = {v["id"] for v in videos}
     added, problems = [], []
+    published_ms = {}
     cache = load_cache()
     ctx = Context()
 
@@ -326,6 +332,7 @@ def main():
                            "sourceUrl": f"https://www.youtube.com/watch?v={vid}", "verified": True, "autoAdded": True})
             known.add(vid)
             added.append(vid)
+            published_ms[vid] = int(m.get("timestamp") or 0) * 1000   # exact publish time, for "Uploaded 3 hours ago" in notifications
         print(f"{c['id']}: scanned {len(found)}, new to us {len(new_ids)}: {', '.join(new_ids[:6]) or 'none'}, story videos added so far {len(added)}")
 
     CACHE.write_text(json.dumps(cache), encoding="utf-8")
@@ -337,6 +344,7 @@ def main():
         by_id = {v["id"]: v for v in videos}
         (DATA.parent.parent / ".added-videos.json").write_text(json.dumps(
             [{"id": i, "title": by_id[i]["title"], "creator": creator_name.get(by_id[i]["creatorId"], by_id[i]["creatorId"]),
+              "creatorId": by_id[i]["creatorId"], "publishedAt": published_ms.get(i) or None,
               "uploadDate": by_id[i]["uploadDate"]} for i in added], ensure_ascii=False), encoding="utf-8")
         videos.sort(key=lambda v: (v["uploadDate"], v["id"]), reverse=True)
         save("videos", videos)
