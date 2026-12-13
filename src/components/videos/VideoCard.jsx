@@ -8,7 +8,7 @@ import useArchive from '../../hooks/useArchive';
 import useFavorites from '../../hooks/useFavorites';
 import useWatchHistory from '../../hooks/useWatchHistory';
 import { creatorName } from '../../services/archiveService';
-import { formatDate } from '../../utils/formatDate';
+import UploadTime from './UploadTime';
 import { formatDuration } from '../../utils/formatDuration';
 import { ROUTES } from '../../config/routes';
 import T from '../common/T';
@@ -33,7 +33,7 @@ export default function VideoCard({ video }) {
         <h3><Link to={ROUTES.video(video.id)}>{video.title}</Link></h3>
         <div className="meta">
           <Link to={ROUTES.creator(video.creatorId)} className="link creator-chip"><CreatorAvatar creator={archive.index.creators[video.creatorId] || { name: video.creatorId }} size={20} />{creatorName(archive, video.creatorId)}</Link>
-          <span>{formatDate(video.uploadDate)}</span>
+          <UploadTime video={video} />
           {isWatched(video.id) && <Badge variant="success"><Check size={12} aria-hidden="true" /><T>Watched</T></Badge>}
         </div>
       </div>

@@ -1,7 +1,7 @@
 import { memo, useCallback, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { createPortal } from 'react-dom';
-import { BadgeCheck, ChevronRight, ExternalLink, MessageSquare, Clock, EyeOff, Maximize2, Minimize2, RefreshCw, ThumbsUp, User, X } from 'lucide-react';
+import { BadgeCheck, ChevronRight, ExternalLink, MessageSquare, Clock, EyeOff, Heart, Maximize2, Minimize2, RefreshCw, ThumbsUp, User, X } from 'lucide-react';
 import useT from '../../hooks/useT';
 import useSettings from '../../hooks/useSettings';
 import useArchive from '../../hooks/useArchive';
@@ -14,6 +14,7 @@ import { ROUTES } from '../../config/routes';
 import { Rich } from './VideoDetails';
 import useLocalStorage from '../../hooks/useLocalStorage';
 import { seekVideo } from '../../utils/timestamps';
+import useHearts from '../../hooks/useHearts';
 import './VideoComments.css';
 
 const CREATOR_SCAN = 300; // how many top comments the Creator tab looks through
@@ -62,7 +63,7 @@ function Avatar({ c, creator, size = 40 }) {
   return <img className="yt-avatar" src={c.icon} alt="" width="40" height="40" loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setBroken(true)} />;
 }
 
-const Comment = memo(function Comment({ c, videoId, creator, onTime, reply = false }) {
+const Comment = memo(function Comment({ c, videoId, creator, hearts, onTime, reply = false }) {
   const t = useT();
   const { language } = useSettings();
   const archive = useArchive();
@@ -70,6 +71,7 @@ const Comment = memo(function Comment({ c, videoId, creator, onTime, reply = fal
   const [open, setOpen] = useState(false);
   const [full, setFull] = useState(false);
   const [revealed, setRevealed] = useState(false);
+  const liked = !!creator && !!hearts?.has(c.id);   // the video's creator gave this comment a heart
   const hidden = !revealed && who?.kind !== 'creator'; // only creators' comments start readable
   const [replies, setReplies] = useState({ items: [], next: '', busy: false, error: false, loaded: false });
   const url = `${getWatchUrl(videoId)}&lc=${c.id}`;
@@ -109,6 +111,12 @@ const Comment = memo(function Comment({ c, videoId, creator, onTime, reply = fal
           </button>
         ) : <p className={`yt-text${long && !full ? ' is-clamped' : ''}`} dir="auto"><Rich text={c.text} identify={identityOf(archive)} videos={archive.index.videos} currentId={videoId} onTime={onTime} /></p>}
         {long && !hidden && <button type="button" className="yt-link" onClick={() => setFull(!full)}>{t(full ? 'Show less' : 'Read more')}</button>}
+        {liked && (
+          <div className="yt-hearted" title={`${t('Liked by the creator')}: ${creator.name}`}>
+            <span className="yt-hearted-av"><CreatorAvatar creator={creator} size={20} /><Heart size={10} fill="currentColor" aria-hidden="true" /></span>
+            <span>{t('Liked by the creator')}</span>
+          </div>
+        )}
         <div className="yt-foot">
           <a className="yt-action" href={url} target="_blank" rel="noopener noreferrer" title={t('Like on YouTube')}>
             <ThumbsUp size={14} aria-hidden="true" />{c.likes > 0 ? compact(c.likes, language) : t('Like')}
@@ -120,7 +128,7 @@ const Comment = memo(function Comment({ c, videoId, creator, onTime, reply = fal
             </button>
           )}
         </div>
-        {shown.length > 0 && <ul className="yt-list yt-replies">{shown.map((r) => <Comment key={r.id} c={r} videoId={videoId} creator={creator} onTime={onTime} reply />)}</ul>}
+        {shown.length > 0 && <ul className="yt-list yt-replies">{shown.map((r) => <Comment key={r.id} c={r} videoId={videoId} creator={creator} hearts={hearts} onTime={onTime} reply />)}</ul>}
         {open && replies.busy && <p className="yt-note">{t('Loading...')}</p>}
         {open && replies.error && <button type="button" className="yt-link" onClick={more}>{t('Try again')}</button>}
         {open && !replies.busy && !replies.error && replies.next && <button type="button" className="yt-link" onClick={more}>{t('More replies')}</button>}
@@ -174,6 +182,7 @@ function Panel({ video, creator, open, onClose, tab, setTab, feed, run, isStale 
   const scrollRef = useRef(null);
   const endRef = useRef(null);
   const { items, next, total, busy, error } = feed;
+  const hearts = useHearts(video.id);
   const timed = tab === 'moment';
   const list = tab === 'creator' ? items.filter(fromCreator)
     : timed ? items.filter((c) => firstTime(c) !== null).sort((a, b) => firstTime(a) - firstTime(b))
@@ -236,7 +245,7 @@ function Panel({ video, creator, open, onClose, tab, setTab, feed, run, isStale 
           </div>
         </header>
         <div className="yt-scroll" ref={scrollRef}>
-          <ul className="yt-list">{list.map((c) => <Comment key={c.id} c={c} videoId={video.id} creator={creator} onTime={jump} />)}</ul>
+          <ul className="yt-list">{list.map((c) => <Comment key={c.id} c={c} videoId={video.id} creator={creator} hearts={hearts} onTime={jump} />)}</ul>
           {busy && !list.length && [0, 1, 2, 3, 4].map((i) => <div key={i} className="yt-skeleton" aria-hidden="true"><i /><b /></div>)}
           {busy && list.length > 0 && <p className="yt-note" role="status">{t('Loading...')}</p>}
           {error && <div className="yt-empty"><p>{t(MESSAGES[error])}</p>{error !== 'disabled' && <button type="button" className="yt-tab" onClick={() => run(items.length ? 'more' : 'reset')}>{t('Try again')}</button>}</div>}

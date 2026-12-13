@@ -114,3 +114,9 @@ button.mm-jump:hover { background: var(--gold); color: var(--bg); }
 /* Expanded panel */
 .yt-panel.is-wide { height: 100vh; height: 100dvh; border-radius: 0; }
 @media (min-width: 768px) { .yt-panel.is-wide { height: auto; width: max(460px, 72vw); } }
+
+/* "Liked by the creator": the creator's picture with a small red heart, under the comment (like YouTube) */
+.yt-hearted { display: inline-flex; align-items: center; gap: 8px; margin-top: 6px; color: var(--text-2); font-size: 12px; }
+.yt-hearted-av { position: relative; display: inline-flex; width: 24px; height: 24px; align-items: center; }
+.yt-hearted-av .avatar { border: 1px solid var(--border-strong, rgba(255,255,255,.2)); }
+.yt-hearted-av svg { position: absolute; inset-block-end: -2px; inset-inline-end: -4px; box-sizing: content-box; padding: 2px; border-radius: 50%; background: var(--card, #1b1b1f); color: #ff2d55; }

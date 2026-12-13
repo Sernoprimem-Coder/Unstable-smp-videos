@@ -11,6 +11,7 @@ import useMiniPlayer from '../../hooks/useMiniPlayer';
 import { creatorName } from '../../services/archiveService';
 import { getWatchUrl } from '../../services/youtubeService';
 import { formatDate } from '../../utils/formatDate';
+import UploadTime from './UploadTime';
 import { formatDuration } from '../../utils/formatDuration';
 import { ROUTES } from '../../config/routes';
 import T from '../common/T';
@@ -116,7 +117,7 @@ export default function VideoDetails({ video }) {
           {creator.verified && <BadgeCheck size={16} className="verified-tick" aria-label={t('Verified channel')} />}
         </Link>
         <VideoViews videoId={video.id} />
-        <span className="meta-pill"><CalendarDays size={14} aria-hidden="true" />{formatDate(video.uploadDate)}</span>
+        <span className="meta-pill"><CalendarDays size={14} aria-hidden="true" /><UploadTime video={video} full /></span>
         {video.duration && <span className="meta-pill"><Clock size={14} aria-hidden="true" />{formatDuration(video.duration)}</span>}
       </div>
       <div className="row video-actions">
