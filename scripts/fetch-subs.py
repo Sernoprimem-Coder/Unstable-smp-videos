@@ -3,11 +3,11 @@
 The key is the channel handle in lower case, without the @. The app reads this file straight from the repo (no redeploy) and shows it
 next to the creator, whenever the live YouTube lookup does not answer.
 
-First tries yt-dlp (exact number when YouTube gives it), then the public channel page ("4.31M subscribers").
+First the official YouTube API when the secret YT_API_KEY is set (exact and reliable), then yt-dlp (exact number when YouTube gives it), then the public channel page ("4.31M subscribers").
 A creator that cannot be read this time keeps its old number. Writes the file only when a number changed.
 Use --dry-run to print without writing. Needs: pip install yt-dlp
 """
-import json, re, sys, time, urllib.request
+import json, os, re, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -27,6 +27,21 @@ def parse_count(text):
     except ValueError:
         return 0
     return int(round(value * SCALE[unit]))
+
+
+def via_api(handle):
+    """The official YouTube Data API (needs the repo secret YT_API_KEY). The most reliable way; YouTube rounds big counts to 3 digits."""
+    key = os.environ.get("YT_API_KEY", "").strip()
+    if not key:
+        return 0
+    url = "https://www.googleapis.com/youtube/v3/channels?" + urllib.parse.urlencode({"part": "statistics", "forHandle": "@" + handle, "key": key})
+    with urllib.request.urlopen(url, timeout=30) as r:
+        data = json.loads(r.read().decode("utf-8"))
+    items = data.get("items") or []
+    stats = (items[0].get("statistics") if items else None) or {}
+    if stats.get("hiddenSubscriberCount"):
+        return 0
+    return int(stats.get("subscriberCount") or 0)
 
 
 def via_ytdlp(handle):
@@ -53,7 +68,7 @@ def via_page(handle):
 
 
 def read(handle):
-    for name, fn in (("yt-dlp", via_ytdlp), ("page", via_page)):
+    for name, fn in (("api", via_api), ("yt-dlp", via_ytdlp), ("page", via_page)):
         try:
             n = fn(handle)
             if n > 0:
