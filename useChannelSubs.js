@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { getChannel } from '../services/commentsService';
 import { APP_CONFIG } from '../app/AppConfig';
+import '../styles/subs.css';
 
 // Backup source: a GitHub Action (scripts/fetch-subs.py) saves the counts to public/subs.json, { "handle-in-lower-case": number }.
 // Read straight from the repo (fresh within the hour, no redeploy); the copy shipped with the site is the last resort.
