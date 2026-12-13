@@ -14,6 +14,6 @@ export default function UploadTime({ video, full = false }) {
   useMinute();
   if (!at) return <span>{formatDate(video.uploadDate)}</span>;
   const recent = Date.now() - at < 48 * HOUR;
-  if (full) return <span title={formatDateTime(at)}>{t('Uploaded')} {relativeTime(at, language)}<span className="muted"> · {formatDateTime(at)}</span></span>;
+  if (full) return <span className="upload-full" title={formatDateTime(at)}><strong>{t('Uploaded')} {relativeTime(at, language)}</strong><small>{formatDateTime(at)}</small></span>;
   return recent ? <span title={formatDateTime(at)}>{relativeTime(at, language)}</span> : <span title={formatDateTime(at)}>{formatDate(video.uploadDate)}</span>;
 }

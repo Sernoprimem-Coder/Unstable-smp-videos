@@ -13,6 +13,7 @@ import { getWatchUrl } from '../../services/youtubeService';
 import { formatDate } from '../../utils/formatDate';
 import UploadTime from './UploadTime';
 import useDuration from '../../hooks/useDuration';
+import useChannelSubs from '../../hooks/useChannelSubs';
 import { formatDuration } from '../../utils/formatDuration';
 import { ROUTES } from '../../config/routes';
 import T from '../common/T';
@@ -94,6 +95,9 @@ export default function VideoDetails({ video }) {
   const stats = useVideoStats(video.id);
   const archive = useArchive();
   const creator = archive.index.creators[video.creatorId] || { name: video.creatorId };
+  const subs = useChannelSubs(creator.channelId, creator.handle);
+  const { language: lang } = useSettings();
+  const subsText = subs == null ? '' : new Intl.NumberFormat(lang === 'ar' ? 'ar' : 'en', { notation: 'compact', maximumFractionDigits: 1 }).format(subs);
   const { isFavorite, toggleFavorite } = useFavorites();
   const { isWatched, markWatched } = useWatchHistory();
   const { openMini } = useMiniPlayer();
@@ -115,7 +119,7 @@ export default function VideoDetails({ video }) {
       <div className="video-meta">
         <Link to={ROUTES.creator(video.creatorId)} className="meta-creator">
           <CreatorAvatar creator={creator} size={30} />
-          <span>{creatorName(archive, video.creatorId)}</span>
+          <span className="meta-creator-text"><span>{creatorName(archive, video.creatorId)}</span>{subsText && <small>{subsText} {t('subscribers')}</small>}</span>
           {creator.verified && <BadgeCheck size={16} className="verified-tick" aria-label={t('Verified channel')} />}
         </Link>
         <VideoViews videoId={video.id} />

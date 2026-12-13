@@ -120,3 +120,14 @@ button.mm-jump:hover { background: var(--gold); color: var(--bg); }
 .yt-hearted-av { position: relative; display: inline-flex; width: 24px; height: 24px; align-items: center; }
 .yt-hearted-av .avatar { border: 1px solid var(--border-strong, rgba(255,255,255,.2)); }
 .yt-hearted-av svg { position: absolute; inset-block-end: -2px; inset-inline-end: -4px; box-sizing: content-box; padding: 2px; border-radius: 50%; background: var(--card, #1b1b1f); color: #ff2d55; }
+
+/* Upload time pill: "Uploaded yesterday" on top, the exact date and time under it, on one tidy line each */
+.upload-full { display: inline-flex; flex-direction: column; gap: 2px; line-height: 1.2; white-space: nowrap; }
+.upload-full strong { font-weight: 600; color: var(--text, #fff); font-size: 0.92rem; }
+.upload-full small { color: var(--text-2); font-size: 0.76rem; }
+.meta-pill:has(.upload-full) { padding-block: 6px; }
+/* Creator name with the live subscriber count under it */
+.meta-creator-text { display: inline-flex; flex-direction: column; line-height: 1.2; }
+.meta-creator-text small { color: var(--text-2); font-weight: 500; font-size: 0.76rem; }
+.meta-subs { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border: 1px solid var(--border); border-radius: 999px; background: var(--card); color: var(--text-2); font-size: 0.9rem; }
+.meta-subs svg { color: var(--gold); }
