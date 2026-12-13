@@ -10,6 +10,11 @@ const read = () => { try { return localStorage.getItem(KEY) === '1'; } catch { r
 const remember = (on) => { try { if (on) localStorage.setItem(KEY, '1'); else localStorage.removeItem(KEY); } catch { /* ignore */ } };
 
 const worker = () => navigator.serviceWorker.ready;
+// Asks the worker to bring the newest video's notification back if it vanished (device restarted), now and in the background where the browser allows.
+function keepAlive(reg) {
+  reg.active?.postMessage({ type: 'KEEP' });
+  try { reg.periodicSync?.register('ua-keep', { minInterval: 30 * 60 * 1000 })?.catch(() => {}); } catch { /* not supported: it still happens at every push and every app start */ }
+}
 async function latest() {
   try { return (await (await fetch(`${import.meta.env.BASE_URL}latest.json`, { cache: 'no-store' })).json()).videos || []; } catch { return []; }
 }
@@ -28,7 +33,7 @@ export default function useNewVideoNotifications() {
   useEffect(() => {
     if (!push || !supported() || !on || Notification.permission !== 'granted') return;
     refreshPush(language).catch(() => {});
-    worker().then((reg) => reg.active?.postMessage({ type: 'SET_LANG', lang: language })).catch(() => {});
+    worker().then((reg) => { reg.active?.postMessage({ type: 'SET_LANG', lang: language }); keepAlive(reg); }).catch(() => {});
   }, [push, on, language]);
 
   const enable = useCallback(async () => {
@@ -39,7 +44,7 @@ export default function useNewVideoNotifications() {
         const ok = await enablePush(language);
         setPermission(Notification.permission);
         setOn(ok); remember(ok);
-        if (ok) { try { (await worker()).active?.postMessage({ type: 'SET_LANG', lang: language }); } catch { /* ignore */ } }
+        if (ok) { try { const reg = await worker(); reg.active?.postMessage({ type: 'SET_LANG', lang: language }); keepAlive(reg); } catch { /* ignore */ } }
         return ok;
       }
       const result = Notification.permission === 'granted' ? 'granted' : await Notification.requestPermission();
