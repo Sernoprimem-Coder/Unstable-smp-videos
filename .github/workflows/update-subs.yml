@@ -1,0 +1,32 @@
+name: Update subscriber counts
+# Saves each creator's subscriber count in public/subs.json. The app reads it straight from the repo (no redeploy needed)
+# and shows it next to the creator's name when the live YouTube lookup does not answer.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: archive-data
+  cancel-in-progress: false
+jobs:
+  subs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --upgrade yt-dlp
+      - name: Read the subscriber counts
+        run: python3 scripts/fetch-subs.py
+      - name: Save
+        run: |
+          git config user.name "unstable-archive-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add public/subs.json
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "chore(data): subscriber counts [skip netlify]"
+          git pull --rebase
+          git push
