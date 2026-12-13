@@ -12,6 +12,7 @@ import { creatorName } from '../../services/archiveService';
 import { getWatchUrl } from '../../services/youtubeService';
 import { formatDate } from '../../utils/formatDate';
 import UploadTime from './UploadTime';
+import useDuration from '../../hooks/useDuration';
 import { formatDuration } from '../../utils/formatDuration';
 import { ROUTES } from '../../config/routes';
 import T from '../common/T';
@@ -98,6 +99,7 @@ export default function VideoDetails({ video }) {
   const { openMini } = useMiniPlayer();
   const fav = isFavorite(video.id);
   const watched = isWatched(video.id);
+  const length = useDuration(video);
   useEffect(() => {
     let alive = true;
     setInfo({ description: '', owner: '', published: '' });
@@ -118,7 +120,7 @@ export default function VideoDetails({ video }) {
         </Link>
         <VideoViews videoId={video.id} />
         <span className="meta-pill"><CalendarDays size={14} aria-hidden="true" /><UploadTime video={video} full /></span>
-        {video.duration && <span className="meta-pill"><Clock size={14} aria-hidden="true" />{formatDuration(video.duration)}</span>}
+        {length > 0 && <span className="meta-pill"><Clock size={14} aria-hidden="true" />{formatDuration(length)}</span>}
       </div>
       <div className="row video-actions">
         <Button icon={Heart} active={fav} onClick={() => toggleFavorite(video.id)}>{fav ? 'Favorited' : 'Add to favorites'}</Button>

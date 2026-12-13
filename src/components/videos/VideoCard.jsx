@@ -9,6 +9,7 @@ import useFavorites from '../../hooks/useFavorites';
 import useWatchHistory from '../../hooks/useWatchHistory';
 import { creatorName } from '../../services/archiveService';
 import UploadTime from './UploadTime';
+import useDuration from '../../hooks/useDuration';
 import { formatDuration } from '../../utils/formatDuration';
 import { ROUTES } from '../../config/routes';
 import T from '../common/T';
@@ -19,12 +20,13 @@ export default function VideoCard({ video }) {
   const { isWatched, getProgressPercent } = useWatchHistory();
   const progress = getProgressPercent(video.id);
   const fav = isFavorite(video.id);
+  const length = useDuration(video);
   return (
     <article className="video-card">
       <div className="thumb-box">
         <Link to={ROUTES.video(video.id)} className="thumb" aria-label={`Open ${video.title}`}>
           <Thumbnail video={video} />
-          {video.duration && <span className="duration">{formatDuration(video.duration)}</span>}
+          {length > 0 && <span className="duration">{formatDuration(length)}</span>}
           {progress > 0 && <div className="progress"><span style={{ width: `${progress}%` }} /></div>}
         </Link>
       </div>
