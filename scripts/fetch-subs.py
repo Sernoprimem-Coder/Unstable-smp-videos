@@ -34,6 +34,9 @@ def via_ytdlp(handle):
     opts = {"quiet": True, "no_warnings": True, "skip_download": True, "extract_flat": True, "playlistend": 1}
     with YoutubeDL(opts) as ydl:
         info = ydl.extract_info(f"https://www.youtube.com/@{handle}", download=False)
+    who = str(info.get("uploader_id") or info.get("channel_id") or info.get("id") or "").lstrip("@").lower()
+    if who and who != handle.lower() and not who.startswith("uc"):
+        return 0   # not this channel
     return int(info.get("channel_follower_count") or 0)
 
 
@@ -42,7 +45,11 @@ def via_page(handle):
         "User-Agent": UA, "Accept-Language": "en-US,en;q=0.9", "Cookie": "CONSENT=YES+1; SOCS=CAI"})
     with urllib.request.urlopen(req, timeout=30) as r:
         html = r.read().decode("utf-8", "replace")
-    return parse_count(html)
+    for m in re.finditer(re.escape("@" + handle), html, re.I):
+        n = parse_count(html[m.start(): m.start() + 300])
+        if n > 0:
+            return n
+    return 0
 
 
 def read(handle):
@@ -70,6 +77,10 @@ def main():
         print(f"@{handle}: {n if n else 'could not read (kept ' + str(saved.get(key, 'nothing')) + ')'}" + (f" via {how}" if how else ""))
         if n > 0:
             result[key] = n
+    fresh = {k: v for k, v in result.items() if k != "_at" and saved.get(k) != v}
+    if len(fresh) >= 2 and len(set(fresh.values())) == 1:
+        print("Every channel gave the same number - that cannot be right. Keeping the old numbers.")
+        return 0
     changed = {k: v for k, v in result.items() if k != "_at"} != {k: v for k, v in saved.items() if k != "_at"}
     if not changed:
         print("No changes.")
