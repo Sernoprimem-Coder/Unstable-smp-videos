@@ -1,0 +1,6 @@
+/* Subscriber count: a small pill next to the creator's name (creator page) and under it (video page). Loaded by the useChannelSubs hook, so it is
+   present wherever the count is shown. */
+.meta-subs { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border: 1px solid var(--border); border-radius: 999px; background: var(--card); color: var(--text); font-size: 0.95rem; font-weight: 600; white-space: nowrap; }
+.meta-subs svg { color: var(--gold); flex: none; }
+.meta-subs small { color: var(--text-2); font-size: 0.8rem; font-weight: 500; }
+.creator-title { flex-wrap: wrap; align-items: center; }
