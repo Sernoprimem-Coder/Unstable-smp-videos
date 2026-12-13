@@ -13,6 +13,7 @@ import useDuration from '../../hooks/useDuration';
 import { formatDuration } from '../../utils/formatDuration';
 import { ROUTES } from '../../config/routes';
 import T from '../common/T';
+import '../../styles/cards-fix.css';
 
 export default function VideoCard({ video }) {
   const archive = useArchive();
