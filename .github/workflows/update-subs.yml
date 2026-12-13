@@ -3,7 +3,7 @@ name: Update subscriber counts
 # and shows it next to the creator's name when the live YouTube lookup does not answer.
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
