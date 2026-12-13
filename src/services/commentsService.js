@@ -97,3 +97,8 @@ export async function getReplies(videoId, parentId, page = '') {
   const [data, info] = await Promise.all([get('comments', { part: 'snippet', parentId, ...paging(page) }), getStats(videoId)]);
   return { items: (data.items || []).map((c) => shape(c, info.owner)), next: data.nextPageToken || '' };
 }
+
+// The exact moment videos were published (ms), many at once: { videoId: ms }. One request for up to 50 ids.
+export const getPublished = (ids) => get('videos', { part: 'snippet', id: ids.slice(0, 50).join(',') }).then((d) => Object.fromEntries(
+  (d.items || []).map((i) => [i.id, Date.parse(i.snippet?.publishedAt)]).filter(([, ms]) => ms > 0),
+));
