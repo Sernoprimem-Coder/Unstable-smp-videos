@@ -1,5 +1,19 @@
 import { useCallback, useEffect, useState } from 'react';
 import { getChannel } from '../services/commentsService';
+import { APP_CONFIG } from '../app/AppConfig';
+
+// Backup source: a GitHub Action (scripts/fetch-subs.py) saves the counts to public/subs.json, { "handle-in-lower-case": number }.
+// Read straight from the repo (fresh within the hour, no redeploy); the copy shipped with the site is the last resort.
+const RAW = `https://raw.githubusercontent.com/${APP_CONFIG.repo.owner}/${APP_CONFIG.repo.name}/main/public/subs.json`;
+const LOCAL = `${import.meta.env.BASE_URL}subs.json`;
+let repoCache = null;
+function loadRepoSubs() {
+  if (repoCache && Date.now() - repoCache.at < 5 * 60 * 1000) return repoCache.promise;
+  const get = (url) => fetch(url, { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error('subs'); return r.json(); });
+  const promise = get(RAW).catch(() => get(LOCAL)).catch(() => ({}));
+  repoCache = { at: Date.now(), promise };
+  return promise;
+}
 
 export const SUBS_REFRESH_MS = 60 * 1000;
 const STORE = 'ua-channel-subs';
@@ -14,9 +28,15 @@ export default function useChannelSubs(id, handle) {
 
   const refresh = useCallback((force = false) => getChannel({ id, handle }, force).then((c) => {
     if (!c) return;
+    if (c.subs == null) return;
     setSubs(c.subs);
-    if (c.subs != null) write(key, c.subs);
-  }).catch(() => {}), [key, id, handle]);
+    write(key, c.subs);
+  }).catch(() => {}).then(() => {
+    // The live lookup gave nothing (blocked, hidden or the proxy cannot do channels): use the number saved in the repo.
+    const h = (handle || '').replace(/^@/, '').toLowerCase();
+    if (!h) return undefined;
+    return loadRepoSubs().then((all) => { const n = Number(all?.[h]) || 0; if (n > 0) setSubs((cur) => cur ?? n); });
+  }), [key, id, handle]);
 
   useEffect(() => {
     if (!key) { setSubs(null); return undefined; }
