@@ -138,6 +138,7 @@ export const AR2 = {
   'Play from this time': 'شغّل من هذا الوقت', 'Expand': 'توسيع', 'Shrink': 'تصغير',
   'Tap to show': 'اضغط للعرض',
   'Timeline': 'حسب الطابع الزمني', 'No comments with a time in the video were found.': 'لم نجد تعليقات تحتوي على وقت من الفيديو.',
+  'Uploaded': 'نُشر', 'Liked by the creator': 'أعجب صانع المحتوى بهذا التعليق',
   'new': 'جديد', 'New since your last visit': 'الجديد منذ زيارتك الأخيرة',
   'Notify me about videos from:': 'أرسل لي إشعارات فيديوهات:', 'Saving...': 'جارٍ الحفظ...', 'Saved.': 'تم الحفظ.',
   'Your choice could not be saved yet, so you still get every creator.': 'تعذّر حفظ اختيارك حالياً، لذلك ستصلك إشعارات كل صنّاع المحتوى.',
