@@ -102,3 +102,9 @@ export async function getReplies(videoId, parentId, page = '') {
 export const getPublished = (ids) => get('videos', { part: 'snippet', id: ids.slice(0, 50).join(',') }).then((d) => Object.fromEntries(
   (d.items || []).map((i) => [i.id, Date.parse(i.snippet?.publishedAt)]).filter(([, ms]) => ms > 0),
 ));
+
+// Video lengths in seconds, many at once: { videoId: seconds }. Used for videos whose length is missing from the archive.
+const isoSeconds = (v) => { const m = /^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/.exec(v || ''); return m ? (+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0) : 0; };
+export const getDurations = (ids) => get('videos', { part: 'contentDetails', id: ids.slice(0, 50).join(',') }).then((d) => Object.fromEntries(
+  (d.items || []).map((i) => [i.id, isoSeconds(i.contentDetails?.duration)]).filter(([, sec]) => sec > 0),
+));
