@@ -1,5 +1,6 @@
 import { createContext, useCallback, useMemo } from 'react';
 import useLocalStorage from '../hooks/useLocalStorage';
+import { trackSession } from '../utils/session';
 import { APP_CONFIG } from '../app/AppConfig';
 
 export const WatchHistoryContext = createContext(null);
@@ -13,6 +14,7 @@ export function WatchHistoryProvider({ children }) {
   }, [setHistory]);
 
   const saveProgress = useCallback((id, progress, duration) => {
+    trackSession();
     setHistory((h) => {
       const done = duration > 0 && progress / duration >= 0.9;
       return { ...h, [id]: { ...h[id], watched: h[id]?.watched || done, progress: done ? 0 : Math.floor(progress), duration: Math.floor(duration), updatedAt: new Date().toISOString() } };
