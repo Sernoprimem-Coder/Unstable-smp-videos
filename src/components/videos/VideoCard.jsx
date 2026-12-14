@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Heart, Check } from 'lucide-react';
 import CreatorAvatar from '../creators/CreatorAvatar';
+import useViews, { shortNum } from '../../hooks/useViews';
 import Thumbnail from '../common/Thumbnail';
 import Badge from '../common/Badge';
 import IconButton from '../common/IconButton';
@@ -22,11 +23,13 @@ export default function VideoCard({ video }) {
   const progress = getProgressPercent(video.id);
   const fav = isFavorite(video.id);
   const length = useDuration(video);
+  const views = useViews([video.id])[video.id];
   return (
     <article className="video-card">
       <div className="thumb-box">
         <Link to={ROUTES.video(video.id)} className="thumb" aria-label={`Open ${video.title}`}>
           <Thumbnail video={video} />
+          {views != null && <span className="view-badge">{shortNum(views)} <T>views</T></span>}
           {length > 0 && <span className="duration">{formatDuration(length)}</span>}
           {progress > 0 && <div className="progress"><span style={{ width: `${progress}%` }} /></div>}
         </Link>
