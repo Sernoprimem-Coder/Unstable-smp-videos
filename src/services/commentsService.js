@@ -108,3 +108,5 @@ const isoSeconds = (v) => { const m = /^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/.ex
 export const getDurations = (ids) => get('videos', { part: 'contentDetails', id: ids.slice(0, 50).join(',') }).then((d) => Object.fromEntries(
   (d.items || []).map((i) => [i.id, isoSeconds(i.contentDetails?.duration)]).filter(([, sec]) => sec > 0),
 ));
+
+export const getViews = (ids) => get('videos', { part: 'statistics', id: ids.join(',') }).then((d) => Object.fromEntries((d.items || []).map((i) => [i.id, Number(i.statistics?.viewCount) || 0])));
