@@ -13,6 +13,6 @@ export const NAV_ITEMS = [
   { key: 'mechanics', label: 'Mechanics', to: ROUTES.mechanics, icon: Wrench },
   { key: 'maps', label: 'Maps', to: ROUTES.maps, icon: Map },
   { key: 'favorites', label: 'Favorites', to: ROUTES.favorites, icon: Heart },
-  { key: 'history', label: 'Video collections', to: ROUTES.history, icon: Library, mobile: true },
+  { key: 'history', label: 'Video collections', to: ROUTES.history, icon: Library },
   { key: 'settings', label: 'Install & settings', to: ROUTES.settings, icon: Download },
 ];
