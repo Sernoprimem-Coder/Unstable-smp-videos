@@ -204,28 +204,26 @@ def load_cache():
     return {"ai": d.get("ai", {}), "seen": {k: t for k, t in d.get("seen", {}).items() if now - t < 14 * 86400}}
 
 
-def pick_model():
-    """Google retires old model names, and a retired name ends in HTTP 404. Ask which models exist now and take the newest 'flash' one."""
+def model_candidates():
+    """Google retires model names (HTTP 404) and gives each model its own free quota (HTTP 429). Ask which models exist now and
+    list them best first: Google's always-current aliases, then the newest numbered ones, plain flash before flash-lite."""
     try:
         req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers={"x-goog-api-key": GEMINI_KEY})
         with urllib.request.urlopen(req, timeout=60) as r:
             models = json.loads(r.read().decode()).get("models", [])
     except Exception as err:  # noqa: BLE001
         print("AI check: could not list Gemini models:", err)
-        return None
+        return []
     names = [m.get("name", "").split("/")[-1] for m in models if "generateContent" in m.get("supportedGenerationMethods", [])]
-    if "gemini-flash-latest" in names:
-        return "gemini-flash-latest"   # Google's own always-current alias
-    found = []
-    for n in names:
-        m = re.fullmatch(r"gemini-(\d+(?:\.\d+)?)-flash", n)   # plain flash only: no lite, preview, image, tts, live
-        if m:
-            found.append((float(m.group(1)), n))
-    return max(found)[1] if found else None
+    out = [a for a in ("gemini-flash-latest", "gemini-flash-lite-latest") if a in names]
+    for kind in ("flash", "flash-lite"):   # numbered ones only: no preview, image, tts, live
+        found = sorted(((float(m.group(1)), n) for n in names for m in [re.fullmatch(rf"gemini-(\d+(?:\.\d+)?)-{kind}", n)] if m), reverse=True)
+        out += [n for _, n in found]
+    return out
 
 
 def gemini(parts, search):
-    """One Gemini call. Returns the answer text, or None on any problem."""
+    """One Gemini call. Returns the answer text, or None on any problem. A retired model (404) or a used-up quota (429) moves on to the next model."""
     global GEMINI_MODEL
     body = {"contents": [{"parts": parts}], "generationConfig": {"temperature": 0}}
     if search:
@@ -239,15 +237,26 @@ def gemini(parts, search):
             data = json.loads(r.read().decode())
         return "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
     except urllib.error.HTTPError as e:
-        print(f"AI check: Gemini answered HTTP {e.code}")
-        if e.code == 404 and not _ai.get("repicked"):      # the model name was retired: switch to a current one and try once more
-            _ai["repicked"] = True
-            newer = pick_model()
-            if newer and newer != GEMINI_MODEL:
-                print(f"AI check: switching model {GEMINI_MODEL} -> {newer}")
-                GEMINI_MODEL = newer
+        try:
+            msg = str(json.loads(e.read().decode()).get("error", {}).get("message", ""))[:300]
+        except Exception:  # noqa: BLE001
+            msg = ""
+        print(f"AI check: Gemini ({GEMINI_MODEL}) answered HTTP {e.code} {msg}".strip())
+        if e.code in (404, 429):
+            wait = re.search(r"retry in ([\d.]+)s", msg, re.I)
+            if e.code == 429 and wait and float(wait.group(1)) <= 45 and _ai.get("waited") != GEMINI_MODEL:   # a per-minute limit: wait it out once
+                _ai["waited"] = GEMINI_MODEL
+                time.sleep(float(wait.group(1)) + 1)
                 return gemini(parts, search)
-        if e.code in (400, 401, 403, 429):      # bad key / quota used up: stop asking for this run
+            _ai.setdefault("tried", set()).add(GEMINI_MODEL)
+            if "list" not in _ai:
+                _ai["list"] = model_candidates()
+            nxt = next((m for m in _ai["list"] if m not in _ai["tried"]), None)
+            if nxt:
+                print(f"AI check: switching model {GEMINI_MODEL} -> {nxt}")
+                GEMINI_MODEL = nxt
+                return gemini(parts, search)
+        if e.code in (400, 401, 403, 429):      # bad key / quota used up on every model: stop asking for this run
             _ai["stop"] = True
         return None
     except Exception as err:  # noqa: BLE001
