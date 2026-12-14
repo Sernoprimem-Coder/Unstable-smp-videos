@@ -51,9 +51,10 @@ export function applyCollection(base, c) {
   return [...kept, ...extra];
 }
 
-export function buildArchive(overrides = null) {
+export function buildArchive(overrides = null, live = null) {
   const colOf = (name) => overrides?.c?.[name] || (name === 'videos' && overrides?.added ? overrides : null);   // old, videos-only shape
-  const raw = Object.fromEntries(Object.entries(BASE_DATA).map(([k, v]) => [k, applyCollection(v, colOf(k))]));
+  const base = live ? { ...BASE_DATA, ...live } : BASE_DATA;   // live = the newest copies read from the repo (services/liveData.js)
+  const raw = Object.fromEntries(Object.entries(base).map(([k, v]) => [k, applyCollection(v, colOf(k))]));
 
   Object.entries(raw).forEach(([k, v]) => { if (!Array.isArray(v)) throw new Error(`src/data/${k}.json must be an array`); });
 
