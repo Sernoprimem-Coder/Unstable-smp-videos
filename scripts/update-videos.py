@@ -204,8 +204,29 @@ def load_cache():
     return {"ai": d.get("ai", {}), "seen": {k: t for k, t in d.get("seen", {}).items() if now - t < 14 * 86400}}
 
 
+def pick_model():
+    """Google retires old model names, and a retired name ends in HTTP 404. Ask which models exist now and take the newest 'flash' one."""
+    try:
+        req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers={"x-goog-api-key": GEMINI_KEY})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            models = json.loads(r.read().decode()).get("models", [])
+    except Exception as err:  # noqa: BLE001
+        print("AI check: could not list Gemini models:", err)
+        return None
+    names = [m.get("name", "").split("/")[-1] for m in models if "generateContent" in m.get("supportedGenerationMethods", [])]
+    if "gemini-flash-latest" in names:
+        return "gemini-flash-latest"   # Google's own always-current alias
+    found = []
+    for n in names:
+        m = re.fullmatch(r"gemini-(\d+(?:\.\d+)?)-flash", n)   # plain flash only: no lite, preview, image, tts, live
+        if m:
+            found.append((float(m.group(1)), n))
+    return max(found)[1] if found else None
+
+
 def gemini(parts, search):
     """One Gemini call. Returns the answer text, or None on any problem."""
+    global GEMINI_MODEL
     body = {"contents": [{"parts": parts}], "generationConfig": {"temperature": 0}}
     if search:
         body["tools"] = [{"google_search": {}}]
@@ -219,6 +240,13 @@ def gemini(parts, search):
         return "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
     except urllib.error.HTTPError as e:
         print(f"AI check: Gemini answered HTTP {e.code}")
+        if e.code == 404 and not _ai.get("repicked"):      # the model name was retired: switch to a current one and try once more
+            _ai["repicked"] = True
+            newer = pick_model()
+            if newer and newer != GEMINI_MODEL:
+                print(f"AI check: switching model {GEMINI_MODEL} -> {newer}")
+                GEMINI_MODEL = newer
+                return gemini(parts, search)
         if e.code in (400, 401, 403, 429):      # bad key / quota used up: stop asking for this run
             _ai["stop"] = True
         return None
