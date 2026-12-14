@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import VideoCard from '../videos/VideoCard';
-import ArcCard from '../arcs/ArcCard';
+import { BarChart3, History, Sparkles } from 'lucide-react';
 import CreatorAvatar from '../creators/CreatorAvatar';
 import useArchive from '../../hooks/useArchive';
 import useViews, { shortNum } from '../../hooks/useViews';
@@ -9,7 +9,9 @@ import useT from '../../hooks/useT';
 import { creatorName } from '../../services/archiveService';
 import { ROUTES } from '../../config/routes';
 
-const TABS = [['new', 'New this week'], ['stats', 'Creator statistics'], ['series', 'Events and series']];
+const TABS = [['new', 'New this week'], ['stats', 'Creator statistics']];
+
+const ICONS = { watched: History, new: Sparkles, stats: BarChart3 };
 
 export default function CollectionsHub({ watched }) {
   const archive = useArchive();
@@ -27,7 +29,7 @@ export default function CollectionsHub({ watched }) {
   const top = Math.max(1, ...rows.map(([, r]) => r.views));
   return (
     <div className="hub">
-      <div className="pro-tabs">{(watched ? [['watched', 'Recently watched'], ...TABS] : TABS).map(([k, label]) => <button type="button" key={k} aria-pressed={tab === k} onClick={() => setTab(k)}>{t(label)}</button>)}</div>
+      <div className="pro-tabs">{(watched ? [['watched', 'Recently watched'], ...TABS] : TABS).map(([k, label]) => { const Icon = ICONS[k]; return <button type="button" key={k} aria-pressed={tab === k} onClick={() => setTab(k)}><Icon size={22} aria-hidden="true" /><span>{t(label)}</span></button>; })}</div>
       {tab === 'watched' && watched}
       {tab === 'new' && <>{!fresh.length && <p className="muted">{t('No new videos in the last 7 days.')}</p>}<div className="card-grid hub-new">{shown.map((v) => <VideoCard key={v.id} video={v} />)}</div></>}
       {tab === 'stats' && <div className="stat-list">{rows.map(([id, r]) => (
@@ -37,7 +39,6 @@ export default function CollectionsHub({ watched }) {
           <b>{r.known ? shortNum(r.views) : '…'}<small>{t('views')}</small></b>
           <i style={{ width: `${(r.views / top) * 100}%` }} />
         </Link>))}</div>}
-      {tab === 'series' && <div className="arc-list">{archive.arcs.map((a) => <ArcCard key={a.id} arc={a} />)}</div>}
     </div>
   );
 }
