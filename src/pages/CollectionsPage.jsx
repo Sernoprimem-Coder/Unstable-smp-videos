@@ -1,8 +1,6 @@
-import PageContainer from '../components/layout/PageContainer';
-import CollectionsHub from '../components/home/CollectionsHub';
-import useDocumentTitle from '../hooks/useDocumentTitle';
+import WatchHistoryPage from './WatchHistoryPage';
 
+// Video collections lives in the history tab; this keeps the old /collections link working.
 export default function CollectionsPage() {
-  useDocumentTitle('Video collections');
-  return <PageContainer title="Video collections"><CollectionsHub /></PageContainer>;
+  return <WatchHistoryPage />;
 }
