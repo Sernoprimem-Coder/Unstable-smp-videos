@@ -131,3 +131,30 @@ button.mm-jump:hover { background: var(--gold); color: var(--bg); }
 .meta-creator-text small { color: var(--text-2); font-weight: 500; font-size: 0.76rem; }
 .meta-subs { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border: 1px solid var(--border); border-radius: 999px; background: var(--card); color: var(--text-2); font-size: 0.9rem; }
 .meta-subs svg { color: var(--gold); }
+
+/* ---- Comments panel: phones & tablets ---- */
+.yt-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; margin-inline: calc(-1 * var(--space-4)); padding-inline: var(--space-4); }
+.yt-tabs::-webkit-scrollbar { display: none; }
+.yt-tab { flex: none; white-space: nowrap; min-height: 38px; }
+.yt-text, .yt-text a, .vd-text a { overflow-wrap: anywhere; word-break: break-word; }
+.yt-text a.vd-yt, .yt-text .vd-yt { max-width: 100%; }
+.yt-write { min-height: 48px; }
+.yt-action, .yt-link { min-height: 36px; display: inline-flex; align-items: center; }
+@media (max-width: 559px) {
+  .yt-panel { height: 92vh; height: 92dvh; }
+  .yt-top { padding: var(--space-3); }
+  .yt-scroll { padding: var(--space-2); }
+  .yt-comment { gap: var(--space-2); padding: var(--space-2) 4px; }
+  .yt-avatar, .yt-comment > .avatar { width: 36px; height: 36px; }
+  .yt-foot { gap: var(--space-3); }
+  .yt-replies { padding-inline-start: 6px; }
+  .yt-replies .yt-comment { padding: 6px 0; }
+  .yt-bottom { padding-inline: var(--space-3); }
+}
+@media (min-width: 560px) and (max-width: 767px) {
+  .yt-panel { max-width: 680px; margin-inline: auto; }
+  .yt-panel.is-wide { max-width: none; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .yt-panel { width: min(560px, 80vw); }
+}
