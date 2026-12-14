@@ -1,3 +1,4 @@
+import useViews from './useViews';
 import { useCallback, useMemo } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import useArchive from './useArchive';
@@ -21,6 +22,7 @@ export default function useVideoFilters(sourceVideos, fixed = {}) {
 
   const paramString = params.toString();
   const fixedKey = JSON.stringify(fixed);
+  const views = useViews(filters.sort === 'views' ? archive.videos.map((v) => v.id) : []);
   const filters = useMemo(
     () => ({ ...DEFAULTS, ...Object.fromEntries(new URLSearchParams(paramString)), ...fixed, view: new URLSearchParams(paramString).get('view') || storedView }),
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -39,10 +41,10 @@ export default function useVideoFilters(sourceVideos, fixed = {}) {
   const filtered = useMemo(() => {
     const name = (id) => creatorName(archive, id);
     const list = filterVideos(sourceVideos, filters, { isFavorite, isWatched, creatorName: name });
-    return sortVideos(list, filters.sort, name);
+    return sortVideos(list, filters.sort, name, views);
     // favorites/history are dependencies because isFavorite/isWatched read them
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [sourceVideos, filters, favorites, history, archive]);
+  }, [sourceVideos, filters, favorites, history, archive, views]);
 
   const isFiltered = ['q', 'creator', 'arc', 'watched', 'fav'].some((k) => !fixed[k] && filters[k] !== DEFAULTS[k]);
   return { filters, setFilter, reset, filtered, isFiltered };
