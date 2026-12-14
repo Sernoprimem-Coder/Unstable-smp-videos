@@ -6,6 +6,7 @@ import useDocumentTitle from '../hooks/useDocumentTitle';
 import AdminVideos from './AdminVideos';
 import AdminCollection from './AdminCollection';
 import AdminYouTube from './AdminYouTube';
+import AdminBroadcast from './AdminBroadcast';
 import { CSS, Empty, Panel, Toast } from './adminUi';
 import { SCHEMAS, TAB_ORDER, labelOf } from './adminSchema';
 import { changeSummary } from './adminOps';
@@ -118,6 +119,7 @@ export default function AdminPage() {
             <nav className="adm-rail" aria-label="Owner tools sections">
               <button type="button" className={`adm-nav${tab === 'overview' ? ' on' : ''}`} onClick={() => go('overview')}><LayoutDashboard size={17} aria-hidden="true" />Overview</button>
               <button type="button" className={`adm-nav${tab === 'youtube' ? ' on' : ''}`} onClick={() => go('youtube')}><Youtube size={17} aria-hidden="true" />YouTube check</button>
+              <button type="button" className={`adm-nav${tab === 'broadcast' ? ' on' : ''}`} onClick={() => go('broadcast')}><Bell size={17} aria-hidden="true" />Banner and notify</button>
               <div className="adm-sep" />
               {TAB_ORDER.map((k) => {
                 const Icon = ICONS[k];
@@ -180,9 +182,10 @@ export default function AdminPage() {
                   </Panel>
                 </>
               )}
+              {tab === 'broadcast' && <AdminBroadcast lists={lists} setMsg={(text) => setToast(text ? { text } : null)} />}
               {tab === 'youtube' && <AdminYouTube key={String(autoRun)} ov={ov} lists={lists} baseIds={baseIds} commit={commit} busy={busy} setMsg={setMsg} autoRun={autoRun} />}
               {tab === 'videos' && <AdminVideos ov={ov} lists={lists} baseIds={baseIds} commit={commit} busy={busy} setMsg={setMsg} openId={openFor('videos')} onOpened={() => setOpen(null)} />}
-              {tab !== 'overview' && tab !== 'videos' && tab !== 'youtube' && <AdminCollection key={tab} name={tab} ov={ov} lists={lists} baseIds={baseIds} commit={commit} busy={busy} openId={openFor(tab)} onOpened={() => setOpen(null)} />}
+              {tab !== 'overview' && tab !== 'videos' && tab !== 'youtube' && tab !== 'broadcast' && <AdminCollection key={tab} name={tab} ov={ov} lists={lists} baseIds={baseIds} commit={commit} busy={busy} openId={openFor(tab)} onOpened={() => setOpen(null)} />}
             </div>
           </div>
         )}

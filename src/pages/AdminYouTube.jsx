@@ -23,7 +23,24 @@ export default function AdminYouTube({ ov, lists, baseIds, commit, busy, setMsg,
   const active = channels.filter((c) => !prefs.off.includes(c.id));
 
   const inApp = useMemo(() => new Set(lists.videos.map((v) => v.id)), [lists.videos]);
-  const rows = (results || []).filter((r) => !inApp.has(r.id));
+  const [fl, setFl] = useState({ q: '', creator: '', days: 0, len: 0, likely: false, oldest: false });
+  const rows = (results || []).filter((r) => !inApp.has(r.id)
+    && r.title.toLowerCase().includes(fl.q.toLowerCase())
+    && (!fl.creator || r.creatorId === fl.creator)
+    && (!fl.days || Date.now() - Date.parse(r.uploadDate) <= fl.days * 864e5)
+    && (!fl.len || r.seconds >= fl.len)
+    && (!fl.likely || r.likely));
+  if (fl.oldest) rows.reverse();
+  const filterBar = (
+    <div className="adm-filters">
+      <input style={field} placeholder="Search titles" value={fl.q} onChange={(e) => setFl({ ...fl, q: e.target.value })} />
+      <select style={field} value={fl.creator} onChange={(e) => setFl({ ...fl, creator: e.target.value })}><option value="">All creators</option>{lists.creators.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}</select>
+      <select style={field} value={fl.days} onChange={(e) => setFl({ ...fl, days: Number(e.target.value) })}><option value={0}>Any date</option><option value={1}>Last 24 hours</option><option value={7}>Last 7 days</option><option value={30}>Last 30 days</option></select>
+      <select style={field} value={fl.len} onChange={(e) => setFl({ ...fl, len: Number(e.target.value) })}><option value={0}>Any length</option><option value={181}>No Shorts</option><option value={1200}>20 minutes or more</option></select>
+      <label><input type="checkbox" checked={fl.likely} onChange={(e) => setFl({ ...fl, likely: e.target.checked })} /> Likely Unstable only</label>
+      <label><input type="checkbox" checked={fl.oldest} onChange={(e) => setFl({ ...fl, oldest: e.target.checked })} /> Oldest first</label>
+    </div>
+  );
   const creatorName = (id) => lists.creators.find((c) => c.id === id)?.name || id;
 
   const run = async () => {
@@ -129,7 +146,8 @@ export default function AdminYouTube({ ov, lists, baseIds, commit, busy, setMsg,
         </div>
       </Panel>
 
-      {results && !rows.length && <Panel><Empty icon={Youtube} title="You are up to date">Every video found on these channels is already in the app.</Empty></Panel>}
+      {results && filterBar}
+      {results && !rows.length && <Panel><Empty icon={Youtube} title="Nothing to show">No new videos match. Clear the filters to see everything.</Empty></Panel>}
       {rows.length > 0 && (
         <Panel
           title={`New videos · ${rows.length}`}
