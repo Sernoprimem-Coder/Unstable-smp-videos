@@ -18,6 +18,7 @@ export const ROUTES = {
   map: (id) => `/maps/${id}`,
   favorites: '/favorites',
   history: '/history',
+  collections: '/collections',
   stats: '/stats',
   settings: '/settings',
 };
