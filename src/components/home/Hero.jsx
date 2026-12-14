@@ -27,7 +27,7 @@ export default function Hero({ videoCount, latestUpload }) {
         <h1>{APP_CONFIG.name}</h1>
         <AboutUnstable />
       </div>
-      <CreatorStrip />
+      <CreatorStrip named />
       <p className="hero-tag">{t('One world, countless stories.')}</p>
       <p className="hero-copy">{t('Follow the Unstable SMP from every creator perspective. Explore the episode timeline, story arcs, wiki, world atlas and your own watch progress, all in one organised archive.')}{videoCount === 0 ? ` ${t('The archive has no videos yet.')}` : ''}</p>
       <div className="row">
