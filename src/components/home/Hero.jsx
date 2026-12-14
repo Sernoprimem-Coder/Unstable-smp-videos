@@ -18,14 +18,16 @@ export default function Hero({ videoCount, latestUpload }) {
   const newest = videos.reduce((b, v) => (!b || v.uploadDate > b.uploadDate ? v : b), null);
   return (
     <section className="hero hero-x">
-      <AboutUnstable />
-      <CreatorStrip />
       {newest && <Link className="hero-shot" to={ROUTES.video(newest.id)}><Thumbnail key={newest.id} video={newest} alt={newest.title} loading="eager" /><span>▶ {newest.title}</span></Link>}
       <div className="hero-top">
         <img className="hero-icon" src={`${import.meta.env.BASE_URL}icons/icon-192.png`} alt="" width="80" height="80" />
         <span className="eyebrow">{t('Unofficial fan-made story database')}</span>
       </div>
-      <h1>{APP_CONFIG.name}</h1>
+      <div className="hero-title">
+        <h1>{APP_CONFIG.name}</h1>
+        <AboutUnstable />
+      </div>
+      <CreatorStrip />
       <p className="hero-tag">{t('One world, countless stories.')}</p>
       <p className="hero-copy">{t('Follow the Unstable SMP from every creator perspective. Explore the episode timeline, story arcs, wiki, world atlas and your own watch progress, all in one organised archive.')}{videoCount === 0 ? ` ${t('The archive has no videos yet.')}` : ''}</p>
       <div className="row">

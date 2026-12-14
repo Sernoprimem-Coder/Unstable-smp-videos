@@ -3,7 +3,6 @@ import { createPortal } from 'react-dom';
 import { BookOpen, Film, Heart, Swords, Users, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import CreatorAvatar from '../creators/CreatorAvatar';
-import Thumbnail from '../common/Thumbnail';
 import { creatorName } from '../../services/archiveService';
 import { ROUTES } from '../../config/routes';
 import useArchive from '../../hooks/useArchive';
@@ -45,7 +44,6 @@ export default function AboutUnstable() {
   const [open, setOpen] = useState(() => { try { return !sessionStorage.getItem('ua:about-seen'); } catch { return false; } });
   useEffect(() => { try { sessionStorage.setItem('ua:about-seen', '1'); } catch { /* no storage */ } }, []);
   const archive = useArchive();
-  const newest = archive.videos.reduce((b, v) => (!b || v.uploadDate > b.uploadDate ? v : b), null);
   const close = () => setOpen(false);
   const ar = document.documentElement.dir === 'rtl';
   const L = (en, a) => (ar ? a : en);
@@ -69,7 +67,7 @@ export default function AboutUnstable() {
         <div className="about-back" onClick={() => setOpen(false)}>
           <div className="about" role="dialog" aria-modal="true" onClick={(e) => e.stopPropagation()}>
             <button type="button" className="about-x" autoFocus onClick={() => setOpen(false)} aria-label={L('Close', 'إغلاق')}><X size={20} /></button>
-            {newest && <div className="about-cover"><Thumbnail video={newest} loading="eager" /></div>}
+            <img className="about-cover" src={`${import.meta.env.BASE_URL}banners/unstable-universe.jpg`} alt="Unstable Universe" />
             <img className="about-logo" src={icon} alt="" />
             <h2>Unstable SMP</h2>
             <div className="about-nums">
