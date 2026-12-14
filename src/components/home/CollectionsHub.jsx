@@ -11,10 +11,10 @@ import { ROUTES } from '../../config/routes';
 
 const TABS = [['new', 'New this week'], ['stats', 'Creator statistics'], ['series', 'Events and series']];
 
-export default function CollectionsHub() {
+export default function CollectionsHub({ watched }) {
   const archive = useArchive();
   const t = useT();
-  const [tab, setTab] = useState('new');
+  const [tab, setTab] = useState(watched ? 'watched' : 'new');
   const views = useViews(tab === 'stats' ? archive.videos.map((v) => v.id) : []);
   const fresh = archive.videos.filter((v) => Date.now() - Date.parse(v.uploadDate) < 7 * 864e5).sort((a, b) => b.uploadDate.localeCompare(a.uploadDate));
   const rows = Object.entries(archive.videos.reduce((all, v) => {
@@ -27,7 +27,8 @@ export default function CollectionsHub() {
   const top = Math.max(1, ...rows.map(([, r]) => r.views));
   return (
     <div className="hub">
-      <div className="pro-tabs">{TABS.map(([k, label]) => <button type="button" key={k} aria-pressed={tab === k} onClick={() => setTab(k)}>{t(label)}</button>)}</div>
+      <div className="pro-tabs">{(watched ? [['watched', 'Recently watched'], ...TABS] : TABS).map(([k, label]) => <button type="button" key={k} aria-pressed={tab === k} onClick={() => setTab(k)}>{t(label)}</button>)}</div>
+      {tab === 'watched' && watched}
       {tab === 'new' && <>{!fresh.length && <p className="muted">{t('No new videos in the last 7 days.')}</p>}<div className="card-grid hub-new">{shown.map((v) => <VideoCard key={v.id} video={v} />)}</div></>}
       {tab === 'stats' && <div className="stat-list">{rows.map(([id, r]) => (
         <Link key={id} to={ROUTES.creator(id)} className={`stat-row c-${id}`}>
