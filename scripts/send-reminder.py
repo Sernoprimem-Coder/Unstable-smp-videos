@@ -244,7 +244,10 @@ def main():
     print(f"{len(devices)} device(s) subscribed.")
 
     if os.environ.get("FORCE") == "1":   # manual test run: one reminder right now, whatever the schedule says (shows "Uploaded 3 hours ago")
-        ok = sum(1 for t in devices if send_one(push, project, access, t, reminder_data(push, site, v, 1, now - 3 * 3600)))
+        test = reminder_data(push, site, v, 1, now - 3 * 3600)
+        test.pop("at", None)                                         # the test shows no "Uploaded ... ago" line
+        test.update({"title": f"{v['creator']} · {v['title']}", "body_en": "", "body_ar": ""})   # creator next to the title, nothing under it
+        ok = sum(1 for t in devices if send_one(push, project, access, t, test))
         print(f"TEST: sent to {ok} of {len(devices)} device(s).")
         return 0
 
