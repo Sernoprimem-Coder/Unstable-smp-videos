@@ -118,9 +118,9 @@ function videoOptions(d, ar) {
   };
   if (at) o.timestamp = at;                          // Android shows the real time the video came out
   if (o.tag) o.renotify = d.renotify !== '0';        // a reminder with the same tag still makes a sound
-  if (d.videoId) {
+  if (d.videoId && (d.kind === 'video' || d.kind === 'reminder' || !d.kind)) {   // not for the throwback and weekend pick
     o.requireInteraction = true;                     // stays on screen until you act on it (desktop)
-    o.actions = [{ action: 'watch', title: ar ? 'شاهد الآن' : 'Watch now' }, { action: 'later', title: ar ? 'لاحقاً' : 'Later' }];
+    // no buttons: the picture gets all the room; tapping the notification opens the video
   }
   return o;
 }
