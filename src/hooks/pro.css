@@ -1,0 +1,72 @@
+.app-body .new-video-banner.nvb-pro { display: grid; grid-template-columns: 148px auto 1fr auto; grid-template-areas: "img spark head close" "img title title title" "img who who btn"; gap: 4px 10px; align-items: center; margin: 10px var(--page-pad); padding: 10px; border: 1px solid var(--gold); border-radius: 18px; background: var(--card); }
+.app-body .nvb-pro > .nvb-thumb { grid-area: img; align-self: center; }
+.nvb-thumb img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 12px; }
+.app-body .nvb-pro > svg { grid-area: spark; color: var(--gold); }
+.app-body .nvb-pro > strong { grid-area: head; color: var(--gold-bright); }
+.app-body .nvb-pro .nvb-title { grid-area: title; font-size: 1.02rem; line-height: 1.35; }
+.app-body .nvb-pro .nvb-creator { grid-area: who; }
+.app-body .nvb-pro .btn { grid-area: btn; justify-self: end; }
+.app-body .nvb-pro .nvb-close { grid-area: close; margin: 0; justify-self: end; }
+.c-spoke { --cc: #4fd18b; } .c-wemmbu { --cc: #b57cff; } .c-parrot { --cc: #ff8a4c; } .c-flamefrags { --cc: #ff5468; }
+.hero.hero-x { overflow: hidden; padding-top: 0; }
+.hero.hero-x::before { display: none; }
+.hero-x > .hero-shot { display: block; position: relative; margin: 0 calc(-1 * var(--space-4)) 8px; }
+.hero-shot img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+.hero-shot::after { content: ""; position: absolute; inset: 30% 0 0; background: linear-gradient(transparent, var(--card)); }
+.hero-shot span { position: absolute; z-index: 1; inset: auto 16px 8px; font-weight: 700; line-height: 1.3; color: #fff; text-shadow: 0 1px 8px #000; }
+.hero-x .hero-copy, .hero-x .hero-top { display: none; }
+.hero-x h1 { font-size: clamp(2rem, 8vw, 3.4rem); line-height: 1.05; }
+@media (min-width: 900px) { .hero.hero-x { display: grid; grid-template-columns: 1fr 1.35fr; column-gap: 28px; align-content: center; padding: 0 0 0 28px; } .hero-x > * { grid-column: 1; } .hero-x > .hero-shot { grid-column: 2; grid-row: 1 / span 6; margin: 0; } .hero-x .hero-shot img { height: 100%; min-height: 360px; } .hero-x .hero-shot::after { inset: 0; background: linear-gradient(90deg, var(--card), transparent 35%), linear-gradient(transparent 60%, rgba(0,0,0,.8)); } .hero-x > :nth-child(3) { margin-top: 32px; } .hero-x > :last-child { margin-bottom: 28px !important; } }
+.arc-card { display: grid; grid-template-columns: 1fr 48%; gap: 0; padding: 0; overflow: hidden; min-height: 150px; }
+.arc-card > .stack { padding: 16px; justify-content: center; }
+.arc-thumbs { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; gap: 2px; min-height: 150px; }
+.arc-thumbs.n1 { grid-template-columns: 1fr; } .arc-thumbs.n2 { grid-template-columns: 1fr; }
+.arc-thumbs.n3 > :first-child { grid-column: 1 / -1; }
+.arc-thumbs img { width: 100%; height: 100%; min-height: 0; object-fit: cover; }
+.arc-list { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); }
+.pro-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 4px; margin-bottom: 16px; background: var(--card); border: 1px solid var(--border-strong); border-radius: 16px; }
+.pro-tabs button { min-height: 48px; padding: 4px 8px; border-radius: 12px; font-weight: 700; font-size: .85rem; line-height: 1.2; }
+.pro-tabs button[aria-pressed="true"] { background: var(--gold); color: #17130a; }
+.stat-list { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); }
+.stat-row { position: relative; display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center; padding: 16px 16px 20px; border-radius: 18px; overflow: hidden; color: var(--text); background: linear-gradient(100deg, color-mix(in srgb, var(--cc, var(--gold)) 22%, var(--card)), var(--card) 65%); }
+.stat-row span, .stat-row small { color: var(--text-2); font-size: .85rem; }
+.stat-row b { font-size: 1.7rem; text-align: end; line-height: 1; } .stat-row small { display: block; font-weight: 500; margin-top: 4px; }
+.stat-row i { position: absolute; bottom: 0; inset-inline-start: 0; height: 5px; background: var(--cc, var(--gold)); }
+.view-badge { position: absolute; top: 8px; inset-inline-start: 8px; padding: 3px 9px; border-radius: 999px; background: rgba(0,0,0,.78); color: #fff; font-size: .75rem; font-weight: 700; }
+@media (min-width: 700px) { .hub-new > :first-child { grid-column: span 2; grid-row: span 2; } }
+.arc-card > .stack { justify-items: start; align-items: flex-start; align-content: center; text-align: start; }
+.arc-card .badge { align-self: flex-start; height: auto; flex: none; }
+@media (max-width: 599px) { .app-body .new-video-banner.nvb-pro { grid-template-columns: 116px auto 1fr auto; grid-template-areas: "img spark head close" "img title title title" "who who who btn"; } .app-body .nvb-pro > strong { font-size: .8rem; } .app-body .nvb-pro .nvb-title { font-size: .9rem; } }
+
+/* Home hero on wide screens: the thumbnail is the whole banner, text sits on it. */
+@media (min-width: 900px) {
+  .hero.hero-x { display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; min-height: 480px; padding: 32px; }
+  .hero.hero-x > .hero-shot { position: absolute; inset: 0; margin: 0; z-index: 0; animation: none; }
+  .hero-x .hero-shot img { height: 100%; min-height: 0; aspect-ratio: auto; }
+  .hero-x .hero-shot::after { inset: 0; background: linear-gradient(90deg, rgba(9,8,15,.94) 20%, rgba(9,8,15,.35) 60%, transparent), linear-gradient(transparent 55%, rgba(9,8,15,.75)); }
+  .hero-x .hero-shot span { inset: 20px 20px auto auto; max-width: 45%; padding: 8px 14px; border-radius: 999px; background: rgba(0,0,0,.75); font-size: .85rem; }
+  .hero-x > :nth-child(3), .hero-x h1 { margin-top: 0; max-width: 12ch; }
+  .hero.hero-x > .hero-meta { margin-bottom: 0 !important; }
+}
+/* Arc cards: one fixed height, thumbnails fill it edge to edge. */
+.arc-list { gap: 16px; }
+.card.arc-card { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); grid-template-rows: 100%; align-items: stretch; height: 190px; min-height: 0; border-radius: 20px; }
+.arc-card > .stack { min-width: 0; height: 100%; }
+.arc-thumbs { height: 100%; min-height: 0; grid-template-rows: repeat(2, minmax(0, 1fr)); grid-auto-rows: minmax(0, 1fr); }
+.arc-thumbs.n1 { grid-template-rows: minmax(0, 1fr); }
+.arc-thumbs img { display: block; min-height: 0; aspect-ratio: auto; }
+/* Tabs: two by two on phones, one compact row on wide screens. */
+.pro-tabs { grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 700px) { .pro-tabs { display: inline-flex; flex-wrap: wrap; border-radius: 999px; } .pro-tabs button { padding: 0 22px; min-height: 44px; border-radius: 999px; } }
+
+
+/* Hero image clarity: remove the dark gradient overlays so the featured
+   Minecraft artwork stays fully visible across desktop and mobile. */
+.hero-shot::after,
+.hero-x .hero-shot::after {
+  display: none !important;
+  background: none !important;
+}
+.hero-x .hero-shot img {
+  filter: brightness(1.08) saturate(1.08);
+}
