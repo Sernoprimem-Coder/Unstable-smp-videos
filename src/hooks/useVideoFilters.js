@@ -22,12 +22,13 @@ export default function useVideoFilters(sourceVideos, fixed = {}) {
 
   const paramString = params.toString();
   const fixedKey = JSON.stringify(fixed);
-  const views = useViews(filters.sort === 'views' ? archive.videos.map((v) => v.id) : []);
   const filters = useMemo(
     () => ({ ...DEFAULTS, ...Object.fromEntries(new URLSearchParams(paramString)), ...fixed, view: new URLSearchParams(paramString).get('view') || storedView }),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [paramString, fixedKey, storedView],
   );
+
+  const views = useViews(filters.sort === 'views' ? archive.videos.map((v) => v.id) : []);
 
   const setFilter = useCallback((key, value) => {
     if (key === 'view') setStoredView(value);
