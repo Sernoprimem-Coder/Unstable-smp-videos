@@ -1,5 +1,6 @@
 // Extra Arabic strings (merged into AR in ar.js). Keys are the exact English UI text.
 export const AR2 = {
+  'Video collections': 'مجموعات الفيديو', 'New this week': 'جديد هذا الأسبوع', 'Creator statistics': 'إحصائيات الصنّاع', 'Events and series': 'الأحداث والسلاسل', 'No new videos in the last 7 days.': 'لا توجد فيديوهات جديدة في آخر 7 أيام.', 'Most viewed': 'الأكثر مشاهدة',
   // comments
   'subscribers': 'مشترك', 'Character': 'شخصية', 'Open creator page': 'افتح صفحة صانع المحتوى', 'Open character page': 'افتح صفحة الشخصية', 'Description': 'الوصف', '...more': '...المزيد', 'Hide description': 'إخفاء الوصف',
   'views': 'مشاهدة',
