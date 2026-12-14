@@ -1,3 +1,4 @@
+import AboutUnstable from './AboutUnstable';
 import { Link, useNavigate } from 'react-router-dom';
 import { Film, GitBranch, Shuffle } from 'lucide-react';
 import useArchive from '../../hooks/useArchive';
@@ -17,6 +18,7 @@ export default function Hero({ videoCount, latestUpload }) {
   const newest = videos.reduce((b, v) => (!b || v.uploadDate > b.uploadDate ? v : b), null);
   return (
     <section className="hero hero-x">
+      <AboutUnstable />
       {newest && <Link className="hero-shot" to={ROUTES.video(newest.id)}><Thumbnail key={newest.id} video={newest} alt={newest.title} loading="eager" /><span>▶ {newest.title}</span></Link>}
       <div className="hero-top">
         <img className="hero-icon" src={`${import.meta.env.BASE_URL}icons/icon-192.png`} alt="" width="80" height="80" />
