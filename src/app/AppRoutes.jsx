@@ -3,6 +3,7 @@ import { Route, Routes } from 'react-router-dom';
 import Skeleton from '../components/common/Skeleton';
 import HomePage from '../pages/HomePage';
 
+const CollectionsPage = lazy(() => import('../pages/CollectionsPage'));
 const VideosPage = lazy(() => import('../pages/VideosPage'));
 const VideoPage = lazy(() => import('../pages/VideoPage'));
 const CreatorsPage = lazy(() => import('../pages/CreatorsPage'));
@@ -31,6 +32,7 @@ export default function AppRoutes() {
     <Suspense fallback={<div className="page"><Skeleton height={40} width="40%" /><div style={{ marginTop: 16 }}><Skeleton height={220} /></div></div>}>
       <Routes>
         <Route path="/" element={<HomePage />} />
+        <Route path="/collections" element={<CollectionsPage />} />
         <Route path="/videos" element={<VideosPage />} />
         <Route path="/videos/:videoId" element={<VideoPage />} />
         <Route path="/creators" element={<CreatorsPage />} />
