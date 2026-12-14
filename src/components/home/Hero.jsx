@@ -1,6 +1,7 @@
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { Film, GitBranch, Shuffle } from 'lucide-react';
 import useArchive from '../../hooks/useArchive';
+import Thumbnail from '../common/Thumbnail';
 import Button from '../common/Button';
 import InstallButton from '../pwa/InstallButton';
 import CountUp from '../common/CountUp';
@@ -13,8 +14,10 @@ export default function Hero({ videoCount, latestUpload }) {
   const t = useT();
   const { videos } = useArchive();
   const navigate = useNavigate();
+  const newest = videos.reduce((b, v) => (!b || v.uploadDate > b.uploadDate ? v : b), null);
   return (
-    <section className="hero">
+    <section className="hero hero-x">
+      {newest && <Link className="hero-shot" to={ROUTES.video(newest.id)}><Thumbnail key={newest.id} video={newest} alt={newest.title} loading="eager" /><span>▶ {newest.title}</span></Link>}
       <div className="hero-top">
         <img className="hero-icon" src={`${import.meta.env.BASE_URL}icons/icon-192.png`} alt="" width="80" height="80" />
         <span className="eyebrow">{t('Unofficial fan-made story database')}</span>
