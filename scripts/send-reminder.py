@@ -13,7 +13,7 @@ Progress is kept in Firestore (meta/reminders, and "nudgedAt" on the device), so
 Devices only get videos from the creators they chose in Settings. Does nothing (and succeeds) when FIREBASE_SERVICE_ACCOUNT is missing.
 Use --dry-run to print what would be sent. FORCE=1 (the workflow's "force" box) sends one test reminder right now.
 """
-import importlib.util, json, os, sys, time, urllib.parse, urllib.request
+import importlib.util, json, os, random, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -24,6 +24,8 @@ NUDGE_AFTER_DAYS = 2        # device not opened for this long -> nudge
 NUDGE_EVERY_DAYS = 2        # and at most this often
 NUDGE_HOURS_UTC = (7, 19)   # only nudge in daytime (10:00-22:00 in Saudi Arabia)
 DIGEST_WEEKDAY, DIGEST_HOUR_UTC = 4, 13   # Friday, 16:00 in Saudi Arabia
+THROWBACK_HOUR_UTC = 15     # "on this day" once a day, from 18:00 in Saudi Arabia
+PICK_WEEKDAY, PICK_HOUR_UTC = 5, 11       # weekend pick: Saturday, 14:00 in Saudi Arabia
 
 # Emoji + short text (English, Arabic), one per reminder. Emojis are only for reminders, not for the first "new video" push.
 REMINDERS = [
@@ -172,6 +174,28 @@ def dry_run(push, site, videos, creators):
     print(json.dumps(nudge_data(push, site, missed, 3), ensure_ascii=False, indent=1))
     print("--- digest ---")
     print(json.dumps(digest_data(push, site, missed), ensure_ascii=False, indent=1))
+    print("--- on this day ---")
+    print(json.dumps(throwback_data(push, site, missed[-1], 1), ensure_ascii=False, indent=1))
+    print("--- weekend pick ---")
+    print(json.dumps(pick_data(push, site, missed[-1]), ensure_ascii=False, indent=1))
+
+
+def throwback_data(push, site, v, years):
+    ago_en = f"{years} year{'s' if years != 1 else ''} ago"
+    ago_ar = "قبل " + ar_plural(years, "سنة", "سنتين", "سنوات")
+    d = push.data_for(site, v, kind="throwback")
+    d.update({"title": f"📆 On this day, {ago_en}: {v['title']}", "body_en": f"{v['creator']} · Watch it again", "body_ar": f"{v['creator']} · شاهده مرة أخرى · {ago_ar}",
+              "tag": "throwback", "image": image_for(v["id"])})
+    d.pop("at", None)   # an old video: no "uploaded ago" line, never shown again after a restart
+    return d
+
+
+def pick_data(push, site, v):
+    d = push.data_for(site, v, kind="pick")
+    d.update({"title": f"🎲 Weekend pick: {v['title']}", "body_en": f"{v['creator']} · From the archive, just for you", "body_ar": f"{v['creator']} · من الأرشيف لك",
+              "tag": "pick", "image": image_for(v["id"])})
+    d.pop("at", None)
+    return d
 
 
 def main():
@@ -203,11 +227,13 @@ def main():
     f = body.get("fields", {}) if status == 200 else {}
     state = {"videoId": f.get("videoId", {}).get("stringValue", ""), "startedAt": int(f.get("startedAt", {}).get("integerValue", 0)),
              "sent": int(f.get("sent", {}).get("integerValue", 0)), "digestOn": f.get("digestOn", {}).get("stringValue", ""),
+             "throwbackOn": f.get("throwbackOn", {}).get("stringValue", ""), "pickOn": f.get("pickOn", {}).get("stringValue", ""),
              "publishedAt": int(f.get("publishedAt", {}).get("integerValue", 0))}   # ms; 0 = unknown
 
     def save():
         fields = {"videoId": {"stringValue": state["videoId"]}, "startedAt": {"integerValue": str(state["startedAt"])},
                   "sent": {"integerValue": str(state["sent"])}, "digestOn": {"stringValue": state["digestOn"]},
+                  "throwbackOn": {"stringValue": state["throwbackOn"]}, "pickOn": {"stringValue": state["pickOn"]},
                   "publishedAt": {"integerValue": str(state["publishedAt"])}}
         s, b = push.call("PATCH", doc, access, {"fields": fields})
         if s != 200:
@@ -267,6 +293,28 @@ def main():
             data = digest_data(push, site, week)
             ok = sum(1 for t, c in devices.items() if send_one(push, project, access, t, data, ttl=43200))
             print(f"Weekly digest ({len(week)} videos): {ok} delivered.")
+
+    # 4) "on this day": a video that came out on today's date in an earlier year, once a day
+    if clock.hour >= THROWBACK_HOUR_UTC and state["throwbackOn"] != today:
+        old = [shape(x, creators) for x in videos if x["uploadDate"][5:] == today[5:] and x["uploadDate"][:4] < today[:4]]
+        state["throwbackOn"] = today
+        save()
+        if old:
+            pick = sorted(old, key=lambda x: x["uploadDate"])[0]
+            data = throwback_data(push, site, pick, int(today[:4]) - int(pick["uploadDate"][:4]))
+            ok = sum(1 for t, c in devices.items() if wanted(c["creators"], pick, known) and send_one(push, project, access, t, data, ttl=43200))
+            print(f"On this day ('{pick['title']}'): {ok} delivered.")
+
+    # 5) weekend pick: one video from the archive, every Saturday afternoon
+    if clock.weekday() == PICK_WEEKDAY and clock.hour >= PICK_HOUR_UTC and state["pickOn"] != today:
+        pool = [shape(x, creators) for x in videos if (clock.date() - datetime.fromisoformat(x["uploadDate"]).date()).days > 14]
+        state["pickOn"] = today
+        save()
+        if pool:
+            pick = random.Random(today).choice(pool)   # the same pick for everyone on that day
+            data = pick_data(push, site, pick)
+            ok = sum(1 for t, c in devices.items() if wanted(c["creators"], pick, known) and send_one(push, project, access, t, data, ttl=43200))
+            print(f"Weekend pick ('{pick['title']}'): {ok} delivered.")
     return 0
 
 
