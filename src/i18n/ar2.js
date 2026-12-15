@@ -149,4 +149,7 @@ export const AR2 = {
   'Notify me about videos from:': 'أرسل لي إشعارات فيديوهات:', 'Saving...': 'جارٍ الحفظ...', 'Saved.': 'تم الحفظ.',
   'Your choice could not be saved yet, so you still get every creator.': 'تعذّر حفظ اختيارك حالياً، لذلك ستصلك إشعارات كل صنّاع المحتوى.',
   "Couldn't save. Check your connection and try again.": 'تعذّر الحفظ. تحقق من الاتصال وحاول مرة أخرى.',
+  'Alerts': 'التنبيهات', 'Danger zone': 'منطقة الخطر', 'Cancel': 'إلغاء', 'Delete everything': 'احذف كل شيء',
+  'Open it like an app, full screen.': 'افتحه كتطبيق بملء الشاشة.', 'Backup downloaded.': 'تم تنزيل النسخة الاحتياطية.',
+  'Delete all favorites, watch progress and settings on this device?': 'حذف كل المفضلة وتقدم المشاهدة والإعدادات على هذا الجهاز؟',
 };
