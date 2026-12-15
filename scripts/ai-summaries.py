@@ -26,9 +26,9 @@ def load(n):
     return json.loads((DATA / f"{n}.json").read_text(encoding="utf-8"))
 
 
-def http(url, body=None, headers=None):
+def http(url, body=None, headers=None, timeout=60):
     req = urllib.request.Request(url, data=json.dumps(body).encode() if body else None, headers={**UA, **(headers or {})})
-    with urllib.request.urlopen(req, timeout=60) as r:
+    with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read().decode())
 
 
@@ -52,7 +52,7 @@ def pick_models():
     except Exception as e:  # noqa: BLE001
         print("could not list Gemini models:", e)
         names = []
-    _models.extend([n for n in ("gemini-flash-latest", "gemini-flash-lite-latest") if n in names] or ["gemini-2.5-flash"])
+    _models.extend([n for n in ("gemini-flash-lite-latest", "gemini-flash-latest") if n in names] or ["gemini-2.5-flash"])
     return _models
 
 
@@ -63,7 +63,7 @@ def gemini(prompt):
             try:
                 out = http(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                            {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}},
-                           {"x-goog-api-key": KEY, "Content-Type": "application/json"})
+                           {"x-goog-api-key": KEY, "Content-Type": "application/json"}, timeout=120)
                 return json.loads(out["candidates"][0]["content"]["parts"][0]["text"])
             except urllib.error.HTTPError as e:
                 print(f"  Gemini {model}: HTTP {e.code}" + (f" (try {attempt + 1}/3)" if e.code >= 500 else ""))
@@ -74,9 +74,13 @@ def gemini(prompt):
                     _models.remove(model)
                     break
                 return None
-            except Exception as e:  # noqa: BLE001
-                print(f"  Gemini {model}: {str(e)[:100]}")
-                return None
+            except Exception as e:  # noqa: BLE001  (timeout, dropped connection, odd answer): try again, then the next model
+                print(f"  Gemini {model}: {str(e)[:80]} (try {attempt + 1}/3)")
+                if attempt < 2:
+                    time.sleep(10)
+                    continue
+                _models.remove(model)
+                break
     return None
 
 
@@ -112,7 +116,7 @@ def main():
         if (weak or not s.get("importantEvents")) and not (s or {}).get("aiAt"):
             todo.append((v, s, weak))
     print(f"{len(todo)} video(s) need information; doing {min(LIMIT, len(todo))}.")
-    done = 0
+    done = fails = 0
     for v, s, weak in todo[:LIMIT]:
         arc = next((arc_title[a] for a in v.get("arcIds", []) if a in arc_title), "")
         try:
@@ -126,8 +130,12 @@ def main():
         print(f"{v['id']}: {len(pages)} wiki page(s) found")
         r = ask(v, arc, pages)
         if r is None:
-            print("Gemini is not answering; stopping for this run.")
-            break
+            fails += 1
+            print(f"{v['id']}: Gemini did not answer.")
+            if fails >= 2 or not _models:
+                print("Gemini is not answering; stopping for this run.")
+                break
+            continue
         if not r.get("relevant") or not r.get("events"):
             print(f"{v['id']}: the texts do not cover this video, left as is.")
             if s is not None:
