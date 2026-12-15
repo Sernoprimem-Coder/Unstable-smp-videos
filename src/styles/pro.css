@@ -127,7 +127,7 @@
 @media (min-width: 900px) { .hero.hero-x > .hero-tag, .hero.hero-x > .hero-meta { margin-inline: 28px !important; } }
 
 /* Collections switcher: three equal iPhone-style segments with icons. */
-.pro-tabs, .hub .pro-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; max-width: 620px; margin: 0 auto 18px; padding: 5px; border: 1px solid rgba(255,255,255,.12); border-radius: 26px; background: rgba(118,110,140,.18); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); }
+.pro-tabs, .hub .pro-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; max-width: 620px; margin: 0 0 18px; margin-inline-start: 0; margin-inline-end: auto; padding: 5px; border: 1px solid rgba(255,255,255,.12); border-radius: 26px; background: rgba(118,110,140,.18); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); }
 .pro-tabs button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 68px; padding: 8px 4px; border-radius: 21px; font-size: .78rem; font-weight: 700; line-height: 1.2; text-align: center; color: var(--text-2); transition: background .25s, color .25s, transform .15s; }
 .pro-tabs button:active { transform: scale(.95); }
 .pro-tabs button[aria-pressed="true"] { background: linear-gradient(160deg, #f0cf8b, var(--gold)); color: #17130a; box-shadow: 0 6px 18px rgba(214,173,99,.45); }
