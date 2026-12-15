@@ -1,0 +1,15 @@
+/* Settings page: fills the screen, iPhone-style grouped lists. */
+.st { max-width: none; width: 100%; margin: 0; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 22px 20px; align-items: start; }
+.st > .st-hero, .st > .st-install, .st > .st-ok, .st > .st-foot { grid-column: 1 / -1; }
+.st-hero { padding: 20px 22px; } .st-hero img { width: 72px; height: 72px; }
+.st-install { padding: 20px 22px; }
+.st-group > h2 { margin: 0 0 8px 14px; font-size: .95rem; letter-spacing: .02em; text-transform: none; color: var(--text-2); }
+.st-group > div { border-radius: 20px; }
+.st-row { min-height: 64px; padding: 14px 18px; gap: 14px; }
+.st-text b { font-size: 1rem; } .st-text small { font-size: .84rem; line-height: 1.4; }
+.st-pad { padding: 14px 18px; }
+.st-fonts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; width: 100%; }
+.st-fonts button { display: grid; gap: 6px; justify-items: center; padding: 14px 10px; border-radius: 14px; border: 2px solid transparent; background: rgba(255, 255, 255, .06); color: var(--text); }
+.st-fonts button span { font-size: 1rem; color: var(--gold-bright); } .st-fonts button small { font-size: .72rem; color: var(--muted); }
+.st-fonts button.on { border-color: var(--gold); background: rgba(255, 255, 255, .1); }
+@media (max-width: 520px) { .st { gap: 18px; } .st-row { padding: 12px 14px; } }
