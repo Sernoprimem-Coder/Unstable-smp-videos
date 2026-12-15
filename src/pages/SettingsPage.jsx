@@ -1,13 +1,13 @@
 import { useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { Bell, CheckCircle2, Download, Eye, EyeOff, Flag, HardDrive, Info, Languages, LayoutGrid, Palette, RefreshCw, Smartphone, Sparkles, Trash2, Type, Upload, Wind, Play, Wifi, WifiOff } from 'lucide-react';
+import { Bell, CheckCircle2, Download, Eye, EyeOff, Flag, HardDrive, Info, Languages, LayoutGrid, Palette, RefreshCw, Smartphone, Sparkles, Trash2, Type, Upload, Gamepad2, Wind, Play, Wifi, WifiOff } from 'lucide-react';
 import PageContainer from '../components/layout/PageContainer';
 import Button from '../components/common/Button';
 import useT from '../hooks/useT';
 import usePwa from '../hooks/usePwa';
 import useSettings from '../hooks/useSettings';
 import useArchive from '../hooks/useArchive';
-import { ACCENTS, SKIES } from '../context/SettingsContext';
+import { ACCENTS, FONTS, SKIES } from '../context/SettingsContext';
 import useFavorites from '../hooks/useFavorites';
 import useWatchHistory from '../hooks/useWatchHistory';
 import useNewVideoNotifications from '../hooks/useNewVideoNotifications';
@@ -41,7 +41,7 @@ function Steps({ platform }) {
 export default function SettingsPage() {
   useDocumentTitle('Install & settings');
   const { canInstall, installed, install, platform } = usePwa();
-  const { spoilerMode, setSpoilerMode, language, setLanguage, accent, textSize, sky, setSetting, reduceMotion, autoAbout, showViews, playerMode } = useSettings();
+  const { spoilerMode, setSpoilerMode, language, setLanguage, accent, textSize, sky, setSetting, reduceMotion, autoAbout, showViews, playerMode, font, fontAll } = useSettings();
   const { online } = usePwa();
   const notif = useNewVideoNotifications();
   const [testLater, setTestLater] = useState(false);
@@ -146,6 +146,16 @@ export default function SettingsPage() {
             </div>
           </Row>
           <Row icon={Type} color="#ff9f45" title={t('Text size')} stack><Seg value={textSize} options={[['sm', t('Small')], ['md', t('Normal')], ['lg', t('Large')], ['xl', t('Extra large')]]} set={(v) => setSetting('textSize', v)} /></Row>
+          <Row icon={Gamepad2} color="#4caf3a" title={t('App font')} sub={t('Pixel fonts like the video player. Pick Classic for the old look.')} stack>
+            <div className="st-fonts" role="radiogroup" aria-label={t('App font')}>
+              {Object.entries(FONTS).map(([key, f]) => (
+                <button key={key} type="button" role="radio" aria-checked={(FONTS[font] ? font : 'pixelify') === key} className={(FONTS[font] ? font : 'pixelify') === key ? 'on' : ''} onClick={() => setSetting('font', key)}>
+                  <span style={f.stack ? { fontFamily: `${f.stack}, monospace` } : undefined}>Unstable Archive</span><small>{key === 'classic' ? t('Classic') : f.name}</small>
+                </button>
+              ))}
+            </div>
+          </Row>
+          <Row icon={Type} color="#7a8cff" title={t('Use the font for all text')} sub={t('Off: only titles and buttons use it. On: everything does.')}><Switch on={!!fontAll} set={(v) => setSetting('fontAll', v)} label={t('Use the font for all text')} /></Row>
           <Row icon={LayoutGrid} color="#5b6cff" title={t('Browsing')} sub={t('How video lists are shown by default.')}><Seg value={view === 'list' ? 'list' : 'grid'} options={[['grid', t('Grid view')], ['list', t('List view')]]} set={setView} /></Row>
         </Group>
 
