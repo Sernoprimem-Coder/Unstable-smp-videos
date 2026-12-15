@@ -34,9 +34,6 @@ const mix = (hex, amt) => {
 // App fonts (loaded from Google Fonts in index.html). `classic` keeps the old look.
 export const FONTS = {
   pixelify: { name: 'Pixelify Sans', stack: '"Pixelify Sans"' },
-  silkscreen: { name: 'Silkscreen', stack: '"Silkscreen"' },
-  press: { name: 'Press Start 2P', stack: '"Press Start 2P"' },
-  vt: { name: 'VT323', stack: '"VT323"' },
   classic: { name: 'Classic', stack: null },
 };
 export const TEXT_SIZES = { sm: '90%', md: '100%', lg: '112%', xl: '125%' };
@@ -66,13 +63,10 @@ export function SettingsProvider({ children }) {
     const key = FONTS[settings.font] ? settings.font : 'pixelify';
     const f = FONTS[key]; const r = document.documentElement;
     r.setAttribute('data-font', key);
-    if (!f.stack) { r.style.removeProperty('--font-display'); r.style.removeProperty('--font-body'); r.removeAttribute('data-font-all'); return; }
-    const fallback = '\"Segoe UI\", system-ui, -apple-system, Arial, sans-serif';
-    r.style.setProperty('--font-display', `${f.stack}, \"Courier New\", ui-monospace, monospace`);
-    if (settings.fontAll) { r.style.setProperty('--font-body', `${f.stack}, ${fallback}`); r.setAttribute('data-font-all', '1'); }
-    else { r.style.removeProperty('--font-body'); r.removeAttribute('data-font-all'); }
-  }, [settings.font, settings.fontAll]);
-  useEffect(() => { document.documentElement.style.fontSize = TEXT_SIZES[settings.textSize] || '100%'; }, [settings.textSize]);
+    if (f.stack) r.style.setProperty('--font-display', `${f.stack}, "Courier New", ui-monospace, monospace`);
+    else r.style.removeProperty('--font-display');
+  }, [settings.font]);
+  useEffect(() => { document.documentElement.style.fontSize = '100%'; }, []);
   useEffect(() => { document.documentElement.classList.toggle('reduce-motion', !!settings.reduceMotion); }, [settings.reduceMotion]);
   useEffect(() => { document.documentElement.classList.toggle('no-views', settings.showViews === false); }, [settings.showViews]);
   useEffect(() => {
