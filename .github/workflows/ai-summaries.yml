@@ -1,0 +1,35 @@
+name: AI video information
+# Reads the wiki and each video's description, writes the summary and important events the app shows. Commits cost no Netlify build.
+on:
+  schedule:
+    - cron: "25 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: archive-data
+  cancel-in-progress: false
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Write the information
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          WIKI_API_URL: ${{ vars.WIKI_API_URL }}
+        run: python3 scripts/ai-summaries.py
+      - name: Validate data
+        run: python3 scripts/validate-archive.py
+      - name: Commit changes
+        run: |
+          git config user.name "unstable-archive-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add src/data/summaries.json src/data/videos.json
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "chore(data): AI video information [skip netlify]"
+          git pull --rebase
+          git push
