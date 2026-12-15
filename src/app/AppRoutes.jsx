@@ -1,6 +1,7 @@
 import { lazy, Suspense } from 'react';
 import { Route, Routes } from 'react-router-dom';
 import Skeleton from '../components/common/Skeleton';
+import StartRedirect from '../components/layout/StartRedirect';
 import HomePage from '../pages/HomePage';
 
 const CollectionsPage = lazy(() => import('../pages/CollectionsPage'));
@@ -29,6 +30,8 @@ const NotFoundPage = lazy(() => import('../pages/NotFoundPage'));
 
 export default function AppRoutes() {
   return (
+    <>
+    <StartRedirect />
     <Suspense fallback={<div className="page"><Skeleton height={40} width="40%" /><div style={{ marginTop: 16 }}><Skeleton height={220} /></div></div>}>
       <Routes>
         <Route path="/" element={<HomePage />} />
@@ -57,5 +60,6 @@ export default function AppRoutes() {
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
     </Suspense>
+    </>
   );
 }
