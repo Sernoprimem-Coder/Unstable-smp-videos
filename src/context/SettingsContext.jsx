@@ -54,7 +54,8 @@ export function SettingsProvider({ children }) {
     root.setAttribute('data-sky', normSky(settings.sky));
   }, [settings.sky]);
   useEffect(() => { document.documentElement.style.fontSize = TEXT_SIZES[settings.textSize] || '100%'; }, [settings.textSize]);
-  useEffect(() => { document.documentElement.classList.remove('reduce-motion'); }, []);
+  useEffect(() => { document.documentElement.classList.toggle('reduce-motion', !!settings.reduceMotion); }, [settings.reduceMotion]);
+  useEffect(() => { document.documentElement.classList.toggle('no-views', settings.showViews === false); }, [settings.showViews]);
   useEffect(() => {
     const ar = settings.language === 'ar';
     document.documentElement.lang = ar ? 'ar' : 'en';
