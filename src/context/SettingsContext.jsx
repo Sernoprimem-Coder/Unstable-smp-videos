@@ -1,6 +1,7 @@
 import { createContext, useCallback, useEffect, useMemo } from 'react';
 import useLocalStorage from '../hooks/useLocalStorage';
 import { APP_CONFIG } from '../app/AppConfig';
+import '../styles/fonts.css';
 
 export const SettingsContext = createContext(null);
 
@@ -30,6 +31,14 @@ const mix = (hex, amt) => {
   const c = [n >> 16, (n >> 8) & 255, n & 255].map((v) => Math.round(v + (255 - v) * amt));
   return `rgb(${c.join(',')})`;
 };
+// App fonts (loaded from Google Fonts in index.html). `classic` keeps the old look.
+export const FONTS = {
+  pixelify: { name: 'Pixelify Sans', stack: '"Pixelify Sans"' },
+  silkscreen: { name: 'Silkscreen', stack: '"Silkscreen"' },
+  press: { name: 'Press Start 2P', stack: '"Press Start 2P"' },
+  vt: { name: 'VT323', stack: '"VT323"' },
+  classic: { name: 'Classic', stack: null },
+};
 export const TEXT_SIZES = { sm: '90%', md: '100%', lg: '112%', xl: '125%' };
 
 export function SettingsProvider({ children }) {
@@ -53,6 +62,16 @@ export function SettingsProvider({ children }) {
     root.style.setProperty('--sky-top', s.sky[0]); root.style.setProperty('--sky-mid', s.sky[1]); root.style.setProperty('--sky-bottom', s.sky[2]);
     root.setAttribute('data-sky', normSky(settings.sky));
   }, [settings.sky]);
+  useEffect(() => {
+    const key = FONTS[settings.font] ? settings.font : 'pixelify';
+    const f = FONTS[key]; const r = document.documentElement;
+    r.setAttribute('data-font', key);
+    if (!f.stack) { r.style.removeProperty('--font-display'); r.style.removeProperty('--font-body'); r.removeAttribute('data-font-all'); return; }
+    const fallback = '\"Segoe UI\", system-ui, -apple-system, Arial, sans-serif';
+    r.style.setProperty('--font-display', `${f.stack}, \"Courier New\", ui-monospace, monospace`);
+    if (settings.fontAll) { r.style.setProperty('--font-body', `${f.stack}, ${fallback}`); r.setAttribute('data-font-all', '1'); }
+    else { r.style.removeProperty('--font-body'); r.removeAttribute('data-font-all'); }
+  }, [settings.font, settings.fontAll]);
   useEffect(() => { document.documentElement.style.fontSize = TEXT_SIZES[settings.textSize] || '100%'; }, [settings.textSize]);
   useEffect(() => { document.documentElement.classList.toggle('reduce-motion', !!settings.reduceMotion); }, [settings.reduceMotion]);
   useEffect(() => { document.documentElement.classList.toggle('no-views', settings.showViews === false); }, [settings.showViews]);
