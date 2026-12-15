@@ -1,5 +1,6 @@
 // Extra Arabic strings (merged into AR in ar.js). Keys are the exact English UI text.
 export const AR2 = {
+  'Written by AI from the wiki and the video description. It can contain mistakes.': 'كُتب بالذكاء الاصطناعي من الويكي ووصف الفيديو، وقد يحتوي أخطاء.',
   'Recently watched': 'شوهد مؤخرًا',
   'Video collections': 'مجموعات الفيديو', 'New this week': 'جديد هذا الأسبوع', 'Creator statistics': 'إحصائيات الصنّاع', 'Events and series': 'الأحداث والسلاسل', 'No new videos in the last 7 days.': 'لا توجد فيديوهات جديدة في آخر 7 أيام.', 'Most viewed': 'الأكثر مشاهدة',
   // comments
