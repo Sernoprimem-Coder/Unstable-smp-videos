@@ -5,6 +5,7 @@ import { Link } from 'react-router-dom';
 import CreatorAvatar from '../creators/CreatorAvatar';
 import { creatorName } from '../../services/archiveService';
 import { ROUTES } from '../../config/routes';
+import useSettings from '../../hooks/useSettings';
 import useArchive from '../../hooks/useArchive';
 
 const IDS = ['wemmbu', 'parrot', 'spoke', 'flamefrags'];
@@ -41,7 +42,8 @@ function Count({ n }) {
 // The app icon on the home banner; opens an animated "All about Unstable SMP" sheet.
 export default function AboutUnstable() {
   // Opens by itself once each time the app is opened (not again while moving between pages).
-  const [open, setOpen] = useState(() => { try { return !sessionStorage.getItem('ua:about-seen'); } catch { return false; } });
+  const { autoAbout } = useSettings();
+  const [open, setOpen] = useState(() => { try { return autoAbout !== false && !sessionStorage.getItem('ua:about-seen'); } catch { return false; } });
   useEffect(() => { try { sessionStorage.setItem('ua:about-seen', '1'); } catch { /* no storage */ } }, []);
   const archive = useArchive();
   const close = () => setOpen(false);
