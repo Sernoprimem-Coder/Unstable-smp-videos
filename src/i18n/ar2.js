@@ -1,5 +1,8 @@
 // Extra Arabic strings (merged into AR in ar.js). Keys are the exact English UI text.
 export const AR2 = {
+  'Video player': 'مشغّل الفيديو', 'Site player': 'مشغّل الموقع', 'YouTube player': 'مشغّل يوتيوب', "Site player: the archive's own controls. YouTube player: YouTube's controls.": 'مشغّل الموقع: أزرار الأرشيف نفسه. مشغّل يوتيوب: أزرار يوتيوب.',
+  'Experience': 'التجربة', 'Reduce motion': 'تقليل الحركة', 'Turns off animations and zooming pictures.': 'يوقف الحركات والتكبير في الصور.', 'Show view counts': 'إظهار عدد المشاهدات', 'The number of views on video pictures.': 'عدد المشاهدات على صور الفيديوهات.', 'Welcome card on start': 'بطاقة الترحيب عند الفتح', 'Opens the Unstable SMP card each time you open the app.': 'تفتح بطاقة Unstable SMP كلما فتحت التطبيق.', 'watched': 'مشاهدة',
+  'AI · from the wiki': 'ذكاء اصطناعي · من الويكي', 'Wiki summary': 'ملخص الويكي', 'events': 'أحداث', 'Background': 'الخلفية', 'What happened': 'ماذا حدث', 'How it ended': 'كيف انتهى', 'Why it matters': 'لماذا يهمّ', 'Did you know?': 'هل تعلم؟', 'Sources': 'المصادر',
   'Written by AI from the wiki and the video description. It can contain mistakes.': 'كُتب بالذكاء الاصطناعي من الويكي ووصف الفيديو، وقد يحتوي أخطاء.',
   'Recently watched': 'شوهد مؤخرًا',
   'Video collections': 'مجموعات الفيديو', 'New this week': 'جديد هذا الأسبوع', 'Creator statistics': 'إحصائيات الصنّاع', 'Events and series': 'الأحداث والسلاسل', 'No new videos in the last 7 days.': 'لا توجد فيديوهات جديدة في آخر 7 أيام.', 'Most viewed': 'الأكثر مشاهدة',
