@@ -57,22 +57,26 @@ def pick_models():
 
 
 def gemini(prompt):
+    """Tries each model; an overloaded Google (500-504) is retried after a pause, a retired (404) or used-up (429) model is skipped."""
     for model in list(pick_models()):
-        try:
-            out = http(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                       {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}},
-                       {"x-goog-api-key": KEY, "Content-Type": "application/json"})
-            return json.loads(out["candidates"][0]["content"]["parts"][0]["text"])
-        except urllib.error.HTTPError as e:
-            print(f"  Gemini {model}: HTTP {e.code}")
-            if e.code in (404, 429):
-                _models.remove(model)
-                time.sleep(3)
-                continue
-            return None
-        except Exception as e:  # noqa: BLE001
-            print(f"  Gemini {model}: {str(e)[:100]}")
-            return None
+        for attempt in range(3):
+            try:
+                out = http(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                           {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}},
+                           {"x-goog-api-key": KEY, "Content-Type": "application/json"})
+                return json.loads(out["candidates"][0]["content"]["parts"][0]["text"])
+            except urllib.error.HTTPError as e:
+                print(f"  Gemini {model}: HTTP {e.code}" + (f" (try {attempt + 1}/3)" if e.code >= 500 else ""))
+                if e.code >= 500 and attempt < 2:
+                    time.sleep(15 * (attempt + 1))
+                    continue
+                if e.code in (404, 429) or e.code >= 500:
+                    _models.remove(model)
+                    break
+                return None
+            except Exception as e:  # noqa: BLE001
+                print(f"  Gemini {model}: {str(e)[:100]}")
+                return None
     return None
 
 
@@ -119,6 +123,7 @@ def main():
         if not pages and not (v.get("description") or "").strip():
             print(f"{v['id']}: no wiki page and no description, skipped.")
             continue
+        print(f"{v['id']}: {len(pages)} wiki page(s) found")
         r = ask(v, arc, pages)
         if r is None:
             print("Gemini is not answering; stopping for this run.")
