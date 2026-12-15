@@ -7,13 +7,20 @@
     "importantEvents": [],
     "characterIds": [],
     "locationIds": [],
-    "auto": true
+    "auto": true,
+    "aiAt": "2026-12-15"
   },
   {
     "id": "sum-bHxLy6Qza3M",
     "videoId": "bHxLy6Qza3M",
     "summary": "Sure that ClownPierce's Nether Kingdom will invade, Parrot, Theo and Reina smuggle a villager past Saparata's Cindercrest to Spawn. The Nether army takes Highwater, LAW City and Capitol City, but at Newtopia Reina's Advanced Civilization turns the battle, and the Overworld's three kings unite against Clown.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Parrot attempts to breed villagers with Saparata to prepare for the Nether invasion led by ClownPierce.",
+      "Parrot, TheobaldTheBird, and ReinaDrop flee after facing disbelief and betrayal, eventually reaching spawn.",
+      "The Nether Kingdom's attack on Neverworm civilisation is thwarted following the arrival of Spoke and the NULL.",
+      "TorrinTheTitan offers the NULL a temporary alliance against ParrotX2's army before departing through a portal.",
+      "Spoke witnesses NULL members instantly die upon entering the nether and retreats to a weapon-testing site with cages of players."
+    ],
     "characterIds": [
       "bossstream",
       "clownpierce",
@@ -32,13 +39,37 @@
       "torrinthetitan"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يحاول باروت تكاثر القرويين مع ساباراتا الاستعداداً لغزو النذر بقيادة كلاون بيرس.",
+      "يهرب باروت وثيوبالد بيرد ورينا دروب بعد مواجهة عدم التصديق والخيانة، ليصلوا في النهاية إلى نقطة الظهور.",
+      "يتم إحباط هجوم مملكة النذر على حضارة نيفرمور بعد وصول سبوك ومجموعة NULL.",
+      "يعرض توررين تيتاي تحالفاً مؤقتاً على مجموعة NULL ضد جيش باروت إكس 2 قبل المغادرة عبر البوابة.",
+      "يشهد سبوك موت أعضاء NULL فور دخولهم إلى النذر ويتراجع إلى موقع اختبار الأسلحة الذي يحتوي على أقفاص من اللاعبين."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "10,000 Minecraft Player War: END vs NETHER",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/10,000_Minecraft_Player_War:_END_vs_NETHER"
+      },
+      {
+        "label": "Dimensional War Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Dimensional_War_Arc"
+      }
+    ],
+    "aiAt": "2026-12-15"
   },
   {
     "id": "sum-ZT-k42SC7L0",
     "videoId": "ZT-k42SC7L0",
     "summary": "Fresh out of Terminus, FlameFrags takes temporary command of the LAW in its war with Cindercrest. He trades prisoners for the Warriors' help, frees LettuceK from Cindercrest's grip, crushes its invasion of LAW HQ and breaks NotSkrilley out of Terminus, then hands the LAW to Morr0w.",
-    "importantEvents": [],
+    "importantEvents": [
+      "The Nether Kingdom attacks Neverworm but is slaughtered by Spoke and the NULL.",
+      "TorrinTheTitan offers the NULL a temporary alliance against ParrotX2's army.",
+      "Spoke's NULL squad instantly dies upon trying to teleport into the Nether.",
+      "Spoke and others retreat to a weapon-testing site containing four player cages."
+    ],
     "characterIds": [
       "antaggg",
       "flamefrags",
@@ -46,17 +77,42 @@
       "morr0w",
       "notskrilley",
       "orioncat",
+      "parrotx2",
       "sargelaw",
-      "shoebilly"
+      "shoebilly",
+      "torrinthetitan"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "تشن مملكة النيذر هجوماً على نيفروورم لكن يتم القضاء عليها بواسطة سبوك وNULL.",
+      "يقدم توررين تايتان تحالفاً مؤقتاً لـ NULL ضد جيش باروت إكس 2.",
+      "تموت فرقة NULL التابعة لسبوك فور محاولتها الانتقال الآني إلى النيذر.",
+      "يتراجع سبوك وآخرون إلى موقع لاختبار الأسلحة يحتوي على أربعة أقفاص للاعبين."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "10,000 Minecraft Player War: END vs NETHER",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/10,000_Minecraft_Player_War:_END_vs_NETHER"
+      },
+      {
+        "label": "Rebirth Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Rebirth_Arc"
+      }
+    ],
+    "aiAt": "2026-12-15"
   },
   {
     "id": "sum-y5IdSoHdkgg",
     "videoId": "y5IdSoHdkgg",
     "summary": "Fresh from conquering the Far Lands, Spoke is driven from NULL's capital by ClownPierce's Nether Kingdom. He raids rival civilizations for resources, agrees with Clown that neither will invade the Overworld, and frees an enslaved mining civilization whose army helps NULL retake the capital.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke and his army conquer the Far Lands and defeat Wemmbu and Jaden_MAN.",
+      "Spoke finds Emma, who declares that Spoke has started a war with the entire server.",
+      "NULL prepares for a celebratory feast after owning the Far Lands and two maces.",
+      "ClownPierce invades and captures NULL Capital, escalating the conflict into an interdimensional war."
+    ],
     "characterIds": [
       "4blaze",
       "clownpierce",
@@ -73,13 +129,36 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "غزا Spoke وجيشه أراضي Far Lands وهزموا Wemmbu و Jaden_MAN.",
+      "وجد Spoke إيما التي أعلنت أن Spoke قد بدأ حرباً مع السيرفر بأكمله.",
+      "استعدت جماعة NULL لوليمة احتفالية بعد السيطرة على Far Lands وامتلاك صولجانين.",
+      "غزا ClownPierce عاصمة NULL واستولى عليها، مما تصاعد النزاع إلى حرب بين الأبعاد."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "10,000 Players Simulate COLD WAR in Minecraft",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/10,000_Players_Simulate_COLD_WAR_in_Minecraft"
+      },
+      {
+        "label": "Interdimensional War",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Interdimensional_War"
+      }
+    ],
+    "aiAt": "2026-12-15"
   },
   {
     "id": "sum-9-j9GWjyWpY",
     "videoId": "9-j9GWjyWpY",
     "summary": "In NULL's five-floor End prison, Parrot wins duels, is trained by MinuteTech and cracks a door code, then wins the last round when Minute yields. Spoke, who built the prison, asks Parrot to join him, and Parrot refuses.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Parrot wakes up trapped in an End prison and waits in a queue until his number is called.",
+      "A NULL general brings Parrot into a coliseum overseen by a NULL commander.",
+      "Parrot fights and defeats VexCrester using long-distance weapons and a spear.",
+      "A NULL general informs Parrot that he must clear five floors to win his freedom."
+    ],
     "characterIds": [
       "minutetech",
       "parrotx2",
@@ -88,13 +167,37 @@
       "x"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يستيقظ باروت محبوسًا في سجن الإند وينتظر في الطابور حتى يتم النداء على رقمه.",
+      "يجلب جنرال من NULL باروت إلى ساحة قتال يشرف عليها قائد من NULL.",
+      "يقاتل باروت ويهزم VexCrester باستخدام الأسلحة بعيدة المدى والرمح.",
+      "يُعلم جنرال من NULL باروت أنه يجب عليه اجتياز خمسة طوابق ليكتسب حريته."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "1000 Players Simulate End Prison in Minecraft",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/1000_Players_Simulate_End_Prison_in_Minecraft"
+      },
+      {
+        "label": "Exile Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Exile_Arc"
+      }
+    ],
+    "aiAt": "2026-12-15"
   },
   {
     "id": "sum-8t8YBu7bdT0",
     "videoId": "8t8YBu7bdT0",
     "summary": "Trapped in Terminus, Cindercrest's prison for the strongest players, FlameFrags and Skrilley endure TNT, wardens and Cloudwatch's traps and refuse LettuceK's offer to join Cindercrest until The LAW breaks Flame out.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Parrot enters an End prison simulation and waits in a queue for his number to be called.",
+      "A NULL general announces that the game will start and only one will survive.",
+      "Parrot defeats VexCrester in the coliseum to win the fight.",
+      "A NULL general informs Parrot that he must clear five floors to win his freedom.",
+      "Parrot is taken to a cell and later brought into a vast prison on the next floor."
+    ],
     "characterIds": [
       "antaggg",
       "cloudwatch",
@@ -111,7 +214,26 @@
       "waylonblade"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يدخل باروت محاكاة سجن في النهاية وينتظر في طابور حتى يتم استدعاء رقمه.",
+      "يعلن جنرال من نوع NULL أن اللعبة ستسدأت وأن شخصاً واحداً فقط سينجو.",
+      "يهزم باروت اللاعب VexCrester في الكولوسيوم ليكسب القتال.",
+      "يبلغ جنرال من نوع NULL باروت أنه يجب عليه اجتياز خمسة طوابق ليكتسب حريته.",
+      "يتم اصطحاب باروت إلى زنزانة ثم يتم إدخاله لاحقاً إلى سجن شاسع في الطابق التالي."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "1000 Players Simulate End Prison in Minecraft",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/1000_Players_Simulate_End_Prison_in_Minecraft"
+      },
+      {
+        "label": "Rebirth Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Rebirth_Arc"
+      }
+    ],
+    "aiAt": "2026-12-15"
   },
   {
     "id": "sum-BWmWZTDxFrk",
@@ -3181,12 +3303,42 @@
   {
     "id": "sum--YEo4K3UcRk",
     "videoId": "-YEo4K3UcRk",
-    "summary": "Parrot's video “50,000 Player Minecraft War: Nether VS Overworld”, uploaded on 28 Nov 2026. It is part of the Dimensional War Arc.",
-    "importantEvents": [],
-    "characterIds": [],
+    "summary": "Parrot attempts to rally the Overworld against ClownPierce's Nether Kingdom invasion by breeding villagers, facing disbelief and betrayal before fleeing to spawn. Meanwhile, the Nether Kingdom attacks Neverworm civilisation but faces intervention from Spoke, the NULL, and TorrinTheTitan.",
+    "importantEvents": [
+      "Parrot tries to breed villagers with Saparata to prepare for ClownPierce's invasion.",
+      "Parrot and companions face betrayal and flee to spawn through a tunnel.",
+      "The Nether Kingdom attacks Neverworm civilisation but is slaughtered after Spoke and the NULL arrive.",
+      "TorrinTheTitan offers the NULL a temporary alliance against ParrotX2's army before leaving through a Nether portal.",
+      "Spoke's attempt to send NULL squad into the Nether fails as they instantly die upon teleportation."
+    ],
+    "characterIds": [
+      "clownpierce",
+      "parrotx2",
+      "saparata",
+      "torrinthetitan"
+    ],
     "locationIds": [],
-    "auto": true,
-    "summaryAr": "فيديو «50,000 Player Minecraft War: Nether VS Overworld» من منظور Parrot، رُفع بتاريخ 28 نوفمبر 2026. وهو جزء من Dimensional War Arc."
+    "summaryAr": "يحاول بارروت حشد العالم العلوي ضد غزو مملكة النيذر بقيادة كلاون بيرس من خلال تزاوج القرويين، مواجهًا عدم التصديق والخيانة قبل الفرار إلى نقطة الظهور. وفي الوقت نفسه، تهاجم مملكة النيذر حضارة نيفروورم لكنها تواجه تدخلًا من سبوك وNULL وتورين التايتان.",
+    "importantEventsAr": [
+      "يحاول بارروت تزاوج القرويين مع ساباراتا للاستعداد لغزو كلاون بيرس.",
+      "يواجه بارروت ورفاقه الخيانة ويهربون إلى نقطة الظهور عبر نفق.",
+      "تهاجم مملكة النيذر حضارة نيفروورم ولكن يتم ذبحهم بعد وصول سبوك وNULL.",
+      "يعرض تورين التايتان على NULL تحالفًا مؤقتًا ضد جيش بارروتX2 قبل المغادرة عبر بوابة نيذر.",
+      "فشل محاولة سبوك لإرسال فرقة NULL إلى النيذر حيث يموتون فورًا عند الانتقال الآني."
+    ],
+    "ai": true,
+    "source": "ai-wiki",
+    "aiSources": [
+      {
+        "label": "10,000 Minecraft Player War: END vs NETHER",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/10,000_Minecraft_Player_War:_END_vs_NETHER"
+      },
+      {
+        "label": "Dimensional War Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Dimensional_War_Arc"
+      }
+    ],
+    "aiAt": "2026-12-15"
   },
   {
     "id": "sum-rRcSULCJcAI",
@@ -3199,14 +3351,21 @@
     ],
     "locationIds": [],
     "auto": true,
-    "summaryAr": "فيديو «I Explored Beyond the Minecraft Nether» من منظور Wemmbu، رُفع بتاريخ 5 ديسمبر 2026. وهو جزء من Dimensional War Arc."
+    "summaryAr": "فيديو «I Explored Beyond the Minecraft Nether» من منظور Wemmbu، رُفع بتاريخ 5 ديسمبر 2026. وهو جزء من Dimensional War Arc.",
+    "aiAt": "2026-12-15"
   },
   {
     "id": "sum-XbNyc7Azh7A",
     "videoId": "XbNyc7Azh7A",
-    "summary": "FlameFrags's video “Protecting the Tomb of the Minecraft Mafia”, uploaded on 7 Dec 2026. It is part of the Dimensional War Arc.",
-    "importantEvents": [],
+    "summary": "Parrot and Theo travel hundreds of thousands of blocks out to the outer End islands to find the rumored tomb of the Invisible Mafia. After using a flying machine and locating a massive door requiring a key, they hide upon seeing CoinMonke and other players trying to access the tomb. An invisible player in full netherite with a quartz eye trim suddenly appears after another player gets the darkness effect while trying to break the door down.",
+    "importantEvents": [
+      "Parrot and Theo head to the outer End islands to find the tomb of the Invisible Mafia.",
+      "They use a flying machine to travel to a huge island filled with cherry blossom trees and a massive door.",
+      "Parrot spots CoinMonke and other players trying to access the tomb using a key mechanism.",
+      "An invisible player in full netherite with a quartz eye trim appears after someone gets the darkness effect trying to break the door."
+    ],
     "characterIds": [
+      "coinmonke",
       "flamefrags",
       "lettucek",
       "parrotx2",
@@ -3214,19 +3373,61 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "auto": true,
-    "summaryAr": "فيديو «Protecting the Tomb of the Minecraft Mafia» من منظور FlameFrags، رُفع بتاريخ 7 ديسمبر 2026. وهو جزء من Dimensional War Arc."
+    "summaryAr": "يسافر باروت وتيو لمئات الآلاف من الكتل إلى جزر النهاية الخارجية العثور على مقبرة المافيا غير المنظورة المشاعة. بعد استخدام آلة طيران وتحديد موقع باب ضخم يتطلب مفتاحاً، يختبئان فور رؤية كوين مونكي ولاعبين آخرين يحاولون الوصول إلى المقبرة. يظهر لاعب غير مرئي يرتدي درع نذري كامل مع حواف عين كوارتز فجأة بعد أن أصيب لاعب آخر بتأثير الظلام أثناء محاولته تحطيم الباب.",
+    "importantEventsAr": [
+      "يتوجه باروت وتيو إلى جزر النهاية الخارجية للعثور على مقبرة المافيا غير المنظورة.",
+      "يستخدمان آلة طيران للوصول إلى جزيرة ضخمة مليئة بأشجار زهر الكرز وباب ضخم.",
+      "يرصد باروت كوين مونكي ولاعبين آخرين يحاولون الوصول إلى المقبرة باستخدام آلية مفتاح.",
+      "يظهر لاعب غير مرئي يرتدي درع نذري كامل مع حواف عين كوارتز بعد أن يصاب شخص ما بتأثير الظلام أثناء محاولة فتح الباب."
+    ],
+    "ai": true,
+    "source": "ai-wiki",
+    "aiSources": [
+      {
+        "label": "Finding the Tomb of the Minecraft Mafia",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Finding_the_Tomb_of_the_Minecraft_Mafia"
+      },
+      {
+        "label": "Dimensional War Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Dimensional_War_Arc"
+      }
+    ],
+    "aiAt": "2026-12-15"
   },
   {
     "id": "sum-FZcTjE_PdBU",
     "videoId": "FZcTjE_PdBU",
-    "summary": "Spoke's video “10,000 Minecraft Player War: END vs NETHER”, uploaded on 11 Dec 2026. It is part of the Dimensional War Arc.",
-    "importantEvents": [],
+    "summary": "The Nether Kingdom launches an attack on the Neverworm civilisation, leading to an encounter between Spoke and TorrinTheTitan. Torrin offers the NULL a temporary alliance against ParrotX2's army, which leads to Spoke testing portal travel and discovering that NULL players instantly die upon entering the nether.",
+    "importantEvents": [
+      "The Nether Kingdom's attack on Neverworm is thwarted by the arrival of Spoke and the NULL.",
+      "TorrinTheTitan emerges from a nether portal and offers the NULL a temporary alliance against ParrotX2's army.",
+      "Spoke launches his Ender Pearl Orbital, sending NULL squad members who instantaneously die upon teleporting into the nether.",
+      "Spoke and others return to the weapon-testing site with 4 cages of players."
+    ],
     "characterIds": [
-      "parrotx2"
+      "parrotx2",
+      "torrinthetitan"
     ],
     "locationIds": [],
-    "auto": true,
-    "summaryAr": "فيديو «10,000 Minecraft Player War: END vs NETHER» من منظور Spoke، رُفع بتاريخ 11 ديسمبر 2026. وهو جزء من Dimensional War Arc."
+    "summaryAr": "تشن مملكة النذر هجومًا ضد حضارة Neverworm، مما يؤدي إلى لقاء بين Spoke وTorrinTheTitan. يعرض Torrin تحالفًا مؤقتًا على NULL ضد جيش ParrotX2، مما يدفع Spoke لاختبار السفر عبر البوابات واكتشاف أن لاعبي NULL يموتون فور دخولهم النذر.",
+    "importantEventsAr": [
+      "تم إحباط هجوم مملكة النذر على Neverworm بسبب وصول Spoke وNULL.",
+      "يخرج TorrinTheTitan من بوابة نذر ويعرض على NULL تحالفًا مؤقتًا ضد جيش ParrotX2.",
+      "يطلق Spoke لؤلؤة الإندر المدارية، مرسلاً أعضاء فرقة NULL الذين يموتون فورياً عند الانتقال إلى النذر.",
+      "يعود Spoke وآخرون إلى موقع اختبار الأسلحة مع 4 أقفاص من اللاعبين."
+    ],
+    "ai": true,
+    "source": "ai-wiki",
+    "aiSources": [
+      {
+        "label": "10,000 Minecraft Player War: END vs NETHER",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/10,000_Minecraft_Player_War:_END_vs_NETHER"
+      },
+      {
+        "label": "Dimensional War Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Dimensional_War_Arc"
+      }
+    ],
+    "aiAt": "2026-12-15"
   }
 ]
