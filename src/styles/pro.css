@@ -230,3 +230,94 @@
 @media (max-width: 380px) { .sp-row button[aria-label="Back 10 seconds"] { display: none; } }
 .sp-switch { position: absolute; z-index: 2; top: 10px; inset-inline-end: 10px; display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: rgba(0,0,0,.7); color: #fff; font-size: .78rem; font-weight: 700; }
 .player:not(.sp) { position: relative; }
+
+
+/* ---- Settings refresh: compact, native-feeling, responsive ---- */
+.st {
+  width: 100%;
+  max-width: 920px;
+  margin-inline: auto;
+  gap: 14px;
+}
+.st-hero {
+  min-height: 82px;
+  padding: 14px 16px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(35,31,48,.94), rgba(24,22,32,.94));
+  border-color: rgba(214,174,99,.55);
+  box-shadow: 0 8px 24px rgba(0,0,0,.16);
+}
+.st-hero img { width: 52px; height: 52px; border-radius: 14px; }
+.st-hero b { font-size: 1.08rem; letter-spacing: -.02em; }
+.st-hero small { font-size: .82rem; }
+.st-install {
+  padding: 16px;
+  gap: 10px 12px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #28233a, #211d2e 55%, #302334);
+  border: 1px solid rgba(255,255,255,.09);
+  box-shadow: 0 8px 24px rgba(0,0,0,.16);
+}
+.st-install > svg { width: 26px; height: 26px; color: var(--gold-bright); }
+.st-install > div b { font-size: 1rem; font-weight: 700; }
+.st-install > div small { margin-top: 3px; color: rgba(255,255,255,.68); font-size: .84rem; }
+.st-install details { padding-top: 10px; border-top: 1px solid rgba(255,255,255,.1); }
+.st-install summary { display: flex; align-items: center; gap: 8px; min-height: 36px; font-size: .9rem; list-style: none; }
+.st-install summary::-webkit-details-marker { display: none; }
+.st-install summary::after { content: "+"; margin-inline-start: auto; font-size: 1.15rem; opacity: .75; }
+.st-install details[open] summary::after { content: "−"; }
+.st-install .steps { margin: 8px 0 0; padding-inline-start: 22px; color: rgba(255,255,255,.78); font-size: .88rem; line-height: 1.6; }
+.st-install .steps li + li { margin-top: 5px; }
+.st-group > h2 { margin: 0 0 7px 10px; font-size: .72rem; letter-spacing: .11em; }
+.st-group > div { border-radius: 18px; border-color: rgba(255,255,255,.09); background: rgba(22,20,30,.88); }
+.st-row { gap: 12px; padding: 12px 14px; min-height: 56px; }
+.st-row > i { width: 32px; height: 32px; border-radius: 10px; }
+.st-row > i svg { width: 16px; height: 16px; }
+.st-text b { font-size: .92rem; }
+.st-text small { font-size: .77rem; line-height: 1.4; }
+.st-switch { width: 48px; height: 29px; }
+.st-switch span { width: 23px; height: 23px; }
+.st-switch.on span { transform: translateX(19px); }
+[dir="rtl"] .st-switch.on span { transform: translateX(-19px); }
+.st-seg { max-width: 100%; border-radius: 11px; }
+.st-seg button { min-height: 32px; padding-inline: 11px; font-size: .8rem; }
+.st-swatches { gap: 10px; }
+.st-swatch { width: 32px; height: 32px; }
+.st-skies { grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)); }
+.st-skies button { border-radius: 12px; font-size: .75rem; }
+.st-skies span { height: 32px; }
+.st-fonts { display: grid; width: 100%; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; }
+.st-fonts button { min-width: 0; padding: 12px; border: 1px solid rgba(255,255,255,.09); border-radius: 13px; text-align: start; background: rgba(255,255,255,.035); }
+.st-fonts button.on { border-color: var(--gold); background: rgba(214,174,99,.1); }
+.st-fonts button span, .st-fonts button small { display: block; overflow-wrap: anywhere; }
+.st-fonts button span { font-size: .9rem; }
+.st-fonts button small { margin-top: 4px; color: var(--text-2); font-size: .76rem; }
+.st-tests { gap: 8px; }
+.st-tests .btn { min-height: 40px; }
+.st-foot { padding: 4px 8px; line-height: 1.5; }
+
+/* Keep page proportions comfortable on wide monitors; content grows without becoming oversized. */
+.page { max-width: 1240px; }
+@media (min-width: 1500px) {
+  .page { max-width: 1320px; }
+}
+@media (max-width: 600px) {
+  .st { gap: 12px; }
+  .st-hero { padding: 12px; border-radius: 17px; gap: 10px; }
+  .st-hero img { width: 44px; height: 44px; border-radius: 12px; }
+  .st-hero b { font-size: 1rem; }
+  .st-hero small { font-size: .74rem; }
+  .st-pill { padding: 5px 9px; font-size: .72rem; }
+  .st-install { padding: 14px; border-radius: 17px; }
+  .st-row { gap: 10px; padding: 11px 12px; }
+  .st-row.stack .st-ctl { width: 100%; }
+  .st-ctl { max-width: 100%; }
+  .st-seg { flex-wrap: wrap; }
+  .st-seg button { padding-inline: 9px; font-size: .77rem; }
+  .st-tests .btn { flex: 1 1 135px; }
+}
+@media (max-width: 380px) {
+  .st-row:not(.stack) { flex-wrap: wrap; }
+  .st-row:not(.stack) .st-text { flex: 1 1 calc(100% - 54px); }
+  .st-row:not(.stack) .st-ctl { margin-inline-start: 44px; width: calc(100% - 44px); justify-content: flex-start; }
+}
