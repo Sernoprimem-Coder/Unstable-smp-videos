@@ -106,7 +106,7 @@ export default function SettingsPage() {
             <Smartphone size={30} aria-hidden="true" />
             <div><b>{t('Install the app')}</b><small>Open it like an app, full screen.</small></div>
             {canInstall && <Button variant="primary" icon={Download} onClick={install}><T>Install app</T></Button>}
-            <details open={params.get('how') === '1'}><summary><T>How to install on my device</T></summary><Steps platform={platform} /></details>
+            <details open={params.get('how') === '1' || !canInstall}><summary><T>How to install on my device</T></summary><Steps platform={platform} /></details>
           </section>
         )}
         {installed && <p className="st-ok"><CheckCircle2 size={16} aria-hidden="true" /> {t('Installed')}</p>}
