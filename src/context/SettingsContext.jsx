@@ -2,6 +2,7 @@ import { createContext, useCallback, useEffect, useMemo } from 'react';
 import useLocalStorage from '../hooks/useLocalStorage';
 import { APP_CONFIG } from '../app/AppConfig';
 import '../styles/fonts.css';
+import '../styles/prefs.css';
 
 export const SettingsContext = createContext(null);
 
@@ -35,6 +36,7 @@ const mix = (hex, amt) => {
 export const FONTS = {
   pixelify: { name: 'Pixelify Sans', stack: '"Pixelify Sans"' },
   classic: { name: 'Classic', stack: null },
+  system: { name: 'System', stack: '-apple-system, BlinkMacSystemFont, \"Segoe UI\", system-ui, sans-serif' },
 };
 export const TEXT_SIZES = { sm: '90%', md: '100%', lg: '112%', xl: '125%' };
 
@@ -47,8 +49,9 @@ export function SettingsProvider({ children }) {
     const a = ACCENTS[settings.accent] || ACCENTS.gold;
     const r = document.documentElement.style;
     r.setProperty('--gold', a[0]); r.setProperty('--gold-bright', a[1]);
-    r.setProperty('--border', `rgba(${a[2]}, 0.14)`); r.setProperty('--border-strong', `rgba(${a[2]}, 0.34)`);
-  }, [settings.accent]);
+    const hc = !!settings.highContrast;
+    r.setProperty('--border', `rgba(${a[2]}, ${hc ? 0.32 : 0.14})`); r.setProperty('--border-strong', `rgba(${a[2]}, ${hc ? 0.8 : 0.34})`);
+  }, [settings.accent, settings.highContrast]);
   useEffect(() => {
     const root = document.documentElement;
     const s = SKIES[normSky(settings.sky)];
@@ -66,7 +69,18 @@ export function SettingsProvider({ children }) {
     if (f.stack) r.style.setProperty('--font-display', `${f.stack}, "Courier New", ui-monospace, monospace`);
     else r.style.removeProperty('--font-display');
   }, [settings.font]);
-  useEffect(() => { document.documentElement.style.fontSize = '100%'; }, []);
+  useEffect(() => { document.documentElement.style.fontSize = TEXT_SIZES[settings.textSize] || '100%'; }, [settings.textSize]);
+  useEffect(() => {
+    const r = document.documentElement;
+    r.setAttribute('data-corners', settings.corners || 'normal');
+    r.setAttribute('data-density', settings.density || 'normal');
+    r.classList.toggle('hc', !!settings.highContrast);
+    r.classList.toggle('ul-links', !!settings.underlineLinks);
+    r.classList.toggle('no-sky', settings.skyFx === false);
+    r.classList.toggle('no-banner', settings.showBanner === false);
+    r.classList.toggle('no-promo', settings.showPromo === false);
+    r.style.setProperty('--sky-bright', String((settings.skyBright ?? 100) / 100));
+  }, [settings.corners, settings.density, settings.highContrast, settings.underlineLinks, settings.skyFx, settings.showBanner, settings.showPromo, settings.skyBright]);
   useEffect(() => { document.documentElement.classList.toggle('reduce-motion', !!settings.reduceMotion); }, [settings.reduceMotion]);
   useEffect(() => { document.documentElement.classList.toggle('no-views', settings.showViews === false); }, [settings.showViews]);
   useEffect(() => {
