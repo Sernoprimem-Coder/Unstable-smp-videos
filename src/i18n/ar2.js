@@ -152,4 +152,5 @@ export const AR2 = {
   'Alerts': 'التنبيهات', 'Danger zone': 'منطقة الخطر', 'Cancel': 'إلغاء', 'Delete everything': 'احذف كل شيء',
   'Open it like an app, full screen.': 'افتحه كتطبيق بملء الشاشة.', 'Backup downloaded.': 'تم تنزيل النسخة الاحتياطية.',
   'Delete all favorites, watch progress and settings on this device?': 'حذف كل المفضلة وتقدم المشاهدة والإعدادات على هذا الجهاز؟',
+  'Search settings': 'ابحث في الإعدادات', 'Most searched': 'الأكثر بحثاً', 'Install & app': 'التثبيت والتطبيق', 'No settings found': 'لا توجد إعدادات مطابقة', 'Clear': 'مسح',
 };
