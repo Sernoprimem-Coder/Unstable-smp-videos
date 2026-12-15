@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { Bell, CheckCircle2, Download, Eye, EyeOff, Flag, HardDrive, Info, Languages, LayoutGrid, Palette, RefreshCw, Smartphone, Sparkles, Trash2, Type, Upload, Gamepad2, Wind, Play, Wifi, WifiOff } from 'lucide-react';
+import { Bell, CheckCircle2, Download, Eye, EyeOff, Flag, HardDrive, Info, Languages, LayoutGrid, Palette, RefreshCw, Smartphone, Sparkles, Trash2, Type, Upload, Wind, Wifi, WifiOff } from 'lucide-react';
+import '../styles/settings.css';
 import PageContainer from '../components/layout/PageContainer';
 import Button from '../components/common/Button';
 import useT from '../hooks/useT';
@@ -41,7 +42,7 @@ function Steps({ platform }) {
 export default function SettingsPage() {
   useDocumentTitle('Install & settings');
   const { canInstall, installed, install, platform } = usePwa();
-  const { spoilerMode, setSpoilerMode, language, setLanguage, accent, textSize, sky, setSetting, reduceMotion, autoAbout, showViews, playerMode, font, fontAll } = useSettings();
+  const { spoilerMode, setSpoilerMode, language, setLanguage, accent, sky, setSetting, reduceMotion, autoAbout, showViews, font } = useSettings();
   const { online } = usePwa();
   const notif = useNewVideoNotifications();
   const [testLater, setTestLater] = useState(false);
@@ -145,22 +146,18 @@ export default function SettingsPage() {
               ))}
             </div>
           </Row>
-          <Row icon={Type} color="#ff9f45" title={t('Text size')} stack><Seg value={textSize} options={[['sm', t('Small')], ['md', t('Normal')], ['lg', t('Large')], ['xl', t('Extra large')]]} set={(v) => setSetting('textSize', v)} /></Row>
-          <Row icon={Gamepad2} color="#4caf3a" title={t('App font')} sub={t('Pixel fonts like the video player. Pick Classic for the old look.')} stack>
+          <Row icon={Type} color="#4caf3a" title={t('App font')} sub={t('Pixelify Sans is the pixel look. Classic is the regular look.')} stack>
             <div className="st-fonts" role="radiogroup" aria-label={t('App font')}>
-              {Object.entries(FONTS).map(([key, f]) => (
-                <button key={key} type="button" role="radio" aria-checked={(FONTS[font] ? font : 'pixelify') === key} className={(FONTS[font] ? font : 'pixelify') === key ? 'on' : ''} onClick={() => setSetting('font', key)}>
-                  <span style={f.stack ? { fontFamily: `${f.stack}, monospace` } : undefined}>Unstable Archive</span><small>{key === 'classic' ? t('Classic') : f.name}</small>
-                </button>
-              ))}
+              {Object.entries(FONTS).map(([key, f]) => {
+                const on = (FONTS[font] ? font : 'pixelify') === key;
+                return <button key={key} type="button" role="radio" aria-checked={on} className={on ? 'on' : ''} onClick={() => setSetting('font', key)}><span style={f.stack ? { fontFamily: `${f.stack}, monospace` } : undefined}>Unstable Archive</span><small>{key === 'classic' ? t('Classic') : f.name}</small></button>;
+              })}
             </div>
           </Row>
-          <Row icon={Type} color="#7a8cff" title={t('Use the font for all text')} sub={t('Off: only titles and buttons use it. On: everything does.')}><Switch on={!!fontAll} set={(v) => setSetting('fontAll', v)} label={t('Use the font for all text')} /></Row>
           <Row icon={LayoutGrid} color="#5b6cff" title={t('Browsing')} sub={t('How video lists are shown by default.')}><Seg value={view === 'list' ? 'list' : 'grid'} options={[['grid', t('Grid view')], ['list', t('List view')]]} set={setView} /></Row>
         </Group>
 
         <Group title={t('Experience')}>
-          <Row icon={Play} color="#e0443a" title={t('Video player')} sub={t('Site player: the archive\'s own controls. YouTube player: YouTube\'s controls.')} stack><Seg value={playerMode === 'youtube' ? 'youtube' : 'site'} options={[['site', t('Site player')], ['youtube', t('YouTube player')]]} set={(v) => setSetting('playerMode', v)} /></Row>
           <Row icon={EyeOff} color="#ef5b7b" title={t('Spoiler mode')} sub={t('Blurs video titles and thumbnails while you catch up.')}><Switch on={spoilerMode} set={setSpoilerMode} label={t('Spoiler mode')} /></Row>
           <Row icon={Wind} color="#26a6d1" title={t('Reduce motion')} sub={t('Turns off animations and zooming pictures.')}><Switch on={reduceMotion} set={(v) => setSetting('reduceMotion', v)} label={t('Reduce motion')} /></Row>
           <Row icon={Eye} color="#8e6bff" title={t('Show view counts')} sub={t('The number of views on video pictures.')}><Switch on={showViews !== false} set={(v) => setSetting('showViews', v)} label={t('Show view counts')} /></Row>
