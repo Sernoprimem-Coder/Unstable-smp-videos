@@ -7,6 +7,7 @@ import AdminVideos from './AdminVideos';
 import AdminCollection from './AdminCollection';
 import AdminYouTube from './AdminYouTube';
 import AdminBroadcast from './AdminBroadcast';
+import AdminArcStyle from './AdminArcStyle';
 import { CSS, Empty, Panel, Toast } from './adminUi';
 import { SCHEMAS, TAB_ORDER, labelOf } from './adminSchema';
 import { changeSummary } from './adminOps';
@@ -84,7 +85,7 @@ export default function AdminPage() {
     } catch { setMsg('That file is not a valid backup.'); }
   };
   const resetAll = async () => {
-    if (window.confirm('Undo EVERY change you made in the panel and go back to the built-in data?')) await commit(EMPTY, 'Everything is back to the original.');
+    if (window.confirm('Undo EVERY change you made in the panel and go back to the built-in data?')) await commit({ ...EMPTY, site: ov.site }, 'Everything is back to the original.');
   };
   const go = (k) => { setAutoRun(false); setTab(k); window.scrollTo?.({ top: 0 }); };
 
@@ -145,6 +146,8 @@ export default function AdminPage() {
                       })}
                     </div>
                   </Panel>
+
+                  <AdminArcStyle ov={ov} busy={busy} commit={commit} />
 
                   <Panel icon={Search} title="Find anything" sub="Search every video, category, character, wiki page and more. Press a result to edit it.">
                     <input className="adm-input" placeholder="Type at least 2 letters…" value={gq} onChange={(e) => setGq(e.target.value)} aria-label="Find anything" />
