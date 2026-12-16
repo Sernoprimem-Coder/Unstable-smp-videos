@@ -82,7 +82,8 @@ export function buildArchive(overrides = null, live = null) {
     wiki: raw.wiki.length, maps: raw.maps.length, events: raw.events.length,
     latestUpload: videos[0]?.uploadDate || null,
   };
-  return { ...raw, videos, arcs, creators, updates, index, stats, warnings, errors };
+  const site = { arcStyle: overrides?.site?.arcStyle === 'cover' ? 'cover' : 'grid' };
+  return { ...raw, videos, arcs, creators, updates, index, stats, warnings, errors, site };
 }
 
 export const creatorName = (archive, id) => archive.index.creators[id]?.name || id;
