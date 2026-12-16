@@ -173,4 +173,5 @@ export const AR2 = {
   'Keeps favorites and history': 'يبقي المفضلة والسجل', 'Favorites, history, notes and settings': 'المفضلة والسجل والملاحظات والإعدادات',
   'Delete your watch history and progress?': 'حذف سجل المشاهدة وتقدمك؟', 'Remove all your favorites?': 'إزالة كل مفضلتك؟', 'Delete all your video notes?': 'حذف كل ملاحظات الفيديو؟',
   'Put every setting back to its default?': 'إرجاع كل الإعدادات إلى الافتراضي؟', 'Reset': 'إعادة ضبط', 'Delete': 'حذف',
+  'The font you pick is used for all the text in the app.': 'الخط الذي تختاره يُستخدم لكل النصوص في التطبيق.',
 };
