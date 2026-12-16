@@ -239,7 +239,12 @@
     "id": "sum-BWmWZTDxFrk",
     "videoId": "BWmWZTDxFrk",
     "summary": "Trapped in the Underworld with a thousand ex-prisoners and unable to place blocks, Parrot leads them through mazes, wardens and traps, losing nearly all. He escapes alone, only for NULL to capture him.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Parrot introduces The Underworld, a place below the Nether where block placement and breaking are disabled.",
+      "Parrot and his team wander the barren lands for 12 hours while dealing with broken coordinates.",
+      "Parrot spots a tower surrounded by a wheat field and investigates it while ordering everyone to stand back.",
+      "Parrot encounters TheOathBinder and questions why he can place and break blocks."
+    ],
     "characterIds": [
       "hey-b1o",
       "parrotx2",
@@ -248,7 +253,25 @@
       "underscore"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يقدم باروت العالم السفلي، وهو مكان أسفل النذر حيث يتم تعطيل وضع الكتل وكسرها.",
+      "يتجول باروت وفريقه في الأراضي القاحلة لمدة 12 ساعة أثناء التعامل مع الإحداثيات المعطلة.",
+      "يرصد باروت برجاً محاطاً بحقل قمح ويقوم بالتحقيق فيه بينما يأمر الجميع بالترجح إلى الخلف.",
+      "يلتقي باروت بـ TheOathBinder ويتساءل عن سبب قدرته على وضع الكتل وكسرها."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Escaping the Minecraft Underworld",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Escaping_the_Minecraft_Underworld"
+      },
+      {
+        "label": "Exile Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Exile_Arc"
+      }
+    ],
+    "aiAt": "2026-12-16"
   },
   {
     "id": "sum-IOS7FKtiyxE",
@@ -269,13 +292,20 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-16"
   },
   {
     "id": "sum-5hG_nAYEC2g",
     "videoId": "5hG_nAYEC2g",
     "summary": "With Saparata's bounty on his head, Wemmbu refuses to join Spoke and races to protect his orbital cannons in the Far Lands. NULL destroys them and kills Jaden, and Wemmbu and Egg flee into the Underworld.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu and Eggchan salvage their ruined base during a server-wide famine caused by resource scarcity.",
+      "King Saparata places an 80,000-diamond bounty on Wemmbu's head.",
+      "Flowtives attacks Wemmbu using slow-falling arrows to counter his elytra macing.",
+      "MinuteTech arrives mid-fight to re-gear Wemmbu and defeat Flow's reinforcements.",
+      "Flow escapes into underground tunnels and Egg refuses to chase him."
+    ],
     "characterIds": [
       "a",
       "c",
@@ -297,7 +327,22 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يقوم ويمبو وإيجشان بإنقاذ ما تبقى من قاعدتهما المدمرة وسط مجاعة تعم الخادم بسبب ندرة الموارد.",
+      "يضع الملك ساباراتا مكافأة قدرها 80,0ساعة ماسة على رأس ويمبو.",
+      "يهاجم فلوتيفز ويمبو باستخدام سهام السقوط البطيء لمواجهة تقنية القتال الخاصة به.",
+      "يصل مينوت تك في منتصف القتال لتجهيز ويمبو وهزيمة تعزيزات فلو.",
+      "يهرب فلو إلى الأنفاق تحت الأرض ويرفض إيج مطاردته."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "How I Saved the World's Largest Minecraft Server",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/How_I_Saved_the_World%27s_Largest_Minecraft_Server"
+      }
+    ],
+    "aiAt": "2026-12-16"
   },
   {
     "id": "sum-h68WUZ8b0O0",
@@ -311,13 +356,19 @@
       "notskrilley"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-16"
   },
   {
     "id": "sum-lA1ohDqw8XA",
     "videoId": "lA1ohDqw8XA",
     "summary": "Seeking to decode Jamato's 'Tomb' book, Spoke enters the Underworld and solves puzzle dungeons with a hostile Mapicc. At the Citadel library he hears the scholars' warnings, then escapes and leaves Mapicc trapped.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke has NULL break the bedrock at the bottom of the Nether.",
+      "Spoke jumps into the void and arrives in the Underworld.",
+      "Spoke discovers he cannot break blocks, place blocks, or escape the Underworld.",
+      "Spoke reads the Underworld book aloud."
+    ],
     "characterIds": [
       "athenaeum724",
       "george-junior",
@@ -327,13 +378,36 @@
       "underscore"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "طلب سبوك من جماعة نل كسر الصخر الأساسي في قاع نذر.",
+      "قفز سبوك إلى الفراغ ووصل إلى العالم السفلي.",
+      "اكتشف سبوك أنه لا يستطيع تكسير الكتل، أو وضع الكتل، أو الهروب من العالم السفلي.",
+      "قرأ سبوك كتاب العالم السفلي بصوت عالٍ."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Exploring Minecraft’s Forgotten Dimension",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Exploring_Minecraft%E2%80%99s_Forgotten_Dimension"
+      },
+      {
+        "label": "End Civilization Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/End_Civilization_Arc"
+      }
+    ],
+    "aiAt": "2026-12-16"
   },
   {
     "id": "sum-we2dBzQxtgQ",
     "videoId": "we2dBzQxtgQ",
     "summary": "Imprisoned in ClownPierce's Nether mining prison, Parrot mines ancient debris to survive. Fellow escapee SnowLicker betrays him and his friends die, but Parrot leads the prisoners down a void hole into the Underworld.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Parrot waits in a queue and is called by a NULL general to enter a coliseum.",
+      "Parrot fights and defeats VexCrester using long-distance weapons and a spear.",
+      "A NULL general tells Parrot he must clear five floors to win his freedom.",
+      "Parrot is forced to wait in a cell on the next floor before entering a vast prison."
+    ],
     "characterIds": [
       "clownpierce",
       "doomedslayer64",
@@ -344,13 +418,36 @@
       "snowlicker"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "ينتظر Parrot في طابور ويستدعيه جنرال من NULL لدخول الكولوسيوم.",
+      "يقاتل Parrot ويهزم VexCrester باستخدام أسلحة بعيدة المدى ورمح.",
+      "يخبر جنرال من NULL اللاعب Parrot أنه يجب عليه اجتياز خمسة طوابق ليكسب حريته.",
+      "يُجبر Parrot على الانتظار في زنزانة في الطابق التالي قبل دخول سجن شاسع."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "1000 Players Simulate End Prison in Minecraft",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/1000_Players_Simulate_End_Prison_in_Minecraft"
+      },
+      {
+        "label": "Exile Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Exile_Arc"
+      }
+    ],
+    "aiAt": "2026-12-16"
   },
   {
     "id": "sum-Ytm8WiQLNZA",
     "videoId": "Ytm8WiQLNZA",
     "summary": "Wemmbu sets out to free Eggchan by destroying the many stasis pearls Arachn1d uses to hold him. With Yungyx, Jaden and Flame he topples Arachn1d and saves Egg, then loses the kingdom to Yungyx in a duel.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke plans to take over the entire End dimension using NULL's control.",
+      "His army deconstructs the Hunger Games arena for resources and rebuilds the pearl cannon.",
+      "A village with a stronghold is attacked using NULL's powers and summoned soldiers.",
+      "Spoke enters the End and encounters Minute, who realizes Spoke is responsible for the attack."
+    ],
     "characterIds": [
       "arachn1d",
       "descentofangel",
@@ -364,22 +461,65 @@
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يخطط سبوك للسيطرة على بُعد النهاية بالكامل باستخدام سيطرة نل.",
+      "يقوم جيشه بتفكيك حلبة ألعاب الجوع للحصول على الموارد وإعادة بناء مدفع اللؤلؤ.",
+      "تتم مهاجمة قرية تضم حصناً باستخدام قوى نل والجنود المستدعين.",
+      "يدخل سبوك إلى النهاية ويواجه مينوت، الذي يدرك أن سبوك هو المسؤول عن الهجوم."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "1000 Players Build END Civilization in Hardcore Minecraft",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/1000_Players_Build_END_Civilization_in_Hardcore_Minecraft"
+      },
+      {
+        "label": "Kingdoms Arc (disambiguation)",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
+      }
+    ],
+    "aiAt": "2026-12-16"
   },
   {
     "id": "sum-BkYekSPynVo",
     "videoId": "BkYekSPynVo",
     "summary": "FlameFrags and Falconu defend the Canary civilization from Antaggg's warriors, surviving ambushes and an arrow cannon. Flame finally tracks down Antaggg's hidden stasis, forces a fair duel and beats him.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags aims to defeat Wemmbu in a rematch to claim the title of the server's strongest player.",
+      "Flame tells NotSkrilley about his goal and beats an invisible assassin associated with Wemmbu into stasis.",
+      "Flame calls out Wemmbu for unfair fights and blowing up Capitol City.",
+      "Flame travels to the underground civilization to find out where Wemmbu is."
+    ],
     "characterIds": [
       "antaggg",
       "falconu",
       "flamefrags",
       "leadercanary",
-      "smokebomb"
+      "notskrilley",
+      "smokebomb",
+      "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يهدف FlameFrags إلى هزيمة Wemmbu في مباراة إعادة للحصول على لقب اللاعب الأقوى في السيرفر.",
+      "يخبر Flame نط سكريلي (NotSkrilley) عن هدفه ويضرب قاتلاً خفياً مرتبطاً بـ Wemmbu حتى يجبره على الانسحاب.",
+      "يتحدى Flame وەمبُو (Wemmbu) بسبب معاركه غير العادلة وتفجير العاصمة (Capitol City).",
+      "يسافر Flame إلى الحضارة تحت الأرض لمعرفة مكان وجود Wemmbu."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Became the Strongest on the Unstable SMP",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Became_the_Strongest_on_the_Unstable_SMP"
+      },
+      {
+        "label": "Warriors Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Warriors_Arc"
+      }
+    ],
+    "aiAt": "2026-12-16"
   },
   {
     "id": "sum-V9HzAdwgf-I",
@@ -395,24 +535,51 @@
       "underscore"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-16"
   },
   {
     "id": "sum-1EgS0othQe4",
     "videoId": "1EgS0othQe4",
     "summary": "Exiled, Parrot founds a jungle civilization with PestoPasta2009 and cures a rare villager. Totem-duplicating machines beat Saparata's attack, but Pesto dies saving the villager and ClownPierce seizes Parrot.",
-    "importantEvents": [],
+    "importantEvents": [
+      "ParrotX2 is exiled from the main server and travels hundreds of thousands of blocks away.",
+      "Parrot meets PestoPasta2009 and they locate a hidden zombie villager previously owned by Leow0ok.",
+      "Parrot and PestoPasta2009 cure the zombie villager and obtain mending books.",
+      "The civilization prospers through the trade of mending books and becomes the most advanced on the server.",
+      "ParrotX2 is eventually captured by ClownPierce, ending the golden age."
+    ],
     "characterIds": [
       "beec4n",
       "clownpierce",
       "dukevael",
       "horace-altman",
+      "leow0ok",
       "parrotx2",
       "pestopasta2009",
       "saparata"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يتم نفي ParrotX2 من الخادم الرئيسي ويسافر لمسافة مئات الآلاف من الكتل.",
+      "يلتقي Parrot بـ PestoPasta2009 ويحددان مكان قروي زومبي مخفي كان يملكه سابقاً Leow0ok.",
+      "يقوم Parrot و PestoPasta2009 بمعالجة قروي الزومبي والحصول على كتب الإبلاغ (Mending).",
+      "تزدهر الحضارة من خلال تجارة كتب الإبلاغ وتصبح الأكثر تقدمًا على الخادم.",
+      "يتم أسر ParrotX2 في النهاية بواسطة ClownPierce، مما ينتهي العصر الذهبي."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Advanced Civilization",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Advanced_Civilization"
+      },
+      {
+        "label": "Exile Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Exile_Arc"
+      }
+    ],
+    "aiAt": "2026-12-16"
   },
   {
     "id": "sum-ynkhNRpQ9Xc",
