@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import '../../styles/arc-cards.css';
 import ArcThumbs from './ArcThumbs';
 import Badge from '../common/Badge';
 import useArchive from '../../hooks/useArchive';
@@ -10,15 +11,23 @@ import NewBadge from '../common/NewBadge';
 
 export default function ArcCard({ arc }) {
   const archive = useArchive();
-  const count = getVideosForArc(archive, arc.id).length;
+  const videos = getVideosForArc(archive, arc.id);
+  // The title font shrinks to fit its longest word, so long words never break in the middle.
+  const longest = Math.max(4, ...String(arc.title || '').split(/\s+/).map((w) => w.length));
+  const from = arc.startDate ? formatDate(arc.startDate) : '';
+  const to = arc.endDate ? formatDate(arc.endDate) : '';
   return (
     <Link to={ROUTES.arc(arc.id)} className="card card-link arc-card">
-      <div className="stack">
-      <h3>{arc.title}</h3>
-      {arc.description && <p className="secondary small">{arc.description}</p>}
-      <div className="row"><Badge variant="gold"><Count n={count} word="video" /></Badge><NewBadge seenKey={`arc:${arc.id}`} videos={getVideosForArc(archive, arc.id)} />{arc.startDate && <span className="muted small">{formatDate(arc.startDate)}{arc.endDate ? <> – {formatDate(arc.endDate)}</> : ''}</span>}</div>
+      <div className="arc-body" style={{ '--len': longest }}>
+        <h3 className="arc-title">{arc.title}</h3>
+        {arc.description && <p className="arc-desc">{arc.description}</p>}
+        <div className="arc-meta">
+          <Badge variant="gold"><Count n={videos.length} word="video" /></Badge>
+          <NewBadge seenKey={`arc:${arc.id}`} videos={videos} />
+        </div>
+        {from && <span className="arc-dates"><span>{from}</span>{to && to !== from && <> <span aria-hidden="true">–</span> <span>{to}</span></>}</span>}
       </div>
-      <ArcThumbs videos={getVideosForArc(archive, arc.id)} />
+      <ArcThumbs videos={videos} />
     </Link>
   );
 }
