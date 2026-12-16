@@ -1,3 +1,6 @@
 /* App font choice (Settings). The variable is written by SettingsContext. */
 html[data-font="pixelify"] h1, html[data-font="pixelify"] h2, html[data-font="pixelify"] h3, html[data-font="pixelify"] h4 { font-weight: 700; letter-spacing: .02em; }
 [dir="rtl"] body { font-family: "Segoe UI", Tahoma, system-ui, sans-serif; }
+
+button, input, select, textarea, summary, label, option { font-family: inherit; }
+html[data-font="pixelify"] body { letter-spacing: .01em; word-spacing: .04em; }
