@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import {
   Accessibility, Bell, BellRing, Brush, Check, CheckCircle2, Contrast, Copy, Database, Download, Eye, EyeOff, Film, Flag, Github, Heart, History, House, Info, Languages,
-  LayoutGrid, Link as LinkIcon, Megaphone, Moon, Palette, Rocket, RefreshCw, RotateCcw, Rows3, Scaling, Search, Share2, SlidersHorizontal, Smartphone, Sparkles, StickyNote,
+  LayoutGrid, Link as LinkIcon, Megaphone, Moon, Palette, Rocket, RefreshCw, RotateCcw, Rows3, Search, Share2, SlidersHorizontal, Smartphone, Sparkles, StickyNote,
   Trash2, Type, Upload, Wind, X, Zap,
 } from 'lucide-react';
 import '../styles/settings.css';
@@ -91,7 +91,6 @@ function Steps({ platform }) {
 }
 
 const TABS = ['general', 'look', 'access', 'alerts', 'app', 'data'];
-const TEXT_EM = { sm: 0.9, md: 1, lg: 1.12, xl: 1.25 };
 const I = (id, tab, icon, color, label, kw) => ({ id, tab, icon, color, label, kw });
 
 export default function SettingsPage() {
@@ -155,7 +154,6 @@ export default function SettingsPage() {
     I('skybright', 'look', Zap, '#e6b800', t('Background brightness'), 'background brightness dim sky stars'),
     I('font', 'look', Type, '#4caf3a', t('App font'), 'font text pixel classic system'),
     I('corners', 'look', Brush, '#ff8a3d', t('Corners'), 'corners round sharp radius shape'),
-    I('textsize', 'access', Scaling, '#19b394', t('Text size'), 'text size font bigger larger smaller zoom'),
     I('density', 'access', Rows3, '#3da0e0', t('Spacing'), 'spacing density compact roomy comfortable padding'),
     I('contrast', 'access', Contrast, '#5d6b82', t('High contrast'), 'contrast high readable bright text borders'),
     I('links', 'access', LinkIcon, '#4f7cff', t('Underline links'), 'underline links accessibility'),
@@ -169,7 +167,7 @@ export default function SettingsPage() {
     I('backup', 'data', Download, '#4f7cff', t('Export backup'), 'backup export import restore favorites progress'),
     I('danger', 'data', Trash2, '#e5736b', t('Danger zone'), 'clear delete reset erase history favorites notes settings'),
   ], [t]);
-  const QUICK = ['notif', 'start', 'accent', 'textsize', 'backup'].map((id) => INDEX.find((x) => x.id === id));
+  const QUICK = ['notif', 'start', 'accent', 'font', 'backup'].map((id) => INDEX.find((x) => x.id === id));
   const results = useMemo(() => { const s = q.trim().toLowerCase(); return s ? INDEX.filter((x) => `${x.label} ${x.kw}`.toLowerCase().includes(s)) : []; }, [q, INDEX]);
   const jump = (item) => {
     setQ(''); setTab(item.tab); setFlash('');
@@ -229,7 +227,6 @@ export default function SettingsPage() {
 
   const icon = `${import.meta.env.BASE_URL}icons/icon-192.png`;
   const fontKey = FONTS[font] ? font : 'pixelify';
-  const textSize = TEXT_EM[S.textSize] ? S.textSize : 'md';
   const corners = S.corners || 'normal';
   const density = S.density || 'normal';
   const startPage = S.startPage || 'home';
@@ -344,7 +341,7 @@ export default function SettingsPage() {
                     <Row id="skyfx" flash={flash} icon={Sparkles} color="#d9a521" title={t('Stars and glow')} sub={t('Turn off the starry background to save battery.')}><Switch on={skyFx} set={(v) => setSetting('skyFx', v)} label={t('Stars and glow')} /></Row>
                     <Row id="skybright" flash={flash} icon={Zap} color="#e6b800" title={t('Background brightness')} sub={`${skyBright}%`} below={<Slider label={t('Background brightness')} min={20} max={100} step={5} value={skyBright} disabled={!skyFx} set={(v) => setSetting('skyBright', v)} />} />
                   </Card>
-                  <Card id="font" flash={flash} title={t('App font')} hint={t('Pixelify Sans is the pixel look. Classic is the regular look.')}>
+                  <Card id="font" flash={flash} title={t('App font')} hint={t('The font you pick is used for all the text in the app.')}>
                     <Row icon={Type} color="#4caf3a" title={t('App font')} below={
                       <Tiles label={t('App font')} cols={3} value={fontKey} set={(v) => setSetting('font', v)} options={Object.entries(FONTS).map(([key, f]) => [
                         key, key === 'classic' ? t('Classic') : key === 'system' ? t('System') : f.name,
@@ -367,16 +364,6 @@ export default function SettingsPage() {
               {/* ================= ACCESSIBILITY ================= */}
               {tab === 'access' && (
                 <>
-                  <Card id="textsize" flash={flash} title={t('Text size')} hint={t('Makes all text in the app bigger or smaller.')}>
-                    <Row icon={Scaling} color="#19b394" title={t('Text size')} below={
-                      <Tiles label={t('Text size')} cols={4} value={textSize} set={(v) => setSetting('textSize', v)} options={[
-                        ['sm', t('Small'), <span className="sx-aa" style={{ fontSize: '1.05rem' }}>Aa</span>],
-                        ['md', t('Default'), <span className="sx-aa" style={{ fontSize: '1.4rem' }}>Aa</span>],
-                        ['lg', t('Large'), <span className="sx-aa" style={{ fontSize: '1.75rem' }}>Aa</span>],
-                        ['xl', t('Extra large'), <span className="sx-aa" style={{ fontSize: '2.1rem' }}>Aa</span>],
-                      ]} />
-                    } />
-                  </Card>
                   <Card id="density" flash={flash} title={t('Spacing')}>
                     <Row icon={Rows3} color="#3da0e0" title={t('Spacing')} sub={t('How much room there is between things.')} below={<Seg label={t('Spacing')} value={density} options={[['compact', t('Compact')], ['normal', t('Default')], ['roomy', t('Roomy')]]} set={(v) => setSetting('density', v)} />} />
                   </Card>
