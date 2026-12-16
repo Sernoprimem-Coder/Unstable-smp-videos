@@ -11,7 +11,8 @@ import NewBadge from '../common/NewBadge';
 
 export default function ArcCard({ arc }) {
   const archive = useArchive();
-  const cover = archive.site?.arcStyle === 'cover';   // chosen by the owner in Owner tools > Overview
+  const look = archive.site?.arcStyle || 'grid';
+  const cover = look === 'cover';   // chosen by the owner in Owner tools > Overview
   const videos = getVideosForArc(archive, arc.id);
   const title = String(arc.title || '');
   // The title font is sized so it never breaks inside a word.
@@ -19,7 +20,7 @@ export default function ArcCard({ arc }) {
   const from = arc.startDate ? formatDate(arc.startDate) : '';
   const to = arc.endDate ? formatDate(arc.endDate) : '';
   return (
-    <Link to={ROUTES.arc(arc.id)} className={`card card-link arc-card ${cover ? 'is-cover' : 'is-grid'}`}>
+    <Link to={ROUTES.arc(arc.id)} className={`card card-link arc-card is-${look}${look === 'side' && videos.length === 1 ? ' is-one' : ''}`}>
       <div className="arc-body" style={{ '--len': Math.max(title.length, 6), '--word': longest }}>
         <h3 className="arc-title">{title}</h3>
         {cover && arc.description && <p className="arc-desc">{arc.description}</p>}
@@ -29,7 +30,7 @@ export default function ArcCard({ arc }) {
           {from && <span className="arc-dates"><span>{from}</span>{to && to !== from && <> <span aria-hidden="true">–</span> <span>{to}</span></>}</span>}
         </div>
       </div>
-      <ArcThumbs videos={videos} cover={cover} />
+      <ArcThumbs videos={videos} cover={look !== 'grid'} />
     </Link>
   );
 }
