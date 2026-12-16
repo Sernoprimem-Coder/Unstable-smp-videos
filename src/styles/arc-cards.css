@@ -82,3 +82,15 @@ html:not([data-font="pixelify"]) .arc-card.is-side { --cw: .64; }
   .arc-card.is-side.is-one .arc-thumbs { flex: none; width: 100%; height: auto; aspect-ratio: 16 / 9; }
   .arc-card.is-side.is-one .arc-tile img { object-position: center; }
 }
+
+/* Hover / long-press fix: the pictures are clipped to the card's rounded corners with clip-path, so they can never poke out (iOS Safari + Chrome),
+   even while the card lifts and the pictures zoom. */
+.arc-card { --arc-r: calc(var(--radius-lg, 14px) + 6px); }
+.arc-card .arc-thumbs { clip-path: inset(0 round 0 0 var(--arc-r) var(--arc-r)); transform: translateZ(0); }
+.arc-card.is-side .arc-thumbs { clip-path: inset(0 round 0 var(--arc-r) var(--arc-r) 0); }
+[dir="rtl"] .arc-card.is-side .arc-thumbs { clip-path: inset(0 round var(--arc-r) 0 0 var(--arc-r)); }
+.arc-card.is-side.is-one .arc-thumbs { clip-path: inset(0 round 0 0 var(--arc-r) var(--arc-r)); }
+.arc-card.is-cover .arc-thumbs { clip-path: inset(0 round var(--arc-r)); }
+.arc-card .arc-tile { overflow: hidden; transform: translateZ(0); }
+/* touch screens: no zoom on press, so nothing jumps while you hold the card */
+@media (hover: none) { .arc-card:hover .arc-tile img { transform: none; } .card.arc-card.arc-card:hover { transform: none; } }
