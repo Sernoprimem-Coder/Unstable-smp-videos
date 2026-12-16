@@ -70,3 +70,9 @@ html[data-font="pixelify"] .arc-card.is-side { --cw: .62; }
 html:not([data-font="pixelify"]) .arc-card.is-side { --cw: .64; }
 .arc-card.is-side:not(.is-one) .arc-body { flex-basis: clamp(42%, calc(var(--word, 8) * 4%), 56%); width: clamp(42%, calc(var(--word, 8) * 4%), 56%); }
 @media (max-width: 599px) { .arc-card.is-side:not(.is-one) .arc-body { flex-basis: clamp(44%, calc(var(--word, 8) * 4%), 58%); width: clamp(44%, calc(var(--word, 8) * 4%), 58%); } }
+/* one-video arc (side look): SAME height as the other cards, title on top, the picture fills the rest (cropped wide) */
+.card.arc-card.arc-card.is-side.is-one { height: 208px; }
+.arc-card.is-side.is-one .arc-body { padding: 12px 16px 10px; gap: 6px; }
+.arc-card.is-side.is-one .arc-title { font-size: clamp(.9rem, calc(100cqi / (var(--word, 8) * var(--cw))), 1.3rem); line-height: 1.15; -webkit-line-clamp: 2; }
+.arc-card.is-side.is-one .arc-thumbs { flex: 1 1 0; width: 100%; height: auto; min-height: 0; aspect-ratio: auto; }
+.arc-card.is-side.is-one .arc-tile img { object-position: center 35%; }
