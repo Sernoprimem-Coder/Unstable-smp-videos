@@ -76,3 +76,9 @@ html:not([data-font="pixelify"]) .arc-card.is-side { --cw: .64; }
 .arc-card.is-side.is-one .arc-title { font-size: clamp(.9rem, calc(100cqi / (var(--word, 8) * var(--cw))), 1.3rem); line-height: 1.15; -webkit-line-clamp: 2; }
 .arc-card.is-side.is-one .arc-thumbs { flex: 1 1 0; width: 100%; height: auto; min-height: 0; aspect-ratio: auto; }
 .arc-card.is-side.is-one .arc-tile img { object-position: center 35%; }
+/* PHONES: one-video arc shows the WHOLE picture (full 16:9, nothing cropped), so the card is taller there */
+@media (max-width: 599px) {
+  .card.arc-card.arc-card.is-side.is-one { height: auto; }
+  .arc-card.is-side.is-one .arc-thumbs { flex: none; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+  .arc-card.is-side.is-one .arc-tile img { object-position: center; }
+}
