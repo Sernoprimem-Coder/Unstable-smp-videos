@@ -1,11 +1,30 @@
 import Thumbnail from '../common/Thumbnail';
 
-// Always 4 thumbnails (fewer only when the arc has fewer videos): one from each creator first, then filled with the arc's other videos.
-export default function ArcThumbs({ videos }) {
-  const sorted = [...videos].sort((a, b) => String(a.uploadDate).localeCompare(String(b.uploadDate)));
-  const perCreator = [...new Map([...sorted].reverse().map((v) => [v.creatorId, v])).values()];
-  const firstOfEach = new Set(perCreator.length > 1 ? perCreator : []);
-  const picks = [...firstOfEach, ...sorted.filter((v) => !firstOfEach.has(v))].slice(0, 4);
-  if (!picks.length) return null;
-  return <div className={`arc-thumbs n${picks.length}`} aria-hidden="true">{picks.map((v) => <Thumbnail key={v.id} video={v} />)}</div>;
+const byDate = (a, b) => String(a.uploadDate).localeCompare(String(b.uploadDate)) || String(a.id).localeCompare(String(b.id));
+
+// "Every video" look: a tile for each video of the arc (oldest first).
+// "Cover" look: up to 4 pictures, one from each creator first, then filled with the arc's other videos.
+// The grid shape follows the number of tiles and an unfinished last row is stretched, so there are no holes.
+export default function ArcThumbs({ videos, cover = false }) {
+  const sorted = [...videos].sort(byDate);
+  let picks = sorted;
+  if (cover) {
+    const perCreator = [...new Map([...sorted].reverse().map((v) => [v.creatorId, v])).values()];
+    const firstOfEach = new Set(perCreator.length > 1 ? perCreator : []);
+    picks = [...firstOfEach, ...sorted.filter((v) => !firstOfEach.has(v))].slice(0, 4);
+  }
+  const n = picks.length;
+  if (!n) return null;
+  const cols = n === 1 ? 1 : n <= 4 ? 2 : n <= 9 ? 3 : n <= 16 ? 4 : 5;
+  const rows = Math.ceil(n / cols);
+  const rem = n % cols;
+  return (
+    <div className="arc-thumbs" style={{ '--cols': cols, '--rows': rows }} aria-hidden="true">
+      {picks.map((v, i) => (
+        <span key={v.id} className="arc-tile" title={v.title} style={i === n - 1 && rem ? { gridColumn: `span ${cols - rem + 1}` } : undefined}>
+          <Thumbnail video={v} small />
+        </span>
+      ))}
+    </div>
+  );
 }
