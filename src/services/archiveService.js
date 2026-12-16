@@ -82,7 +82,7 @@ export function buildArchive(overrides = null, live = null) {
     wiki: raw.wiki.length, maps: raw.maps.length, events: raw.events.length,
     latestUpload: videos[0]?.uploadDate || null,
   };
-  const site = { arcStyle: overrides?.site?.arcStyle === 'cover' ? 'cover' : 'grid' };
+  const site = { arcStyle: ['grid','cover','side'].includes(overrides?.site?.arcStyle) ? overrides.site.arcStyle : 'grid' };
   return { ...raw, videos, arcs, creators, updates, index, stats, warnings, errors, site };
 }
 
