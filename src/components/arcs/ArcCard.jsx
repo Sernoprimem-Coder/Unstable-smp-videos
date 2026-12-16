@@ -11,23 +11,25 @@ import NewBadge from '../common/NewBadge';
 
 export default function ArcCard({ arc }) {
   const archive = useArchive();
+  const cover = archive.site?.arcStyle === 'cover';   // chosen by the owner in Owner tools > Overview
   const videos = getVideosForArc(archive, arc.id);
-  // The title font shrinks to fit its longest word, so long words never break in the middle.
-  const longest = Math.max(4, ...String(arc.title || '').split(/\s+/).map((w) => w.length));
+  const title = String(arc.title || '');
+  // The title font is sized so it never breaks inside a word.
+  const longest = Math.max(4, ...title.split(/\s+/).map((w) => w.length));
   const from = arc.startDate ? formatDate(arc.startDate) : '';
   const to = arc.endDate ? formatDate(arc.endDate) : '';
   return (
-    <Link to={ROUTES.arc(arc.id)} className="card card-link arc-card">
-      <div className="arc-body" style={{ '--len': longest }}>
-        <h3 className="arc-title">{arc.title}</h3>
-        {arc.description && <p className="arc-desc">{arc.description}</p>}
+    <Link to={ROUTES.arc(arc.id)} className={`card card-link arc-card ${cover ? 'is-cover' : 'is-grid'}`}>
+      <div className="arc-body" style={{ '--len': Math.max(title.length, 6), '--word': longest }}>
+        <h3 className="arc-title">{title}</h3>
+        {cover && arc.description && <p className="arc-desc">{arc.description}</p>}
         <div className="arc-meta">
           <Badge variant="gold"><Count n={videos.length} word="video" /></Badge>
           <NewBadge seenKey={`arc:${arc.id}`} videos={videos} />
+          {from && <span className="arc-dates"><span>{from}</span>{to && to !== from && <> <span aria-hidden="true">–</span> <span>{to}</span></>}</span>}
         </div>
-        {from && <span className="arc-dates"><span>{from}</span>{to && to !== from && <> <span aria-hidden="true">–</span> <span>{to}</span></>}</span>}
       </div>
-      <ArcThumbs videos={videos} />
+      <ArcThumbs videos={videos} cover={cover} />
     </Link>
   );
 }
