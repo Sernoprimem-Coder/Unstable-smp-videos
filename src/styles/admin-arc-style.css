@@ -1,0 +1,23 @@
+.aas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 520px) { .aas { grid-template-columns: 1fr; } }
+.aas-opt { display: grid; gap: 8px; align-content: start; padding: 12px; text-align: start; border: 2px solid var(--border-strong); border-radius: 16px; background: var(--card); color: var(--text); font: inherit; cursor: pointer; transition: border-color .2s, transform .15s, background .2s; }
+.aas-opt:hover { transform: translateY(-2px); background: var(--elevated); }
+.aas-opt:active { transform: scale(.98); }
+.aas-opt.on { border-color: var(--gold); background: var(--elevated); }
+.aas-opt:disabled { opacity: .6; cursor: default; }
+.aas-opt strong { display: flex; align-items: center; gap: 8px; font-size: .95rem; }
+.aas-opt strong em { font-style: normal; font-size: .7rem; padding: 2px 8px; border-radius: 999px; background: var(--gold); color: #1a1208; }
+.aas-opt small { font-size: .8rem; line-height: 1.4; color: var(--text-2); }
+.aas-pv { position: relative; display: grid; height: 92px; border-radius: 10px; overflow: hidden; border: 1px solid var(--border-strong); background: var(--bg); }
+.aas-pv b { display: block; min-width: 0; min-height: 0; background: linear-gradient(135deg, #7a3cff, #1fb6ff); }
+.aas-pv b:nth-of-type(2) { background: linear-gradient(135deg, #ff5a36, #ffd23f); }
+.aas-pv b:nth-of-type(3) { background: linear-gradient(135deg, #16c79a, #0a3d62); }
+.aas-pv b:nth-of-type(4) { background: linear-gradient(135deg, #ff3d81, #3b1c8c); }
+.aas-pv.grid { grid-template-columns: 1fr 1fr; grid-template-rows: 22px 1fr 1fr; gap: 2px; }
+.aas-pv.grid .t { grid-column: 1 / -1; grid-row: 1; margin: 7px 8px 0; width: 55%; height: 6px; border-radius: 3px; background: var(--text); opacity: .85; }
+.aas-pv.cover { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 2px; }
+.aas-pv.cover::after { content: ''; position: absolute; inset: 0; background: var(--card); -webkit-mask-image: linear-gradient(to right, #000 0%, #000 30%, rgba(0,0,0,.7) 52%, transparent 85%); mask-image: linear-gradient(to right, #000 0%, #000 30%, rgba(0,0,0,.7) 52%, transparent 85%); }
+.aas-pv.cover i { position: absolute; z-index: 1; left: 10px; height: 7px; border-radius: 3px; background: var(--text); }
+.aas-pv.cover .l1 { top: 26px; width: 44%; height: 9px; }
+.aas-pv.cover .l2 { top: 42px; width: 30%; opacity: .8; }
+.aas-pv.cover .l3 { top: 60px; width: 24%; height: 6px; background: var(--gold); }
