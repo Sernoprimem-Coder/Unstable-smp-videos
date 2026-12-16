@@ -66,10 +66,12 @@ export function SettingsProvider({ children }) {
     const key = FONTS[settings.font] ? settings.font : 'pixelify';
     const f = FONTS[key]; const r = document.documentElement;
     r.setAttribute('data-font', key);
-    if (f.stack) r.style.setProperty('--font-display', `${f.stack}, "Courier New", ui-monospace, monospace`);
-    else r.style.removeProperty('--font-display');
+    if (f.stack) {
+      r.style.setProperty('--font-display', `${f.stack}, "Courier New", ui-monospace, monospace`);
+      r.style.setProperty('--font-body', `${f.stack}, "Segoe UI", system-ui, sans-serif`);
+    } else { r.style.removeProperty('--font-display'); r.style.removeProperty('--font-body'); }
   }, [settings.font]);
-  useEffect(() => { document.documentElement.style.fontSize = TEXT_SIZES[settings.textSize] || '100%'; }, [settings.textSize]);
+  useEffect(() => { document.documentElement.style.fontSize = '100%'; }, []);
   useEffect(() => {
     const r = document.documentElement;
     r.setAttribute('data-corners', settings.corners || 'normal');
