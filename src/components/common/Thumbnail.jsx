@@ -1,10 +1,12 @@
 import { useState } from 'react';
 import { FALLBACK_THUMBNAIL, getThumbnailCandidates } from '../../services/imageService';
+import { thumbnailUrls } from '../../services/youtubeService';
 
 // Tries official YouTube thumbnails best-to-worst, then the local fallback.
 // YouTube serves a 120px gray placeholder (HTTP 200) when a size does not exist, so width is checked on load.
-export default function Thumbnail({ video, alt = '', loading = 'lazy' }) {
-  const candidates = getThumbnailCandidates(video);
+export default function Thumbnail({ video, alt = '', loading = 'lazy', small = false }) {
+  // small = tiny tiles (arc cards): skip the huge max-resolution pictures and use the lighter ones.
+  const candidates = small ? [...thumbnailUrls(video.id).slice(2), video.thumbnail].filter(Boolean) : getThumbnailCandidates(video);
   const [i, setI] = useState(0);
   const src = i < candidates.length ? candidates[i] : FALLBACK_THUMBNAIL;
   return (
