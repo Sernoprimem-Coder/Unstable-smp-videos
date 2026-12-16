@@ -27,7 +27,9 @@ export function normalize(o) {
   if (!o?.c && (o?.added || o?.removed || o?.edited)) c.videos = normCol(o);
   // "send a notification" requests from Owner tools; scripts/send-push.py sends them
   const notify = Array.isArray(o?.notify) ? o.notify.filter((n) => n && n.rid && n.id) : [];
-  return { c, notify };
+  // site-wide looks chosen by the owner (Owner tools > Overview). arcStyle: 'grid' = title bar + every video, 'cover' = big title over a picture mosaic
+  const site = { arcStyle: o?.site?.arcStyle === 'cover' ? 'cover' : 'grid' };
+  return { c, notify, site };
 }
 export const EMPTY = normalize(null);
 
