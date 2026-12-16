@@ -1,5 +1,5 @@
-.aas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-@media (max-width: 520px) { .aas { grid-template-columns: 1fr; } }
+.aas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 720px) { .aas { grid-template-columns: 1fr; } }
 .aas-opt { display: grid; gap: 8px; align-content: start; padding: 12px; text-align: start; border: 2px solid var(--border-strong); border-radius: 16px; background: var(--card); color: var(--text); font: inherit; cursor: pointer; transition: border-color .2s, transform .15s, background .2s; }
 .aas-opt:hover { transform: translateY(-2px); background: var(--elevated); }
 .aas-opt:active { transform: scale(.98); }
@@ -21,3 +21,13 @@
 .aas-pv.cover .l1 { top: 26px; width: 44%; height: 9px; }
 .aas-pv.cover .l2 { top: 42px; width: 30%; opacity: .8; }
 .aas-pv.cover .l3 { top: 60px; width: 24%; height: 6px; background: var(--gold); }
+
+.aas-pv.side { grid-template-columns: 38% 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 2px; }
+.aas-pv.side i { position: absolute; z-index: 1; left: 8px; height: 7px; border-radius: 3px; background: var(--text); }
+.aas-pv.side .l1 { top: 22px; width: 26%; height: 9px; }
+.aas-pv.side .l2 { top: 38px; width: 18%; opacity: .8; }
+.aas-pv.side .l3 { top: 56px; width: 14%; height: 6px; background: var(--gold); }
+.aas-pv.side b:nth-of-type(1) { grid-column: 2; grid-row: 1; }
+.aas-pv.side b:nth-of-type(2) { grid-column: 3; grid-row: 1; }
+.aas-pv.side b:nth-of-type(3) { grid-column: 2; grid-row: 2; }
+.aas-pv.side b:nth-of-type(4) { grid-column: 3; grid-row: 2; }
