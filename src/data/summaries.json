@@ -585,7 +585,13 @@
     "id": "sum-ynkhNRpQ9Xc",
     "videoId": "ynkhNRpQ9Xc",
     "summary": "Leading NULL, Spoke conquers the End: he defeats its guardian and old friend MinuteTech, forces Jamato to build wither cannons and destroys villages for the end crystals needed to escape the End.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke gains control of NULL and plans to conquer the End dimension.",
+      "Spoke's army deconstructs the Hunger Games arena and attacks a village above a stronghold.",
+      "Spoke and his forces enter the End after taking precautions with harming potions and arrows.",
+      "Spoke demands a quadrant of the End, leading to a fight with MinuteTech where Minute flees.",
+      "Spoke brings the NULL to the outer islands of the End."
+    ],
     "characterIds": [
       "jamatop",
       "minerman",
@@ -596,21 +602,70 @@
       "voidmoon"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "سبوك يسيطر على NULL ويخطط لغزو بُعد النهاية.",
+      "جيش سبوك يفكك ساحة ألعاب الجوع ويهاجم قرية فوق معقل.",
+      "سبوك وقواته يدخلون النهاية بعد اتخاذ الاحتياطات بجرعات الضرر والسهام.",
+      "سبوك يطالب بربع من النهاية، مما يؤدي إلى قتال مع مينوت تيك وفرار مينوت.",
+      "سبوك يجلب NULL إلى الجزر الخارجية لبُعد النهاية."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "1000 Players Build END Civilization in Hardcore Minecraft",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/1000_Players_Build_END_Civilization_in_Hardcore_Minecraft"
+      },
+      {
+        "label": "End Civilization Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/End_Civilization_Arc"
+      }
+    ],
+    "aiAt": "2026-12-16"
   },
   {
     "id": "sum-BCiRLHaeHkI",
     "videoId": "BCiRLHaeHkI",
     "summary": "FlameFrags enters Antaggg's PvP tournament to avenge G0dofWar and wins every round with Falconu's help. He loses the final duel to Antaggg, who Falconu reveals was secretly swapping in other players.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags enters a PVP tournament hosted by AJTHEBOLD to get a rematch against Wemmbu.",
+      "Flame easily defeats Willsion and watches other matches involving players like WyLL, FerreMC, and Wemmbu.",
+      "Flame teases Wemmbu and beats him up with his fists before Wemmbu wins his match against Wyll.",
+      "Flame defeats FerreMC after recapping his playstyle and past.",
+      "Flame buys blast protection in Merchant City and uses it to counter TheobaldTheBird's carts."
+    ],
     "characterIds": [
+      "ajthebold",
       "antaggg",
       "falconu",
+      "ferremc",
       "flamefrags",
-      "smokebomb"
+      "smokebomb",
+      "theobaldthebird",
+      "wemmbu",
+      "willsion"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يدخل FlameFrags بطولة PVP ينظمها AJTHEBOLD للحصول على مباراة إعادة ضد Wemmbu.",
+      "يهزم Flame خصمه Willsion بسهولة ويشاهد مباريات أخرى تضم لاعبين مثل WyLL وFerreMC وWemmbu.",
+      "يسخر Flame من Wemmbu ويضربه بقبضات يديه قبل أن يفوز Wemmbu بمباراته ضد Wyll.",
+      "يهزم Flame اللاعب FerreMC بعد استعراض أسلوب لعبه وماضيه.",
+      "يشتري Flame حماية ضد الانفجار في مدينة التجار (Merchant City) ويستخدمها لمواجهة عربات TheobaldTheBird."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Dominating Minecraft's Deadliest PVP Tournament",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Dominating_Minecraft%27s_Deadliest_PVP_Tournament"
+      },
+      {
+        "label": "Warriors Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Warriors_Arc"
+      }
+    ],
+    "aiAt": "2026-12-16"
   },
   {
     "id": "sum-yBy5NnLTiWQ",
@@ -623,13 +678,19 @@
       "theg0dofwar"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-16"
   },
   {
     "id": "sum-8_Au10osdEo",
     "videoId": "8_Au10osdEo",
     "summary": "Secretly helped by a NULL commander, Spoke raises a rebel army in the arena and fights Jamato for the Totem of NULL, which controls NULL. He knocks Mapicc into the void, takes the totem and becomes NULL's leader.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke is escorted by Null guards into Purgatory, a massive prison built in the Nether by JamatoP.",
+      "Spoke is assigned to a personal guard and enters his cell, which is surrounded by an endless sea of lava.",
+      "Elder Guardians inflict mining fatigue on the prisoners within the heavily fortified facility.",
+      "Spoke vows to escape the prison, defeat JamatoP, and save the other trapped players."
+    ],
     "characterIds": [
       "jamatop",
       "jumperwho",
@@ -639,13 +700,36 @@
       "y"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يتم اقتياد سبوك بواسطة حراس نل إلى مطهر، وهو سجن ضخم بناه جاماتوبي في النطاق.",
+      "يتم تعيين حارس شخصي لسبوك ويدخل زنزانته التي تحيط بها بحر لا نهائي من الحمم البركانية.",
+      "تتسبب حراس الكهوف القدامى في إلحاق إرهاق التعدين بالسجناء داخل المنشأة المحصنة بشدة.",
+      "يتعهد سبوك بالهروب من السجن وهزيمة جاماتوبي وإنقاذ اللاعبين الآخرين المحاصرين."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "1000 Players Simulate PRISON in Hardcore Minecraft",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/1000_Players_Simulate_PRISON_in_Hardcore_Minecraft"
+      },
+      {
+        "label": "Purgatory Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Purgatory_Arc"
+      }
+    ],
+    "aiAt": "2026-12-16"
   },
   {
     "id": "sum-ljppGDO4HlU",
     "videoId": "ljppGDO4HlU",
     "summary": "As FlameFrags rebuilds his base using The LAW's help and LettuceK's old stashes, rival TheG0DofWar keeps hunting him for a rematch. Flame wins, spares him, and asks G0dofWar to train him.",
-    "importantEvents": [],
+    "importantEvents": [
+      "TheG0DofWar visits FlameFrags for a rematch at his ruined base.",
+      "Spongs repeatedly interferes in the duel between Flame and G0dofWar.",
+      "Flame and NotSkrilley ask SargeLAW for help rebuilding the base.",
+      "SargeLAW directs Flame to find LettuceK to locate resource stashes."
+    ],
     "characterIds": [
       "ashen",
       "flamefrags",
@@ -657,13 +741,32 @@
       "theg0dofwar"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "زار TheG0DofWar اللاعب FlameFrags لإعادة مباراة في قاعدته المدمرة.",
+      "تدخل Spongs بشكل متكرر في المبارزة بين Flame وG0dofWar.",
+      "طلب Flame وNotSkrilley المساعدة من SargeLAW لإعادة بناء القاعدة.",
+      "وجه SargeLAW اللاعب Flame للعثور على LettuceK لتحديد مواقع مخابئ الموارد."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Got Hunted By the World's Deadliest Minecraft Player",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Got_Hunted_By_the_World%27s_Deadliest_Minecraft_Player"
+      }
+    ],
+    "aiAt": "2026-12-16"
   },
   {
     "id": "sum-ipEi6kkTIlI",
     "videoId": "ipEi6kkTIlI",
     "summary": "Jamato forces Purgatory's prisoners into a Hunger Games. Spoke and Mapicc fight through it and lose DylPickle to Jamato's bribe. Spoke only pretends to leave by pearl cannon, and a NULL commander offers to help him.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke explains he is trapped in a prison called Purgatory by JamatoP to play a deadly game.",
+      "Hundreds of players die instantly as the game starts, and Spoke flees to a snowy biome.",
+      "Spoke collects loot including a bow, an iron axe, diamonds, a golden apple, and a diamond axe.",
+      "Spoke spots a giant wall and decides to find friends to team with, eventually seeing Mapicc."
+    ],
     "characterIds": [
       "dylpickleyt",
       "found2",
@@ -677,17 +780,42 @@
       "y"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يوضح Spoke أنه محاصر في سجن يُدعى Purgatory بواسطة JamatoP للعب لعبة مميتة.",
+      "يموت مئات اللاعبين على الفور مع بدء اللعبة، ويهرب Spoke إلى منطقة ثلجية.",
+      "يجمع Spoke الغنائم بما في ذلك القوس، الفأس الحديدي، الألماس، التفاحة الذهبية، وفأس الألماس.",
+      "يرى Spoke جداراً عملاقاً ويقرر البحث عن أصدقاء للتحالف معهم، ليلمح في النهاية Mapicc."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "1000 Players Simulate HUNGER GAMES in Hardcore Minecraft",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/1000_Players_Simulate_HUNGER_GAMES_in_Hardcore_Minecraft"
+      },
+      {
+        "label": "Purgatory Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Purgatory_Arc"
+      }
+    ],
+    "aiAt": "2026-12-16"
   },
   {
     "id": "sum-Ym2wmd19S_c",
     "videoId": "Ym2wmd19S_c",
     "summary": "To prove he's the strongest, FlameFrags guards the stasis pearls holding Eggchan prisoner, which forces Wemmbu to fight him. Wemmbu gives up mid-duel, Flame hands over the pearls, and they promise a real fight later.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Flame is robbed by RottenBanana, whom he subsequently kills.",
+      "Flame gets ambushed by the Skullhound Bandits and relocates to a mesa hill to build a new base.",
+      "Flame equips a diamond chestplate and starts breeding a wolf army to take revenge on Wemmbu.",
+      "Flame massacres a town, loots their chests, and gets help from Lomedy to build his base."
+    ],
     "characterIds": [
       "descentofangel",
+      "eggchan",
       "flamefrags",
       "jaden-man",
+      "lomedy",
       "notskrilley",
       "spongs",
       "the-banditking",
@@ -696,7 +824,21 @@
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يتعرض فليم للسرقة من قبل RottenBanana، الذي يقوم بقتله لاحقاً.",
+      "يتم نصب كمين لفليم من قبل قطاع الطرق Skullhound وينتقل إلى تل ميزا لبناء قاعدة جديدة.",
+      "يقوم فليم بتجهيز درع صدر من الماس ويبدأ في تربية جيش من الذئاب للانتقام من Wemmbu.",
+      "يقوم فليم بمجازفة في بلدة، ونهب صناديقهم، ويحصل على مساعدة من لوميدي لبناء قاعدته."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Became Powerful on a Hardcore Minecraft Server",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Became_Powerful_on_a_Hardcore_Minecraft_Server"
+      }
+    ],
+    "aiAt": "2026-12-16"
   },
   {
     "id": "sum-4v_jk0w7wR0",
@@ -716,13 +858,19 @@
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-16"
   },
   {
     "id": "sum-NT2Is90lFoI",
     "videoId": "NT2Is90lFoI",
     "summary": "Parrot trades a prisoner to get Reina back and gains Flame and Lomedy, but Wemmbu's orbital strikes wreck Capitol City. Saparata reveals he'll kill every new player, beats Parrot at spawn and crowns himself king.",
-    "importantEvents": [],
+    "importantEvents": [
+      "ParrotX2 is crowned and appoints Fymada as mayor of Capitol City.",
+      "Parrot and Theo are attacked by SargeLAW and his soldiers.",
+      "Horace Altman builds a kingdom around spawn to protect new players.",
+      "Parrot and Theo are imprisoned by Capital City's guard and rescued by the Merchant City Vanguard."
+    ],
     "characterIds": [
       "flamefrags",
       "fymada",
@@ -734,19 +882,43 @@
       "princetetra",
       "reinadrop",
       "saparata",
+      "sargelaw",
       "shoebilly",
       "soldier73",
       "theobaldthebird",
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "تتويج ParrotX2 وتعيين Fymada عُمداً لمدينة العاصمة.",
+      "تعرض Parrot و Theo لهجوم من قبل SargeLAW وجنوده.",
+      "بناء Horace Altman مملكة حول نقطة الظهور لحماية اللاعبين الجدد.",
+      "سجن Parrot و Theo بواسطة حرس مدينة العاصمة وإنقاذهما من قِبل فانغارد مدينة التجار."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Civil War Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Civil_War_Arc"
+      },
+      {
+        "label": "Kingdoms Arc (disambiguation)",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
+      }
+    ],
+    "aiAt": "2026-12-16"
   },
   {
     "id": "sum-UnFIrVKA9Zc",
     "videoId": "UnFIrVKA9Zc",
     "summary": "FlameFrags helps Cindercrest win Highwater but sees Saparata sacrifice his own men. He and Lomedy switch to Parrot's side, survive Wemmbu's massacre at Capitol City, and then Lomedy leaves him.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Flamefrags joins Cindercrest because of Lomedy and allies with the Kingdom of the Caves.",
+      "Saparata leads the group to a bridge to shorten their journey to Highwater City.",
+      "ParrotX2 waits for them at the bridge, leading to a conversation with Flamefrags and Lomedy.",
+      "Lomedy confronts Parrot about the kingdom starving and increased bandit attacks."
+    ],
     "characterIds": [
       "arachn1d",
       "corporalpaul",
@@ -770,7 +942,25 @@
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "ينضم Flamefrags إلى Cindercrest بسبب Lomedy ويتحالف مع مملكة الكهوف.",
+      "يقود ساباراتا المجموعة إلى جسر لاختصار رحلتهم إلى مدينة هايواتر.",
+      "ينتظرهم ParrotX2 عند الجسر، مما يؤدي إلى محادثة مع Flamefrags وLomedy.",
+      "يواجه Lomedy باروت بشأن مجاعة المملكة وزيادة هجمات اللصوص."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "1000 VS 1000 Player Minecraft Civil War",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/1000_VS_1000_Player_Minecraft_Civil_War"
+      },
+      {
+        "label": "Kingdoms Arc (disambiguation)",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
+      }
+    ],
+    "aiAt": "2026-12-16"
   },
   {
     "id": "sum-_hyFGrcVv5U",
