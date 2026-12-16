@@ -1,32 +1,40 @@
-/* Arc cards: pictures fill the whole card, the text sits on a dark fade over them.
-   The title grows as big as its longest word allows (any font), so long words never break in the middle. */
-.card.arc-card.arc-card { position: relative; display: block; height: 208px; min-height: 0; padding: 0; overflow: hidden; border-radius: calc(var(--radius-lg, 14px) + 6px); isolation: isolate; transition: transform .25s, border-color .25s, box-shadow .25s; }
+/* Arc cards. The owner picks the look (Owner tools > Overview):
+   .is-grid  = a slim title bar on top, then ALL of the arc's video thumbnails as tiles.
+   .is-cover = pictures fill the whole card with a big title on a dark fade over them. */
+.card.arc-card.arc-card { display: flex; flex-direction: column; height: 236px; min-height: 0; padding: 0; overflow: hidden; border-radius: calc(var(--radius-lg, 14px) + 6px); isolation: isolate; transition: transform .25s, border-color .25s, box-shadow .25s; }
 .card.arc-card.arc-card:hover { transform: translateY(-3px); border-color: var(--gold); box-shadow: 0 14px 34px rgba(0, 0, 0, .4); }
 .arc-card { --cw: .56; }
 html:not([data-font="pixelify"]) .arc-card { --cw: .5; }
 
-/* pictures: full card */
-.arc-card .arc-thumbs { position: absolute; inset: 0; z-index: 0; height: auto; min-height: 0; overflow: hidden; gap: 2px; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(2, minmax(0, 1fr)); }
-.arc-card .arc-thumbs.n1 { grid-template-columns: 1fr; grid-template-rows: minmax(0, 1fr); }
-.arc-card .arc-thumbs.n2 { grid-template-columns: 1fr 1fr; grid-template-rows: minmax(0, 1fr); }
-.arc-card .arc-thumbs.n3 > :first-child { grid-column: 1 / -1; }
-.arc-card .arc-thumbs img { width: 100%; height: 100%; min-height: 0; object-fit: cover; transition: transform .5s cubic-bezier(.2, .8, .3, 1); }
-.arc-card:hover .arc-thumbs img { transform: scale(1.05); }
-/* the fade: solid card color on the text side, clear on the far side */
-.arc-card .arc-thumbs::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: var(--card); -webkit-mask-image: linear-gradient(to right, #000 0%, #000 30%, rgba(0, 0, 0, .78) 50%, rgba(0, 0, 0, .3) 70%, transparent 88%); mask-image: linear-gradient(to right, #000 0%, #000 30%, rgba(0, 0, 0, .78) 50%, rgba(0, 0, 0, .3) 70%, transparent 88%); }
-[dir="rtl"] .arc-card .arc-thumbs::after { -webkit-mask-image: linear-gradient(to left, #000 0%, #000 30%, rgba(0, 0, 0, .78) 50%, rgba(0, 0, 0, .3) 70%, transparent 88%); mask-image: linear-gradient(to left, #000 0%, #000 30%, rgba(0, 0, 0, .78) 50%, rgba(0, 0, 0, .3) 70%, transparent 88%); }
-
-/* text */
-.arc-card .arc-body { position: relative; z-index: 1; container-type: inline-size; width: 68%; height: 100%; min-width: 0; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 10px; padding: 14px 6px 14px 20px; text-align: start; text-shadow: 0 1px 8px rgba(0, 0, 0, .85); }
-[dir="rtl"] .arc-card .arc-body { padding: 14px 20px 14px 6px; }
-.arc-card .arc-title { margin: 0; max-width: 100%; font-size: 1.25rem; font-size: clamp(.85rem, calc(100cqi / (var(--len, 8) * var(--cw))), 1.55rem); line-height: 1.18; letter-spacing: 0; overflow-wrap: break-word; word-break: normal; hyphens: manual; text-wrap: balance; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
-.arc-card .arc-desc { margin: 0; max-width: 100%; font-size: .78rem; line-height: 1.4; color: var(--text-2); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
-.arc-card .arc-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; max-width: 100%; }
-.arc-card .arc-meta .badge { flex: none; height: auto; white-space: nowrap; font-size: .76rem; background: rgba(20, 16, 28, .72); text-shadow: none; }
-.arc-card .arc-dates { max-width: 100%; font-size: .76rem; line-height: 1.4; color: var(--text-2); text-wrap: balance; }
+/* title bar */
+.arc-card .arc-body { flex: none; container-type: inline-size; width: 100%; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 6px; padding: 11px 14px 10px; text-align: start; }
+.arc-card .arc-title { margin: 0; max-width: 100%; font-size: 1.1rem; font-size: clamp(.85rem, calc(100cqi / (var(--len, 14) * var(--cw))), 1.3rem); line-height: 1.2; letter-spacing: 0; overflow-wrap: break-word; word-break: normal; hyphens: manual; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.arc-card .arc-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; max-width: 100%; }
+.arc-card .arc-meta .badge { flex: none; height: auto; white-space: nowrap; font-size: .74rem; padding-block: 1px; }
+.arc-card .arc-dates { font-size: .74rem; line-height: 1.3; color: var(--muted); margin-inline-start: 2px; }
 .arc-card .arc-dates > span { white-space: nowrap; }
 
-@media (max-width: 599px) { .card.arc-card.arc-card { height: 200px; } .arc-card .arc-body { padding-inline-start: 16px; } }
-@media (prefers-reduced-motion: reduce) { .card.arc-card.arc-card, .arc-card .arc-thumbs img { transition: none; } .card.arc-card.arc-card:hover, .arc-card:hover .arc-thumbs img { transform: none; } }
-.reduce-motion .card.arc-card.arc-card, .reduce-motion .arc-card .arc-thumbs img { transition: none; }
-.reduce-motion .card.arc-card.arc-card:hover, .reduce-motion .arc-card:hover .arc-thumbs img { transform: none; }
+/* every video as a tile */
+.arc-card .arc-thumbs { position: relative; flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr)); grid-template-rows: repeat(var(--rows, 1), minmax(0, 1fr)); gap: 2px; overflow: hidden; background: var(--bg); }
+.arc-card .arc-tile { position: relative; display: block; min-width: 0; min-height: 0; overflow: hidden; background: var(--elevated); }
+.arc-card .arc-tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .5s cubic-bezier(.2, .8, .3, 1), filter .25s; }
+.arc-card:hover .arc-tile img { transform: scale(1.06); }
+
+@media (max-width: 599px) { .card.arc-card.arc-card.is-grid { height: 244px; } }
+
+/* ---------- cover look ---------- */
+.card.arc-card.arc-card.is-cover { position: relative; display: block; height: 208px; }
+.arc-card.is-cover .arc-thumbs { position: absolute; inset: 0; z-index: 0; flex: none; background: none; }
+.arc-card.is-cover .arc-thumbs::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: var(--card); -webkit-mask-image: linear-gradient(to right, #000 0%, #000 30%, rgba(0,0,0,.78) 50%, rgba(0,0,0,.3) 70%, transparent 88%); mask-image: linear-gradient(to right, #000 0%, #000 30%, rgba(0,0,0,.78) 50%, rgba(0,0,0,.3) 70%, transparent 88%); }
+[dir="rtl"] .arc-card.is-cover .arc-thumbs::after { -webkit-mask-image: linear-gradient(to left, #000 0%, #000 30%, rgba(0,0,0,.78) 50%, rgba(0,0,0,.3) 70%, transparent 88%); mask-image: linear-gradient(to left, #000 0%, #000 30%, rgba(0,0,0,.78) 50%, rgba(0,0,0,.3) 70%, transparent 88%); }
+.arc-card.is-cover .arc-body { position: relative; z-index: 1; width: 68%; height: 100%; flex: none; justify-content: center; align-items: flex-start; gap: 10px; padding: 14px 6px 14px 20px; text-shadow: 0 1px 8px rgba(0,0,0,.85); }
+[dir="rtl"] .arc-card.is-cover .arc-body { padding: 14px 20px 14px 6px; }
+.arc-card.is-cover .arc-title { font-size: 1.25rem; font-size: clamp(.85rem, calc(100cqi / (var(--word, 8) * var(--cw))), 1.55rem); line-height: 1.18; -webkit-line-clamp: 3; text-wrap: balance; }
+.arc-card.is-cover .arc-desc { margin: 0; max-width: 100%; font-size: .78rem; line-height: 1.4; color: var(--text-2); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.arc-card.is-cover .arc-meta .badge { font-size: .76rem; background: rgba(20,16,28,.72); text-shadow: none; }
+.arc-card.is-cover .arc-dates { flex-basis: 100%; margin: 0; font-size: .76rem; color: var(--text-2); text-wrap: balance; }
+@media (max-width: 599px) { .card.arc-card.arc-card.is-cover { height: 200px; } .arc-card.is-cover .arc-body { padding-inline-start: 16px; } }
+
+@media (prefers-reduced-motion: reduce) { .card.arc-card.arc-card, .arc-card .arc-tile img { transition: none; } .card.arc-card.arc-card:hover, .arc-card:hover .arc-tile img { transform: none; } }
+.reduce-motion .card.arc-card.arc-card, .reduce-motion .arc-card .arc-tile img { transition: none; }
+.reduce-motion .card.arc-card.arc-card:hover, .reduce-motion .arc-card:hover .arc-tile img { transform: none; }
