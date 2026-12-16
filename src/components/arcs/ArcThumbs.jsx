@@ -3,7 +3,7 @@ import Thumbnail from '../common/Thumbnail';
 const byDate = (a, b) => String(a.uploadDate).localeCompare(String(b.uploadDate)) || String(a.id).localeCompare(String(b.id));
 
 // "Every video" look: a tile for each video of the arc (oldest first).
-// "Cover" look: up to 4 pictures, one from each creator first, then filled with the arc's other videos.
+// "Cover" and "Side" looks: up to 4 pictures, one from each creator first, then filled with the arc's other videos.
 // The grid shape follows the number of tiles and an unfinished last row is stretched, so there are no holes.
 export default function ArcThumbs({ videos, cover = false }) {
   const sorted = [...videos].sort(byDate);
@@ -22,7 +22,7 @@ export default function ArcThumbs({ videos, cover = false }) {
     <div className="arc-thumbs" style={{ '--cols': cols, '--rows': rows }} aria-hidden="true">
       {picks.map((v, i) => (
         <span key={v.id} className="arc-tile" title={v.title} style={i === n - 1 && rem ? { gridColumn: `span ${cols - rem + 1}` } : undefined}>
-          <Thumbnail video={v} small />
+          <Thumbnail video={v} small={n > 1} />
         </span>
       ))}
     </div>
