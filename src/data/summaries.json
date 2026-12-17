@@ -1923,7 +1923,12 @@
     "id": "sum-xDypUdR_8d0",
     "videoId": "xDypUdR_8d0",
     "summary": "SpokeIsHere and JumperWho raid LAW prisons, freeing spies and Jaden_MAN and recruiting Wemmbu and Flame, then join ParrotX2's army to defeat LettuceK. Spoke then corners Leow0ok, whose escape pearl drops him into the void.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Flame foreshadows the upcoming fight against LAW in Northern Council and recaps previous battles.",
+      "Flame discovers his base is griefed by the Law, and Wemmbu proposes a team-up to break friends out of prison.",
+      "SpokeIsHere gathers an army of 1,000 players and creates the Spoke Galactic Empire.",
+      "Spoke and Mapicc escape their rebelling army and join Leow0ok's team of spies, BAT."
+    ],
     "characterIds": [
       "eggchan",
       "flamefrags",
@@ -1947,13 +1952,36 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يمهد Flame للمعركة القادمة ضد LAW في المجلس الشمالي ويستعرض المعارك السابقة.",
+      "يكشف Flame أن قاعدته قد تعرضت للتخريب من قبل القانون، ويقترح Wemmbu التحالف لإخراج الأصدقاء من السجن.",
+      "يقوم SpokeIsHere بجمع جيش يضم 1000 لاعب وينشئ إمبراطورية Spoke Galactic.",
+      "يهرب Spoke وMapicc من جيشهما المتمرد وينضميان إلى فريق الجواسيس الخاص بـ Leow0ok المسمى BAT."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "2500 Players VS Minecraft Combat Master",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/2500_Players_VS_Minecraft_Combat_Master"
+      },
+      {
+        "label": "BAT Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/BAT_Arc"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-2WusTNLmBpE",
     "videoId": "2WusTNLmBpE",
     "summary": "Jailed by self-declared king LettuceK, ParrotX2 escapes with help from Deputy_Ace, who dies saving him and Theo. Parrot's alliance with Spoke, Wemmbu and Flame then crushes the LAW, and he is elected king.",
-    "importantEvents": [],
+    "importantEvents": [
+      "LettuceK frees himself from a corrupt mining civilization and forms LAW to hunt corrupt players.",
+      "LettuceK sends players to their death and rigs an election to become king.",
+      "Parrot receives notes from 'The Owl' (Spepticle) and decides to run against Lettuce.",
+      "Lettuce blackmails, frames, and attempts an assassination on Parrot during the election competition."
+    ],
     "characterIds": [
       "4cvit",
       "boosfer",
@@ -1979,6 +2007,7 @@
       "purpled",
       "sargelaw",
       "sirpig",
+      "spepticle",
       "spokeishere",
       "straight",
       "th3blurpinstein",
@@ -1988,21 +2017,67 @@
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "تحرر ليتوس كيه من حضارة تعدين فاسدة وشكل مجموعة LAW لصيد اللاعبين الفاسدين.",
+      "أرسل ليتوس كيه اللاعبين إلى موتهم وقام بتزوير الانتخابات لكي يصبح ملكاً.",
+      "تلقى باروت رسائل من 'البومة' (سيبتيكل) وقرر الترشح ضد ليتوس.",
+      "قام ليتوس بابتزاز باروت وتلفيق التهم له ومحاولة اغتياله خلال المنافسة الانتخابية."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Became King of the Unstable SMP",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Became_King_of_the_Unstable_SMP"
+      },
+      {
+        "label": "Election Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Election_Arc"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-CLm57ZHTJvQ",
     "videoId": "CLm57ZHTJvQ",
     "summary": "Wemmbu and Eggchan escape the LAW-occupied End with MinuteTech's help, then Wemmbu wipes out LettuceK's army at the Northern Council with orbital strikes. Lettuce stops him by threatening to kill his captive ally Jaden_MAN.",
-    "importantEvents": [],
+    "importantEvents": [
+      "LettuceK and the LAWmen ambush Wemmbu and FlameFrags during their rematch.",
+      "Wemmbu uses an orbital strike cannon against the LAWmen before fleeing.",
+      "Wemmbu and Flame agree to team up to defeat LettuceK.",
+      "Wemmbu gets imprisoned by Lettuce and meets other inmates.",
+      "SpokeIsHere breaks into the prison and frees the inmates after Wemmbu agrees to his plan."
+    ],
     "characterIds": [
       "eggchan",
+      "flamefrags",
+      "lettucek",
       "minutetech",
+      "spokeishere",
       "theg0dofwar",
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "قام LettuceK ورجاله بمهاجمة Wemmbu و FlameFrags أثناء مباراتهما.",
+      "استخدم Wemmbu مدفع ضربة مدارية ضد LAWmen قبل أن يفر.",
+      "وافق Wemmbu و Flame على التكاتف لهزيمة LettuceK.",
+      "تم سجن Wemmbu بواسطة Lettuce والتقى بسجناء آخرين.",
+      "اقتحم SpokeIsHere السجن وأطلق سراح السجناء بعد أن وافق Wemmbu على خطته."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "2 Minecraft Pros VS 1000 Players",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/2_Minecraft_Pros_VS_1000_Players"
+      },
+      {
+        "label": "Kings Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kings_Arc"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-spXJwMbHZSw",
@@ -2017,7 +2092,8 @@
       "spokeishere"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-AjhaNdGsoFE",
@@ -2031,29 +2107,59 @@
       "theobaldthebird"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-4hJr0kmjKlo",
     "videoId": "4hJr0kmjKlo",
     "summary": "Wemmbu and Eggchan trick JamatoP into guiding them across the Far Lands, the world's corrupted edge, then turn on him. After fighting off locals Nitenly and Serpentbound, he reloads his orbital strikes and heads for the End.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu gets imprisoned by Lettuce and meets other inmates.",
+      "Wemmbu plots an escape with the other prisoners.",
+      "The prisoners attempt to escape while mining but get recaptured.",
+      "SpokeIsHere returns, kills the guards, and frees the prisoners after Wemmbu agrees to his plan."
+    ],
     "characterIds": [
       "eggchan",
       "jamatop",
       "nitenly",
       "serpentbound333",
       "soul-keepers",
+      "spokeishere",
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "سجن Wemmbu بواسطة Lettuce ولقاؤه بالسجناء الآخرين.",
+      "تخطيط Wemmbu للهروب مع بقية السجناء.",
+      "محاولة السجناء الهروب أثناء التعدين ولكن تتم إعادة القبض عليهم.",
+      "عودة SpokeIsHere وقراره قتل الحراس وتحرير السجناء بعد موافقة Wemmbu على خطته."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Far Lands",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Far_Lands"
+      },
+      {
+        "label": "Kings Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kings_Arc"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-CU2HOhS9yOo",
     "videoId": "CU2HOhS9yOo",
     "summary": "Wemmbu reluctantly travels with ParrotX2, the man who exposed him, through LAW territory as Eggchan secretly shadows them. He spares Parrot, appears at LettuceK's debate, then launches himself to the Far Lands.",
-    "importantEvents": [],
+    "importantEvents": [
+      "ParrotX2 asks Wemmbu for help to take LettuceK down.",
+      "Wemmbu wants to kill Parrot for revealing his secret identity.",
+      "Parrot gives Wemmbu invisibility to get the lawmen off the island.",
+      "Wemmbu goes into the Great Sea to grab a dolphin for the tunnel."
+    ],
     "characterIds": [
       "4cvit",
       "boosfer",
@@ -2065,13 +2171,36 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يطلب ParrotX2 المساعدة من Wemmbu للإطاحة بـ LettuceK.",
+      "يريد Wemmbu قتل Parrot لأنه كشف عن هويته السرية.",
+      "يعطي Parrot لـ Wemmbu جرعة خفاء لإبعاد رجال القانون عن الجزيرة.",
+      "يذهب Wemmbu إلى البحر الكبير لإحضار دولفين من أجل النفق."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Became a Minecraft Killer",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Became_a_Minecraft_Killer"
+      },
+      {
+        "label": "Kings Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kings_Arc"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-Udk48Sm60yE",
     "videoId": "Udk48Sm60yE",
     "summary": "ParrotX2 fetches Wemmbu from the Great Sea to prove LettuceK lost his prisoner. Dodging the LAW across its territory, they burst into the final-four debate, but Lettuce holds Theo hostage to force Parrot to back him.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Parrot plans to expose Lettuce by having Wemmbu attend the upcoming debate.",
+      "Parrot travels sixteen hours to the Great Sea to find Wemmbu.",
+      "Parrot discovers the Pirate City base is abandoned.",
+      "Parrot finds Wemmbu and Eggchan at another point of the base."
+    ],
     "characterIds": [
       "boosfer",
       "coinmonke",
@@ -2087,13 +2216,36 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يخطط باروت لفضح ليتس من خلال جعل ويمبو يحضر المناظرة القادمة.",
+      "يسافر باروت لمدة ستة عشر ساعة إلى البحر الكبير للعثور على ويمبو.",
+      "يكشف باروت أن قاعدة مدينة القراصنة مهجورة.",
+      "يجد باروت ويمبو وإيغشان في نقطة أخرى من القاعدة."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "2 Minecraft Pros VS 1000 Hunters",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/2_Minecraft_Pros_VS_1000_Hunters"
+      },
+      {
+        "label": "Election Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Election_Arc"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-65jnkBVYfqA",
     "videoId": "65jnkBVYfqA",
     "summary": "Using game-breaking exploits, SpokeIsHere, Mapicc and PrinceZam destroy a village, then fight off Leow0ok's LAW soldiers at their sky base. Leo teleports away, and someone else then triggers Spoke's own secret escape pearl.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke learns to break Minecraft physics and becomes unstoppable, with Leow0ok as his greatest enemy.",
+      "Spoke, Mapicc, and PrinceZam find a village and connect the houses to a redstone and TNT minecart machine.",
+      "Spoke uses a glitch to break obsidian, destroying the entire village and killing all of its residents.",
+      "The group stashes their resources and heads toward Leow0ok's location in the amplified lands."
+    ],
     "characterIds": [
       "jumperwho",
       "leow0ok",
@@ -2102,7 +2254,25 @@
       "spokeishere"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يتعلم سبوك كسر فيزياء ماين كرافت ويصبح لا يقარ، مع ليوك كأكبر أعدائه.",
+      "يجد سبوك ومابيك وپرينس زام قرية ويقومون بربط المنازل بآلة ريدستون وعربات تعدين تي إن إي.",
+      "يستخدم سبوك خللاً لكسر حجر السج، مما يدمر القرية بأكملها ويقتل جميع سكانها.",
+      "يقوم المجموعة بتخزين موارددهم ويتجهون نحو موقع ليوك في الأراضي المكبرة."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Breaking Hardcore Minecraft to Get Revenge",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Breaking_Hardcore_Minecraft_to_Get_Revenge"
+      },
+      {
+        "label": "BAT Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/BAT_Arc"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-D7hmj_cT-Qk",
@@ -2114,7 +2284,8 @@
       "itzrealme"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-FW095YeIhmU",
