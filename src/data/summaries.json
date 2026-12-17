@@ -1559,46 +1559,108 @@
       "x-6-00"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-zMoihcFz2kY",
     "videoId": "zMoihcFz2kY",
     "summary": "Framed for 43 murders in Capitol City, King Parrot is jailed by a corrupt police force. DanchoGold's guards free him, and with Theo and Fymada he exposes the police plot to purge new players.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu plans to kill Arachn1d and save Eggchan after being betrayed and sent to the Purge.",
+      "Wemmbu forms a team consisting of yungyx, Jaden_MAN, The Codmaster14, and The_BanditKing.",
+      "The team locates an ender pearl stasis set by Arachn1d inside a snowy mountain.",
+      "Wemmbu teleports Arachn1d and demands that he step down."
+    ],
     "characterIds": [
       "arthurtheknight2",
       "bossstream",
       "danchogold",
       "dingus",
+      "eggchan",
       "fymada",
       "parrotx2",
       "shoebilly",
-      "theobaldthebird"
+      "the-codmaster14",
+      "theobaldthebird",
+      "wemmbu",
+      "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يخطط Wemmbu لقتل Arachn1d وإنقاذ Eggchan بعد تعرضه للخيانة وإرساله إلى التطهير.",
+      "يشكل Wemmbu فريقاً يتكون من yungyx و Jaden_MAN و The Codmaster14 و The_BanditKing.",
+      "يحدد الفريق موقع لؤلؤة النهاية التي وضعها Arachn1d داخل جبل ثلجي.",
+      "يقوم Wemmbu بنقل Arachn1d ويطالبه بالتنحي عن منصبه."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "How I Destroyed an Entire Minecraft Civilization",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/How_I_Destroyed_an_Entire_Minecraft_Civilization"
+      },
+      {
+        "label": "Kingdoms Arc (disambiguation)",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-qkXpSSmDKXw",
     "videoId": "qkXpSSmDKXw",
     "summary": "When a 1,000-player army kidnaps his best friend Eggchan, Wemmbu trails it to the underground Sculk Kingdom, beats its leader driftop99 in a duel, routs Yungyx's army and frees Egg.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Flamefrags joins Cindercrest because of his best friend Lomedy and allies with the Kingdom of the Caves.",
+      "Saparata leads the group to a bridge to cut three hours off their journey to Highwater City.",
+      "ParrotX2 waits for them at the bridge, leading to a conversation with Flamefrags.",
+      "Lomedy confronts Parrot about the kingdom starving and people being attacked by bandits."
+    ],
     "characterIds": [
       "arachn1d",
       "eggchan",
+      "flamefrags",
+      "lomedy",
+      "parrotx2",
+      "saparata",
       "wemmbu",
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "انضم Flamefrags إلى Cindercrest بسبب صديقه المقرب Lomedy وتحالف مع مملكة الكهوف.",
+      "قاد Saparata المجموعة إلى جسر لاختصار ثلاث ساعات من رحلتهم إلى مدينة Highwater.",
+      "انتظر ParrotX2 وصولهم عند الجسر، مما أدى إلى محادثة مع Flamefrags.",
+      "واجه Lomedy الشخصية Parrot بشأن جوع المملكة وتعرض الناس للهجمات من قبل اللصوص."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "1000 VS 1000 Player Minecraft Civil War",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/1000_VS_1000_Player_Minecraft_Civil_War"
+      },
+      {
+        "label": "Kingdoms Arc (disambiguation)",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-F1awawd96H8",
     "videoId": "F1awawd96H8",
     "summary": "To pay off a 100-day debt for the base the LAW built him, FlameFrags serves as a LAW elite with Lomedy and Spongs, battling Arachn1d's gang. He refuses to join Arachn1d's new kingdom and visits the jailed LettuceK.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu finds Flame's base griefed and kills chasing prison guards.",
+      "Wemmbu travels east toward Redstone Town and kills a few LAWmen.",
+      "Wemmbu asks 4CVIT for the redstone cannon and to help rebuild one.",
+      "4CVIT does not trust Wemmbu and snitches on him.",
+      "Wemmbu retreats to the End dimension."
+    ],
     "characterIds": [
+      "4cvit",
       "arachn1d",
       "circusmaximus",
       "flamefrags",
@@ -1607,10 +1669,30 @@
       "lettucek",
       "lomedy",
       "orioncat",
-      "spongs"
+      "spongs",
+      "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يمبو يجد قاعدة فليم مدمرة ويقتل حراس السجن الذين يلاحقونه.",
+      "يمبو يسافر شرقاً نحو بلدة ريدستون ويقتل بعض رجال القانون (LAWmen).",
+      "يمبو يطلب من 4CVIT الحصول على مدفع ريدستون والمساعدة في إعادة بناء واحد.",
+      "4CVIT لا يثق في ويمبو ويوشي به.",
+      "يمبو ينسحب إلى بُعد النهاية."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Got Hunted By the Minecraft LAW",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Got_Hunted_By_the_Minecraft_LAW"
+      },
+      {
+        "label": "Kingdoms Arc (disambiguation)",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-m0K2HV50fIM",
@@ -1624,13 +1706,20 @@
       "spokeishere"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-TphfLyzVbqQ",
     "videoId": "TphfLyzVbqQ",
     "summary": "Newly crowned, ParrotX2 vows to make spawn safe within 100 days or resign. He and Theo clear spawn's withers, make Fymada mayor of Capitol City and win a prized chicken to feed the server, yet many players still resent him.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Parrot becomes the first king of the Unstable SMP after being voted in.",
+      "Parrot gives a speech at the Northern Council promising to make the server peaceful.",
+      "The crowd boos Parrot and demands that LettuceK should be king instead.",
+      "Parrot wagers his kingship, promising to resign if spawn is not safe within one hundred Minecraft days.",
+      "Parrot meets with Theo, Fymada, and Horace to discuss his plans for spawn."
+    ],
     "characterIds": [
       "4cvit",
       "dingus",
@@ -1647,13 +1736,38 @@
       "theobaldthebird"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يصبح باروت أول ملك لـ Unstable SMP بعد التصويت له.",
+      "يلقي باروت خطاباً في المجلس الشمالي واعداً بجعل السيرفر آمناً.",
+      "يستهجن الحشد كلام باروت ويطالبون بأن يكون LettuceK ملكاً بدلاً منه.",
+      "يراهن باروت على ملكه، واعداً بالاستقالة إذا لم تصبح منطقة الظهور آمنة خلال مائة يوم في ماين كرافت.",
+      "يلتقي باروت مع ثيو وفيمادا وهوراس لمناقشة خططه لمنطقة الظهور."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "100 Days as King of the Unstable SMP",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/100_Days_as_King_of_the_Unstable_SMP"
+      },
+      {
+        "label": "Kingdoms Arc (disambiguation)",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-ZVrQRAf5dJg",
     "videoId": "ZVrQRAf5dJg",
     "summary": "Aiming to become a combat 'grandmaster' with no weaknesses, FlameFrags rebuilds his base with Lomedy, helped by lawmen and pranksters Spongs and Willsion. When Arachn1d's gang attacks, he repels it with his wolf cannon.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags and Lomedy return to Flame's old base to fix it.",
+      "An invisible player named HernandoDomin3_ blows up the entire base.",
+      "Hernando challenges Flame to a combat fight.",
+      "Flame easily combos Hernando and forces him to run away after four totem pops.",
+      "Flame and Lomedy begin reconstructing their base."
+    ],
     "characterIds": [
       "4cvit",
       "arachn1d",
@@ -1664,7 +1778,26 @@
       "willsion"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "FlameFrags و Lomedy يعودان إلى قاعدة Flame القديمة لإصلاحها.",
+      "لاعب خفي يدعى HernandoDomin3_ يقوم بتفجير القاعدة بالكامل.",
+      "Hernando يتحدى Flame في قتال.",
+      "Flame يهزم Hernando بسهولة ويجبره على الهرب بعد تفجير أربعة توتيمات.",
+      "Flame و Lomedy يبدآن في إعادة بناء قاعدتهما."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Became a Minecraft Combat Master",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Became_a_Minecraft_Combat_Master"
+      },
+      {
+        "label": "Kingdoms Arc (disambiguation)",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-La1zClF8jdY",
@@ -1681,13 +1814,19 @@
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-YPWMMa4XxLs",
     "videoId": "YPWMMa4XxLs",
     "summary": "FlameFrags teams up with old rival Wemmbu to storm the LAW's prison, then reluctantly joins former enemies in ParrotX2's army to defeat LettuceK. Afterwards he frees his friend Lomedy and returns his mace.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Flame returns to his base and finds it griefed with LAW banners.",
+      "LettuceK fails to convince Flame to stop and returns to the Northern Council.",
+      "Wemmbu arrives at Flame's base and they agree to team up to break their friends out of prison.",
+      "Flame and Wemmbu defeat the local garrison led by SargeLAW, with help from other players."
+    ],
     "characterIds": [
       "flamefrags",
       "fymada",
@@ -1710,13 +1849,32 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يعود فليم إلى قاعدته ليجدها مدمرة برايات لوس.",
+      "يفشل ليتوس كيه في إقناع فليم بالتوقف ويعود إلى المجلس الشمالي.",
+      "يصل ويمبو إلى قاعدة فليم ويتفقان على التحالف لإخراج أصدقائهما من السجن.",
+      "يهزم فليم ويمبو الحامية المحلية بقيادة سارج لوس، بمساعدة لاعبين آخرين."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "2500 Players VS Minecraft Combat Master",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/2500_Players_VS_Minecraft_Combat_Master"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-f_aRA-KcTQs",
     "videoId": "f_aRA-KcTQs",
     "summary": "Asked by JumperWho to save Jaden_MAN from execution, Wemmbu teams up with FlameFrags to wreck the LAW's headquarters. He joins ParrotX2's alliance, helps defeat LettuceK, and casts the vote that spares Lettuce's life.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Leow0ok and spies blow up Quackenstein123's base looking for armor pieces.",
+      "Leo takes Spoke to spawn to hand him over to LAW at the Northern Council.",
+      "Wemmbu meets other inmates and guards in prison.",
+      "Spoke returns to free the prisoners after Wemmbu agrees to his plan."
+    ],
     "characterIds": [
       "eggchan",
       "firestar2008",
@@ -1733,6 +1891,7 @@
       "parrotx2",
       "princezam",
       "purpled",
+      "quackenstein123",
       "sargelaw",
       "spokeishere",
       "theg0dofwar",
@@ -1740,7 +1899,25 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "ليوو و الجواسيس يفجرون قاعدة كواكنشتاين 123 بحثاً عن قطع الدروع.",
+      "ليو يأخذ سبوك إلى نقطة الظهور لتسليمه إلى القانون في المجلس الشمالي.",
+      "ويمبو يلتقي بنزلاء وحراس آخرين في السجن.",
+      "سبوك يعود لتحرير السجناء بعد موافقة ويمبو على خطته."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Almost Got BANNED from the Unstable SMP...",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Almost_Got_BANNED_from_the_Unstable_SMP..."
+      },
+      {
+        "label": "Kings Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kings_Arc"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-xDypUdR_8d0",
