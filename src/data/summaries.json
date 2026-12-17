@@ -966,7 +966,12 @@
     "id": "sum-_hyFGrcVv5U",
     "videoId": "_hyFGrcVv5U",
     "summary": "On Arachn1d's orders, Wemmbu duels ShoeBilly and FlameFrags, then betrays Cindercrest at Capitol City, killing hundreds with his orbital TNT cannons. Instead of freeing Egg, Arachn1d drops Wemmbu into a trap.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Flame escapes a void trap set by LettuceK and the LAWmen.",
+      "Flame uses wind charges and ender chests to counter LAW's TNT attacks and kills half of them.",
+      "Jaden_MAN allies with Flame, offering his mace in exchange for full Netherite.",
+      "Flame survives a subsequent TNT minecart trap as LAW ultimately retreats."
+    ],
     "characterIds": [
       "arachn1d",
       "descentofangel",
@@ -988,13 +993,37 @@
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "فلت فليم من فخ الفراغ الذي نصبه ليتيوك وجماعة لوي.",
+      "استخدم فليم شحنات الرياح وصناديق النهاية للتصدي لهجمات الديناميت وقتل نصف أفراد لوي.",
+      "تحالف جادن مان مع فليم وعرض مقايضة عصا القتال الخاصة به مقابل درع النذرايت الكامل.",
+      "نجا فليم من كمين عربة مناجم مفخخة لاحق بينما انسحبت جماعة لوي في النهاية."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Almost DIED on a Hardcore Minecraft SMP",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Almost_DIED_on_a_Hardcore_Minecraft_SMP"
+      },
+      {
+        "label": "Kingdoms Arc (disambiguation)",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-FEropZ_Tq7Y",
     "videoId": "FEropZ_Tq7Y",
     "summary": "Locked in Purgatory, NULL's Nether prison, Spoke trades in its black market, fights as a gladiator and escapes solitary to expose Jamato as the prison's master, though he, Mapicc and Jumper stay imprisoned.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Parrot is trapped in an End prison and told to wait in a queue by a NULL general.",
+      "Parrot is called up and brought into a coliseum overseen by NULL to fight.",
+      "Parrot defeats VexCrester using a spear, arrows, and fire after a chase.",
+      "A NULL general informs Parrot that he must clear five floors to win his freedom.",
+      "Parrot is placed in a cell and later taken into a vast prison by a NULL general."
+    ],
     "characterIds": [
       "devmcchamp",
       "found2",
@@ -1011,15 +1040,40 @@
       "z"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يتم احتجاز بار롯 في سجن بالنهاية ويُطلب منه الانتظار في طابور بواسطة جنرال من NULL.",
+      "يتم استدعاء بار롯 وإحضاره إلى حلبة يشرف عليها NULL للقتال.",
+      "يهزم بار롯 اللاعب VexCrester باستخدام رمح وسهام والنار بعد مطاردة.",
+      "يبلغ جنرال من NULL بار롯 بأنه يجب عليه اجتياز خمسة طوابق ليكسب حريته.",
+      "يُوضع بار롯 في زنزانة ويُأخذ لاحقًا إلى سجن واسع بواسطة جنرال من NULL."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "1000 Players Simulate End Prison in Minecraft",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/1000_Players_Simulate_End_Prison_in_Minecraft"
+      },
+      {
+        "label": "Purgatory Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Purgatory_Arc"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-_6ucSC1-7ZI",
     "videoId": "_6ucSC1-7ZI",
     "summary": "Forced into Arachn1d's underground kingdom to save Eggchan, Wemmbu starts with wooden tools beside Jaden. He rises from miner to royalty through raids and an assassination, then spares Parrot in battle.",
-    "importantEvents": [],
+    "importantEvents": [
+      "ClownPierce forces Parrot to go to a prison within the Nether.",
+      "Parrot escapes the flying machine and jumps off into a large wasteland arena.",
+      "Parrot makes a wooden pickaxe and begins to tunnel into a nearby wall.",
+      "Parrot discovers an obsidian wall with ClownPierce's face and realizes he is already trapped."
+    ],
     "characterIds": [
       "arachn1d",
+      "clownpierce",
       "descentofangel",
       "dione4k",
       "eggchan",
@@ -1039,7 +1093,25 @@
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يجبر كلاون بيرس باروت على الذهاب إلى سجن داخل الجذر.",
+      "يهرب باروت من آلة الطيران ويقفز إلى ساحة أرض قاحلة كبيرة.",
+      "اصنع باروت معولاً خشبياً وابدأ في الحفر في جدار قريب.",
+      "يكشف باروت عن جدار من حسبه عليه وجه كلاون بيرس ويدرك أنه محبوس بالفعل."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "1000 Players Simulate Mining Prison in Minecraft",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/1000_Players_Simulate_Mining_Prison_in_Minecraft"
+      },
+      {
+        "label": "Kingdoms Arc (disambiguation)",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-bP86n9nFoJY",
