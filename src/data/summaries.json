@@ -1117,7 +1117,12 @@
     "id": "sum-bP86n9nFoJY",
     "videoId": "bP86n9nFoJY",
     "summary": "Civil war: Parrot loses Fort Feather to Cindercrest's blimp and wins Merchant City with an arrow-cannon trap. Then he loses Highwater City, the kingdom's food source, as Saparata rallies the old players.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Parrot becomes King and the server splits into factions of new and old players.",
+      "Older players form Cindercrest with the goal of wiping out Parrot and the new players.",
+      "Parrot forms a massive army and stations them in major cities like Fort Feather.",
+      "Parrot, Theo, Reina, and their army spot Cindercrest players heading toward them on boats."
+    ],
     "characterIds": [
       "4cvit",
       "arachn1d",
@@ -1144,15 +1149,41 @@
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يصبح باروت ملكاً وتنقسم السيرفر إلى فصائل من اللاعبين الجدد والقدامى.",
+      "يشكل اللاعبون القدامى سيندركريست بهدف القضاء على باروت واللاعبين الجدد.",
+      "يشكل باروت جيشاً ضخماً ويوزعه في المدن الكبرى مثل فورت فيزر.",
+      "يرصد باروت وثيو ورينا وجيشهم لاعبي سيندركريست متوجهين نحوهم بالقوارب."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Unstable SMP: Civil War",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP:_Civil_War"
+      },
+      {
+        "label": "Kingdoms Arc (disambiguation)",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-3Uhv1tJo7gc",
     "videoId": "3Uhv1tJo7gc",
     "summary": "FlameFrags reluctantly joins Cindercrest, the old players' rebel kingdom, to protect Lomedy. He helps take Fort Feather and kidnaps Eggchan to find Wemmbu's cannons, but loses him and walks into a trap at Merchant City.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke locks down the End and orders Commander to raze the dimension using wither cannons.",
+      "Commander objects to the extreme measures against a few Nether soldiers.",
+      "Spoke is ambushed on a flying machine and captured by ClownPierce and 4Blaze.",
+      "Spoke bluffs to save his life by handing over his book on the Tomb of the Mafia.",
+      "Spoke convinces the captors that the Tomb is located in the Overworld."
+    ],
     "characterIds": [
+      "4blaze",
       "arachn1d",
+      "clownpierce",
       "eggchan",
       "flamefrags",
       "jaden-man",
@@ -1167,13 +1198,37 @@
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يقوم Spoke بإغلاق الإند ويأمر Commander بتدمير البعد باستخدام مدافع الويذر.",
+      "يعترض Commander على الإجراءات المتطرفة ضد عدد قليل من جنود النذر.",
+      "يتعرض Spoke كمين على متن آلة طائرة ويتم أسره بواسطة ClownPierce و 4Blaze.",
+      "يخدع Spoke لإنقاذ حياته من خلال تسليم كتابه عن مقبرة المافيا.",
+      "يقنع Spoke الآسرين بأن المقبرة تقع في العالم الأساسي."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "10,000 Players Simulate WORLD WAR in Minecraft",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/10,000_Players_Simulate_WORLD_WAR_in_Minecraft"
+      },
+      {
+        "label": "Kingdoms Arc (disambiguation)",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-ZjO0dep5VjU",
     "videoId": "ZjO0dep5VjU",
     "summary": "Wemmbu teams up with the invisible assassin to find a kidnapped Eggchan, then learns the assassin has him. An auction for Egg becomes a brawl, and Arachn1d tells Wemmbu to join his caves or Egg dies.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Flame questions _keycapper about Wemmbu's death and learns of Luke4472.",
+      "Flame kills SpringMike in self-defense after being attacked on the streets.",
+      "The_Codmaster14 leads Flame to Luke4472's base, which features Skullhound Bandits banners.",
+      "Flame and The_Codmaster14 follow a gravel path and railway tracks to find the bandits."
+    ],
     "characterIds": [
       "arachn1d",
       "eggchan",
@@ -1181,17 +1236,41 @@
       "jaden-man",
       "linnwyrm",
       "lomedy",
+      "luke4472",
       "wemmbu",
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "سأل Flame اللاعب _keycapper عن وفاة Wemmbu وعلم منه بوجود Luke4472.",
+      "قتل Flame اللاعب SpringMike دفاعاً عن النفس بعد أن هاجمه في الشارع.",
+      "قاد The_Codmaster14 اللاعب Flame إلى قاعدة Luke4472 التي تحتوي على لافتات قطاع الطرق Skullhound.",
+      "تتبع Flame وThe_Codmaster14 مساراً من الحصى وسكة حديدية للعثور على قطاع الطرق."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Hunting a Minecraft Player Who Went Missing",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Hunting_a_Minecraft_Player_Who_Went_Missing"
+      },
+      {
+        "label": "Kingdoms Arc (disambiguation)",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-j7JddsoUH8A",
     "videoId": "j7JddsoUH8A",
     "summary": "Spoke finds Jamato is NULL's leader and blackmailing him, but his botched attempt to kill Jamato turns Mapicc and Jumper against him. Jamato captures Mapicc and makes Spoke burn his gear.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke, Mapicc, and JumperWho reach the deepest part of the Far Lands.",
+      "They discover JamatoP, who survived and reveals his death was what Spoke wanted them to believe.",
+      "Jamato warns the group about a bigger problem at hand: NULL.",
+      "Jamato gives them a shulker box containing gear and a book signed by Jamato with Spoke's name on it."
+    ],
     "characterIds": [
       "cookiebunsquat",
       "dylpickleyt",
@@ -1202,13 +1281,36 @@
       "spokeishere"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يصل Spoke وMapicc وJumperWho إلى أعمق جزء من أراضي Far Lands.",
+      "يكتشدون JamatoP الذي نجا ويكشف أن موته هو ما أراد Spoke أن يعتقدوه.",
+      "يحذر Jamato المجموعة بشأن مشكلة أكبر وهي NULL.",
+      "يعطيهم Jamato صندوق شولكر يحتوي على معدات وكتاب موقع من Jamato يحمل اسم Spoke."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Finding 1000 Players Who Went Missing",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Finding_1000_Players_Who_Went_Missing"
+      },
+      {
+        "label": "Missing Players Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Missing_Players_Arc"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-HDDxxeh3r-E",
     "videoId": "HDDxxeh3r-E",
     "summary": "With Cindercrest about to invade, Parrot builds an army: he recruits bandits, takes DanchoGold hostage to win Merchant City's guards, buys TNT from ClownPierce and blows up The LAW's holdouts.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke and NULL use TNT minecarts and invisibility to destroy Cindercrest's Spawn trap.",
+      "The group enters the Overworld with the goal of securing all end portals.",
+      "They locate an End portal covered by a fortress built by Cindercrest.",
+      "Commander builds a Nether portal and kills the guard at the front gate."
+    ],
     "characterIds": [
       "clownpierce",
       "danchogold",
@@ -1224,27 +1326,77 @@
       "theobaldthebird"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "استخدم سبوك وفريق NULL عربات مناجم TNT والاختفاء لتدمير فخ الإسباون الخاص بـ Cindercrest.",
+      "دخل المجموعة العالم الأساسي بهدف تأمين جميع بوابات النهاية.",
+      "حددوا موقع بوابة نهاية مغطاة بقلعة بناءها Cindercrest.",
+      "بنى كومندر بوابة نتشر وق قتل الحارس عند البوابة الأمامية."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Created Minecraft's Greatest Military",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Created_Minecraft%27s_Greatest_Military"
+      },
+      {
+        "label": "Kingdoms Arc (disambiguation)",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-Zw_HE1mQ7rA",
     "videoId": "Zw_HE1mQ7rA",
     "summary": "An invisible assassin, the Wraith, wants Eggchan dead. Wemmbu interrogates hired bandits, is caught in a flying machine, escapes with Parrot's help and kills the assassin, then sees an identical one appear.",
-    "importantEvents": [],
+    "importantEvents": [
+      "TheG0DofWar visits FlameFrags for a rematch at his ruined base.",
+      "Spongs interferes with the duel between Flame and G0dofWar.",
+      "Flame and Skrilley ask SargeLAW for help rebuilding the base.",
+      "SargeLAW mentions resource stashes and gives Flame a Law certificate."
+    ],
     "characterIds": [
       "dizzyu",
       "eggchan",
+      "flamefrags",
       "parrotx2",
+      "sargelaw",
+      "spongs",
+      "theg0dofwar",
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "قام TheG0DofWar بزيارة FlameFrags لإعادة المباراة في قاعدته المدمرة.",
+      "تدخل Spongs في المبارزة بين Flame و G0dofWar.",
+      "طلب Flame و Skrilley المساعدة من SargeLAW لإعادة بناء القاعدة.",
+      "ذكر SargeLAW مخزونات الموارد وأعطى Flame شهادة قانونية."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Got Hunted By the World's Deadliest Minecraft Player",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Got_Hunted_By_the_World%27s_Deadliest_Minecraft_Player"
+      },
+      {
+        "label": "Kingdoms Arc (disambiguation)",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-CM3oAbFG48k",
     "videoId": "CM3oAbFG48k",
     "summary": "Searching the Mist for Lomedy, FlameFrags is betrayed by Flowtives and told his friend is dead. Grief-stricken, he kills Mistrul in a duel, then finds Lomedy alive and hiding.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags plans to defeat Mistrul to free the Mist civilization members.",
+      "Mistrul attacks and kills Flame's happy ghast, causing Lomedy to drop off.",
+      "Mistrul demands a rematch while Flame is unprepared and trying to mend his armor.",
+      "Mistrul blows a horn, signaling hundreds of Mist members to join the fight."
+    ],
     "characterIds": [
       "flamefrags",
       "flowtives",
@@ -1253,13 +1405,36 @@
       "notskrilley"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يخطط FlameFrags لهزيمة ميسترول لتحرير أعضاء حضارة الميست.",
+      "يهاجم ميسترول الغاست السعيد الخاص بـ Flame ويقتله مما يتسبب في سقوط لوميدي.",
+      "يطلب ميسترول مباراة إعادة بينما يكون Flame غير مستعد ويحاول إصلاح درعه.",
+      "ينفخ ميسترول في بوق للإشارة إلى مئات من أعضاء الميست للانضمام إلى القتال."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "1000 Players Simulate MIST War in Minecraft",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/1000_Players_Simulate_MIST_War_in_Minecraft"
+      },
+      {
+        "label": "Kingdoms Arc (disambiguation)",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-u21St-Q58GI",
     "videoId": "u21St-Q58GI",
     "summary": "Mapicc leads Spoke and Jumper 12 million blocks out into the Far Lands, the glitched edge of the world, to find NULL's captives. Deep underground they meet JamatoP, an old friend thought dead, who offers help.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke, Mapicc, and JumperWho reach the deepest part of the Far Lands.",
+      "They discover JamatoP, who reveals he is still alive and discusses the organisation NULL.",
+      "Jamato gives the party a shulker box containing gear and a book signed by Jamato.",
+      "The book warns Spoke that he will never find the players and that Mapicc and Jumper will turn on him."
+    ],
     "characterIds": [
       "29mxq-a",
       "devmcchamp",
@@ -1272,13 +1447,37 @@
       "x-6-00"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يصل Spoke و Mapicc و JumperWho إلى أعمق جزء من الأراضي البعيدة.",
+      "يكتشفون JamatoP الذي يكشف أنه لا يزال على قيد الحياة ويناقش منظمة NULL.",
+      "يعطي Jamato المجموعة صندوق شولكر يحتوي على عتاد وكتاب توقيعه عليه.",
+      "يحذر الكتاب Spoke من أنه لن يجد اللاعبين أبداً وأن Mapicc و Jumper سينقلبان عليه."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Finding 1000 Players Who Went Missing",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Finding_1000_Players_Who_Went_Missing"
+      },
+      {
+        "label": "Missing Players Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Missing_Players_Arc"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-O-ipuD6qy1Q",
     "videoId": "O-ipuD6qy1Q",
     "summary": "Parrot and Theo search for the 1,000 vanished settlers of Skymore and follow Zoe's clues east. They learn the old-player kingdom Cindercrest and its killer ShoeBilly took them, and survivor Reina joins Parrot.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Parrot sent players on an expedition to establish the civilization of Skymore.",
+      "Parrot returned after a week to find all one thousand players vanished.",
+      "Parrot, Theo, and guards searched the area for signs of life.",
+      "Parrot held an emergency meeting and instructed guards to investigate.",
+      "Theo noticed the houses were unfinished and everything remained intact and unlooted."
+    ],
     "characterIds": [
       "bossstream",
       "dingus",
@@ -1288,13 +1487,37 @@
       "theobaldthebird"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "أرسل باروت اللاعبين في رحلة استكشافية لتأسيس حضارة سكاي مور.",
+      "عاد باروت بعد أسبوع ليجد أن جميع اللاعبين الألف قد اختفوا.",
+      "بحث باروت وتيو والحراس في المنطقة عن علامات تدل على وجود حياة.",
+      "عقد باروت اجتماعاً طارئاً وأمر الحراس بالتحقيق.",
+      "لاحظ تيو أن المنازل لم تكن مكتملة وكل شيء بقي سليماً وغير مسروق."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Searching for a Civilization that Doesn't Exist",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Searching_for_a_Civilization_that_Doesn%27t_Exist"
+      },
+      {
+        "label": "Kingdoms Arc (disambiguation)",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-pS1bWc29g0Q",
     "videoId": "pS1bWc29g0Q",
     "summary": "Hired to assassinate Mistrul, the feared enforcer of the hidden Mist civilization, FlameFrags infiltrates the Mist, brings in his friend Lomedy and duels Mistrul. As they flee, Lomedy is shot off their ghast.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags attempts to fight Mistrul to free the members of the Mist civilization.",
+      "Mistrul attacks the happy ghast, causing Lomedy to drop off and killing the mount.",
+      "Mistrul demands a rematch against an unprepared FlameFrags.",
+      "Mistrul blows a horn, signaling hundreds of Mist members to join the fight."
+    ],
     "characterIds": [
       "flamefrags",
       "fluffalssupreme",
@@ -1302,7 +1525,25 @@
       "mistrul"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يحاول FlameFrags قتال ميسترول لتحرير أعضاء حضارة الضباب.",
+      "يهاجم ميسترول الغاست السعيد، مما يتسبب في سقوط لوميدي ومقتل المطية.",
+      "يطلب ميسترول مباراة إعادة ضد FlameFrags غير المبتعد.",
+      "ينفخ ميسترول في بوق، مما يشير إلى انضمام المئات من أعضاء الضباب إلى المعركة."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "1000 Players Simulate MIST War in Minecraft",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/1000_Players_Simulate_MIST_War_in_Minecraft"
+      },
+      {
+        "label": "Kingdoms Arc (disambiguation)",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
+      }
+    ],
+    "aiAt": "2026-12-17"
   },
   {
     "id": "sum-cVm98BBkQRY",
