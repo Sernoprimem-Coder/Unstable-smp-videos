@@ -2291,7 +2291,12 @@
     "id": "sum-FW095YeIhmU",
     "videoId": "FW095YeIhmU",
     "summary": "LettuceK declares 'The Purge', 24 hours in which candidates may attack each other for vote books. ParrotX2 refuses to fight dirty and rescues Horace and Fymada, who back him in return, putting him in the final four.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Arachn1d drops 1000 players into a huge map to simulate a purge.",
+      "Wemmbu survives hunters, loots a chest, and teams up with Yungyx.",
+      "ParrotX2 saves a kidnapped player from bandits and gains their votes for the election.",
+      "ParrotX2 meets the Owl, who is revealed to be Spepticle, during the election arc."
+    ],
     "characterIds": [
       "arachn1d",
       "boosfer",
@@ -2303,24 +2308,69 @@
       "parrotx2",
       "pearitx2",
       "purpled",
-      "theobaldthebird"
+      "spepticle",
+      "theobaldthebird",
+      "wemmbu",
+      "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يقوم Arachn1d بإسقاط 1000 لاعب في خريطة ضخمة لمحاكاة حدث التطهير.",
+      "ينجو Wemmbu من الصيادين، وينهب صندوقاً، ويتعاون مع Yungyx.",
+      "ينقذ ParrotX2 لاعباً مخطوفاً من اللصوص ويكسب أصواتهم للانتخابات.",
+      "يلتقي ParrotX2 بالبومة، الذي يُكشف عن أنه Spepticle، خلال قوس الانتخابات."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "1000 Players Simulate THE PURGE in Minecraft",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/1000_Players_Simulate_THE_PURGE_in_Minecraft"
+      },
+      {
+        "label": "Election Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Election_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-Wcgk8gEV334",
     "videoId": "Wcgk8gEV334",
     "summary": "FlameFrags tracks down his estranged old teammate ManePear to learn the new spear weapon. After Mane abandons him to the LAW and then breaks him out of prison, the two wipe out a LAW army and raid its vault.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags and TheG0DofWar make a training and base-reclaiming agreement.",
+      "Flame passes TheG0DofWar's sword skill evaluation by comboing him 5 times.",
+      "They fight and kill the champions of the civilization.",
+      "TheG0DofWar teaches Flame how to spear-swap."
+    ],
     "characterIds": [
       "flamefrags",
       "helios",
       "manepear",
-      "sargelaw"
+      "sargelaw",
+      "theg0dofwar"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يتفق FlameFrags و TheG0DofWar على التدريب واستعادة القاعدة.",
+      "يجتاز Flame تقييم مهارة السيف لـ TheG0DofWar من خلال ضربه 5 مرات متتالية.",
+      "يقاتلان ويقتلان أبطال الحضارة.",
+      "يعلم TheG0DofWar لـ Flame كيفية تبديل الرمح."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Got Trained By a Minecraft Combat Master",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Got_Trained_By_a_Minecraft_Combat_Master"
+      },
+      {
+        "label": "Training Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Training_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-s0UdN6baK2c",
@@ -2339,7 +2389,8 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-GbOiO6aNz5A",
@@ -2351,13 +2402,18 @@
       "swight"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-CaTr9k9nb5E",
     "videoId": "CaTr9k9nb5E",
     "summary": "In LettuceK's king election, ParrotX2 learns the Owl is lawman Spepticle, then reveals in a debate that Wemmbu escaped. Spepticle is executed taking the blame for Parrot, and Lettuce plots to have rival candidates kill Parrot.",
-    "importantEvents": [],
+    "importantEvents": [
+      "LettuceK sends players to their death and rigs the election to become king.",
+      "Parrot rivals LettuceK in the election after seeing through his lies.",
+      "LettuceK blackmails, frames, and attempts an assassination on Parrot."
+    ],
     "characterIds": [
       "4cvit",
       "arachn1d",
@@ -2387,27 +2443,71 @@
       "spokeishere",
       "straight",
       "theobaldthebird",
+      "wemmbu",
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يرسل ليتوس كيه اللاعبين إلى موتهم ويزور الانتخابات ليصبح ملكاً.",
+      "ينافس باروت ليتوس كيه في الانتخابات بعد أن كشف أكاذيبه.",
+      "يقوم ليتوس كيه بابتزاز وتلفيق التهم ومحاولة اغتيال باروت."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Became King of the Unstable SMP",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Became_King_of_the_Unstable_SMP"
+      },
+      {
+        "label": "Election Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Election_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-3WzeGqQIqWA",
     "videoId": "3WzeGqQIqWA",
     "summary": "When Leow0ok claims he killed Mapicc, SpokeIsHere nearly blows up Capitol City until ParrotX2 talks him down. He finds Mapicc alive with old friend JamatoP, then secretly drives Jamato off and stages his death.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu tries to remain anonymous after faking his death, with only Boosfer and Boomie knowing his true identity.",
+      "Wemmbu travels to Merchant City and learns that potion ingredients await shipments from the Nether.",
+      "Wemmbu trades some of his pearls for potion materials at the Nether portal.",
+      "Spoke works to complete tasks in order to become a member of BAT."
+    ],
     "characterIds": [
+      "boomie",
+      "boosfer",
       "deputy-ace",
       "jamatop",
       "leow0ok",
       "mapicc",
       "parrotx2",
       "princezam",
-      "spokeishere"
+      "spokeishere",
+      "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يحاول Wemmbu الحفاظ على سرية هويته بعد تزييف موته، ولا يعرف هوقيته الحقيقية سوى Boosfer و Boomie.",
+      "يسفر Wemmbu إلى مدينة التجار ويعلم أن مكونات الجرعات تنتظر شحنات من النيثر.",
+      "يقوم Wemmbu بمقايضة بعض لآلئه بمواد جرعات عند بوابة النيثر.",
+      "يعمل Spoke على إكمال المهام لكي يصبح عضواً في BAT."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "How I \"DIED\" on a Hardcore Minecraft SMP",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/How_I_%22DIED%22_on_a_Hardcore_Minecraft_SMP"
+      },
+      {
+        "label": "BAT Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/BAT_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-HNnqJmlLR_w",
@@ -2424,13 +2524,18 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-_486dPklBLU",
     "videoId": "_486dPklBLU",
     "summary": "Hidden by invisibility and a voice changer, FlameFrags trains under Swight, the world's third-best PvP fighter. He outlasts rival students like Yungy, beats two elite bandits alone, and becomes Swight's partner.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags stumbles across retired PvPer ItzRealMe at the BAT infinity base.",
+      "ItzRealMe reveals he was being hunted by LAW and agrees to train Flame.",
+      "Itz takes Flame to the roof to explain combat strategies and mastery."
+    ],
     "characterIds": [
       "flamefrags",
       "itzrealme",
@@ -2441,13 +2546,35 @@
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يعثر FlameFrags على لاعب الـ PvP المعتزل ItzRealMe في قاعدة BAT infinity.",
+      "يكشف ItzRealMe أنه كان مطارداً من قبل LAW ويوافق على تدريب Flame.",
+      "يأخذ Itz اللاعب Flame إلى السطح لشرح استراتيجيات القتال والاحتراف."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Got Trained By the World's Best Minecraft Player",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Got_Trained_By_the_World%27s_Best_Minecraft_Player"
+      },
+      {
+        "label": "Training Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Training_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-KgsTBDRttPg",
     "videoId": "KgsTBDRttPg",
     "summary": "On the run from the LAW, Wemmbu finds allies in the End with MinuteTech and Eggchan and helps SpokeIsHere's failed attack on Leow0ok. Cornered by Deputy_Ace's lawmen, he is rescued by Jaden_MAN's Pirates.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu escapes and finds Flame's base griefed.",
+      "Wemmbu kills chasing prison guards and hides in a cave.",
+      "Wemmbu travels to Redstone Town and asks 4CVIT for a redstone cannon.",
+      "4CVIT snitches on Wemmbu, and Wemmbu retreats to the End dimension."
+    ],
     "characterIds": [
       "4cvit",
       "deputy-ace",
@@ -2461,13 +2588,37 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يهرب ويمبو ويجد قاعدة فليم مخربة.",
+      "يقتل ويمبو حراس السجن المطاردين ويختبئ في كهف.",
+      "يسافر ويمبو إلى بلدة ريدستون ويطلب من 4CVIT مدفع ريدستون.",
+      "يوشي 4CVIT بـ ويمبو، فيتراجع ويمبو إلى بعد النهاية."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Got Hunted By the Minecraft LAW",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Got_Hunted_By_the_Minecraft_LAW"
+      },
+      {
+        "label": "Kings Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kings_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-rmaDqwFVD0I",
     "videoId": "rmaDqwFVD0I",
     "summary": "After BAT blows up the home of the family he supports, SpokeIsHere breaks Wemmbu out of the LAW's prison to help him kill BAT leader Leow0ok. The ambush fails, and Leo escapes having finally caught Spoke in the act.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Leow0ok and his group of spies blow up Quackenstein123 and his family's base to search for armor pieces.",
+      "Spoke helps the family escape through a Nether portal before breaking it as the spies arrive.",
+      "The spies force Spoke to do an inventory check, finding no armor pieces.",
+      "Leo takes Spoke to spawn to hand him over to LAW, where they attend the Northern Council speech by LettuceK.",
+      "Spoke goes invisible and follows The Law and Wemmbu toward the prison after hatching a plan with Wemmbu."
+    ],
     "characterIds": [
       "4cvit",
       "beckytronviii",
@@ -2498,7 +2649,26 @@
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "قوم Leow0ok ومجموعة الجواسيس التابعة له بتفجير قاعدة Quackenstein123 وعائلته للبحث عن قطع الدروع.",
+      "يساعد Spoke العائلة على الهروب عبر بوابة نتير قبل تحطيمها مع وصول الجواسيس.",
+      "يجبر الجواسيس Spoke على إجراء فحص لمخزونه دون العثور على أي قطع دروع.",
+      "ياخذ Leo اللاعب Spoke إلى منطقة الظهور لتسليمه إلى LAW، حيث يحضران خطاب المجلس الشمالي الذي ألقاه LettuceK.",
+      "يصبح Spoke خفياً ويتبع The Law وWemmbu باتجاه السجن بعد وضع خطة مع Wemmbu."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Almost Got BANNED from the Unstable SMP...",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Almost_Got_BANNED_from_the_Unstable_SMP..."
+      },
+      {
+        "label": "BAT Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/BAT_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-JzOZVD8z7YM",
