@@ -8,6 +8,7 @@ import { BASE_DATA } from '../services/archiveService';
 import { deleteRecord, restoreRecord, saveRecord } from './adminOps';
 import { fetchVideoInfo } from '../services/adminService';
 import { getWatchUrl } from '../services/youtubeService';
+import { analyzeArchiveVideo } from '../services/archiveAi';
 
 const thumb = (v) => (v.thumbnail && /^https?:/.test(v.thumbnail) ? v.thumbnail : `https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`);
 
@@ -25,6 +26,8 @@ export default function AdminVideos({ ov, lists, baseIds, commit, busy, setMsg, 
   const [editing, setEditing] = useState(null);
   const [link, setLink] = useState('');
   const [fetching, setFetching] = useState(false);
+  const [aiDraft, setAiDraft] = useState(null);
+  const [aiStatus, setAiStatus] = useState('');
   const [showRemoved, setShowRemoved] = useState(false);
   const [bulkArc, setBulkArc] = useState('');
   const [bulkCreator, setBulkCreator] = useState('');
@@ -79,7 +82,23 @@ export default function AdminVideos({ ov, lists, baseIds, commit, busy, setMsg, 
   };
   const onSave = async (rec) => {
     const isNew = editing.isNew;
-    if (await commit(saveRecord(ov, 'videos', rec, baseIds.videos), isNew ? 'Added. It is live now.' : 'Saved. It is live now.')) { setEditing(null); if (isNew) setLink(''); }
+    let next = ov;
+    let video = rec;
+    if (aiDraft?.videoId === rec.id) {
+      const summaryId = `sum-${rec.id}`;
+      video = { ...rec, summaryId, arcIds: [...new Set([...(rec.arcIds || []), ...(aiDraft.arcIds || [])])], tags: [...new Set([...(rec.tags || []), ...(aiDraft.tags || [])])] };
+      const summary = {
+        id: summaryId, videoId: rec.id, summary: aiDraft.summary, summaryAr: '',
+        importantEvents: aiDraft.importantEvents || [], characterIds: aiDraft.characterIds || [], locationIds: [],
+        auto: true, ai: true, source: 'archive-ai', aiAt: new Date().toISOString().slice(0, 10),
+        moments: aiDraft.moments || [], confidence: aiDraft.confidence || 'low', aiNotes: aiDraft.notes || '',
+      };
+      next = saveRecord(next, 'summaries', summary, baseIds.summaries);
+    }
+    next = saveRecord(next, 'videos', video, baseIds.videos);
+    if (await commit(next, aiDraft?.videoId === rec.id ? 'Video and AI summary saved and published.' : (isNew ? 'Added. It is live now.' : 'Saved. It is live now.'))) {
+      setEditing(null); setAiDraft(null); setAiStatus(''); if (isNew) setLink('');
+    }
   };
 
   // Queued in the saved changes; the "Update videos" job on GitHub sends it on its next run.
@@ -91,15 +110,30 @@ export default function AdminVideos({ ov, lists, baseIds, commit, busy, setMsg, 
   };
 
   const fromLink = async () => {
-    setFetching(true); setMsg('');
+    setFetching(true); setMsg(''); setAiDraft(null); setAiStatus('Getting YouTube information…');
     try {
       const info = await fetchVideoInfo(link);
-      if (vc.removed.includes(info.id)) { await commit(restoreRecord(ov, 'videos', info.id), 'That video was removed before. It is back.'); setLink(''); return; }
-      if (lists.videos.some((v) => v.id === info.id)) { setMsg('That video is already in the app.'); return; }
+      if (vc.removed.includes(info.id)) { await commit(restoreRecord(ov, 'videos', info.id), 'That video was removed before. It is back.'); setLink(''); setAiStatus(''); return; }
+      if (lists.videos.some((v) => v.id === info.id)) { setMsg('That video is already in the app.'); setAiStatus(''); return; }
       const guess = lists.creators.find((c) => (c.handle && info.authorUrl.toLowerCase().includes(c.handle.toLowerCase())) || (info.author && c.name.toLowerCase() === info.author.toLowerCase()));
-      setEditing({ isNew: true, rec: { ...schema.blank(), id: info.id, title: info.title, creatorId: guess?.id || lists.creators[0]?.id || '', sourceUrl: getWatchUrl(info.id) } });
+      const initial = { ...schema.blank(), id: info.id, title: info.title, creatorId: guess?.id || lists.creators[0]?.id || '', sourceUrl: getWatchUrl(info.id) };
+      setAiStatus('Archive AI is reading available captions and preparing the summary…');
+      try {
+        const result = await analyzeArchiveVideo({
+          videoId: info.id, title: info.title,
+          arcs: lists.arcs.map(({ id, title, description }) => ({ id, title, description })),
+          characters: lists.characters.map(({ id, name, description }) => ({ id, name, description })),
+        });
+        setAiDraft({ videoId: info.id, ...result });
+        initial.arcIds = result.arcIds || [];
+        initial.tags = result.tags || [];
+        setAiStatus(`AI summary ready · ${result.confidence} confidence · review before saving`);
+      } catch (aiError) {
+        setAiStatus(`AI couldn't analyze this video: ${aiError.message}`);
+      }
+      setEditing({ isNew: true, rec: initial });
       if (!info.title) setMsg('Could not read the title from YouTube. Type it yourself.');
-    } catch (e) { setMsg(e.message); }
+    } catch (e) { setMsg(e.message); setAiStatus(''); }
     finally { setFetching(false); }
   };
 
@@ -116,7 +150,7 @@ export default function AdminVideos({ ov, lists, baseIds, commit, busy, setMsg, 
 
   return (
     <>
-      <Panel icon={Link2} title="Add a video from its link" sub="Paste a YouTube link. The title is filled in for you; you pick the category.">
+      <Panel icon={Link2} title="Add a video from its link" sub={aiStatus || "Paste a YouTube link. Archive AI analyzes available captions and prepares a summary before you save."}>
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
           <input style={{ ...field, flex: '1 1 260px', width: 'auto', padding: '11px 14px', borderRadius: 12 }} placeholder="https://www.youtube.com/watch?v=…" value={link} onChange={(e) => setLink(e.target.value)} onKeyDown={(e) => { if (e.key === 'Enter' && link.trim() && !fetching) fromLink(); }} />
           <Button variant="primary" icon={Plus} disabled={fetching || busy || !link.trim()} onClick={fromLink}>{fetching ? 'Looking…' : 'Get video'}</Button>
