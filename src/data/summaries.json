@@ -2674,7 +2674,13 @@
     "id": "sum-JzOZVD8z7YM",
     "videoId": "JzOZVD8z7YM",
     "summary": "Wemmbu and fellow prisoners PrinceZam, Baablu and Fantst keep trying to escape the LAW's prison. Facing execution, he accepts SpokeIsHere's deal, breaks out, and heads to the Far Lands to rebuild his orbital strike cannons.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke is escorted into Purgatory and assigned to a cell with the promise to escape.",
+      "Wemmbu is imprisoned by Lettuce and meets other inmates and guards.",
+      "Spoke breaks in to offer Wemmbu his freedom in exchange for assistance.",
+      "Wemmbu and other inmates attempt to escape using an invisibility potion but get recaptured.",
+      "Spoke returns, Wemmbu agrees to the plan, and Spoke kills the guards to free the prisoners."
+    ],
     "characterIds": [
       "baablu",
       "deputy-ace",
@@ -2689,27 +2695,75 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يتم اقتياد سبوك إلى بوغراتوري ويتم تخصيص زنزانة له مع وعد بالهروب.",
+      "يُسجن ويمبو بواسطة ليتيس ويلتقي بنزلاء وحراس آخرين.",
+      "يقتحم سبوك المكان ليقدم لويمبو حريته مقابل المساعدة.",
+      "يحاول ويمبو ونزلاء آخرون الهروب باستخدام جرعة خفاء لكن يتم القبض عليهم مرة أخرى.",
+      "يعود سبوك، ويوافق ويمبو على الخطة، ويقوم سبوك بقتل الحراس لتحرير السجناء."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "1000 Players Simulate PRISON in Hardcore Minecraft",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/1000_Players_Simulate_PRISON_in_Hardcore_Minecraft"
+      },
+      {
+        "label": "Kings Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kings_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-IfLcuflwJVc",
     "videoId": "IfLcuflwJVc",
     "summary": "In exile, FlameFrags practises a new wind-charge pearl technique at Lomedy's farm and fights off LAW officers led by Deputy_Ace. Lomedy surrenders to the LAW to save Flame, who sets out to find people to train him.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu's base is attacked by bandits amid a server-wide famine caused by King Saparata.",
+      "The master assassin Flowtives arrives, revealing an 80,000-diamond bounty on Wemmbu placed by Saparata.",
+      "MinuteTech arrives mid-fight to re-gear Wemmbu, and together they defeat Flow's reinforcements.",
+      "Flowtives escapes into underground tunnels after his reinforcements are defeated."
+    ],
     "characterIds": [
       "deputy-ace",
       "flamefrags",
+      "flowtives",
       "helios",
-      "lomedy"
+      "lomedy",
+      "minutetech",
+      "saparata",
+      "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "تعرضت قاعدة Wemmbu للهجوم من قبل اللصوص وسط مجاعة تسبب فيها الملك Saparata.",
+      "وصل القاتل المحترف Flowtives كاشفاً عن وجود مكافأة قدرها 80,000 ماسة على رأس Wemmbu وضها Saparata.",
+      "وصل MinuteTech في منتصف القتال لتجهيز Wemmbu مجدداً، وقاما معاً بهزيمة تعزيزات Flow.",
+      "هرب Flowتيفز إلى الأنفاق تحت الأرض بعد هزيمة تعزيزاته."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "How I Saved the World's Largest Minecraft Server",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/How_I_Saved_the_World%27s_Largest_Minecraft_Server"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-Oa0tqKHb4VA",
     "videoId": "Oa0tqKHb4VA",
     "summary": "Guided by notes from a mysterious 'Owl', ParrotX2 and Theo rescue a hostage from the Phantom bandits and defend remote Treebo Village. The grateful villagers' votes make Parrot a candidate in LettuceK's king election.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Parrot becomes the first king of the Unstable SMP following an election.",
+      "Parrot gives a speech at the Northern Council promising peace and safe spawn conditions.",
+      "The crowd boos Parrot and demands LettuceK as king.",
+      "Parrot wagers his kingship, promising to resign if spawn is not safe within one hundred Minecraft days.",
+      "Parrot holds a meeting with Theo, Fymada, and Horace."
+    ],
     "characterIds": [
       "4cvit",
       "arachn1d",
@@ -2720,6 +2774,7 @@
       "ferremc",
       "flamefrags",
       "found2",
+      "fymada",
       "herobanenair",
       "horace-altman",
       "hpneybee",
@@ -2739,13 +2794,36 @@
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يصبح بارrot أول ملك لخادم Unstable SMP بعد الانتخابات.",
+      "يلقي بارrot خطاباً في المجلس الشمالي واعداً بالسلام وظروف ظهور آمنة.",
+      "يقوم الحشد بصيحات الاستهجان ضد بارrot ويطالبون بـ LettuceK ملكاً.",
+      "يراهن بارrot على ملكه، واعداً بالاستقالة إذا لم تكن منطقة الظهور آمنة في غضون مائة يوم ماين كرافت.",
+      "يعقد بارrot اجتماعاً مع ثيو وفيمادا وهوريس."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "100 Days as King of the Unstable SMP",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/100_Days_as_King_of_the_Unstable_SMP"
+      },
+      {
+        "label": "Election Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Election_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-FET2iLvAeQQ",
     "videoId": "FET2iLvAeQQ",
     "summary": "Wemmbu is jailed in LettuceK's prison with Baablu and Fantst. A failed escape sends him to solitary, where SpokeIsHere offers to free him in return for using his orbital strike cannons (TNT super-weapons); Wemmbu refuses.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke is escorted into Purgatory by Null guards as the newest prisoner.",
+      "He is assigned a personal guard and enters his assigned cell.",
+      "Despite the heavy fortification and endless sea of lava below, Spoke promises to see the world one last time."
+    ],
     "characterIds": [
       "4cvit",
       "baablu",
@@ -2775,7 +2853,24 @@
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يتم اقتياد سبوك إلى مطهر (Purgatory) بواسطة حراس نل (Null) باعتباره السجين الأحدث.",
+      "يتم تعيين حرس شخصي له ويدخل زنزانته المخصصة.",
+      "على الرغم من التحصينات الثقيلة وبحر الحمم البركانية اللانهائي في الأسفل، يتعهد سبوك برؤية العالم مرة أخيرة."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "1000 Players Simulate PRISON in Hardcore Minecraft",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/1000_Players_Simulate_PRISON_in_Hardcore_Minecraft"
+      },
+      {
+        "label": "Kings Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Kings_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-zCqJWe1dczo",
@@ -2809,30 +2904,64 @@
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-tIWVas6rjZI",
     "videoId": "tIWVas6rjZI",
     "summary": "SpokeIsHere kills spies from BAT, the assassin team investigating him, and infiltrates their archive disguised as one. He frames a stranger with stolen armor, but BAT leader Leow0ok threatens the family Spoke supports.",
-    "importantEvents": [],
+    "importantEvents": [
+      "TheG0DofWar visits FlameFrags for a rematch at his base ruins, with interference from Spongs.",
+      "FlameFrags visits SargeLAW to ask for help rebuilding his base.",
+      "SargeLAW tells Flame about resource stashes and gives him a Law certificate.",
+      "SpokeIsHere escapes his former army and joins BAT, a team of spies led by Leow0ok."
+    ],
     "characterIds": [
       "beckytronviii",
+      "flamefrags",
       "jumperwho",
       "leow0ok",
       "mapicc",
       "quackenstein123",
+      "sargelaw",
       "spokeishere",
+      "spongs",
+      "theg0dofwar",
       "trucksandtrains"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يزور TheG0DofWar اللاعب FlameFrags لإعادة مباراة في أنقاض قاعدته، مع تدخل من Spongs.",
+      "يزور FlameFrags اللاعب SargeLAW لطلب المساعدة في إعادة بناء قاعدته.",
+      "يخبر SargeLAW اللاعب Flame عن مخابئ الموارد ويمنحه شهادة Law.",
+      "يهرب SpokeIsHere من جيشه السابق وينضم إلى BAT، وهو فريق من الجواسيس بقيادة Leow0ok."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Got Hunted By the World's Deadliest Minecraft Player",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Got_Hunted_By_the_World%27s_Deadliest_Minecraft_Player"
+      },
+      {
+        "label": "BAT Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/BAT_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-irwCY0qNEHg",
     "videoId": "irwCY0qNEHg",
     "summary": "ParrotX2 and Theo hunt for the Invisible Mafia's treasure tomb in the End, evading its invisible guardian Marlowww. Her journals show she is protecting others, so Parrot leaves the stash untouched and quits treasure hunting.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Parrot and Theo travel to the outer End islands using a flying machine to find the Invisible Mafia's tomb.",
+      "They reach a huge island with cherry blossom trees and find a massive door that requires a key.",
+      "Parrot spots CoinMonke and other players who are also trying to access the tomb.",
+      "A player trying to break the door down is suddenly given the darkness effect.",
+      "An invisible player in full netherite with a quartz eye trim appears."
+    ],
     "characterIds": [
       "coinmonke",
       "herobanenair",
@@ -2844,13 +2973,37 @@
       "willerhide"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يسافر باروت وتيو إلى جزر النهاية الخارجية باستخدام آلة طيران للعثور على مقبرة المافيا غير المرئية.",
+      "يصلان إلى جزيرة ضخمة بها أشجار أزهار الكرز ويجدان باباً ضخماً يتطلب مفتاحاً.",
+      "يرصد باروت كوين مونكي ولاعبين آخرين يحاولون أيضاً الوصول إلى المقبرة.",
+      "يتعرض أحد اللاعبين الذين يحاولون تحطيم الباب لتأثير الظلام فجأة.",
+      "يظهر لاعب غير مرئي يرتدي درع نذرايت كامل مع زخرفة عين الكوارتز."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Finding the Tomb of the Minecraft Mafia",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Finding_the_Tomb_of_the_Minecraft_Mafia"
+      },
+      {
+        "label": "Treasure Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Treasure_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-YFmakMh8sWU",
     "videoId": "YFmakMh8sWU",
     "summary": "Wemmbu and FlameFrags rob players for supplies, then destroy LettuceK's army of thousands of lawmen. Flame turns on Wemmbu, who gives up the title of strongest player, and Lettuce takes the worn-out Wemmbu prisoner.",
-    "importantEvents": [],
+    "importantEvents": [
+      "LettuceK and the LAWmen ambush Wemmbu and FlameFrags.",
+      "Wemmbu uses an orbital strike cannon against the LAWmen.",
+      "Wemmbu and FlameFrags agree to work together to defeat LettuceK.",
+      "They defeat an army of LAWmen and pursue LettuceK until their tridents break."
+    ],
     "characterIds": [
       "flamefrags",
       "lettucek",
@@ -2858,22 +3011,66 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يصبو LettuceK وجماعة LAWmen كمينًا لـ Wemmbu و FlameFrags.",
+      "يستخدم Wemmbu مدفع ضربة مدارية ضد LAWmen.",
+      "يتفق Wemmbu و FlameFrags على العمل معًا لهزيمة LettuceK.",
+      "يهزمون جيشًا من LAWmen ويطاردون LettuceK حتى تتكسر رماحهم."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "2 Minecraft Pros VS 1000 Players",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/2_Minecraft_Pros_VS_1000_Players"
+      },
+      {
+        "label": "Fake Identity Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Fake_Identity_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-YCxuX6G7FcA",
     "videoId": "YCxuX6G7FcA",
     "summary": "FlameFrags and Wemmbu take on LettuceK's 1,000-player LAW army, wiping it out with TNT minecarts and maces. Flame then turns on Wemmbu and forces him to admit Flame is the strongest, while Lettuce hints at a bigger plan.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Flamefrags joins Cindercrest because of his best friend Lomedy to fight against ParrotX2.",
+      "Cindercrest allies with the Kingdom of the Caves and plans an attack on Highwater City.",
+      "Saparata leads the group to a bridge to shorten their journey by three hours.",
+      "Parrot waits for them at the bridge, leading to a confrontation with Lomedy about the starving kingdom."
+    ],
     "characterIds": [
       "deputy-ace",
       "flamefrags",
       "lettucek",
+      "lomedy",
+      "parrotx2",
+      "saparata",
       "venthatguy",
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "ينضم Flamefrags إلى Cindercrest بسبب صديقه المقرب Lomedy للقتال ضد ParrotX2.",
+      "تتحالف Cindercrest مع مملكة الكهوف وتخطط لمهاجمة مدينة هايووتر.",
+      "يقود ساباراتا المجموعة إلى جسر لاختصار رحلتهم بثلاث ساعات.",
+      "ينتظر باروت العرض عند الجسر، مما يؤدي إلى مواجهة مع لوميدي بشأن مجاعة المملكة."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "1000 VS 1000 Player Minecraft Civil War",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/1000_VS_1000_Player_Minecraft_Civil_War"
+      },
+      {
+        "label": "Skill Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Skill_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-wgjRZCbGDjM",
@@ -2890,7 +3087,8 @@
       "trucksandtrains"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-rDMwg4wtbjs",
