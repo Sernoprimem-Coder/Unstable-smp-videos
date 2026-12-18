@@ -3094,7 +3094,12 @@
     "id": "sum-rDMwg4wtbjs",
     "videoId": "rDMwg4wtbjs",
     "summary": "FlameFrags unmasks the Invisible Knight as Wemmbu, but LettuceK's police force, the LAW, keeps ambushing their duel. The rivals team up and agree to fight Lettuce's whole army; if they win, the LAW leaves them alone.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags and ParrotX2 team up with builders to set a trap for the Invisible Knight.",
+      "FlameFrags drinks milk to reveal himself to the Invisible Knight.",
+      "The Invisible Knight misses his escape attempt using wind charge pearls.",
+      "A resulting TNT explosion kills the wolves of Flame and Parrot, exposing the Knight's identity through death messages."
+    ],
     "characterIds": [
       "flamefrags",
       "lettucek",
@@ -3103,13 +3108,37 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يتعاون FlameFrags و ParrotX2 مع فريق من البناة نصب فخ للفارس الخفي.",
+      "يشرب FlameFrags الحليب ليكشف عن نفسه للفارس الخفي.",
+      "يفشل الفارس الخفي في محاولة هروبه باستخدام شحنات الرياح.",
+      "يؤدي انفجار TNT إلى مقتل ذئاب Flame و Parrot، مما يكشف هوية الفارس من خلال رسائل الموت."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Exposing a Player Who Faked His Death",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Exposing_a_Player_Who_Faked_His_Death"
+      },
+      {
+        "label": "Skill Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Skill_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-BjNNkG4YlZY",
     "videoId": "BjNNkG4YlZY",
     "summary": "Wemmbu, secretly living as the Invisible Knight, is chased through traps by ParrotX2 and TheobaldTheBird until a TNT blast reveals who he is. He knocks Parrot into the void, and FlameFrags demands a rematch.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu escapes the courtroom in an obsidian box while being chased by Parrot and Theo.",
+      "Wemmbu flies to a nearby mountain to restock and hide his bright purple Elytra.",
+      "Wemmbu explores the server for an ender chest and decides to head to the End dimension stronghold.",
+      "Wemmbu loots an untouched potion room in the stronghold and finds ender chests.",
+      "Wemmbu encounters Parrot again while heading to the portal."
+    ],
     "characterIds": [
       "flamefrags",
       "parrotx2",
@@ -3117,13 +3146,38 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يهرب Wemmbu من المحكمة في صندوق أوبسيديان بينما مطارد من قبل Parrot و Theo.",
+      "يصطدم Wemmbu بجبل قريب لإعادة التخزين وإخفاء إيليترا البنفسجية الساطعة.",
+      "يستكشف Wemmbu الخادم بحثاً عن صندوق نهاية ويقرر التوجه إلى حصن أبعاد النهاية.",
+      "ينهب Wemmbu غرفة جرع غير مسلوسة في الحصن ويجد صناديق نهاية.",
+      "يواجه Wemmbu شخصية Parrot مرة أخرى أثناء توجهه نحو البوابة."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Got Hunted By Minecraft's Smartest Player",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Got_Hunted_By_Minecraft%27s_Smartest_Player"
+      },
+      {
+        "label": "Fake Identity Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Fake_Identity_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-K8W0J7SzuZ8",
     "videoId": "K8W0J7SzuZ8",
     "summary": "ParrotX2 teams up with FlameFrags to prove the mysterious Invisible Knight is Wemmbu, who faked his death. After impersonating him and laying traps, Parrot lures him into a TNT dome whose blast exposes Wemmbu's name in chat.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags and ParrotX2 ally with builders to set a trap for the Invisible Knight.",
+      "The Invisible Knight falls into the trap and converses with ParrotX2.",
+      "FlameFrags drinks milk to reveal himself from invisibility.",
+      "The Invisible Knight attempts to escape using a wind charge, which triggers an explosion.",
+      "The explosion kills FlameFrags's and Parrot's wolves, with the death messages revealing key information."
+    ],
     "characterIds": [
       "boosfer",
       "dragonmc",
@@ -3136,29 +3190,78 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يتحالف FlameFrags وParrotX2 مع البنائين لوضع فخ للفارس الخفي.",
+      "يقع الفارس الخفي في الفخ ويتحدث مع ParrotX2.",
+      "يشرب FlameFrags الحليب للكشف عن نفسه من حالة الاختفاء.",
+      "يحاول الفارس الخفي الهرب باستخدام شحنة رياح، مما يتسبب في انفجار.",
+      "يؤدي الانفجار إلى مقتل ذئاب FlameFrags وParrot، وتكشف رسائل الموت عن معلومات رئيسية."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Exposing a Player Who Faked His Death",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Exposing_a_Player_Who_Faked_His_Death"
+      },
+      {
+        "label": "Treasure Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Treasure_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-_cyb2yKhKt4",
     "videoId": "_cyb2yKhKt4",
     "summary": "LettuceK's Law recruits 100 fighters to make FlameFrags surrender. Disguised with Lomedy, Flame steals their gear shipment, then crushes Lettuce's army, explaining he hunts Wemmbu to prove skill beats power.",
-    "importantEvents": [],
+    "importantEvents": [
+      "LettuceK shows FlameFrags the new LAW base built by around 100 recruits from the nether.",
+      "LettuceK tries to make FlameFrags surrender his items and spend a fortnight in a prison cell, but Flame refuses.",
+      "LettuceK gives Flame three days to think about rehabilitating into a law-abiding citizen.",
+      "Flame calls his best friend Lomedy to Merchant City to gear up and plan against LAW."
+    ],
     "characterIds": [
       "deputy-ace",
       "flamefrags",
       "lettucek",
       "lomedy",
-      "parrotx2"
+      "parrotx2",
+      "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يعرض ليتوك كيه على فليم فراغز قاعدة LAW الجديدة التي بناها حوالي 100 مجند من النطاق.",
+      "يحاول ليتوك كيه إجبار فليم فراغز على تسليم أغراضه وقضاء أسبوعين في السجن، لكن فليم يرفض.",
+      "يمنح ليتوك فليم ثلاثة أيام للتفكير في التحول إلى مواطن ملتزم بالقانون.",
+      "يتصل فليم بصديقه المفضّل لوميدي في مدينة التجار للتجهيز والتخطيط ضد منظمة LAW."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "100 Players VS Minecraft Combat Master",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/100_Players_VS_Minecraft_Combat_Master"
+      },
+      {
+        "label": "Skill Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Skill_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-8cUugaivbew",
     "videoId": "8cUugaivbew",
     "summary": "Wemmbu hunts two players copying his invisible disguise. They lure him into a sealed courtroom trap, where he unmasks them as Theo and Parrot, then crafts ladders to glitch his way out.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu fakes his death and joins the Capitol City guard force under a new identity.",
+      "He fights Boosfer after a treaty is broken, then raids the bandits' base and kills most of them.",
+      "Wemmbu joins Jaden_MAN on an expedition to the Great Sea to find Boosfer and Boomie.",
+      "After getting captured and escaping with Jaden, Wemmbu eventually tracks down and kills Boomie."
+    ],
     "characterIds": [
+      "boomie",
       "boosfer",
       "eggchan",
       "fantst",
@@ -3169,13 +3272,31 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يزيف ويمبو موته وينضم إلى قوة حراس Capitol City برعاية هوية جديدة.",
+      "يقاتل بوسفير بعد خرق معاهدة، ثم يداهم قاعدة قطاع الطرق ويقتل معظمهم.",
+      "ينضم ويمبو إلى Jaden_MAN في رحلة استكشافية إلى البحر الأعظم للعثور على بوسفير وبومي.",
+      "بعد أسره والهروب مع جيدن، يتتبع ويمبو بومي ويقتله في النهاية."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Fake Identity Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Fake_Identity_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-941po3HH0fs",
     "videoId": "941po3HH0fs",
     "summary": "Using a true-invisibility glitch, SpokeIsHere and Mapicc prank new player JackLive_XD and war with griefer ApexPoint's team. Spoke tricks ApexPoint into a dripstone trap, and they kill him and ZeroCycle for good.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Mapicc and Spoke abuse a true invisibility glitch to prank new player JackLive_XD.",
+      "ApexPoint and ZeroCycleDemon3D appear, corner Jack, and eventually recruit him to their team.",
+      "Spoke and Mapicc go to the BAT headquarters to warn Leow0ok of ApexPoint's return."
+    ],
     "characterIds": [
       "apexpoint",
       "jepexx",
@@ -3185,60 +3306,163 @@
       "therealsquiddo"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يستغل Mapicc وSpoke خلل الاختفاء التام لمزاح اللاعب الجديد JackLive_XD.",
+      "يظهر ApexPoint وZeroCycleDemon3D ويحاصران Jack ويقومات بتجنيده في فريقهما.",
+      "يذهب Spoke وMapicc إلى مقر BAT لتحذير Leow0ok بشأن عودة ApexPoint."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "100% Invisibility Exploit VS Hardcore SMP",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/100%25_Invisibility_Exploit_VS_Hardcore_SMP"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-WgJtDIyF0dA",
     "videoId": "WgJtDIyF0dA",
     "summary": "Parrot and Theo slip into ClownPierce's Nether festival to find his secret vault, allying with FlameFrags. Flame betrays them, then saves them; Parrot loots the vault and agrees to find out what happened to Wemmbu.",
-    "importantEvents": [],
+    "importantEvents": [
+      "ClownPierce breaks into Parrot and Wifies's home and reveals he was hired to kill Parrot.",
+      "Parrot and Wifies go to Clown's circus to fight him for answers.",
+      "Clown gains the upper hand against Parrot and Wifies despite their numbers.",
+      "Leow0ok, JumperWho, Derapchu, Woogiex, and Willsion break into the circus and attack Clown.",
+      "Clown manages to escape from the attackers."
+    ],
     "characterIds": [
       "clownpierce",
+      "derapchu",
       "ferremc",
       "flamefrags",
       "helios",
+      "jumperwho",
+      "leow0ok",
       "parrotx2",
       "sky",
-      "theobaldthebird"
+      "theobaldthebird",
+      "wemmbu",
+      "wifies",
+      "willsion",
+      "woogiex"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يقتحم كلاون بيرس منزل باروت ووافيس ويكشف أنه تم استئجاره لقتل باروت.",
+      "يذهب باروت ووافيس إلى سيرك كلاون لقتاله من أجل الحصول على إجابات.",
+      "يحصل كلاون على اليد العليا ضد باروت ووافيس على الرغم من عددهم.",
+      "يقتحم كل من Leow0ok و JumperWho و Derapchu و Woogiex و Willsion السيرك ويهاجمون كلاون.",
+      "يتمكن كلاون من الهروب من المهاجمين."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Got Hunted by Minecraft's Deadliest Players",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Got_Hunted_by_Minecraft%27s_Deadliest_Players"
+      },
+      {
+        "label": "Treasure Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Treasure_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-O8ouRPbdDH4",
     "videoId": "O8ouRPbdDH4",
     "summary": "In the Nether to kill its ruler ClownPierce, FlameFrags allies with Parrot and Theo and kidnaps FerreMC. Hearing Parrot is using him, Flame sides with Clown, then turns on him to save them both.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags participates in AJTHEBOLD's PvP tournament to fight Wemmbu.",
+      "Flame easily beats Willsion in a fight.",
+      "Flame teases Wemmbu and watches Wemmbu defeat Wyll.",
+      "Flame defeats FerreMC after analyzing his playstyle.",
+      "Flame uses blast protection to counter Theo's carts."
+    ],
     "characterIds": [
+      "ajthebold",
       "clownpierce",
       "doomedslayer64",
       "ferremc",
       "flamefrags",
       "helios",
       "parrotx2",
-      "theobaldthebird"
+      "theobaldthebird",
+      "wemmbu",
+      "willsion"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يشارك FlameFrags في بطولة PvP الخاصة بـ AJTHEBOLD لقتال Wemmbu.",
+      "يهزم Flame بسهولة Willsion في قتال.",
+      "يضايق Flame اللاعب Wemmbu ويشاهد Wemmbu وهو يهزم Wyll.",
+      "يهزم Flame اللاعب FerreMC بعد تحليل أسلوب لعبه.",
+      "يستخدم Flame الحماية ضد الانفجار لمواجهة عربات Theo."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Dominating Minecraft's Deadliest PVP Tournament",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Dominating_Minecraft%27s_Deadliest_PVP_Tournament"
+      },
+      {
+        "label": "Skill Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Skill_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-7As1EXxthAA",
     "videoId": "7As1EXxthAA",
     "summary": "Wemmbu and Boosfer fall below the Nether into a hidden dimension where the Soul Keepers jail them. They team up to escape, and Wemmbu spares Boosfer in exchange for keeping his identity secret.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke has NULL break the bedrock at the bottom of the Nether and jumps into the void.",
+      "He arrives in the Underworld, an endless plain with broken structures, to decipher the book stolen from JamatoP.",
+      "Spoke discovers he cannot break or place blocks and realizes he cannot escape the Underworld.",
+      "He regains his focus, remembering his mission, and reads the Underworld book aloud."
+    ],
     "characterIds": [
       "boosfer",
+      "jamatop",
       "soul-keepers",
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "طلب سبوك من NULL كسر الأساس الصخري في أسفل النذر وقفز إلى الهاوية.",
+      "وصل إلى العالم السفلي، وهو سهل لا نهاية لها يحتوي على هياكل محطمة، لتفكيك شفرة الكتاب المسروق من JamatoP.",
+      "اكتشف سبوك أنه لا يستطيع كسر أو وضع الكتل وأدرك أنه لا يمكنه الهروب من العالم السفلي.",
+      "استعاد تركيزه متذكراً مهمته، وقرأ كتاب العالم السفلي بصوت عالٍ."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Exploring Minecraft’s Forgotten Dimension",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Exploring_Minecraft%E2%80%99s_Forgotten_Dimension"
+      },
+      {
+        "label": "Fake Identity Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Fake_Identity_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-1lbv8ts49C4",
     "videoId": "1lbv8ts49C4",
     "summary": "FlameFrags runs errands for Boosfer in return for news of Wemmbu, even shaking down Parrot for his helmet. Parrot mocks him, and after a fight with the Invisible Knight, Flame turns on Boosfer, who escapes.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags teams up with ParrotX2 and builders to set a trap for the Invisible Knight.",
+      "The Invisible Knight falls into the trap and converses with ParrotX2.",
+      "FlameFrags reveals himself by drinking milk.",
+      "The Invisible Knight attempts to escape using a wind charge pearl, accidentally igniting TNT.",
+      "The resulting explosion kills the tamed wolves of FlameFrags and Parrot, revealing the player's identity through the death messages."
+    ],
     "characterIds": [
       "boosfer",
       "ferremc",
@@ -3249,7 +3473,26 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يتعاون FlameFrags مع ParrotX2 والبناءين لوضع فخ للفارس غير المنظوظ.",
+      "يقع الفارس غير المنظوظ في الفخ ويتبادل الحديث مع ParrotX2.",
+      "يكشف FlameFrags عن نفسه عن طريق شرب الحليب.",
+      "يحاول الفارس غير المنظوظ الهروب باستخدام لؤلؤة شحنة الرياح، مما يؤدي إلى إشعال مادة تي إن تي عن طريق الخطأ.",
+      "يؤدي الانفجار الناتج إلى مقتل ذئاب FlameFrags و Parrot المستأنسة، مما يكشف عن هوية اللاعب من خلال رسائل الموت."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Exposing a Player Who Faked His Death",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Exposing_a_Player_Who_Faked_His_Death"
+      },
+      {
+        "label": "Skill Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Skill_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-ex9FC7A-A1I",
