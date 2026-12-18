@@ -3498,7 +3498,12 @@
     "id": "sum-ex9FC7A-A1I",
     "videoId": "ex9FC7A-A1I",
     "summary": "Still disguised, Wemmbu joins Capital City's guards to kill Boosfer, now working with FlameFrags. Their void trap fails, but Wemmbu convinces Flame that Boosfer is lying, and Boosfer flees into the Nether.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu travels to Merchant City to remain anonymous.",
+      "Merchants inform Wemmbu that potion ingredients are awaiting Nether shipments.",
+      "FlameFrags arrives to collect Ender Pearls.",
+      "Wemmbu trades his pearls for potion materials before his invisibility runs out."
+    ],
     "characterIds": [
       "boosfer",
       "eggchan",
@@ -3509,7 +3514,25 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يسافر ويمبو إلى مدينة التجار ليبقى مجهول الهوية.",
+      "يخبر التجار ويمبو أن مكونات الجرعات تنتظر شحنات النذر.",
+      "يصل FlameFrags لجمع لآلئ النهاية.",
+      "يتبادل ويمبو لآلئ الخاصة به بمواد الجرعات قبل نفاد اختفائه."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "How I \"DIED\" on a Hardcore Minecraft SMP",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/How_I_%22DIED%22_on_a_Hardcore_Minecraft_SMP"
+      },
+      {
+        "label": "Fake Identity Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Fake_Identity_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-DwlWTKGUBoQ",
@@ -3527,7 +3550,8 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-QlW3qCTCfK4",
@@ -3545,17 +3569,25 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-j1cyBXZhqTs",
     "videoId": "j1cyBXZhqTs",
     "summary": "Wemmbu fakes his death and goes undercover, invisible, in Capital City's guard force. He helps repel Boosfer's bandit attack, but Boosfer and Boomie learn who he is, so he vows to kill them both.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu travels to Merchant City since he cannot safely visit Capital City.",
+      "He learns from merchants that potion ingredients await Nether shipments.",
+      "Wemmbu waits at the portal using his remaining invisibility.",
+      "FlameFrags, Nether guards, and FerreMC arrive with the shipment.",
+      "Wemmbu trades some of his pearls for potion materials before leaving."
+    ],
     "characterIds": [
       "boomie",
       "boosfer",
       "eggchan",
+      "ferremc",
       "flamefrags",
       "minutetech",
       "parrotx2",
@@ -3565,13 +3597,38 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يسافر Wemmbu إلى مدينة التجار لأنه لا يستطيع زيارة العاصمة بأمان.",
+      "يعلم من التجار أن مكونات الجرعات تنتظر شحنات الجحيم.",
+      "ينتظر Wemmbu عند البوابة مستخدماً ما تبقى له من اختفاء.",
+      "يصل FlameFrags وحراس الجحيم وFerreMC مع الشحنة.",
+      "يتبادل Wemmbu بعض لؤلؤه بمواد الجرعات قبل المغادرة."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "How I \"DIED\" on a Hardcore Minecraft SMP",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/How_I_%22DIED%22_on_a_Hardcore_Minecraft_SMP"
+      },
+      {
+        "label": "Fake Identity Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Fake_Identity_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-F06GCUbg1EA",
     "videoId": "F06GCUbg1EA",
     "summary": "Leow0ok captures SpokeIsHere and Mapicc to try out for the Bounty Assassin Team. Spoke lies and schemes through his missions, even luring FlameFrags into a fight with Wemmbu, and gets accepted.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Invisible assassins ambush Spoke, Leow0ok, and Mapicc.",
+      "They survive a 100 block fall thanks to powdered snow and carpets.",
+      "Spoke and Mapicc discover Leow0ok orchestrated the betrayal.",
+      "Spoke surrenders his Riptide III trident under threat.",
+      "They follow the group to the new BAT Headquarters 2.0."
+    ],
     "characterIds": [
       "apexpoint",
       "baconnwaffles0",
@@ -3586,7 +3643,26 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يکمّن قتلة غير مرئيين لكل من Spoke وLeow0ok وMapicc.",
+      "ينجون من السقوط من ارتفاع 100 كتلة بفضل الثلج المسحوق والسجاد.",
+      "يكتشف Spoke وMapicc أن Leow0ok هو من دبر الخيانة.",
+      "يُسلم Spoke رمح Riptide III الخاص به تحت التهديد.",
+      "يتبعون المجموعة إلى مقر BAT 2.0 الجديد."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Became a Bounty Hunter on the Unstable SMP",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Became_a_Bounty_Hunter_on_the_Unstable_SMP"
+      },
+      {
+        "label": "BAT Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/BAT_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-4tc58Z2iO8g",
@@ -3601,15 +3677,22 @@
       "the-codmaster14"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-iH-skNpydl4",
     "videoId": "iH-skNpydl4",
     "summary": "Parrot and Theo follow an old trail of clues to Verdaria, a legendary hidden treasure city, dodging Boosfer's bandits. They learn ClownPierce killed its founder Verda over it, and find its huge vault.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Parrot sends players on an expedition over a hundred thousand blocks from spawn to establish Skymore.",
+      "Parrot and Theo return after a week and find all one thousand players have vanished.",
+      "The civilization is found completely intact and unlooted, but with unfinished houses.",
+      "Parrot holds an emergency meeting with guards to investigate the disappearance."
+    ],
     "characterIds": [
       "boosfer",
+      "clownpierce",
       "dragonmc",
       "jagle",
       "mixiku",
@@ -3619,13 +3702,36 @@
       "theobaldthebird"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يرسل باروت اللاعبين في رحلة استكشافية على بعد أكثر من مئة ألف متر من نقطة الظهور لإنشاء سكايمور.",
+      "يعود باروت وثيو بعد أسبوع ويجدان أن جميع اللاعبين الألف قد اختفوا.",
+      "تجد الحضارة سليمة تمامًا وغير مسلوبة، ولكن مع منازل غير مكتملة.",
+      "يعقد باروت اجتماعًا طارئًا مع الحراس للتحقيق في الاختفاء."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Searching for a Civilization that Doesn't Exist",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Searching_for_a_Civilization_that_Doesn%27t_Exist"
+      },
+      {
+        "label": "Treasure Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Treasure_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-1zaoCECm97o",
     "videoId": "1zaoCECm97o",
     "summary": "After losing to Wemmbu, FlameFrags rebuilds: he sets up a new base with Lomedy, farms experience, builds a wolf army and wipes out the Skullhound Bandits for full netherite. Then he hears Wemmbu has died.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags survives a dripstone trap and an ambush at his house.",
+      "He sets out on a journey to obtain a full set of netherite armor again.",
+      "Flame confronts Spoke and his team, wiping out most of them.",
+      "He lootes their base to find a netherite sword."
+    ],
     "characterIds": [
       "4cvit",
       "ashen",
@@ -3634,20 +3740,67 @@
       "flamefrags",
       "helios",
       "lomedy",
-      "mugm"
+      "mugm",
+      "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "نجا FlameFrags من كمين قطرات الحجر وكمون في منزله.",
+      "انطلق في رحلة للحصول على مجموعة كاملة من درع النذرايت مرة أخرى.",
+      "واجه Flame فريق Spoke وقضى على معظمهم.",
+      "قام بنهب قاعدتهم للعثور على سيف نذرايت."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Became Immortal on a Hardcore Minecraft Server",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Became_Immortal_on_a_Hardcore_Minecraft_Server"
+      },
+      {
+        "label": "Skill Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Skill_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-ji_ljyIrGxg",
     "videoId": "ji_ljyIrGxg",
-    "summary": "Spoke's video “Unstable SMP: Full Spoke Mafia ARC”, uploaded on 24 Aug 2025. It is part of the Invisible Mafia Arc.",
-    "summaryAr": "فيديو «Unstable SMP: Full Spoke Mafia ARC» من منظور Spoke، رُفع بتاريخ 24 أغسطس 2025. وهو جزء من Invisible Mafia Arc.",
-    "importantEvents": [],
-    "characterIds": [],
+    "summary": "SpokeIsHere and Mapicc investigate Roshambogames for item duping while dealing with invisible attackers orchestrated by Ashswagg. After their End base is destroyed and they discover Ash's betrayal, Ash traps them at a farm to steal Spoke's exploits, though Spoke and Mapicc barely escape. Meanwhile, ParrotX2 and Wifies attempt to start a hidden End civilization, only to be found by Deanthebean9 of the Invisible Mafia.",
+    "summaryAr": "يقوم SpokeIsHere و Mapicc التحقيق مع Roshambogames بتهمة نسخ العناصر بينما يتعاملان مع مهاجمين أختفوا عن الأنظار دبرهم Ashswagg. بعد تدمير قاعدة النهاية الخاصة بهم واكتشافهما خيانة Ash، يحاصرهما Ash في مزرعة لسرقة استغلالات Spoke، على الرغم من تمكن Spoke و Mapicc من الهرب بالكاد. في غضون ذلك، يشرع ParrotX2 و Wifies في تأسيس حضارة مخفية في النهاية، ليتم العثور عليها بواسطة Deanthebean9 من المافيا غير المنظورة.",
+    "importantEvents": [
+      "SpokeIsHere and Mapicc suspect Roshambogames of item duping and obtain farm coordinates from TheRealSquiddo's base.",
+      "Ashswagg's betrayal is revealed after he sends invisible attackers and destroys previous farms.",
+      "Ash confronts Spoke and Mapicc at the final farm to get Spoke's exploits, but they barely escape.",
+      "ParrotX2 and Wifies start a hidden End civilization, but are found by Deanthebean9 of the Invisible Mafia."
+    ],
+    "characterIds": [
+      "ashswagg",
+      "deanthebean9",
+      "mapicc",
+      "parrotx2",
+      "roshambogames",
+      "spokeishere",
+      "therealsquiddo",
+      "wifies"
+    ],
     "locationIds": [],
-    "auto": true
+    "importantEventsAr": [
+      "يشك كل من SpokeIsHere و Mapicc في تورط Roshambogames في نسخ العناصر ويحصلان على إحداثيات المزارع من قاعدة TheRealSquiddo.",
+      "يتم كشف خيانة Ashswagg بعد إرساله مهاجمين خفيين وتدمير المزارع السابقة.",
+      "يواجه Ash كل من Spoke و Mapicc في المرعة الأخيرة للحصول على استغلالات Spoke، لكنهما يهربان بالكاد.",
+      "يبدأ ParrotX2 و Wifies حضارة مخفية في النهاية، لكن يتم العثور عليها بواسطة Deanthebean9 من المافيا غير المنظورة."
+    ],
+    "ai": true,
+    "source": "ai-wiki",
+    "aiSources": [
+      {
+        "label": "Invisible Mafia Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   },
   {
     "id": "sum-6skFEOjUros",
@@ -5062,13 +5215,44 @@
   {
     "id": "sum-y8ZDtmZK56M",
     "videoId": "y8ZDtmZK56M",
-    "summary": "Parrot's video “100,000 Player Minecraft War: Nether VS Overworld”, uploaded on 18 Dec 2026. It is part of the Dimensional War Arc.",
-    "importantEvents": [],
+    "summary": "Parrot attempts to rally the Overworld and transport a villager to Cindercrest to prepare for the upcoming invasion led by ClownPierce. After facing skepticism and betrayal, Parrot and his companions flee to plan their next moves against the Nether Kingdom.",
+    "importantEvents": [
+      "Parrot transports his villager to Cindercrest to breed and prepare for the Nether Kingdom's invasion.",
+      "Saparata does not believe Parrot's claim about the invasion, forcing Parrot, TheobaldTheBird, and ReinaDrop to flee.",
+      "OutlawAndrew helps them get to JumperWho's base to stay and plan.",
+      "Parrot takes mercy on a Cindercrest soldier but gets betrayed.",
+      "Parrot and company manage to reach spawn through a tunnel."
+    ],
     "characterIds": [
-      "spokeishere"
+      "clownpierce",
+      "jumperwho",
+      "outlawandrew",
+      "reinadrop",
+      "saparata",
+      "spokeishere",
+      "theobaldthebird"
     ],
     "locationIds": [],
-    "auto": true,
-    "summaryAr": "فيديو «100,000 Player Minecraft War: Nether VS Overworld» من منظور Parrot، رُفع بتاريخ 18 ديسمبر 2026. وهو جزء من Dimensional War Arc."
+    "summaryAr": "يحاول باروت حشد العالم الأساسي ونقل قروي إلى سيندركريست للاستعداد للغزو الوشك بقيادة كلاون بيرس. بعد مواجهة التشكيك والخيانة، يفر باروت ورفاقه للتخطيط لتحركاتهم القادمة ضد مملكة النذر.",
+    "importantEventsAr": [
+      "ينقل باروت قرويه إلى سيندركريست للتكاثر والاستعداد لغزو مملكة النذر.",
+      "لا يصدق ساباراتا ادعاء باروت بشأن الغزو، مما يجبر باروت وثيوبالدبيرد ورينا دروب على الفرار.",
+      "يساعدهم أوتلو أندรู على الوصول إلى قاعدة جامبرهو للبقاء والتخطيط.",
+      "يعطف باروت على جندية من سيندركريست ولكنه يتعرض للخيانة.",
+      "يتمكن باروت ورفاقه من الوصول إلى نقطة الظهور عبر نفق."
+    ],
+    "ai": true,
+    "source": "ai-wiki",
+    "aiSources": [
+      {
+        "label": "10,000 Minecraft Player War: END vs NETHER",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/10,000_Minecraft_Player_War:_END_vs_NETHER"
+      },
+      {
+        "label": "Dimensional War Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Dimensional_War_Arc"
+      }
+    ],
+    "aiAt": "2026-12-18"
   }
 ]
