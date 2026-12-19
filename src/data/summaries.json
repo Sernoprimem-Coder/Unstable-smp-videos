@@ -4562,7 +4562,12 @@
     "id": "sum-faY0qDzcKxg",
     "videoId": "faY0qDzcKxg",
     "summary": "Parrot and his Bounty Assassin Team hunt the masked Director, who dares them to name him. After a falling-out with Leow0ok, Parrot learns the Director is his supposedly dead friend Wifies, and is forced to follow him.",
-    "importantEvents": [],
+    "importantEvents": [
+      "BAT chases the Director across the destroyed BAT headquarters.",
+      "The Director activates a trap with multiple Full Netherite Zombies.",
+      "BAT escapes the trap by killing the zombies and obtaining Netherite gear.",
+      "Parrot goes to Redstone Town and bribes 4CVIT for information about mass buyers."
+    ],
     "characterIds": [
       "4cvit",
       "derapchu",
@@ -4577,28 +4582,76 @@
       "wifies"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يطارد BAT المدير عبر مقر BAT المدمر.",
+      "يفعل المدير فخاً يحتوي على العديد من زومبي النذرايت الكاملين.",
+      "يهرب BAT من الفخ عن طريق قتل الزومبي والحصول على عتاد النذرايت.",
+      "يذهب باروت إلى بلدة ريدستون ويرشو 4CVIT للحصول على معلومات حول المشترين بكميات كبيرة."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Hunting a Minecraft Player Who Doesn't Exist",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Hunting_a_Minecraft_Player_Who_Doesn%27t_Exist"
+      },
+      {
+        "label": "The Director Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/The_Director_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-IKaPHKQvG7M",
     "videoId": "IKaPHKQvG7M",
     "summary": "SpokeIsHere sneaks invisibly into JumperWho's void base and hides there for 100 days, wrecking it and calling himself 'The Director'. Its owners, the Bounty Assassin Team, catch him, but he escapes with chorus fruit.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke arrives at the #1 base owned by Reddoons and Yeah Jaron.",
+      "Spoke uses an elytra and firework rockets to get inside the base.",
+      "Spoke hides behind bookshelves to avoid being spotted by Reddoons.",
+      "Spoke visits his stash on day 3 to get potion materials, ender pearls, and a chorus fruit."
+    ],
     "characterIds": [
       "derapchu",
       "jumperwho",
       "leow0ok",
       "parrotx2",
-      "spokeishere"
+      "reddoons",
+      "spokeishere",
+      "yeah-jaron"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يصل سابوك إلى القاعدة رقم 1 المملوكة لـ ريدونز ويانا جارون.",
+      "يستخدم سابوك إليترا وصواريخ الألعاب النارية للدخول إلى القاعدة.",
+      "يختبئ سابوك خلف رفوف الكتب لتجنب رؤيته من قبل ريدونز.",
+      "يزور سابوك مخبئه في اليوم الثالث للحصول على مواد جرعات وعين أندر وثمرة كوروس."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "100 Days Hidden in a Minecraft Chunk Base",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/100_Days_Hidden_in_a_Minecraft_Chunk_Base"
+      },
+      {
+        "label": "Secret Base Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Secret_Base_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-8bvsM_u1Lh0",
     "videoId": "8bvsM_u1Lh0",
     "summary": "Loppezz asks Wemmbu to win back her ice mountain from Fantst's team, who threaten to blow it up. Wemmbu fights his way in anyway; Fantst detonates the base and escapes, and Wemmbu gives loppezz netherite armour.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu loots a trial chamber and accidentally attacks loppezz before she asks for help.",
+      "Wemmbu infiltrates the ice mountain to fight Fantst's team, where a bomb threat is made.",
+      "Wemmbu and loppezz turn invisible to re-enter the base but get trapped in a cell by homunculus1031.",
+      "They attempt to defuse the bomb with water before being spotted and forced to leave."
+    ],
     "characterIds": [
       "fantst",
       "homunculus1031",
@@ -4606,56 +4659,152 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يقوم ويمبو بنهب غرفة محاكمة ويهاجم لومبيز عن طريق الخطأ قبل أن تطلب المساعدة.",
+      "يتسلل ويمبو إلى الجبل الجليدي لقتال فريق فانست، حيث يتم التهديد بتفجير قنبلة.",
+      "يصبح ويمبو ولومبيز غير مرئيين لإعادة دخول القاعدة لكن يتم حبسهما في زنزانة بواسطة homunculus1031.",
+      "يحاولان إبطال مفعول القنبلة بالماء قبل أن يتم رصدهما وإجبارهما على المغادرة."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "How I DESTROYED the Unstable SMP",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/How_I_DESTROYED_the_Unstable_SMP"
+      },
+      {
+        "label": "Power Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Power_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-u2CxccaHBhM",
     "videoId": "u2CxccaHBhM",
     "summary": "Wemmbu is ambushed while looting the abandoned Bounty Assassin Team base. One attacker, Wyll, befriends him, then tricks him into a void trap; Wemmbu escapes, infiltrates Wyll's crew and wipes them out.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu loots the abandoned BAT base and survives an arrow cannon attack from three players.",
+      "Wemmbu takes a player's pets hostage and ultimately kills both the pets and the player.",
+      "A netherite armored player attacks Wemmbu and activates a stasis chamber.",
+      "An invisible player warns Wemmbu that he is about to die and blows up the entire base."
+    ],
     "characterIds": [
       "wemmbu",
       "wyll"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يقوم Wemmbu بنهب قاعدة BAT المهجورة وينجو من هجوم مدفع سهام من قبل ثلاثة لاعبين.",
+      "يحتجز Wemmbu حيوانات أليف لأحد اللاعبين كرهائن ويقتل في النهاية الحيوانات الأليفة واللاعب.",
+      "يهاجم لاعب يرتدي درع الترايت العجيب (netherite) Wemmbu ويفعل غرفة ركود (stasis chamber).",
+      "يحذر لاعب غير مرئي Wemmbu من أنه على وشك الموت ويقوم بتفجير القاعدة بأكملها."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "How I HUNTED the Unstable SMP",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/How_I_HUNTED_the_Unstable_SMP"
+      },
+      {
+        "label": "Power Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Power_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-UJyBjBXaiZI",
     "videoId": "UJyBjBXaiZI",
     "summary": "Toxic players blow up FlameFrags's base and kill all but one of his wolves. He hunts their leader Razor2gud from base to base, destroying his towns and surviving a TNT trap hidden under a rigged duel.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags wipes out a group of toxic players demanding his items.",
+      "Flame finds Lomedy's base to reside in temporarily.",
+      "A dropped lodestone compass gives Flame a clue to find the clan's leader.",
+      "Flame fights VEN0M and his army at an island castle, forcing VEN0M to flee."
+    ],
     "characterIds": [
       "ashen",
-      "flamefrags"
+      "flamefrags",
+      "lomedy",
+      "ven0m"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يقضي FlameFrags على مجموعة من اللاعبين السامين الذين طالبوا بأغراضه.",
+      "يجد Flame قاعدة Lomedy ليقيم فيها مؤقتاً.",
+      "تعطي بوصلة حجر lodestone مسقطة لـ Flame دليلاً للعثور على زعيم العشيرة.",
+      "يقاتل Flame اللاعب VEN0M وجيشه في قلعة جزيرة، مما يجبر VEN0M على الفرار."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "SOLO Player VS Toxic Minecraft Civilization",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/SOLO_Player_VS_Toxic_Minecraft_Civilization"
+      },
+      {
+        "label": "Toxic War Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Toxic_War_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-QbDvvN2cBbA",
     "videoId": "QbDvvN2cBbA",
     "summary": "The hacker TruOriginal wrecks BAT's base and hunts Parrot, Leow0ok and Nufuli with shapeshifting and teleports. They lure him under their orbital cannon and Nufuli kills him, but The Director then has Nufuli killed.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu escapes the courtroom while being chased by Parrot and Theo.",
+      "Wemmbu travels to the stronghold to use ender chests in the End dimension.",
+      "Wemmbu encounters Parrot again near the End portal.",
+      "ItzRealMe attacks Parrot, leading to conflicts involving the Bounty Assassin Team."
+    ],
     "characterIds": [
       "4cvit",
       "derapchu",
       "f1nlo",
+      "itzrealme",
       "leow0ok",
       "nufuli",
       "parrotx2",
       "r4trick",
       "truoriginal",
+      "wemmbu",
       "wifies"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يهرب ويمبو من قاعة المحكمة بينما يطارده باروت وتيو.",
+      "يسافر ويمبو إلى الحصن لاستخدام صناديق النهاية في بُعد النهاية.",
+      "يواجه ويمبو باروت مرة أخرى بالقرب من بوابة النهاية.",
+      "يهاجم ItzRealMe باروت، مما يؤدي إلى صراعات تشمل فريق قتلة المكافآت."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Got Hunted By Minecraft's Smartest Player",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Got_Hunted_By_Minecraft%27s_Smartest_Player"
+      },
+      {
+        "label": "The Director Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/The_Director_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-Vhnn_sG7xUk",
     "videoId": "Vhnn_sG7xUk",
     "summary": "Feared fighter FlameFrags sets out to rebuild a full netherite set, beating trappers, Spoke's hired squads and BAT's spies. After a drawn rematch with Wemmbu, he survives Spoke's traps and completes his armor.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags escapes a dripstone trap and survives a TNT minecart ambush.",
+      "Flame crafts and enchants new armor to replace his broken gear.",
+      "Flame confronts and wipes out most of Spoke's team of players.",
+      "Flame loots a player's base to find the netherite sword."
+    ],
     "characterIds": [
       "derapchu",
       "flamefrags",
@@ -4668,7 +4817,25 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "فليم فراغز ينجو من فخ قطرات الحجر وكمائن عربة التعدين المفخخة.",
+      "فليم يصنع ويسحر درعاً جديداً ليحل محل عتاده المكسور.",
+      "فليم يواجه ويقضي على معظم أعضاء فريق اللاعب سبوك.",
+      "فليم نهب قاعدة أحد اللاعبين للعثور على سيف النيذرايت."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Became Immortal on a Hardcore Minecraft Server",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Became_Immortal_on_a_Hardcore_Minecraft_Server"
+      },
+      {
+        "label": "Skill Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Skill_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-VKAJNHx40xQ",
@@ -4681,13 +4848,19 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-aR9APHl0-DY",
     "videoId": "aR9APHl0-DY",
     "summary": "Spoke spends 100 days hidden in Reddoons and Yeah_Jaron's top base, secretly siphoning their farms and meddling in their trades. When bandits raid it, his trap accidentally blows up the whole base and he flees.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke targets the base owned by Reddoons and Yeah Jaron to hide in for 100 days.",
+      "Spoke uses an elytra and firework rockets to gain entry into the base.",
+      "Spoke hides behind bookshelves from Reddoons after almost being discovered.",
+      "Spoke visits his stash on day 3 to retrieve potion materials and ender pearls."
+    ],
     "characterIds": [
       "jepexx",
       "reddoons",
@@ -4695,23 +4868,65 @@
       "yeah-jaron"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يستهدف Spoke القاعدة المملوكة لـ Reddoons وYeah Jaron للاختباء فيها لمدة 100 يوم.",
+      "يستخدم Spoke الإليترا وصواريخ الألعاب النارية للدخول إلى القاعدة.",
+      "يختبئ Spoke خلف رفوف الكتب من Reddoons بعد أن كاد يتم اكتشافه.",
+      "يزور Spoke مخبأه في اليوم الثالث لاستعادة مواد جرعات ولآنيء الإندر."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "100 Days Hidden in a Minecraft Chunk Base",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/100_Days_Hidden_in_a_Minecraft_Chunk_Base"
+      },
+      {
+        "label": "Secret Base Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Secret_Base_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-48fZaSwUdmg",
     "videoId": "48fZaSwUdmg",
     "summary": "Wemmbu chases Jaden_MAN into an abandoned, warden-filled civilization, teaming with Eggchan, loppezz and peaceful Rejoicin. After Jaden's wardens kill Rejoicin, Wemmbu beats Jaden but strips him and leaves him alive.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Eggchan uncovers books revealing an abandoned civilization closed off by a vote.",
+      "Rejoicin joins Wemmbu and Eggchan to try to kill Jaden_MAN.",
+      "Rejoicin is killed by wardens and trapped with Mining Fatigue III.",
+      "FlameFrags rescues Jaden."
+    ],
     "characterIds": [
       "arcn",
       "eggchan",
+      "flamefrags",
       "jaden-man",
       "loppezz",
       "rejoicin",
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "إيجشان يكتشف كتباً تكشف عن حضارة مهجورة أُغلقت بتصويت.",
+      "ريجويسِين ينضم إلى ويلمبو وإيجشان لمحاولة قتل جادين_مان.",
+      "ريجويسِين يُقتل بواسطة الحراس ويُحبس بتأثير إرهاق التعدين 3.",
+      "فلايم فراغس ينقذ جادين."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Abandoned Civilization",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Abandoned_Civilization"
+      },
+      {
+        "label": "Pirate Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-3BrIBpcl6ps",
