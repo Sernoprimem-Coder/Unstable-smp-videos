@@ -4932,7 +4932,12 @@
     "id": "sum-3BrIBpcl6ps",
     "videoId": "3BrIBpcl6ps",
     "summary": "Chasing the Dragon Egg, Spoke secretly moves into Reddoons and Yeah_Jaron's base, where Mapicc and PlanetLord join him. They prank Jaron and raid the vaults, but Reddoons grabs the Egg, and Spoke vows to haunt him.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke infiltrates the base owned by Reddoons and Yeah Jaron.",
+      "Spoke uses an elytra and firework rockets to get inside after the door closes.",
+      "Spoke hides behind bookshelves to avoid being spotted by Reddoons.",
+      "On day 3, Spoke visits his stash to get potion materials, ender pearls, and a chorus fruit."
+    ],
     "characterIds": [
       "baconnwaffles0",
       "mapicc",
@@ -4942,7 +4947,25 @@
       "yeah-jaron"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يتسلل Spoke إلى القاعدة المملوكة لـ Reddoons وYeah Jaron.",
+      "يستخدم Spoke إيليترا وصواريخ ألعاب نارية للدخول بعد إغلاق الباب.",
+      "يختبئ Spoke خلف رفوف الكتب لتجنب اكتشافه من قبل Reddoons.",
+      "في اليوم الثالث، يزور Spoke مخبئه للحصول على مواد صنع الجرعات وعניب إندر وثمرة كوروس."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "100 Days Hidden in a Minecraft Chunk Base",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/100_Days_Hidden_in_a_Minecraft_Chunk_Base"
+      },
+      {
+        "label": "Secret Base Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Secret_Base_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-4JyJCTNUEAc",
@@ -4958,45 +4981,100 @@
       "wifies"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-29tLMMQ6YCc",
     "videoId": "29tLMMQ6YCc",
     "summary": "Launched with Eggchan to the lawless Pirate Islands, Wemmbu scavenges gear, frees Egg and battles Jaden_MAN and Arcn. A hidden helper, TheobaldTheBird, helps him destroy the pirates' pearl cannon and beat Jaden.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Eggchan uncovers books about the abandoned civilization",
+      "Rejoicin joins forces with Wemmbu and Eggchan against Jaden_MAN",
+      "Rejoicin is killed by wardens and trapped with Mining Fatigue III",
+      "FlameFrags rescues Jaden"
+    ],
     "characterIds": [
       "arcn",
       "eggchan",
+      "flamefrags",
       "jaden-man",
       "lettucek",
       "loppezz",
+      "rejoicin",
       "theobaldthebird",
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يكشف Eggchan عن كتب حول الحضارة المهجورة",
+      "ينضم Rejoicin إلى Wemmbu وEggchan ضد Jaden_MAN",
+      "يُقتل Rejoicin بواسطة الحراس ويتم حبسه بجهد التعدين الثالث",
+      "FlameFrags ينقذ جادن"
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Abandoned Civilization",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Abandoned_Civilization"
+      },
+      {
+        "label": "Pirate Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-U7TCIEmotdI",
     "videoId": "U7TCIEmotdI",
     "summary": "Spoke secretly lives 100 days inside ashwagg's hidden base, spying on Ash and Squiddo and stealing their loot by hijacking a trade with Reddoons. Ash reveals he gave the Dragon Egg to Reddoons, so Spoke goes after it.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke attempts to infiltrate the base owned by Reddoons and Yeah Jaron.",
+      "Spoke uses an elytra and firework rockets to enter the base.",
+      "Spoke hides behind bookshelves to avoid being spotted by Reddoons.",
+      "Spoke visits his stash to get potion materials, ender pearls, and a chorus fruit on day 3."
+    ],
     "characterIds": [
       "ashswagg",
       "george-junior",
       "reddoons",
       "spokeishere",
-      "therealsquiddo"
+      "therealsquiddo",
+      "yeah-jaron"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يحاول Spoke التسلل إلى القاعدة المملوكة لـ Reddoons وYeah Jaron.",
+      "يستخدم Spoke إيليترا وصواريخ الألعاب النارية لدخول القاعدة.",
+      "يختبئ Spoke خلف رفوف الكتب لتجنب رصده من قبل Reddoons.",
+      "يزور Spoke مخبئه للحصول على مواد جرعات، وأسرار إندر، وفاكهة الكورس في اليوم الثالث."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "100 Days Hidden in a Minecraft Chunk Base",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/100_Days_Hidden_in_a_Minecraft_Chunk_Base"
+      },
+      {
+        "label": "Secret Base Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Secret_Base_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-kkd96ca-U2Q",
     "videoId": "kkd96ca-U2Q",
     "summary": "Trap maker MrCube6 targets Parrot inside BAT's base with void traps and bombs. Parrot and an overlooked Derapchu recover stolen gear and capture Cube, who escapes but leaves a book from The Director.",
-    "importantEvents": [],
+    "importantEvents": [
+      "The Director hires the redstone genius MrCube6 to neutralize Parrot.",
+      "Parrot encounters JumperWho and is disguised as a spy named Alkaline.",
+      "Leow0ok announces a spy check during ongoing tensions within the group.",
+      "Parrot and Derapchu deal with the theft of all of BAT's wealth."
+    ],
     "characterIds": [
       "4cvit",
       "derapchu",
@@ -5009,34 +5087,86 @@
       "parrotx2"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يقوم المخرج بتوظيف عبقري الريدستون MrCube6 لتحييد باروت.",
+      "يلتقي باروت بـ JumperWho ويتم تنكره كجاسوس يدعى Alkaline.",
+      "يعلن Leow0ok عن فحص للجواسيس وسط التوترات المستمرة داخل المجموعة.",
+      "يتعامل باروت و Derapchu مع سرقة جميع ثروات فريق BAT."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Got Hunted by Minecraft Bounty Hunters",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Got_Hunted_by_Minecraft_Bounty_Hunters"
+      },
+      {
+        "label": "The Director Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/The_Director_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-9-LyPLUoX-o",
     "videoId": "9-LyPLUoX-o",
     "summary": "Wemmbu and Eggchan build an empire on ManePear's old land, with Wemmbu hunting experience bottles to pay citizens. Pirate leader Jaden_MAN lures him away and takes Egg hostage, forcing Wemmbu to surrender.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu and Eggchan build a house and face attacks from TheobaldTheBird.",
+      "Wemmbu and Egg gather EXP bottles to start their own empire and recruit players.",
+      "Wemmbu kills almost everyone at the pirates' base after players are mugged.",
+      "Jaden_MAN holds Eggchan hostage and forces him to give up his gear.",
+      "Wemmbu and Eggchan are exiled to a set of islands."
+    ],
     "characterIds": [
       "arcn",
       "dione4k",
       "eggchan",
       "jaden-man",
       "loppezz",
+      "manepear",
       "pangi",
       "spongs",
+      "theobaldthebird",
       "wato1876",
       "wemmbu",
       "willerhide"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يبني ويمبو وإيجشان منزلاً ويواجهان هجمات من TheobaldTheBird.",
+      "يجمع ويمبو وإيج جرة الخبرة لبدء إمبراطوريتهم الخاصة وتجنيد اللاعبين.",
+      "يقتل ويمبو معظم من في قاعدة القراصنة بعد تعرض اللاعبين للسلب.",
+      "يحتجز Jaden_MAN إيجشان كرهينة ويجبره على التخلي عن عتاده.",
+      "يتم نفي ويمبو وإيجشان إلى مجموعة من الجزر."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Eggchan",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Eggchan"
+      },
+      {
+        "label": "Pirate Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-TtVKfqquGwA",
     "videoId": "TtVKfqquGwA",
     "summary": "World-class fighter ItzRealMe hunts Parrot, who is taken in by Leow0ok's bounty hunter team BAT. After going it alone fails, BAT rescues him and he joins them; Itz reveals The Director ordered the hit.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu escapes the courtroom encased in an obsidian box while Parrot and Theo chase him.",
+      "Parrot and Theo attack Wemmbu, stating it is because Wemmbu killed Boomie and Sky.",
+      "Wemmbu searches for an ender chest and decides to head to the End dimension as a last option.",
+      "Wemmbu loots a potion room in the stronghold and finds ender chests.",
+      "Wemmbu stumbles into Parrot again near the portal as Parrot tries to offer him a choice to reveal his identity."
+    ],
     "characterIds": [
+      "boomie",
       "derapchu",
       "dylpickleyt",
       "itzrealme",
@@ -5044,16 +5174,42 @@
       "leow0ok",
       "mugm",
       "nufuli",
-      "parrotx2"
+      "parrotx2",
+      "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يهرب Wemmbu من المحكمة المحاطة بصندوق سبج بينما يطارده Parrot وTheo.",
+      "يهاجم Parrot وTheo اللاعب Wemmbu مشيرين إلى أن السبب هو قتله لـ Boomie وSky.",
+      "يبحث Wemmbu عن صندوق أندر ويقرر التوجه إلى بعد النهاية كخيار أخير.",
+      "يقوم Wemmbu نهب غرفة جرعات في الحصن ويجد صناديق أندر.",
+      "يصادف Wemmbu اللاعب Parrot مرة أخرى بالقرب من البوابة بينما يحاول Parrot منحه خياراً للكشف عن هويته."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Got Hunted By Minecraft's Smartest Player",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Got_Hunted_By_Minecraft%27s_Smartest_Player"
+      },
+      {
+        "label": "The Director Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/The_Director_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-MXD53PF5nvY",
     "videoId": "MXD53PF5nvY",
     "summary": "Seeking peace in a Pale Garden, Wemmbu and Eggchan are harassed by TheobaldTheBird, who wants a fight. With Kenadian's defenses they hold out until Theo takes her hostage; Wemmbu wins the duel.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu and Eggchan build a house and fight off TheobaldTheBird.",
+      "Wemmbu and Egg start their own empire and recruit multiple players.",
+      "Wemmbu attacks a pirate base after members are mugged.",
+      "Jaden_MAN holds Egg hostage and forces him to surrender his gear.",
+      "Wemmbu and Egg are exiled to a set of islands."
+    ],
     "characterIds": [
       "eggchan",
       "kenadian",
@@ -5061,18 +5217,43 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "بناء Wemmbu و Eggchan منزلاً والصد هجمات TheobaldTheBird.",
+      "بدء Wemmbu و Egg إمبراطوريتهما الخاصة وتجنيد عدة لاعبين.",
+      "مهاجمة Wemmbu قاعدة للقراصنة بعد تعرض أعضاء للسرقة.",
+      "احتجاز Jaden_MAN لـ Egg رهينة وإجباره على تسليم عتاده.",
+      "نفي Wemmbu و Egg إلى مجموعة من الجزر."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Invisible Mafia",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia"
+      },
+      {
+        "label": "Pirate Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-x9-V64fR9sU",
     "videoId": "x9-V64fR9sU",
     "summary": "Spoke and Mapicc learn from Quackenstein where the Mafia stores the ender pearls it uses to kill disloyal members. Spoke destroys every pearl, ending the Mafia, then spares ashwagg and sends him into exile.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Parrot and Theo head to the outer End islands to find the Tomb of the Minecraft Mafia.",
+      "They use a flying machine to reach a huge island filled with cherry blossom trees and a massive door.",
+      "CoinMonke and other players arrive, trying to access the tomb as well.",
+      "An invisible player in full netherite with a quartz eye trim appears after a player is given the darkness effect."
+    ],
     "characterIds": [
       "ashswagg",
       "baconnwaffles0",
       "beckytronviii",
       "clownpierce",
+      "coinmonke",
       "derapchu",
       "eggchan",
       "f1nlo",
@@ -5095,7 +5276,25 @@
       "wifies"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يتوجه باروت وثيو إلى جزر النهاية الخارجية للعثور على قبر مافيا ماين كرافت.",
+      "يستخدمان آلة طيران للوصول إلى جزيرة ضخمة مليئة بأشجار أزهار الكرز وباب ضخم.",
+      "يصل CoinMonke ولافين آخرون محاولين الوصول إلى القبر أيضاً.",
+      "يظهر لاعب خفي بדרع نيثريت كامل مع تقليم عين الكوارتز بعد إعطاء أحد اللاعبين تأثير الظلام."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Finding the Tomb of the Minecraft Mafia",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Finding_the_Tomb_of_the_Minecraft_Mafia"
+      },
+      {
+        "label": "Invisible Mafia Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-CpNP39w2hEk",
@@ -5124,7 +5323,12 @@
     "id": "sum-ZBxGfg91HEY",
     "videoId": "ZBxGfg91HEY",
     "summary": "Parrot leads a shrinking resistance from a bunker, District 13, and ashwagg kills Wifies. Spoke breaks the Mafia's hold on its members, Parrot lights beacons as they drop their invisibility, and Ash names 'The Director'.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Invisible Mafia invades and destroys the Far Lands civilization.",
+      "Horace builds a bunker closer to spawn named District 13 and gives everyone a tour.",
+      "Parrot, Wifies, and others invite players like rekrap2, JumperWho, Ratrick, and Finiahn to join District 13.",
+      "Wifies and Parrot check on their beacons, only to find them destroyed by the Mafia."
+    ],
     "characterIds": [
       "ashswagg",
       "clownpierce",
@@ -5151,7 +5355,25 @@
       "wifies"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "تغزو المافيا الخفية حضارة الأراضي البعيدة وتدمرها.",
+      "يبني Horace ملجأً أقرب إلى نقطة الظهور يسمى District 13 ويقوم بعمل جولة للجميع.",
+      "يدعو Parrot وWifies وآخرون لاعبين مثل rekrap2 وJumperWho وRatrick وFiniahn للانضمام إلى District 13.",
+      "يفحص Wifies وParrot مناراتهما ليجدا أنها دمرت من قبل المافيا."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Unstable SMP: Doomsday",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP:_Doomsday"
+      },
+      {
+        "label": "Invisible Mafia Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-AUcJWUH4d1E",
