@@ -3806,7 +3806,12 @@
     "id": "sum-6skFEOjUros",
     "videoId": "6skFEOjUros",
     "summary": "A broke FlameFrags runs errands for an invisible player who turns out to be SpokeIsHere. Spoke's last job sends him to a Mafia stash, where Wemmbu and his TNT cannons beat him and break his prized chestplate.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags is offered riches by a mysterious invisible player if he completes quests.",
+      "Flame goes to Capital City and confronts MisterLegend101 for stolen potions.",
+      "Flame pops his totems until MisterLegend101 gives up the potions.",
+      "Flame returns the potions to the invisible player and receives an enchanted golden apple as a reward."
+    ],
     "characterIds": [
       "clownpierce",
       "falconu",
@@ -3818,13 +3823,36 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يُعرض على FlameFrags الثروة من قبل لاعب خفي غامض إذا أكمل المهام.",
+      "يذهب Flame إلى العاصمة ويواجه MisterLegend101 للحصول على الجرعات المسروقة.",
+      "يستخدم Flame التوتيم الخاص به حتى يتخلى MisterLegend101 عن الجرعات.",
+      "يعيد Flame الجرعات إلى اللاعب الخفي ويتلقى تفاحة ذهبية مسحورة مكافأة له."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Minecraft Pro VS Orbital Strike Cannon",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Minecraft_Pro_VS_Orbital_Strike_Cannon"
+      },
+      {
+        "label": "Skill Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Skill_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-oBZ7ydMaQis",
     "videoId": "oBZ7ydMaQis",
     "summary": "Armed with orbital TNT cannons from the Far Lands, Wemmbu blasts through Capital City, The Law and Jaden_MAN's castle hunting FlameFrags, then finally defeats Flame at an old Mafia stash.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags searches for stolen potions from MisterLegend101 to satisfy a mysterious invisible player.",
+      "FlameFrags visits a deserted and destroyed Capital City.",
+      "Wemmbu and Egg head to the Far Lands to catch Sharpness and retrieve a stolen mace.",
+      "Wemmbu battles Sharpness in the Far Lands and defeats him."
+    ],
     "characterIds": [
       "falconu",
       "flamefrags",
@@ -3836,13 +3864,36 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يبحث FlameFrags عن جرعات مسروقة من MisterLegend101 لإرضاء لاعب خفي غامض.",
+      "يزور FlameFrags مدينة عاصمة مهجورة ومدمرة.",
+      "يتوجه Wemmbu وEgg إلى الأراضي البعيدة للقبض على Sharpness واستعادة صولجان مسروق.",
+      "يقاتل Wemmbu شخصية Sharpness في الأراضي البعيدة ويهزمه."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Minecraft Pro VS Orbital Strike Cannon",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Minecraft_Pro_VS_Orbital_Strike_Cannon"
+      },
+      {
+        "label": "Farlands Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Farlands_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-MaoQ9nXXIxg",
     "videoId": "MaoQ9nXXIxg",
     "summary": "SpokeIsHere's former army, now led by the masked 'Executive', hunts him and Mapicc, overrunning their bases. They flee through the Nether to Leow0ok's base, where Leo helps them kill the hunters.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke's 1000 player army storms and blows up their base.",
+      "Spoke and Mapicc use a secret escape and chicken cannons to reach Mapicc's sky base.",
+      "Hunters find their location and start pillaring up.",
+      "An invisible player with a voice changer approaches them and warns Spoke that his actions have consequences."
+    ],
     "characterIds": [
       "baconnwaffles0",
       "leow0ok",
@@ -3850,27 +3901,69 @@
       "spokeishere"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "جيش سبوك المكون من 1000 لاعب يقتحم قاعدتهما ويفجرها.",
+      "سبوك ومابيكس يستخدمان هروباً سرياً ومدافع الدجاج للوصول إلى قاعدة مابيكس السماوية.",
+      "المصطادون يجدون موقعهما ويبدأون بالبناء للأعلى.",
+      "لاعب خفي بمغير صوت يقترب منهما ويحذر سبوك من أن أفعاله لها عواقب."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Got Betrayed by my 1000 Player Army...",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Got_Betrayed_by_my_1000_Player_Army..."
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-4He0k2FSx7Q",
     "videoId": "4He0k2FSx7Q",
     "summary": "Freed, Parrot finds spawn ruined by Withers and joins Theo in Capital City, ruled by greedy mayor Reddoons. They smuggle survivors in, beat Boosfer's scammers and win the city's debts forgiven.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu and Eggchan deal with a ruined base during a server-wide famine caused by scarce resources.",
+      "The master assassin Flowtives attacks Wemmbu to claim an 80,000-diamond bounty placed by King Saparata.",
+      "MinuteTech arrives mid-fight to re-gear Wemmbu and defeat Flow's reinforcements.",
+      "Flow escapes into underground tunnels after stealing a chance to get away, while Eggchan refuses to chase him."
+    ],
     "characterIds": [
       "boosfer",
       "dragonmc",
+      "eggchan",
       "flamefrags",
+      "flowtives",
       "fymada",
       "lezy",
+      "minutetech",
       "parrotx2",
       "puqi",
       "reddoons",
+      "saparata",
       "sky",
-      "theobaldthebird"
+      "theobaldthebird",
+      "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يتعامل Wemmbu و Eggchan مع قاعدة مدمرة وسط مجاعة على مستوى السيرفر ناتجة عن ندرة الموارد.",
+      "يهاجم القاتل المحترف Flowتives اللاعب Wemmbu للحصول على مكافأة قدرها 80,000 ماسة وضعها الملك ساباراتا.",
+      "يصل MinuteTech في منتصف القتال لتجهيز Wemmbu وهزيمة تعزيزات Flow.",
+      "يهرب Flow إلى الأنفاق تحت الأرض بعد فرصه في الهرب، بينما يرفض Eggchan مطاردته."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "How I Saved the World's Largest Minecraft Server",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/How_I_Saved_the_World%27s_Largest_Minecraft_Server"
+      },
+      {
+        "label": "Treasure Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Treasure_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-xxbwmsi4n-U",
@@ -3885,14 +3978,21 @@
       "willsion"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-QhxnImk2GFQ",
     "videoId": "QhxnImk2GFQ",
     "summary": "In the void city, Wemmbu and Eggchan loot rare gear and find orbital TNT cannons, but the locals keep The Forge from them. Their leader Serpentbound lures them to an end portal, and both are sent through it.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Sharpness steals Wemmbu's mace and escapes using an ender pearl stasis chamber.",
+      "4CVIT helps Wemmbu and Eggchan reach the Far Lands using a pearl cannon.",
+      "Wemmbu and Eggchan fight Sharpness at the Far Lands City.",
+      "Wemmbu fights Sharpness in a final duel and knocks him into the void."
+    ],
     "characterIds": [
+      "4cvit",
       "eggchan",
       "firestar2008",
       "geegeegamer",
@@ -3901,57 +4001,157 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يسرق شاربنس صولجان ومبو ويهرب باستخدام حجرة ركود لؤلؤة النهاية.",
+      "يساعد 4CVIT ومبو وإيغشان على الوصول إلى الأراضي البعيدة باستخدام مدفع لؤلؤة.",
+      "يقاتل ومبو وإيغشان شاربنس في مدينة الأراضي البعيدة.",
+      "يقاتل ومبو شاربنس في مبارزة أخيرة ويسقطه في الهاوية."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Explored Beyond the Minecraft Farlands",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Explored_Beyond_the_Minecraft_Farlands"
+      },
+      {
+        "label": "Farlands Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Farlands_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-MTTAHCfE8KY",
     "videoId": "MTTAHCfE8KY",
     "summary": "FlameFrags refuses Jaden_MAN's offer to join his pirates. After losing to Jaden's mace-and-trident combo in the rain, he griefs Spongs's farm for slow-falling arrows, beats Jaden and cuts him off for good.",
-    "importantEvents": [],
+    "importantEvents": [
+      "LettuceK recruits members to take down FlameFrags and demands he surrender.",
+      "FlameFrags plans with Lomedy to deal with LAW.",
+      "FlameFrags learns that LAW has imprisoned Jaden.",
+      "FlameFrags uses training from Leow0ok to defeat LAW and find the prison."
+    ],
     "characterIds": [
       "flamefrags",
       "jaden-man",
+      "leow0ok",
+      "lettucek",
       "lomedy",
       "spongs",
       "willsion"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يقوم LettuceK بتجنيد أعضاء للقضاء على FlameFrags ويطالب بتسليمه.",
+      "يخطط FlameFrags مع Lomedy للتعامل مع LAW.",
+      "يعلم FlameFrags أن LAW قد سجنوا جادين.",
+      "يستخدم FlameFrags التدريب من Leow0ok هزيمة LAW والعثور على السجن."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "100 Players VS Minecraft Combat Master",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/100_Players_VS_Minecraft_Combat_Master"
+      },
+      {
+        "label": "Betrayal Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Betrayal_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-UC17MxP9b0A",
     "videoId": "UC17MxP9b0A",
     "summary": "Searching the Far Lands for The Forge, a rumoured source of powerful gear, Wemmbu and Eggchan fight Firestar2008 and mace user Nitenly, cross ever stranger glitched terrain and find a city in the void.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu and Eggchan are attacked by The Avengers, a group of Wemmbu's past enemies.",
+      "Wemmbu successfully hides from Fantst and escapes the group.",
+      "The duo explores a dungeon and traverses strange gravel lands.",
+      "Wemmbu's elytra breaks in the spiky mountains biome, forcing him to walk."
+    ],
     "characterIds": [
       "eggchan",
+      "fantst",
       "firestar2008",
       "nitenly",
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يتعرض Wemmbu و Eggchan للهجوم من قبل المنتقمون، وهم مجموعة من أعداء Wemmbu السابقين.",
+      "ينجح Wemmbu في الاختباء من Fantst والهروب من المجموعة.",
+      "يستكشف الثنائي زنزانة ويعبران أراضي حصى غريبة.",
+      "ينكسر جناح الإليترا الخاص بـ Wemmbu في منطقة الجبال المدببة، مما يجبره على المشي."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Explored Beyond the Minecraft Fartherlands",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Explored_Beyond_the_Minecraft_Fartherlands"
+      },
+      {
+        "label": "Farlands Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Farlands_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-dcn93cKGs-Y",
     "videoId": "dcn93cKGs-Y",
     "summary": "FlameFrags escapes a void trap set by LettuceK's Law, then helps Jaden_MAN rob a town for netherite. The Law hits Flame with TNT and Wardens, and Lettuce reveals Jaden set him up, but Flame survives it all.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu travels to Merchant City to acquire potion materials from a Nether shipment while staying invisible.",
+      "FlameFrags wins a PVP tournament by defeating Willsion, FerreMC, TheobaldTheBird, and Wemmbu.",
+      "FlameFrags discovers that his friend Jaden_MAN is imprisoned by the team LAW.",
+      "FlameFrags trains in TNT minecart PVP with Leow0ok to defeat LAW and rescue Jaden_MAN."
+    ],
     "characterIds": [
       "falconu",
+      "ferremc",
       "flamefrags",
       "jaden-man",
+      "leow0ok",
       "lettucek",
-      "mixiku"
+      "mixiku",
+      "theobaldthebird",
+      "wemmbu",
+      "willsion"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يسافر ويمبو إلى مدينة التجار للحصول على مواد الجرعات من شحنة نذر بينما يظل غير مرئي.",
+      "يفوز فليم فراغز في بطولة لاعب ضد لاعب بعد تغلبه على ويلسون، وفير إم سي، وثيوبالد بيرد، وويمبو.",
+      "يكشوف فليم فراغز أن صديقه جايدن مان مسجون من قبل فريق لاو.",
+      "يتدرب فليم فراغز على قتال عربات التعدجم المحملة بالتي إن تي مع ليووك لههزم فريق لاو وإنقاذ جايدن مان."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "How I \"DIED\" on a Hardcore Minecraft SMP",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/How_I_%22DIED%22_on_a_Hardcore_Minecraft_SMP"
+      },
+      {
+        "label": "Betrayal Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Betrayal_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-09kYLH4QQ24",
     "videoId": "09kYLH4QQ24",
     "summary": "SpokeIsHere founds the Spoke Galactic Empire and raises an army of players, leading raids on Hannahxxrose and MinuteTech while dodging assassination attempts, until his army turns on him.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Arachn1d explains the purge and drops 1,000 players into a huge build.",
+      "Wemmbu is hunted as a high-value target and defends himself in a cave.",
+      "Wemmbu makes peace with Yungyx and they become teammates.",
+      "CodMaster and BanditKing encounter each other with hostile intentions."
+    ],
     "characterIds": [
       "baconnwaffles0",
       "hannahxxrose",
@@ -3959,11 +4159,27 @@
       "mapicc",
       "minutetech",
       "spokeishere",
+      "wemmbu",
       "willerhide",
-      "yeah-jaron"
+      "yeah-jaron",
+      "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يشرح Arachn1d التطهير ويُسقط 1000 لاعب في بناء ضخم.",
+      "يتم مطاردة Wemmbu كهدف عالي القيمة ويدافع عن نفسه في كيف.",
+      "يعقد Wemmbu السلام مع Yungyx ويصبحان زميلين في الفريق.",
+      "يلتقي CodMaster و BanditKing ببعضهما البعض بنوايا عدائية."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "1000 Players Simulate THE PURGE in Minecraft",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/1000_Players_Simulate_THE_PURGE_in_Minecraft"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-7WMdry6jMxA",
