@@ -4185,7 +4185,12 @@
     "id": "sum-7WMdry6jMxA",
     "videoId": "7WMdry6jMxA",
     "summary": "FlameFrags and Jaden_MAN gather Wemmbu's old enemies to hunt him in the Far Lands, and Flame tricks Sharpness out of Wemmbu's mace. At the showdown Flame betrays the team, saves Wemmbu and returns his mace.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke, Mapicc, and PrinceZam find a village full of people.",
+      "Spoke builds a redstone machine rigged to TNT minecarts underneath the houses.",
+      "Spoke triggers the machine using a glitch to break obsidian, destroying the village and killing its residents.",
+      "They stash their resources and head towards Leow0ok's location."
+    ],
     "characterIds": [
       "4cvit",
       "baablu",
@@ -4194,20 +4199,47 @@
       "fantst",
       "flamefrags",
       "jaden-man",
+      "leow0ok",
+      "mapicc",
+      "princezam",
       "spongs",
       "wemmbu",
       "willsion",
       "wyll"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "وجد Spoke وMapicc وPrinceZam قرية مليئة بالناس.",
+      "بنى Spoke آلة ريدستون موصولة بعربات تعدين محملة بتی إن تي تحت المنازل.",
+      "قام Spoke بتشغيل الآلة باستخدام خلل لكسر حجر السج، مما أدى إلى تدمير القرية وقتل سكانها.",
+      "قاموا بتخزين موارددهم وتوجهوا نحو موقع Leow0ok."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Breaking Hardcore Minecraft to Get Revenge",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Breaking_Hardcore_Minecraft_to_Get_Revenge"
+      },
+      {
+        "label": "Betrayal Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Betrayal_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-kpUHhYpHolg",
     "videoId": "kpUHhYpHolg",
     "summary": "In the Far Lands, Wemmbu and Eggchan are hunted by 'The Avengers', a team of his old enemies. Wemmbu beats Lakerek and his orbital TNT strikes at a golden temple, then fights beside FlameFrags, who returns his mace.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Sharpness steals Wemmbu's mace and escapes using an ender pearl stasis chamber.",
+      "4CVIT guides Wemmbu and Eggchan to a pearl cannon that teleports them to the Far Lands.",
+      "Wemmbu and Eggchan find Sharpness near the Far Lands City and fight him inside a house.",
+      "The conflict evolves into a siege and a continuing chase within the Far Lands."
+    ],
     "characterIds": [
+      "4cvit",
       "baablu",
       "conexion",
       "eggchan",
@@ -4222,49 +4254,121 @@
       "wyll"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "سرق شاربنس صولجان ويمبو وهرب باستخدام غرفة استقرار لؤلؤة النهاية.",
+      "أرشد 4CVIT ويمبو وEggchan إلى مدفع لؤلؤ قام بنقلهما إلى الأراضي البعيدة.",
+      "وجد ويمبو وEggchan شاربنس بالقرب من مدينة الأراضي البعيدة وتكاتلا لقتاله داخل منزل.",
+      "تطور الصراع إلى حصار ومطاردة مستمرة داخل الأراضي البعيدة."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Explored Beyond the Minecraft Farlands",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Explored_Beyond_the_Minecraft_Farlands"
+      },
+      {
+        "label": "Farlands Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Farlands_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-C2LjQWaKZek",
     "videoId": "C2LjQWaKZek",
     "summary": "Sharpness steals Wemmbu's mace and flees to the Far Lands, the glitched edge of the world. Wemmbu and Eggchan chase him through strange terrain and ghostly echoes of the past, fighting him again and again.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu and Egg chase Sharpness to the Far Lands to recover the stolen mace.",
+      "Wemmbu fights Sharpness at the old Far Lands Civilization and a copy of the Zam Empire.",
+      "Wemmbu defeats Sharpness in a final duel and saves him from the void.",
+      "Wemmbu escapes from the Avengers and defeats Lakerek to get large amounts of gear."
+    ],
     "characterIds": [
       "4cvit",
       "conexion",
       "eggchan",
       "horace-altman",
+      "lakerek",
       "loppezz",
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يطارد ويمبو وإغ شارپنس إلى الأراضي البعيدة لاستعادة الصولجان المسروق.",
+      "يحارب ويمبو شارپنس في حضارة الأراضي البعيدة القديمة ونسخة من إمبراطورية زام.",
+      "يهزم ويمبو شارپنس في مبارزة نهائية وينقذه من الفراغ.",
+      "يهرب ويمبو من المنتقمين ويهزم لاكيريك للحصول على كميات كبيرة من العتاد."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Far Lands",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Far_Lands"
+      },
+      {
+        "label": "Farlands Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Farlands_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum--WtYNyJlGbI",
     "videoId": "-WtYNyJlGbI",
     "summary": "FlameFrags searches for his missing best friend Jaden_MAN, clashing with LettuceK's bounty hunters, The Law. With Leow0ok's help he tracks them down and frees Jaden, who says Wemmbu imprisoned him.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Parrot escapes bounty hunters and the infinity base lockdown.",
+      "JumperWho disguises Parrot as a spy named Alkaline.",
+      "FlameFrags wins a PVP tournament defeating several opponents.",
+      "FlameFrags learns Leow0ok's training and rescues Jaden_MAN from the LAW."
+    ],
     "characterIds": [
       "ashen",
       "cookiebunsquat",
       "falconu",
       "flamefrags",
       "jaden-man",
+      "jumperwho",
       "leow0ok",
       "lettucek",
       "mixiku",
       "nezoshoki",
-      "spongs"
+      "spongs",
+      "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يهرب Parrot من صائدي الجوائز وإغلاق قاعدة اللانهية.",
+      "تقوم JumperWho بتنكر Parrot كجاسوس يدعى Alkaline.",
+      "يفوز FlameFrags في بطولة PVP ويهزم عدة خصوم.",
+      "يتعلم FlameFrags تدريب Leow0ok وينقذ Jaden_MAN من فريق LAW."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Got Hunted by Minecraft Bounty Hunters",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Got_Hunted_by_Minecraft_Bounty_Hunters"
+      },
+      {
+        "label": "Betrayal Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Betrayal_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-CNzhqZu3DIs",
     "videoId": "CNzhqZu3DIs",
     "summary": "Wifies jails Parrot in Paragon, guarded by Parrot's blackmailed friends. In a final standoff over a TNT trap, Parrot leaves behind the spyglass from their friendship; Wifies, remembering himself, dies reaching for it.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Parrot gets trapped in a cell in the prison named Paragon.",
+      "Parrot escapes the cell using a fishing rod and a wind charge on a flying machine.",
+      "Wifies clears all of Parrot's items after telling him to throw his spyglass.",
+      "Parrot tries to kill Wifies with a wooden sword, but Wifies's totem pops and he gets teleported away."
+    ],
     "characterIds": [
       "derapchu",
       "jumperwho",
@@ -4273,13 +4377,37 @@
       "wifies"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يتم احتجاز باروت في زنزانة داخل سجن يسمى باراغون.",
+      "يهرب باروت من الزنزانة باستخدام صنارة صيد وشحن رياح على آلة طائرة.",
+      "يقوم وايفيس بمحو جميع أغراض باروت بعد أن طلب منه رمي منظاره.",
+      "يحاول باروت قتل وايفيس بسيف خشبي، لكن تميمة وايفيس تنفجر ويتم نقله بعيداً."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Escaping Paragon: The Perfect Minecraft Prison",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Escaping_Paragon:_The_Perfect_Minecraft_Prison"
+      },
+      {
+        "label": "The Director Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/The_Director_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-8UQ6nkR-tXk",
     "videoId": "8UQ6nkR-tXk",
     "summary": "FlameFrags enters AJTHEBOLD's PvP tournament, beating Willsion, FerreMC and Theo's explosive minecarts to reach the final, where he defeats Wemmbu and teases him about it.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags joins a PvP tournament hosted by AJTHEBOLD to get a rematch against Wemmbu.",
+      "Flame easily defeats Willsion in his first fight of the tournament.",
+      "Flame teases Wemmbu by taking his shulker boxes and fighting him with his fists.",
+      "Flame defeats FerreMC after recapping Ferre's playstyle and past.",
+      "Flame buys blast protection in Merchant City to counter TheobaldTheBird's carts during their fight."
+    ],
     "characterIds": [
       "ajthebold",
       "conexion",
@@ -4293,7 +4421,26 @@
       "wyll"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "ينضم FlameFrags إلى بطولة PvP باستضافة AJTHEBOLD للحصول على مباراة إعادة ضد Wemmbu.",
+      "يهزم Flame منافسه Willsion بسهولة في أول قتال له بالبطولة.",
+      "يقوم Flame بمضايقة Wemmbu عبر أخذ صناديق الشولكر الخاصة به والقتال ضده بقبضتيه.",
+      "يهزم Flame اللاعب FerreMC بعد استعراض أسلوب قتاله وماضيه.",
+      "يشتري Flame حماية من الانفجارات في مدينة التجار للتصدي لعربات TheobaldTheBird خلال قتالهم."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Dominating Minecraft's Deadliest PVP Tournament",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Dominating_Minecraft%27s_Deadliest_PVP_Tournament"
+      },
+      {
+        "label": "Skill Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Skill_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-RDsvjW82SRc",
@@ -4313,13 +4460,20 @@
       "wyll"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-E3lN0tAufX4",
     "videoId": "E3lN0tAufX4",
     "summary": "FlameFrags battles a toxic clan led by VEN0M, a mace-wielding ex-Mafia member. With help from the farmer Lomedy, who lends him a mace and builds TNT machines, Flame destroys the clan's base and kills VEN0M.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags wipes out a group of toxic players demanding his items.",
+      "Flame finds and stays at Lomedy's base for a temporary time.",
+      "A lodestone compass from a body gives Flame a clue to find the clan leader.",
+      "Flame travels to an island castle to confront the toxic clan and their leader, VEN0M.",
+      "Flame defeats the army and beats VEN0M until he runs away."
+    ],
     "characterIds": [
       "ashen",
       "flamefrags",
@@ -4327,7 +4481,26 @@
       "ven0m"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يقضي FlameFrags على مجموعة من اللاعبين السامين الذين يطالبون باغراضه.",
+      "يجد Flame قاعدة Lomedy ويقيم فيها مؤقتاً.",
+      "بوصلة حجر مسننة من إحدى الجثث تعطي Flame دليلاً للعثور على قائد العشيرة.",
+      "يسافر Flame إلى قلعة في جزيرة لمواجهة العشيرة السامّة وقائدهم VEN0M.",
+      "يهزم Flame الجيش ويضرب VEN0M حتى يهرب."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "SOLO Player VS Toxic Minecraft Civilization",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/SOLO_Player_VS_Toxic_Minecraft_Civilization"
+      },
+      {
+        "label": "Toxic War Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Toxic_War_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-VBhOumCHKac",
@@ -4342,20 +4515,48 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-KSam6yqbA-s",
     "videoId": "KSam6yqbA-s",
     "summary": "Toxic players kidnap FlameFrags's wolf Ashen. He fights through base after base, each with new tricks, then beats T0X1N's commanders, survives T0X1N's attempt to execute him, kills him and frees Ashen.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags wipes out a group of toxic players surrounding him and resides in Lomedy's base.",
+      "A lodestone compass dropped by a defeated body gives Flame a clue to find the clan's leader.",
+      "Flame travels to an island castle in the middle of the ocean to confront the toxic clan.",
+      "The leader VEN0M appears with a mace and is revealed to be a diamond trim Mafia member like Flame.",
+      "Flame defeats the army and fights VEN0M, causing him to run away and call it a stalemate."
+    ],
     "characterIds": [
       "ashen",
       "flamefrags",
-      "t0x1n"
+      "lomedy",
+      "t0x1n",
+      "ven0m"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يقضي FlameFrags على مجموعة من اللاعبين السامين الذين أحاطوا به ويقيم في قاعدة Lomedy.",
+      "تعطي بوصلة حجر بارز سقطت من جثة هزمة دليلاً لـ Flame للعثور على زعيم العشيرة.",
+      "يسافر Flame إلى قلعة جزيرة في منتصف المحيط لمواجهة العشيرة السامة.",
+      "يظهر الزعيم VEN0M مع هراوة ويتضح أنه عضو في المافيا ذات الزخرفة الماسية مثل Flame.",
+      "يهزم Flame الجيش ويقاتل VEN0M، مما يجعله يهرب ويعتبرها تعادلاً."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "SOLO Player VS Toxic Minecraft Civilization",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/SOLO_Player_VS_Toxic_Minecraft_Civilization"
+      },
+      {
+        "label": "Toxic War Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Toxic_War_Arc"
+      }
+    ],
+    "aiAt": "2026-12-19"
   },
   {
     "id": "sum-faY0qDzcKxg",
