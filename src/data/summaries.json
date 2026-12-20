@@ -5300,9 +5300,16 @@
     "id": "sum-CpNP39w2hEk",
     "videoId": "CpNP39w2hEk",
     "summary": "After ClownPierce burns their treehouse, Wemmbu joins Parrot's resistance just long enough to win a mace, then takes FerreMC's mace too. He distracts the Mafia during a prison break, then leaves with Eggchan.",
-    "importantEvents": [],
+    "importantEvents": [
+      "SpokeIsHere and Mapicc investigate item duping and face attacks from invisible players sent by Ashswagg.",
+      "Spoke and Mapicc discover that Ashswagg betrayed them after multiple farms are blown up.",
+      "Ashswagg demands Spoke's exploits and sends invisible players, though Spoke and Mapicc barely escape.",
+      "ParrotX2 and Wifies try to start a hidden End civilization, but Deanthebean9 finds them for the Mafia."
+    ],
     "characterIds": [
+      "ashswagg",
       "clownpierce",
+      "deanthebean9",
       "eggchan",
       "f1nlo",
       "ferremc",
@@ -5317,7 +5324,25 @@
       "wifies"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "حقق SpokeIsHere و Mapicc في نسخ العناصر وواجهوا هجمات من لاعبين غير مرئيين أرسلهم Ashswagg.",
+      "اكتشف Spoke و Mapicc أن Ashswagg خانهما بعد تفجير العديد من المزارع.",
+      "طالب Ashswagg باستغلالات Spoke وأرسل لاعبين غير مرئيين، على الرغم من نجاح Spoke و Mapicc في الهرب بالكاد.",
+      "حاول ParrotX2 و Wifies بدء حضارة مخفية في النفاية، لكن Deanthebean9 عثر عليهما لصالح المافيا."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Invisible Mafia",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia"
+      },
+      {
+        "label": "Invisible Mafia Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-ZBxGfg91HEY",
@@ -5379,7 +5404,13 @@
     "id": "sum-AUcJWUH4d1E",
     "videoId": "AUcJWUH4d1E",
     "summary": "In Horace's Far Lands city, Parrot joins the Warriors, wins a council seat and ousts leader Purpled to unite them with the Farmers. Dean dies trying to win back his trust, and ashwagg's Mafia destroys the city.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Cindercrest and its allies win many battles against Parrot's Kingdom in the war.",
+      "Arachn1d plans to betray Cindercrest and take Saparata's place as ruler.",
+      "Wemmbu is tasked by Arachn1d to defeat ShoeBilly at Steampunk City.",
+      "Wemmbu violates Arachn1d's orders during the fight by spearing an innocent player and using a Stab Shot.",
+      "Wemmbu ultimately lets Shoebilly go after breaking his helmet and declaring it a warning."
+    ],
     "characterIds": [
       "arcn",
       "ashswagg",
@@ -5401,20 +5432,46 @@
       "purpled",
       "pyxii",
       "r4trick",
+      "saparata",
       "sharooh",
       "theobaldthebird",
       "wato1876",
+      "wemmbu",
       "wifies",
       "z4ya"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "تفوز Cindercrest وحلفاؤها بالعديد من المعارك ضد مملكة Parrot في الحرب.",
+      "يخطط Arachn1d لخيانة Cindercrest وأخذ مكان Saparata الحاكم.",
+      "يُكلف Arachn1d اللاعب Wemmbu لهزيمة ShoeBilly في مدينة Steampunk City.",
+      "يخالف Wemmbu أوامر Arachn1d أثناء القتال من خلال طعن لاعب بريء واستخدام ضربة طعن.",
+      "يدع Wemmbu اللاعب Shoebilly يذهب في النهاية بعد كسر خوذته وإعلان ذلك كتحذير."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Went to WAR on a Hardcore Minecraft SMP",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Went_to_WAR_on_a_Hardcore_Minecraft_SMP"
+      },
+      {
+        "label": "Invisible Mafia Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-YPExvQkv_iI",
     "videoId": "YPExvQkv_iI",
     "summary": "ManePear trains Wemmbu to fight while they hunt high-ranking Mafia members, and Wemmbu masters the mace. FlameFrags holds Eggchan hostage to take the mace, and Mane vanishes, leaving a sign: 'lost cause'.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags and Lomedy return to fix Flame's old base on the Unstable SMP.",
+      "An invisible player named HernandoDomin3_ blows up the base and challenges Flame.",
+      "Flame fights Hernando and combos him without giving him a chance to hit.",
+      "Hernando runs away after four totem pops."
+    ],
     "characterIds": [
       "arcn",
       "ashswagg",
@@ -5423,6 +5480,7 @@
       "flamefrags",
       "leow0ok",
       "lettucek",
+      "lomedy",
       "loppezz",
       "manepear",
       "mapicc",
@@ -5430,13 +5488,36 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يعود FlameFrags و Lomedy لإصلاح قاعدة Flame القديمة على Unstable SMP.",
+      "لاعب خفي يدعى HernandoDomin3_ يفجر القاعدة ويتحدى Flame.",
+      "يقاتل Flame خصمه Hernando ويقوم بضربه دون إعطائه فرصة للهجوم.",
+      "يهرب Hernando بعد تفجير أربعة توتم."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Became a Minecraft Combat Master",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Became_a_Minecraft_Combat_Master"
+      },
+      {
+        "label": "Invisible Mafia Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-Ss5ggp8Ij14",
     "videoId": "Ss5ggp8Ij14",
     "summary": "With PlanetLord and Leow0ok, Spoke goes undercover in the Mafia as 'Fish Bucket', rescuing Mapicc and climbing the ranks, even killing an innocent player. At his promotion duel, MinuteTech turns on ashwagg with them.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke and Mapicc are chased by invisible players in the Nether.",
+      "MinuteTech saves them and questions them about the Invisible Mafia.",
+      "They learn that Minute used to be part of Ashswagg's Mafia.",
+      "They discover how Ashswagg weaponized the Mafia members."
+    ],
     "characterIds": [
       "ashswagg",
       "baconnwaffles0",
@@ -5459,7 +5540,25 @@
       "wifies"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يتم مطاردة Spoke و Mapicc بواسطة لاعبين غير مرئيين في الجحيم.",
+      "ينقذهما MinuteTech ويسألهما عن المافيا غير المرئية.",
+      "يعلمان أن Minute كان جزءاً من مافيا Ashswagg.",
+      "يكتشفان كيف قام Ashswagg بتسليح أعضاء المافيا."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Got Hunted by the Minecraft Mafia",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Got_Hunted_by_the_Minecraft_Mafia"
+      },
+      {
+        "label": "Invisible Mafia Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-r_zCM4ueMAY",
@@ -5477,13 +5576,19 @@
       "wifies"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-haxHwlvEN5g",
     "videoId": "haxHwlvEN5g",
     "summary": "Wemmbu is forced to join the secretive Skyblock Civilization under leader Jaron and enforcer Straight. He exposes Jaron's hidden contraband, but Straight opens a portal and lets the Mafia raid the city.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu sees invisible players flying to Skyblock Civilization and begins exploring.",
+      "Pangi and Jaron tell Wemmbu he must become a citizen or be killed.",
+      "Straight catches Wemmbu trying to escape and promises to always watch him.",
+      "Pangi teaches Wemmbu how to work on the civilization's farms and store items."
+    ],
     "characterIds": [
       "arcn",
       "dumbisdumb",
@@ -5498,32 +5603,80 @@
       "yeah-jaron"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يرى Wemmbu لاعبين غير مرئيين يطيرون إلى حضارة سكاي بلاك ويبدأ الاستكشاف.",
+      "يخبر Pangi و Jaron اللاعب Wemmbu أنه يجب أن يصبح مواطنًا أو يتم قتله.",
+      "يقبض Straight على Wemmbu أثناء محاولته الهروب ويعد بمراقبته دائماً.",
+      "يعلم Pangi اللاعب Wemmbu كيفية العمل في مزارع الحضارة وتخزين العناصر."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Discovered a Minecraft Sky Civilization",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Discovered_a_Minecraft_Sky_Civilization"
+      },
+      {
+        "label": "Invisible Mafia Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-TcEPha03_WE",
     "videoId": "TcEPha03_WE",
     "summary": "Hunted by ashwagg's Invisible Mafia, Spoke and Mapicc team up with ex-member MinuteTech, but Mapicc is captured, Squiddo betrays them and Minute rejoins the Mafia. His old exploits are patched; he finds JamatoP's will.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu escapes the courtroom encased in an obsidian box while being chased by Parrot and Theo.",
+      "Wemmbu flies to a nearby mountain to restock and hide his bright purple Elytra.",
+      "Wemmbu searches for an ender chest and travels to the stronghold to access the End dimension.",
+      "Wemmbu encounters Parrot again near the portal as Parrot tries to make him reveal his identity."
+    ],
     "characterIds": [
       "ashswagg",
       "baconnwaffles0",
+      "jamatop",
       "jumperwho",
       "manepear",
       "mapicc",
       "minutetech",
       "planetlord",
       "spokeishere",
-      "therealsquiddo"
+      "therealsquiddo",
+      "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يهرب Wemmbu من قاعة المحكمة محبوساً في صندوق أوبسيديان بينما يطارده Parrot و Theo.",
+      "يصطدم Wemmbu بطائرة إلى جبل مجاور لإعادة تخزين الموارد وإخفاء جناحه الأرجواني الساطع.",
+      "يبحث Wemmbu عن صندوق نهاية ويسافر إلى المعقل للوصول إلى عالم النهاية.",
+      "يواجه Wemmbu شخصية Parrot مرة أخرى بالقرب من البوابة بينما يحاول Parrot جعله يكشف هويته."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Got Hunted By Minecraft's Smartest Player",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Got_Hunted_By_Minecraft%27s_Smartest_Player"
+      },
+      {
+        "label": "Invisible Mafia Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-ZeTQAuvjFLQ",
     "videoId": "ZeTQAuvjFLQ",
     "summary": "Caught robbing Reddoons, Parrot, Wifies and Dean are made to mine diamond quotas in the Mafia's Mining City. They rob vaults to free miners, but Reddoons kills their friend LuigiToan and ashwagg tries to recruit them.",
-    "importantEvents": [],
+    "importantEvents": [
+      "ParrotX2 and Wifies travel to the end dimension to build a hidden civilization.",
+      "They catch and trap an invisible person following them, revealing it is deanthebean9.",
+      "Dean reveals he is part of the Invisible Mafia and's life is in danger.",
+      "Parrot sees an opportunity to recruit Dean into their new civilization."
+    ],
     "characterIds": [
       "arcn",
       "ashswagg",
@@ -5548,31 +5701,81 @@
       "wifies"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "سافر ParrotX2 و Wifies إلى بعد النهاية لبناء حضارة مخفية.",
+      "أمسكا بشخص خفي وأوقعا به، ليتبين أنه deanthebean9.",
+      "كشف دين أنه جزء من المافيا الخفية وأن حياته في خطر.",
+      "رأى باروت فرصة لتجنيد دين في حضارتهما الجديدة."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Built Minecraft's Safest Civilization",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Built_Minecraft%27s_Safest_Civilization"
+      },
+      {
+        "label": "Invisible Mafia Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-EAzylenTscQ",
     "videoId": "EAzylenTscQ",
     "summary": "Wemmbu and PrinceZam must solve a vast multi-room escape room ClownPierce had built. They finish by crafting a mace and reach the End, where Wemmbu fights Clown until he flees.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu and PrinceZam are kidnapped and forced into an obsidian box simulation by ClownPierce.",
+      "PrinceZam attacks Wemmbu and pops all three of his totems.",
+      "Eggchan drops into the world and joins Wemmbu.",
+      "Wemmbu and Eggchan build a trap to get a totem and start a skybase."
+    ],
     "characterIds": [
       "clownpierce",
+      "eggchan",
       "princezam",
       "wato1876",
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "اختطاف Wemmbu و PrinceZam وإجبارهما على دخول محاكاة صندوق سبليكون بواسطة ClownPierce.",
+      "تهاجم PrinceZam اللاعب Wemmbu وتفجر جميع التوتيمات الثلاثة الخاصة به.",
+      "يهبط Eggchan في العالم وينضم إلى Wemmbu.",
+      "يبني Wemmbu و Eggchan فخاً للحصول على توتيم ويبدآن قاعدة في السماء."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "How I Escaped Minecraft's Largest Prison",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/How_I_Escaped_Minecraft%27s_Largest_Prison"
+      },
+      {
+        "label": "Empire Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Empire_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-93n-NH9mEL8",
     "videoId": "93n-NH9mEL8",
     "summary": "Parrot and Wifies found a hidden civilization deep in the End, recruiting Mafia defector Deanthebean9 and winning an election against Boosfer. When the Invisible Mafia raids it, Parrot blows it up himself.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Parrot gets exiled from spawn by Saparata and travels to a jungle to build an advanced civilization.",
+      "Parrot meets PestoPasta2009 and learns about Leow0ok's hidden villagers and ClownPierce killing them.",
+      "Parrot invites Pesto to join his civilization and shows him how to make an automatic wheat farm.",
+      "SpokeIsHere and Mapicc face betrayal from Ashswagg after investigating item duping and destroyed bases.",
+      "ParrotX2 and Wifies start a hidden End civilization before being found by Deanthebean9."
+    ],
     "characterIds": [
       "4cvit",
+      "ashswagg",
       "baablu",
       "boosfer",
+      "clownpierce",
       "deanthebean9",
       "dol9hin",
       "fantst",
@@ -5581,12 +5784,36 @@
       "jumperwho",
       "kenadian",
       "kierrrr",
+      "leow0ok",
       "lettucek",
+      "mapicc",
       "parrotx2",
+      "pestopasta2009",
+      "saparata",
+      "spokeishere",
       "wifies"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يتم نفي باروت من نقطة الظهور بواسطة ساباراتا ويسافر إلى الغابة لبناء حضارة متقدمة.",
+      "يلتقي باروت بـ بيستوباستا 2009 ويعرف عن قرويي ليو المخفيين وقتلهم بواسطة كلاون بيرس.",
+      "يدعو باروت بيستو للانضمام إلى حضارته ويريّه كيفية صنع مزرعة قمح أوتوماتيكية.",
+      "يواجه سبوك آيز هير ومابيك الخيانة من أشوَاغ بعد التحقيق في تكرار العناصر والقواعد المدمرة.",
+      "يبدأ باروت إكس 2 ووايفيز حضارة مخفية في النهاية قبل أن يتم العثور عليهم بواسطة دينثيبان 9."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Built Minecraft's Most Advanced Civilization",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Built_Minecraft%27s_Most_Advanced_Civilization"
+      },
+      {
+        "label": "Invisible Mafia Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-olL0XFoPRZk",
