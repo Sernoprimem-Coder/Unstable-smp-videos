@@ -5819,7 +5819,12 @@
     "id": "sum-olL0XFoPRZk",
     "videoId": "olL0XFoPRZk",
     "summary": "Imprisoned in Proton, Parrot secretly signals fellow prisoners in Morse code and learns Kenadian designed the prison. With gear Wemmbu smuggles in, they break out; Ken stays behind but leaves a way to pull her out.",
-    "importantEvents": [],
+    "importantEvents": [
+      "ParrotX2 and Wifies arrive at the prison of Proton and climb toward the walls.",
+      "Wifies steps on a green platform and is chunk banned.",
+      "A guard gives Parrot a pearl and leads him to a nearly identical red cell.",
+      "rekrap2 arrives and explains that the newly built prison holds the missing players."
+    ],
     "characterIds": [
       "derapchu",
       "eggchan",
@@ -5835,13 +5840,36 @@
       "wifies"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "وصول ParrotX2 و Wifies إلى سجن بروتون والتسلق نحو الجدران.",
+      "وقوف Wifies على منصة خضراء وتعرضه لحظر التشانك.",
+      "يقدم حارس لؤلؤة لـ Parrot ويقوده إلى زنزانة حمراء مطابقة تقريباً.",
+      "وصول rekrap2 وموضحه أن السجن المبني حديثاً يضم اللاعبين المفقودين."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Escaping Proton: Minecraft's Most Secure Prison",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Escaping_Proton:_Minecraft%27s_Most_Secure_Prison"
+      },
+      {
+        "label": "Empire Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Empire_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-76GgWa0Lb-E",
     "videoId": "76GgWa0Lb-E",
     "summary": "Locked by ClownPierce in Proton, a walled prison world, Wemmbu and Eggchan uneasily ally with PrinceZam. Kenadian designs an ender pearl cannon, and Egg stays behind so Wemmbu can launch himself to freedom.",
-    "importantEvents": [],
+    "importantEvents": [
+      "ParrotX2 and Wifies arrive at a large cell in Proton prison.",
+      "Wifies steps on a green platform and is chunk banned.",
+      "Parrot is led to a red cell and meets rekrap2.",
+      "Rekrap reveals that the newly built prison holds missing players."
+    ],
     "characterIds": [
       "clownpierce",
       "dol9hin",
@@ -5850,18 +5878,44 @@
       "kenadian",
       "loppezz",
       "pangi",
+      "parrotx2",
       "princezam",
+      "rekrap2",
       "spepticle",
-      "wemmbu"
+      "wemmbu",
+      "wifies"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يصل ParrotX2 و Wifies إلى زنزانة كبيرة في سجن Proton.",
+      "يقفز Wifies على منصة خضراء ويتم حظره من الخريطة.",
+      "يتم اقتياد Parrot إلى زنزانة حمراء ويلتقي بـ rekrap2.",
+      "يكشف Rekrap أن السجن حديث البناء يضم اللاعبين المفقودين."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Escaping Proton: Minecraft's Most Secure Prison",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Escaping_Proton:_Minecraft%27s_Most_Secure_Prison"
+      },
+      {
+        "label": "Empire Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Empire_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-3N712OoF_FY",
     "videoId": "3N712OoF_FY",
     "summary": "Wemmbu wages war on the Zam Empire, kidnapping PrinceZam's officers with defector ManePear, but Zam bombs his civilization and captures Eggchan. He frees Egg, nukes the empire, then ClownPierce kidnaps him and Zam.",
-    "importantEvents": [],
+    "importantEvents": [
+      "SpokeIsHere and Mapicc stole from the Zam empire.",
+      "PrinceZam decided to ban Spoke and Mapicc, determining the fate of the protagonists' storylines.",
+      "Wemmbu agreed to team up with PrinceZam to kill Spoke.",
+      "A war broke out involving PrinceZam's supporters and criticizers."
+    ],
     "characterIds": [
       "block-facts",
       "clownpierce",
@@ -5871,25 +5925,51 @@
       "loppezz",
       "luigitoan",
       "manepear",
+      "mapicc",
       "merffinn",
       "pangi",
       "peentar",
       "princezam",
       "rasplin",
       "roshambogames",
+      "spokeishere",
       "wemmbu",
       "wyll",
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "سرق SpokeIsHere وMapicc من إمبراطورية زام.",
+      "قررت برينس زام حظر سبوك ومابيك، مما حدد مصير قصص الأبطال.",
+      "وافق Wemmbu على التحالف مع برينس زام لقتل سبوك.",
+      "اندلعت حرب شملت مؤيدي برينس زام ومنتقديها."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "PrinceZam",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/PrinceZam"
+      },
+      {
+        "label": "Empire Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Empire_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-ybh0HAC88MA",
     "videoId": "ybh0HAC88MA",
     "summary": "Seeking missing friends, Parrot and Wifies complete quests to recover each friend's prized item while the thieving Treasure Hunters interfere. ClownPierce reveals the prize: Proton, a high-security prison.",
-    "importantEvents": [],
+    "importantEvents": [
+      "The Director activates a trap with Full Netherite Zombies to attack BAT.",
+      "BAT escapes the trap by killing the zombies and acquiring rare netherite gear.",
+      "BAT visits Redstone Town to ask 4CVIT to list mass buyers.",
+      "Parrot bribes 4CVIT with netherite gear, prompting 4CVIT to mention an invisible guy."
+    ],
     "characterIds": [
+      "4cvit",
       "boosfer",
       "clownpierce",
       "its-dev",
@@ -5901,17 +5981,41 @@
       "wifies"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يقوم المدير بتفعيل فخ يحتوي على زومبي النذرايت الكامل لمهاجمة BAT.",
+      "يهرب BAT من الفخ عن طريق قتل الزومبي والحصول على معدات نذرايت نادرة.",
+      "يزور BAT مدينة ريدستون ليطلب من 4CVIT إدراج المشترين بالجملة.",
+      "يقوم Parrot برشوة 4CVIT بمعدات النذرايت، مما يدفع 4CVIT لذكر شخص غير مرئي."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Hunting a Minecraft Player Who Doesn't Exist",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Hunting_a_Minecraft_Player_Who_Doesn%27t_Exist"
+      },
+      {
+        "label": "Empire Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Empire_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-KyLqZkfv3BU",
     "videoId": "KyLqZkfv3BU",
     "summary": "Spoke and Mapicc tour the server's farms to cut off Roshambo's riches, helped by friendly stranger ashwagg. Ignoring Mapicc's warnings, Spoke trusts him, and Ash blows up nearly every farm and frames them.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu plans to overthrow Arachn1d and save Eggchan.",
+      "Wemmbu forms a team with other betrayed players from the Purge.",
+      "SpokeIsHere and JamatoP use exploited items and build a chunk suppressor.",
+      "Wemmbu and SpokeIsHere fight, resulting in damage to the exploited armor."
+    ],
     "characterIds": [
       "ashswagg",
       "eggchan",
       "george-junior",
+      "jamatop",
       "jepexx",
       "jumperwho",
       "manepear",
@@ -5923,19 +6027,46 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يخطط Wemmbu للإطاحة بـ Arachn1d وإنقاذ Eggchan.",
+      "يشكل Wemmbu فريقاً مع لاعبين آخرين تعرضوا للخيانة من التطهير.",
+      "يستخدم SpokeIsHere و JamatoP أدوات مستغلة ويبنيان كاتم قطع.",
+      "يتقاتل Wemmbu و SpokeIsHere مما يؤدي إلى تلف الدروع المستغلة."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "How I Destroyed an Entire Minecraft Civilization",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/How_I_Destroyed_an_Entire_Minecraft_Civilization"
+      },
+      {
+        "label": "Exploit Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Exploit_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-_qc8ZF2KyeQ",
     "videoId": "_qc8ZF2KyeQ",
     "summary": "Broke, Wemmbu and Eggchan sell griefing services, blowing up bases for paying clients like the Treasure Hunters. Then they team with Parrot and Wifies to rob the Treasure Hunters and declare war on PrinceZam.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu loots a trial chamber and is called by loppezz for help regarding her ice mountain.",
+      "Wemmbu attacks Fantst's team, and is warned that the ice mountain will be blown up.",
+      "Homunculus1031 traps Wemmbu and loppezz in a cell inside the ice mountain.",
+      "Wemmbu and loppezz attempt to defuse the bomb by placing water inside the base.",
+      "Wemmbu sneaks back into the ice base and kills a player who spots him."
+    ],
     "characterIds": [
       "boosfer",
       "eggchan",
+      "fantst",
       "ferremc",
+      "homunculus1031",
       "its-dev",
       "kierrrr",
+      "loppezz",
       "manepear",
       "mapicc",
       "parrotx2",
@@ -5948,13 +6079,37 @@
       "woogiex"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يقوم Wemmbu بنهب غرفة تجارب وتتصل به loppezz للمساعدة بشأن جبلها الجليدي.",
+      "يهاجم Wemmbu فريق Fantst، ويتم تحذيره من أن الجبل الجليدي سيتم تفجيره.",
+      "يحبس Homunculus1031 كلاً من Wemmbu و loppezz داخل زنزانة داخل الجبل الجليدي.",
+      "يحاول Wemmbu و loppezz إبطال قنبلة القلعة عن طريق وضع الماء داخل القاعدة.",
+      "يتسلل Wemmbu مرة أخرى إلى القاعدة الجليدية ويقتل لاعباً رصده."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "How I DESTROYED the Unstable SMP",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/How_I_DESTROYED_the_Unstable_SMP"
+      },
+      {
+        "label": "Empire Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Empire_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-VSI12NnAnAY",
     "videoId": "VSI12NnAnAY",
     "summary": "Hunted by hired killer ClownPierce, Parrot teams up with Leow0ok's Clown hunters and kidnaps Clown's friend BranzyCraft but spares him. He lures Clown into a duel over a huge TNT trap under his castle.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags and TheG0DofWar fight a rematch at Flame's ruined base.",
+      "Spongs interferes in the duel, causing the fight to end early as G0DofWar leaves.",
+      "Flame and Skrilley ask SargeLAW for help with rebuilding resources.",
+      "SargeLAW directs Flame to find LettuceK for access to hidden stashes and gives him a Law certificate."
+    ],
     "characterIds": [
       "block-facts",
       "branzycraft",
@@ -5972,8 +6127,10 @@
       "lettucek",
       "mugm",
       "parrotx2",
+      "sargelaw",
       "spepticle",
       "spongs",
+      "theg0dofwar",
       "therealsquiddo",
       "wemmbu",
       "wifies",
@@ -5981,13 +6138,36 @@
       "woogiex"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "خاض FlameFrags وTheG0DofWar مواجهة جديدة في قاعدة Flame المدمرة.",
+      "تدخل Spongs في المبارزة مما أدى إلى نهايتها مبكراً ومغادرة G0DofWar.",
+      "طلب Flame وSkrilley المساعدة من SargeLAW لإعادة بناء الموارد.",
+      "وجه SargeLAW اللاعب Flame للعثور على LettuceK للوصول إلى المخازن المخفية وأعطاه شهادة قانونية."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Got Hunted By the World's Deadliest Minecraft Player",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Got_Hunted_By_the_World%27s_Deadliest_Minecraft_Player"
+      },
+      {
+        "label": "Empire Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Empire_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-wbTIN42an0o",
     "videoId": "wbTIN42an0o",
     "summary": "PrinceZam has Wemmbu build a colony to guard her vault. With Eggchan he founds the Wemmbu Civilization and shelters Parrot, then finds the vault empty and Zam behind the attacks as her guards blow it up.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Parrot gets exiled from spawn by Saparata and travels thousands of blocks away.",
+      "Parrot finds a small jungle and builds the first house for his new civilization.",
+      "Parrot encounters a friendly player named PestoPasta2009.",
+      "Pesto explains that Leow0ok had hidden villagers across the server after losing everything."
+    ],
     "characterIds": [
       "block-facts",
       "clownpierce",
@@ -5998,12 +6178,15 @@
       "flamefrags",
       "horace-altman",
       "jaden-man",
+      "leow0ok",
       "lettucek",
       "manepear",
       "merffinn",
       "pangi",
       "parrotx2",
+      "pestopasta2009",
       "princezam",
+      "saparata",
       "spepticle",
       "spongs",
       "therealsquiddo",
@@ -6012,13 +6195,36 @@
       "wifies"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "تم نفي باروت من نقطة الظهور بواسطة ساباراتا وسافر آلاف الكتل بعيداً.",
+      "وجد باروت غابة صغيرة وبنى المنزل الأول لحضارته الجديدة.",
+      "التقى باروت بلاعب ودود يدعى بيستوباستا2009.",
+      "أوضح بيستو أن ليوفووك أخفى قرويين عبر الخادم بعد أن فقد كل ما يمتلكه."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "I Built Minecraft's Most Advanced Civilization",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/I_Built_Minecraft%27s_Most_Advanced_Civilization"
+      },
+      {
+        "label": "Empire Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Empire_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-6dtNsa-MGs8",
     "videoId": "6dtNsa-MGs8",
     "summary": "To free Wifies, Parrot and rekrap2 break into PrinceZam's prisons, freeing Derapchu, Fantst and JumperWho. With escape expert _Kenadian_, they blow up the chunk ban holding Wifies and Spoke.",
-    "importantEvents": [],
+    "importantEvents": [
+      "ParrotX2 and Wifies arrive at a large cell in the prison of Proton.",
+      "Wifies steps on a green platform and is chunk banned.",
+      "A guard leads Parrot through a tunnel to a nearly identical red cell.",
+      "rekrap2 arrives and explains that the prison holds the missing players."
+    ],
     "characterIds": [
       "clownpierce",
       "derapchu",
@@ -6040,13 +6246,37 @@
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يصل ParrotX2 و Wifies إلى زنزانة كبيرة في سجن بروتون.",
+      "يقف Wifies على منصة خضراء ويتم حظره من القطعة.",
+      "يقود الحارس Parrot عبر نفق إلى زنزانة حمراء متطابقة تقريبًا.",
+      "يصل rekrap2 ويوضح أن السجن يضم اللاعبين المفقودين."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Escaping Proton: Minecraft's Most Secure Prison",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Escaping_Proton:_Minecraft%27s_Most_Secure_Prison"
+      },
+      {
+        "label": "Empire Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Empire_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-o8ocybrrdfw",
     "videoId": "o8ocybrrdfw",
     "summary": "Wemmbu allies with PrinceZam of the Zam Empire to hunt Spoke, banning his henchmen one by one with chunk bans. After a long chase, Spoke steps into a chunk ban rather than be killed.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu tries to find SpokeIsHere at the empty bases of Spoke, ParrotX2, and JamatoP.",
+      "Wemmbu hides and spots PrinceZam's guards, ManePear, Sorhin, and FlameFrags, at JamatoP's base.",
+      "Wemmbu follows the guards back to the Zam Empire to seek an alliance.",
+      "Mapicc attacks them while a distant plane drops TNT, blowing up PrinceZam's castle.",
+      "A fight breaks out between Wemmbu, PrinceZam, and the guards."
+    ],
     "characterIds": [
       "arcn",
       "derapchu",
@@ -6072,7 +6302,26 @@
       "yungyx"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يحاول Wemmbu العثور على SpokeIsHere في قواعد Spoke وParrotX2 وJamatoP الفارغة.",
+      "يختبئ Wemmbu ويرصد حراس PrinceZam وهم ManePear وSorhin وFlameFrags في قاعدة JamatoP.",
+      "يتبع Wemmbu الحراس عودة إلى إمبراطورية Zam سعياً لتحالف.",
+      "يهاجمهم Mapicc بينما تُسقط طائرة في البعثة قنابل TNT، مما يؤدي إلى تفجير قلعة PrinceZam.",
+      "تندلع معركة بين Wemmbu وPrinceZam والحراس."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "It's Impossible to Catch this Player",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/It%27s_Impossible_to_Catch_this_Player"
+      },
+      {
+        "label": "Empire Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Empire_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-J0Jj6A72OoE",
