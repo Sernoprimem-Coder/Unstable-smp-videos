@@ -6341,13 +6341,19 @@
       "wifies"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-E5jfdzB6RnY",
     "videoId": "E5jfdzB6RnY",
     "summary": "Spoke and Mapicc raid Roshambogames's vaults to destroy every duped item, but their orbital strike wipes out innocent Jepexx's home. They find the real final vault and claim Roshambo's End base.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu secretly follows SpokeIsHere and overhears a conversation about illegal exploits.",
+      "Spoke and Jamato build a chunk suppressor and discuss duplicating items and exploited netherite armor.",
+      "Wemmbu finds himself stuck in a minecart room inside Spoke's vault protecting exploited items.",
+      "Wemmbu confronts Spoke in the End about the illegal armor he is wearing."
+    ],
     "characterIds": [
       "flamefrags",
       "jepexx",
@@ -6356,16 +6362,40 @@
       "planetlord",
       "roshambogames",
       "spokeishere",
-      "therealsquiddo"
+      "therealsquiddo",
+      "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يمبو يتبع سبوك إيز هيير سرًا ويستمع إلى محادثة حول استغلالات غير قانونية.",
+      "سبوك وجاماتو يبنيان كاشف تشังك ويناقشان تكرار العناصر ودروع النذرايت المستغلة.",
+      "يمبو يجد نفسه عالقًا في غرفة عربات التعدين داخل مخبأ سبوك الذي يحمي العناصر المستغلة.",
+      "يمبو يواجه سبوك في الإند بشأن الدروع غير القانونية التي يرتديها."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Breaking Into Minecraft's Most Illegal Vault",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Breaking_Into_Minecraft%27s_Most_Illegal_Vault"
+      },
+      {
+        "label": "Exploit Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Exploit_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-s4Qm81fKfyk",
     "videoId": "s4Qm81fKfyk",
     "summary": "Wemmbu spies on Spoke's exploits and fights him in the End, then breaks into Spoke's giant vault millions of blocks out, battling its guards. Spoke springs a prison trap on him, but Wemmbu escapes.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu observes a conversation between SpokeIsHere and JamatoP regarding illegal exploits.",
+      "Wemmbu trails Spoke for days and confronts him in the End about illegal armor.",
+      "Wemmbu discovers a giant vault created by Spoke containing exploited items.",
+      "Wemmbu breaks through security layers, confronts Spoke, and narrowly escapes as Spoke stasis away."
+    ],
     "characterIds": [
       "jamatop",
       "only-a-squid",
@@ -6375,42 +6405,108 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يراقب Wemmbu محادثة بين SpokeIsHere و JamatoP بخصوص الاستغلالات غير القانونية.",
+      "يتعقب Wemmbu اللاعب Spoke لعدة أيام ويواجهه في النهاية بشأن الدروع غير القانونية.",
+      "يكشف Wemmbu خزنة عملاقة أنشأها Spoke تحتوي على عناصر مستغلة.",
+      "يخترق Wemmbu طبقات الأمان، ويواجه Spoke، ويهرب بأعجوبة بينما يغادر Spoke باستخدام stasis."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "Breaking Into Minecraft's Most Illegal Vault",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Breaking_Into_Minecraft%27s_Most_Illegal_Vault"
+      },
+      {
+        "label": "Empire Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Empire_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-soYelcGVPac",
     "videoId": "soYelcGVPac",
     "summary": "ParrotX2 builds his own orbital TNT cannon to stop Spoke's from destroying the Wonders, and catches Wemmbu and Roshambogames hiding duped items. The guardians sabotage him, and the last Wonder falls.",
-    "importantEvents": [],
+    "importantEvents": [
+      "SpokeIsHere discovers diamond armor with all four protection enchantments.",
+      "Spoke tells JamatoP that the server is running out of time.",
+      "Jamato leads Spoke to an underground vault with old Minecraft glitches and exploits.",
+      "They view a machine that strips data from blocks and transforms them.",
+      "Spoke and Jamato agree that nobody can find out about these exploits."
+    ],
     "characterIds": [
       "derapchu",
       "fantst",
+      "jamatop",
       "jumperwho",
       "parrotx2",
       "roshambogames",
+      "spokeishere",
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يكتشف SpokeIsHere درعاً ماسياً يحتوي على جميع تعويذات الحماية الأربع.",
+      "يخبر سبوك JamatoP أن الخادم ينفد وقته.",
+      "يقود جاماتو سبوك إلى قبو تحت الأرض يضم أخطاء وثغرات قديمة في ماين كرافت.",
+      "يشاهدان آلة تجرد البيانات من الكتل وتحولها.",
+      "يتفق سبوك وجاماتو على أنه لا يمكن لأحد معرفة هذه الثغرات."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "How to Destroy the Unstable SMP",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum-wG9dbWNsems",
     "videoId": "wG9dbWNsems",
     "summary": "SpokeIsHere and JamatoP find long-patched exploits working again. They dupe items and hide glitch machines under five Wonders, but with Wemmbu suspicious and Jamato quitting, Spoke nukes the Wonders with a TNT cannon.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu loots a trial chamber and accidentally attacks loppezz upon being startled.",
+      "Loppezz asks Wemmbu to help her take back her ice mountain from Fantst's team.",
+      "Homunculus1031 traps an invisible Wemmbu and loppezz inside a cell before they eventually annoy him into leaving.",
+      "Wemmbu sneaks back into the ice base and kills a player after being spotted."
+    ],
     "characterIds": [
       "derapchu",
       "fantst",
       "george-junior",
+      "homunculus1031",
       "jamatop",
       "jumperwho",
+      "loppezz",
       "roshambogames",
       "spokeishere",
       "therealsquiddo",
       "wemmbu"
     ],
     "locationIds": [],
-    "source": "unstable-universe-wiki"
+    "source": "unstable-universe-wiki",
+    "importantEventsAr": [
+      "يقوم Wemmbu بنهب غرفة تجارب ويهاجم loppezz بطريق الخطأ عندما يفزع.",
+      "تطلب loppezz من Wemmbu مساعدتها في استعادة جبلها الجليدي من فريق Fantst.",
+      "يحبس homunculus1031 كلاً من Wemmbu وloppezz غير المرئيين داخل زنزانة قبل أن يزعجاه حتى يغادر.",
+      "يتسلل Wemmbu مرة أخرى إلى القاعدة الجليدية ويقتل لاعباً بعد رصده."
+    ],
+    "ai": true,
+    "aiSources": [
+      {
+        "label": "How I DESTROYED the Unstable SMP",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/How_I_DESTROYED_the_Unstable_SMP"
+      },
+      {
+        "label": "Exploit Arc",
+        "url": "https://unstable-universe-mc.fandom.com/wiki/Exploit_Arc"
+      }
+    ],
+    "aiAt": "2026-12-20"
   },
   {
     "id": "sum--YEo4K3UcRk",
