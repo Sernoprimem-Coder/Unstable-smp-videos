@@ -32,8 +32,22 @@ def http(url, body=None, headers=None, timeout=60):
         return json.loads(r.read().decode())
 
 
-def wiki_pages(query, n=3):
-    """[(title, url, text)] for the best wiki pages for a search phrase."""
+def _key(t):
+    """A title reduced to letters and digits, so quote styles, case and punctuation never matter."""
+    return re.sub(r"[^a-z0-9]+", "", str(t).lower().replace("\u2019", "'"))
+
+
+def wiki_pages(query, n=3, exact=None):
+    """[(title, url, text)] for wiki pages.
+    exact=<video title>: ONLY the page whose title is that exact title (no search). Searching by a similar title is what made a new video
+    get the description of an older video with a nearly identical name (e.g. "10,000 Player ..." and "100,000 Player ...").
+    Without exact: a search, used only for the arc's page (context, never the video's own text)."""
+    if exact is not None:
+        res = http(f"{WIKI}?" + urllib.parse.urlencode({"action": "query", "format": "json", "prop": "extracts|info", "explaintext": 1, "exchars": 3500,
+                                                          "inprop": "url", "titles": exact, "redirects": 1}))
+        pages = [(p["title"], p.get("canonicalurl", ""), p.get("extract", "")) for p in res.get("query", {}).get("pages", {}).values() if p.get("extract")]
+        # a redirect may land on another page: accept it only if the page's own title is the video's title
+        return [x for x in pages if _key(x[0]) == _key(exact)]
     found = http(f"{WIKI}?" + urllib.parse.urlencode({"action": "query", "format": "json", "list": "search", "srsearch": query, "srlimit": n}))
     titles = [h["title"] for h in found.get("query", {}).get("search", [])]
     if not titles:
@@ -41,6 +55,13 @@ def wiki_pages(query, n=3):
     res = http(f"{WIKI}?" + urllib.parse.urlencode({"action": "query", "format": "json", "prop": "extracts|info", "explaintext": 1, "exchars": 3500,
                                                       "inprop": "url", "titles": "|".join(titles), "redirects": 1}))
     return [(p["title"], p.get("canonicalurl", ""), p.get("extract", "")) for p in res.get("query", {}).get("pages", {}).values() if p.get("extract")]
+
+
+def too_similar(text, others):
+    """True when a new summary is (nearly) the same as another video's: it must never be saved for two videos."""
+    import difflib
+    a = re.sub(r"\s+", " ", text.lower()).strip()
+    return any(difflib.SequenceMatcher(None, a, re.sub(r"\s+", " ", o.lower()).strip()).ratio() >= 0.82 for o in others if o)
 
 
 def pick_models():
@@ -119,13 +140,15 @@ def main():
     done = fails = 0
     for v, s, weak in todo[:LIMIT]:
         arc = next((arc_title[a] for a in v.get("arcIds", []) if a in arc_title), "")
+        own_pages = []
         try:
-            pages = wiki_pages(re.sub(r"[^\w\s']", " ", v["title"])) + (wiki_pages(arc, 1) if arc else [])
+            own_pages = wiki_pages(None, exact=v["title"])   # the video's OWN page only, found by its exact title
+            pages = own_pages + (wiki_pages(arc, 1) if arc else [])
         except Exception as e:  # noqa: BLE001
             print(f"{v['id']}: wiki unreachable ({str(e)[:80]})")
             pages = []
-        if not pages and not (v.get("description") or "").strip():
-            print(f"{v['id']}: no wiki page and no description, skipped.")
+        if not own_pages:
+            print(f"{v['id']}: no wiki page with exactly this title yet, skipped (never guessed from a similar title).")
             continue
         print(f"{v['id']}: {len(pages)} wiki page(s) found")
         r = ask(v, arc, pages)
@@ -135,6 +158,10 @@ def main():
             if fails >= 2 or not _models:
                 print("Gemini is not answering; stopping for this run.")
                 break
+            continue
+        others = [x.get("summary", "") for x in sums if x.get("videoId") != v["id"]]
+        if r.get("summary") and too_similar(r["summary"], others):
+            print(f"{v['id']}: the text matches another video's summary, left as is.")
             continue
         if not r.get("relevant") or not r.get("events"):
             print(f"{v['id']}: the texts do not cover this video, left as is.")

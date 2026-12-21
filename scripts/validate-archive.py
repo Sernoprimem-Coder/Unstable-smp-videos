@@ -59,6 +59,14 @@ for src, field, target in refs:
             if val not in ids[target]:
                 errors.append(f"{src}/{rec.get('id')}: {field} references unknown {target} id {val}")
 
+
+# Two different videos must never share (nearly) the same summary: a new video with a title like an old one once got the old one's text.
+import difflib, itertools, re as _re
+_sums = [(x.get("videoId"), _re.sub(r"\s+", " ", str(x.get("summary", "")).lower()).strip()) for x in data.get("summaries", [])]
+_sums = [x for x in _sums if len(x[1]) > 60]
+for (a, ta), (b, tb) in itertools.combinations(_sums, 2):
+    if abs(len(ta) - len(tb)) < 0.4 * max(len(ta), len(tb)) and difflib.SequenceMatcher(None, ta, tb).ratio() >= 0.82:
+        warnings.append(f"summaries of {a} and {b} are almost the same: check that each video has its own description")
 print(f"Checked {sum(len(v) for v in data.values())} records.")
 for w in warnings:
     print("warning:", w)
