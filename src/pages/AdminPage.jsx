@@ -8,6 +8,8 @@ import AdminCollection from './AdminCollection';
 import AdminYouTube from './AdminYouTube';
 import AdminBroadcast from './AdminBroadcast';
 import AdminArcStyle from './AdminArcStyle';
+import AdminHistory from './AdminHistory';
+import { addHistory, applyOps } from '../services/adminHistory';
 import { CSS, Empty, Panel, Toast } from './adminUi';
 import { SCHEMAS, TAB_ORDER, labelOf } from './adminSchema';
 import { changeSummary } from './adminOps';
@@ -46,14 +48,29 @@ export default function AdminPage() {
   const changes = useMemo(() => changeSummary(ov), [ov]);
   const changed = (k) => changes.find((c) => c.name === k);
 
-  const commit = async (next, ok, noUndo) => {
-    const prev = ov;
+  // every save is added to the log (ov.history); the toast's Undo and the History tab both undo from it
+  const persist = async (next, text, extra = {}) => {
     setBusy(true); setToast(null);
-    try { await saveOverrides(next, await getIdToken()); setOv(next); setToast({ text: ok, undo: noUndo ? null : prev }); return true; }
+    try { await saveOverrides(next, await getIdToken()); setOv(next); setToast({ text, ...extra }); return true; }
     catch (e) { setToast({ text: e.message || 'Could not save.' }); return false; }
     finally { setBusy(false); }
   };
-  const undoLast = () => { const prev = toast?.undo; if (prev) commit(prev, 'Undone.', true); };
+  const commit = async (next, ok, noUndo) => {
+    const withLog = addHistory(ov, next, ok);
+    const added = withLog.history.length > (ov.history || []).length;
+    return persist(withLog, ok, { undo: !noUndo && added ? true : null, entryId: added ? withLog.history[withLog.history.length - 1].id : null });
+  };
+  const flip = async (id, dir) => {
+    const e = (ov.history || []).find((h) => h.id === id); if (!e) return;
+    const next = { ...applyOps(ov, e.ops, dir), history: ov.history.map((h) => (h.id === id ? { ...h, undone: dir === 'undo' } : h)) };
+    await persist(next, dir === 'undo' ? 'Undone. It is back to how it was.' : 'Done again.', dir === 'undo' ? { redoId: id } : {});
+  };
+  const undoLast = () => { if (toast?.entryId) flip(toast.entryId, 'undo'); };
+  const titleOf = (k, id) => { const r = lists[k]?.find((x) => x.id === id) || BASE_DATA[k]?.find((x) => x.id === id); return r ? labelOf(k, r) : id; };
+  const singular = (k) => SCHEMAS[k]?.single || k;
+  const resetVideos = async () => {
+    if (window.confirm('Put ALL videos back to how they were before any of your edits? (You can undo this from the History tab.)')) await commit({ ...ov, c: { ...ov.c, videos: { added: [], removed: [], edited: {} } } }, 'All videos are back to the original.');
+  };
 
   const hits = useMemo(() => {
     const n = gq.trim().toLowerCase();
@@ -85,7 +102,7 @@ export default function AdminPage() {
     } catch { setMsg('That file is not a valid backup.'); }
   };
   const resetAll = async () => {
-    if (window.confirm('Undo EVERY change you made in the panel and go back to the built-in data?')) await commit({ ...EMPTY, site: ov.site }, 'Everything is back to the original.');
+    if (window.confirm('Undo EVERY change you made in the panel and go back to the built-in data? (You can undo this from the History tab.)')) await commit({ ...EMPTY, site: ov.site }, 'Everything is back to the original.');
   };
   const go = (k) => { setAutoRun(false); setTab(k); window.scrollTo?.({ top: 0 }); };
 
@@ -120,6 +137,7 @@ export default function AdminPage() {
             <nav className="adm-rail" aria-label="Owner tools sections">
               <button type="button" className={`adm-nav${tab === 'overview' ? ' on' : ''}`} onClick={() => go('overview')}><LayoutDashboard size={17} aria-hidden="true" />Overview</button>
               <button type="button" className={`adm-nav${tab === 'youtube' ? ' on' : ''}`} onClick={() => go('youtube')}><Youtube size={17} aria-hidden="true" />YouTube check</button>
+              <button type="button" className={`adm-nav${tab === 'history' ? ' on' : ''}`} onClick={() => go('history')}><HistoryIcon size={17} aria-hidden="true" />History<span className="n">{(ov.history || []).length}</span></button>
               <button type="button" className={`adm-nav${tab === 'broadcast' ? ' on' : ''}`} onClick={() => go('broadcast')}><Bell size={17} aria-hidden="true" />Banner and notify</button>
               <div className="adm-sep" />
               {TAB_ORDER.map((k) => {
@@ -181,14 +199,16 @@ export default function AdminPage() {
                       <Button icon={Download} onClick={exportBackup}>Download a backup</Button>
                       <label className="btn btn-outline" style={{ cursor: 'pointer' }}><Upload size={17} aria-hidden="true" />Restore a backup<input type="file" accept="application/json,.json" hidden onChange={importBackup} /></label>
                       <Button icon={RotateCcw} disabled={busy || !changes.length} onClick={resetAll}>Undo all changes</Button>
+                      <Button icon={HistoryIcon} onClick={() => go('history')}>See every change</Button>
                     </div>
                   </Panel>
                 </>
               )}
+              {tab === 'history' && <AdminHistory ov={ov} busy={busy} titleOf={titleOf} singular={singular} onUndo={(id) => flip(id, 'undo')} onRedo={(id) => flip(id, 'redo')} onResetVideos={resetVideos} />}
               {tab === 'broadcast' && <AdminBroadcast lists={lists} setMsg={(text) => setToast(text ? { text } : null)} />}
               {tab === 'youtube' && <AdminYouTube key={String(autoRun)} ov={ov} lists={lists} baseIds={baseIds} commit={commit} busy={busy} setMsg={setMsg} autoRun={autoRun} />}
               {tab === 'videos' && <AdminVideos ov={ov} lists={lists} baseIds={baseIds} commit={commit} busy={busy} setMsg={setMsg} openId={openFor('videos')} onOpened={() => setOpen(null)} />}
-              {tab !== 'overview' && tab !== 'videos' && tab !== 'youtube' && tab !== 'broadcast' && <AdminCollection key={tab} name={tab} ov={ov} lists={lists} baseIds={baseIds} commit={commit} busy={busy} openId={openFor(tab)} onOpened={() => setOpen(null)} />}
+              {tab !== 'overview' && tab !== 'videos' && tab !== 'youtube' && tab !== 'broadcast' && tab !== 'history' && <AdminCollection key={tab} name={tab} ov={ov} lists={lists} baseIds={baseIds} commit={commit} busy={busy} openId={openFor(tab)} onOpened={() => setOpen(null)} />}
             </div>
           </div>
         )}
