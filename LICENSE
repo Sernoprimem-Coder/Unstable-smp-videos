@@ -1,0 +1,21 @@
+Copyright (c) 2026 Unstable Archive (GitHub: Sernoprimem-Coder). All rights reserved.
+
+ORIGINAL WORK
+The original source code, user-interface design, layout, styles, scripts and build tooling of the Unstable Archive
+(everything in this repository that is not listed under "THIRD-PARTY MATERIAL" below) is proprietary. No licence is
+granted to copy, redistribute, republish, host or present this work as your own, or to create derivative works from it,
+without written permission from the owner, except where applicable law allows it.
+
+The official website of this project is https://unstable-archive.netlify.app/ . Any other site presenting this work as
+the Unstable Archive, or as someone else's own work, is not official.
+
+THIRD-PARTY MATERIAL (not owned by the project owner; used under its own terms)
+- Unstable SMP, its videos, thumbnails, names and characters belong to their creators (Wemmbu, ParrotX2, SpokeIsHere,
+  FlameFrags and others). This is an independent, unofficial fan project, not affiliated with or endorsed by them.
+- Episode summaries, character descriptions and other text derived from the Unstable Universe Wiki
+  (https://unstable-universe-mc.fandom.com) are licensed CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/).
+  That text stays under CC BY-SA 3.0 with attribution to the wiki and its contributors, wherever it is reused.
+- Open-source dependencies (React, Vite, Firebase, lucide-react and others) keep their own licences, listed in
+  node_modules/*/LICENSE and in package-lock.json.
+- Fonts (Pixelify Sans, Press Start 2P, Silkscreen, VT323, Rubik) are loaded from Google Fonts under the SIL Open Font
+  License.

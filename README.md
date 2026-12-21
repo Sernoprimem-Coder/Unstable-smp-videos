@@ -82,3 +82,8 @@ The range shows next to the moment, and clicking it opens the video at the start
 Comments come live from the YouTube Data API. Put your key in `comments-config.json` (`public/` before building, or directly in `dist/` before uploading):
 `{ "apiKey": "YOUR_KEY" }`
 Create the key in Google Cloud with **YouTube Data API v3** enabled, restricted to that API and to the website `https://unstable-archive.netlify.app/*`. The key is public in the browser, so keep both restrictions.
+
+## Ownership and licence
+(c) 2026 Unstable Archive (Sernoprimem-Coder). The original code and design are all rights reserved (see `LICENSE`).
+This is an independent fan project: Unstable SMP and its videos belong to their creators, and wiki-derived text is CC BY-SA 3.0
+(Unstable Universe Wiki). Official site: https://unstable-archive.netlify.app/ . Security notes and GitHub settings: `SECURITY.md`.

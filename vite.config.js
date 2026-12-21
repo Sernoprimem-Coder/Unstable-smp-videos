@@ -23,6 +23,17 @@ function writeLatest(outDir) {
   } catch (e) { console.warn('latest.json not written:', e.message); }
 }
 
+// Nothing but the site itself may be published: no source maps, scripts, workflows, notes or copies of source files (e.g. "commentsService (1).js").
+function stripDist(outDir) {
+  const bad = /(\.map|\.py|\.ya?ml|\.md|\.jsx|\.env.*|package(-lock)?\.json)$|\(\d+\)\.[a-z]+$|commentsService|firestore\.rules/i;
+  const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).forEach((e) => {
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) { walk(p); return; }
+    if (bad.test(e.name) && !/^manifest\.webmanifest$/.test(e.name)) { fs.rmSync(p); console.log('stripped from dist:', path.relative(outDir, p)); }
+  });
+  walk(path.resolve(outDir));
+}
+
 // After the build, fill the service worker with a build id and the list of files to precache.
 function serviceWorkerPlugin() {
   let outDir = 'dist';
@@ -31,6 +42,7 @@ function serviceWorkerPlugin() {
     apply: 'build',
     configResolved(cfg) { outDir = cfg.build.outDir; },
     closeBundle() {
+      stripDist(outDir);
       const sw = path.resolve(outDir, 'sw.js');
       if (!fs.existsSync(sw)) return;
       writeLatest(outDir);

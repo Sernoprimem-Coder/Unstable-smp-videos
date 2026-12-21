@@ -7,3 +7,26 @@
   # The Firebase web API key is public by design (it ships in every Firebase web app). Tell Netlify's scanner it is not a secret.
   SECRETS_SCAN_SMART_DETECTION_OMIT_VALUES = "AIzaSyDrIHvzKTELt3f5AuCfV37XjUZK3-tGvzw,AIzaSyDNUjIFjFvzh7-fuUweOo42KJWX1D8cDLM"
   SECRETS_SCAN_OMIT_PATHS = "node_modules/**"
+
+# ---- Security headers (see SECURITY.md). Nothing here changes how the app looks or works; it limits what a browser will load or allow.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'sha256-23UfUW14slhE0MXOLE/jcfADSORaQUmVvTBmo68YHps=' https://www.youtube.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' blob: https:; connect-src 'self' https://firestore.googleapis.com https://*.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://unstable-comments.amiareltabbakh.workers.dev https://raw.githubusercontent.com https://api.github.com https://unstable-universe-mc.fandom.com https://unavatar.io https://i.ytimg.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+    Cross-Origin-Resource-Policy = "same-site"
+
+# The service worker must always be re-checked so a new version reaches everyone; hashed build files never change.
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
