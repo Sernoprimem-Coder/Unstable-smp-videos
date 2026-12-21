@@ -2,12 +2,12 @@
   {
     "id": "sum-qvR50Jh7OmU",
     "videoId": "qvR50Jh7OmU",
-    "summary": "Spoke's video “10,000 Players Simulate WORLD WAR in Minecraft”, uploaded on 23 Nov 2026. It is part of the Dimensional War Arc.",
-    "summaryAr": "فيديو «10,000 Players Simulate WORLD WAR in Minecraft» من منظور Spoke، رُفع بتاريخ 23 نوفمبر 2026. وهو جزء من Dimensional War Arc.",
+    "summary": "Spoke is caught stealing from a group's base and ends up travelling with them to Merchant City and a loot-filled dungeon, while at home he locks down the End and has the NULL Commander raze it with wither cannons. The Nether Kingdom attacks, ReinaDrop crosses their path, and Morr0w jails the group at a LAW base because he distrusts Spoke. After the break-out they fight Invisible Mafia players and find a secret room with an end portal missing an eye.",
+    "summaryAr": "",
     "importantEvents": [],
     "characterIds": [],
     "locationIds": [],
-    "auto": true,
+    "auto": false,
     "aiAt": "2026-12-15"
   },
   {
@@ -6511,7 +6511,7 @@
   {
     "id": "sum--YEo4K3UcRk",
     "videoId": "-YEo4K3UcRk",
-    "summary": "Parrot attempts to rally the Overworld against ClownPierce's Nether Kingdom invasion by breeding villagers, facing disbelief and betrayal before fleeing to spawn. Meanwhile, the Nether Kingdom attacks Neverworm civilisation but faces intervention from Spoke, the NULL, and TorrinTheTitan.",
+    "summary": "Parrot's troops fetch ice boats from the Cave Kingdom and sail to Guardian City, where the mayor Prismarina refuses to believe Clown's invasion is coming or to evacuate. When Clown's fleets arrive the two dimensions clash and the Overworld wins, but Clown is missing. Parrot confronts him aboard a ship, then a team of seven sets out over the Nether roof to find the redstone genius Ten in the Amplified before Clown does. Elsewhere, TorrinTheTitan shows Spoke and the NULL Commander the Nether's true strength.",
     "importantEvents": [
       "Parrot tries to breed villagers with Saparata to prepare for ClownPierce's invasion.",
       "Parrot and companions face betrayal and flee to spawn through a tunnel.",
@@ -6526,7 +6526,7 @@
       "torrinthetitan"
     ],
     "locationIds": [],
-    "summaryAr": "يحاول بارروت حشد العالم العلوي ضد غزو مملكة النيذر بقيادة كلاون بيرس من خلال تزاوج القرويين، مواجهًا عدم التصديق والخيانة قبل الفرار إلى نقطة الظهور. وفي الوقت نفسه، تهاجم مملكة النيذر حضارة نيفروورم لكنها تواجه تدخلًا من سبوك وNULL وتورين التايتان.",
+    "summaryAr": "",
     "importantEventsAr": [
       "يحاول بارروت تزاوج القرويين مع ساباراتا للاستعداد لغزو كلاون بيرس.",
       "يواجه بارروت ورفاقه الخيانة ويهربون إلى نقطة الظهور عبر نفق.",
@@ -6551,21 +6551,21 @@
   {
     "id": "sum-rRcSULCJcAI",
     "videoId": "rRcSULCJcAI",
-    "summary": "Wemmbu's video “I Explored Beyond the Minecraft Nether”, uploaded on 5 Dec 2026. It is part of the Dimensional War Arc.",
+    "summary": "Wemmbu and Eggchan enter the Underworld, where they cannot place or break blocks, until TheOathBinder frees them after overhearing them mention the Forge. They cross a griefed castle and barren land with an invisible Soul Keeper trailing them, and Mapicc joins to help corner a Soul Keeper for questioning.",
     "importantEvents": [],
     "characterIds": [
       "parrotx2",
       "spokeishere"
     ],
     "locationIds": [],
-    "auto": true,
-    "summaryAr": "فيديو «I Explored Beyond the Minecraft Nether» من منظور Wemmbu، رُفع بتاريخ 5 ديسمبر 2026. وهو جزء من Dimensional War Arc.",
+    "auto": false,
+    "summaryAr": "",
     "aiAt": "2026-12-15"
   },
   {
     "id": "sum-XbNyc7Azh7A",
     "videoId": "XbNyc7Azh7A",
-    "summary": "Parrot and Theo travel hundreds of thousands of blocks out to the outer End islands to find the rumored tomb of the Invisible Mafia. After using a flying machine and locating a massive door requiring a key, they hide upon seeing CoinMonke and other players trying to access the tomb. An invisible player in full netherite with a quartz eye trim suddenly appears after another player gets the darkness effect while trying to break the door down.",
+    "summary": "As a former Invisible Mafia member, FlameFrags knows where the Mafia's Tomb is hidden, and the server's strongest conquerors are hunting for it. He and NotSkrilley, helped by Lumadaya, race to protect it from the Tomb Hunters, TheM0RTIS and the NULL. They team up with the tomb's new guardians, including FreyaTheWise and AtlasTheBrave, and hold the Tomb, making sure no NULL survives to leak its location.",
     "importantEvents": [
       "Parrot and Theo head to the outer End islands to find the tomb of the Invisible Mafia.",
       "They use a flying machine to travel to a huge island filled with cherry blossom trees and a massive door.",
@@ -6581,7 +6581,7 @@
       "wemmbu"
     ],
     "locationIds": [],
-    "summaryAr": "يسافر باروت وتيو لمئات الآلاف من الكتل إلى جزر النهاية الخارجية العثور على مقبرة المافيا غير المنظورة المشاعة. بعد استخدام آلة طيران وتحديد موقع باب ضخم يتطلب مفتاحاً، يختبئان فور رؤية كوين مونكي ولاعبين آخرين يحاولون الوصول إلى المقبرة. يظهر لاعب غير مرئي يرتدي درع نذري كامل مع حواف عين كوارتز فجأة بعد أن أصيب لاعب آخر بتأثير الظلام أثناء محاولته تحطيم الباب.",
+    "summaryAr": "",
     "importantEventsAr": [
       "يتوجه باروت وتيو إلى جزر النهاية الخارجية للعثور على مقبرة المافيا غير المنظورة.",
       "يستخدمان آلة طيران للوصول إلى جزيرة ضخمة مليئة بأشجار زهر الكرز وباب ضخم.",
@@ -6605,7 +6605,7 @@
   {
     "id": "sum-FZcTjE_PdBU",
     "videoId": "FZcTjE_PdBU",
-    "summary": "The Nether Kingdom launches an attack on the Neverworm civilisation, leading to an encounter between Spoke and TorrinTheTitan. Torrin offers the NULL a temporary alliance against ParrotX2's army, which leads to Spoke testing portal travel and discovering that NULL players instantly die upon entering the nether.",
+    "summary": "After Spoke and the NULL wipe out the Nether Kingdom's attack on Neverworm, TorrinTheTitan offers a temporary alliance and dares Spoke to follow him through a Nether portal. Spoke's troops die the moment they cross, so he tests prisoners as guinea pigs until one survives, then leads _slicee and the captured guide Th4ra into the Nether toward its giant defence machine, facing deadly trials on the way.",
     "importantEvents": [
       "The Nether Kingdom's attack on Neverworm is thwarted by the arrival of Spoke and the NULL.",
       "TorrinTheTitan emerges from a nether portal and offers the NULL a temporary alliance against ParrotX2's army.",
@@ -6617,7 +6617,7 @@
       "torrinthetitan"
     ],
     "locationIds": [],
-    "summaryAr": "تشن مملكة النذر هجومًا ضد حضارة Neverworm، مما يؤدي إلى لقاء بين Spoke وTorrinTheTitan. يعرض Torrin تحالفًا مؤقتًا على NULL ضد جيش ParrotX2، مما يدفع Spoke لاختبار السفر عبر البوابات واكتشاف أن لاعبي NULL يموتون فور دخولهم النذر.",
+    "summaryAr": "",
     "importantEventsAr": [
       "تم إحباط هجوم مملكة النذر على Neverworm بسبب وصول Spoke وNULL.",
       "يخرج TorrinTheTitan من بوابة نذر ويعرض على NULL تحالفًا مؤقتًا ضد جيش ParrotX2.",
@@ -6641,7 +6641,7 @@
   {
     "id": "sum-y8ZDtmZK56M",
     "videoId": "y8ZDtmZK56M",
-    "summary": "Parrot attempts to rally the Overworld and transport a villager to Cindercrest to prepare for the upcoming invasion led by ClownPierce. After facing skepticism and betrayal, Parrot and his companions flee to plan their next moves against the Nether Kingdom.",
+    "summary": "Parrot leads his legion into the Nether for the counterattack, traps the Nether army against a cliff so that Torrin has to retreat, then reaches Clown's castle with a Nether blimp and brings BranzyCraft back over the Nether roof. In the hostage exchange ShoeBilly captures Saparata, but later saves him from the void and joins Parrot, and he is crushed to hear that Clown killed Saparata for refusing to join the Nether. Parrot and FlameFrags find Ten in the Underworld and persuade him to shut the World Destroyer down in exchange for his freedom.",
     "importantEvents": [
       "Parrot transports his villager to Cindercrest to breed and prepare for the Nether Kingdom's invasion.",
       "Saparata does not believe Parrot's claim about the invasion, forcing Parrot, TheobaldTheBird, and ReinaDrop to flee.",
@@ -6659,7 +6659,7 @@
       "theobaldthebird"
     ],
     "locationIds": [],
-    "summaryAr": "يحاول باروت حشد العالم الأساسي ونقل قروي إلى سيندركريست للاستعداد للغزو الوشك بقيادة كلاون بيرس. بعد مواجهة التشكيك والخيانة، يفر باروت ورفاقه للتخطيط لتحركاتهم القادمة ضد مملكة النذر.",
+    "summaryAr": "",
     "importantEventsAr": [
       "ينقل باروت قرويه إلى سيندركريست للتكاثر والاستعداد لغزو مملكة النذر.",
       "لا يصدق ساباراتا ادعاء باروت بشأن الغزو، مما يجبر باروت وثيوبالدبيرد ورينا دروب على الفرار.",
