@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react';
-import { Route, Routes } from 'react-router-dom';
+import { Navigate, Route, Routes } from 'react-router-dom';
 import Skeleton from '../components/common/Skeleton';
 import StartRedirect from '../components/layout/StartRedirect';
 import HomePage from '../pages/HomePage';
@@ -16,7 +16,7 @@ const WikiArticlePage = lazy(() => import('../pages/WikiArticlePage'));
 const CharactersPage = lazy(() => import('../pages/CharactersPage'));
 const CharacterPage = lazy(() => import('../pages/CharacterPage'));
 const TimelinePage = lazy(() => import('../pages/TimelinePage'));
-const MomentsPage = lazy(() => import('../pages/MomentsPage'));
+const StorylinePage = lazy(() => import('../pages/StorylinePage'));
 const MomentPage = lazy(() => import('../pages/MomentPage'));
 const MechanicsPage = lazy(() => import('../pages/MechanicsPage'));
 const MapsPage = lazy(() => import('../pages/MapsPage'));
@@ -47,7 +47,8 @@ export default function AppRoutes() {
         <Route path="/characters" element={<CharactersPage />} />
         <Route path="/characters/:characterId" element={<CharacterPage />} />
         <Route path="/timeline" element={<TimelinePage />} />
-        <Route path="/moments" element={<MomentsPage />} />
+        <Route path="/storyline" element={<StorylinePage />} />
+        <Route path="/moments" element={<Navigate to="/storyline" replace />} />
         <Route path="/moments/:momentId" element={<MomentPage />} />
         <Route path="/mechanics" element={<MechanicsPage />} />
         <Route path="/maps" element={<MapsPage />} />
