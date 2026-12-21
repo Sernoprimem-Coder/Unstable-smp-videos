@@ -29,7 +29,9 @@ export function normalize(o) {
   const notify = Array.isArray(o?.notify) ? o.notify.filter((n) => n && n.rid && n.id) : [];
   // site-wide looks chosen by the owner (Owner tools > Overview). arcStyle: 'grid' = title bar + every video, 'cover' = big title over a picture mosaic, 'side' = title next to all the pictures, bright
   const site = { arcStyle: ['grid','cover','side'].includes(o?.site?.arcStyle) ? o.site.arcStyle : 'grid' };
-  return { c, notify, site };
+  // the log of owner changes (Owner tools > History): every save with what it changed, so each can be undone
+  const history = Array.isArray(o?.history) ? o.history.filter((h) => h && h.id && Array.isArray(h.ops)).slice(-250) : [];
+  return { c, notify, site, history };
 }
 export const EMPTY = normalize(null);
 
