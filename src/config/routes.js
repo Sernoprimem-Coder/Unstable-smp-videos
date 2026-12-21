@@ -11,6 +11,7 @@ export const ROUTES = {
   characters: '/characters',
   character: (id) => `/characters/${id}`,
   timeline: '/timeline',
+  storyline: '/storyline',
   moments: '/moments',
   moment: (id) => `/moments/${id}`,
   mechanics: '/mechanics',

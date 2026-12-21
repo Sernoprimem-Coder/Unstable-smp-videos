@@ -1,4 +1,4 @@
-import { Home, Film, Users, GitBranch, BookOpen, UserRound, Clock, Map, Swords, Wrench, Heart, History, Download, Library } from 'lucide-react';
+import { Home, Film, Users, GitBranch, BookOpen, UserRound, Clock, Map, Waypoints, Wrench, Heart, History, Download, Library } from 'lucide-react';
 import { ROUTES } from './routes';
 
 export const NAV_ITEMS = [
@@ -9,7 +9,7 @@ export const NAV_ITEMS = [
   { key: 'creators', label: 'Creators', to: ROUTES.creators, icon: Users },
   { key: 'characters', label: 'Characters', to: ROUTES.characters, icon: UserRound },
   { key: 'timeline', label: 'Timeline', to: ROUTES.timeline, icon: Clock },
-  { key: 'moments', label: 'Moments', to: ROUTES.moments, icon: Swords },
+  { key: 'storyline', label: 'Storyline', to: ROUTES.storyline, icon: Waypoints },
   { key: 'mechanics', label: 'Mechanics', to: ROUTES.mechanics, icon: Wrench },
   { key: 'maps', label: 'Maps', to: ROUTES.maps, icon: Map },
   { key: 'favorites', label: 'Favorites', to: ROUTES.favorites, icon: Heart },
