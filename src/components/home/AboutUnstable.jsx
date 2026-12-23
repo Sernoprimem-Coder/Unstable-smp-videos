@@ -43,7 +43,7 @@ function Count({ n }) {
 export default function AboutUnstable() {
   // Opens by itself once each time the app is opened (not again while moving between pages).
   const { autoAbout } = useSettings();
-  const [open, setOpen] = useState(() => { try { return autoAbout !== false && !sessionStorage.getItem('ua:about-seen'); } catch { return false; } });
+  const [open, setOpen] = useState(() => { false /* the opening animation (LaunchShow) introduces the app once; this card opens from its button only */ });
   useEffect(() => { try { sessionStorage.setItem('ua:about-seen', '1'); } catch { /* no storage */ } }, []);
   const archive = useArchive();
   const close = () => setOpen(false);
