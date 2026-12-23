@@ -31,7 +31,7 @@ export default function NewVideoBanner() {
   const own = ann?.banner && ann.until > Date.now() && !gone.includes(ann.id) && archive.index.videos[ann.videoId];
   const newest = archive.videos.reduce((best, v) => (v.uploadDate && (!best || v.uploadDate > best.uploadDate) ? v : best), null);
   const latest = own ? { ...own, title: ann.title, creatorId: ann.creatorId } : newest;
-  if (!latest) return null;
+  if (!latest || !own) return null; // new uploads get the one-time animation (LaunchShow); this strip is for the owner's own announcement
   if (!own && (gone.includes(latest.id) || !(ageDays(latest.uploadDate) <= FRESH_DAYS))) return null;
   return (
     <div className="new-video-banner nvb-pro" role="status">
