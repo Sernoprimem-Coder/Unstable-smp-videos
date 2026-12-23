@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Check, ChevronDown, ChevronLeft, ChevronRight, Info, Maximize2, Minus, Play, Plus, Search, X } from 'lucide-react';
+import { Check, ChevronDown, ChevronLeft, ChevronRight, Info, Maximize2, Minus, Play, Plus, Search, Settings2, X } from 'lucide-react';
 import CreatorAvatar from '../components/creators/CreatorAvatar';
 import Thumbnail from '../components/common/Thumbnail';
 import useArchive from '../hooks/useArchive';
@@ -15,11 +15,12 @@ import { formatDate } from '../utils/formatDate';
 import { ROUTES } from '../config/routes';
 import wikiN from '../data/wikiEpisodes.json';
 import wikiEvents from '../data/wikiEvents.json';
+import wikiMajors from '../data/wikiMajors.json';
 import '../styles/storyline.css';
 
 // ---- the map's own coordinates (px at 100% zoom). Episodes run left to right, one column each; every creator has a line.
-const COL = 150, CW = 288, CH = 232, GAP = 84, TOP = 60, LEFT = 230, RAIL = 84;
-const LANE_H = 2 * (CH + GAP) + 40;
+const COL = 150, CW = 288, CH = 232, GAP = 70, TOP = 60, LEFT = 230, RAIL = 84;
+const LANE_H = 2 * (CH + GAP) + 30;
 const MAXS = 2.2;
 const ARC_COLORS = ['#e0a458', '#4fc3a1', '#e0604f', '#6aa6ff', '#b47cff', '#e56fb4', '#9bc84d', '#4cc9e0'];
 const LANE_COLORS = ['#b47cff', '#4fc3a1', '#e0a458', '#e0604f', '#6aa6ff', '#e56fb4'];
@@ -27,8 +28,10 @@ const cmp = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
 const primary = (v) => (v.arcIds && v.arcIds[0]) || '';
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const nToId = Object.fromEntries(Object.entries(wikiN).map(([id, n]) => [n, id]));
-const TIER = { key: 'Highlight', notable: 'Notable event', minor: 'Minor event' };
-const TIER_DEF = { key: "A storyline's biggest twist: a reveal, a death, an exile or a crowning.", notable: 'A turning point in one storyline.', minor: 'A smaller moment that is worth knowing.' };
+const OPTS = 'ua:sl:v1';
+const readOpts = () => { const d = { order: 'story', keyOnly: false, events: true, majors: true, beams: true }; try { return { ...d, ...JSON.parse(localStorage.getItem(OPTS)) }; } catch { return d; } };
+const TIER = { major: 'Major event', key: 'Highlight', notable: 'Notable event', minor: 'Minor event' };
+const TIER_DEF = { major: 'A great battle where several storylines meet.', key: "A storyline's biggest twist: a reveal, a death, an exile or a crowning.", notable: 'A turning point in one storyline.', minor: 'A smaller moment that is worth knowing.' };
 const epLabel = (n) => (Number.isInteger(n) ? `E${String(n).padStart(3, '0')}` : 'EXTRA');
 
 // ---------------------------------------------------------------- an episode's panel: wiki information, watch here / on YouTube, previous / next on the creator's line
@@ -79,7 +82,7 @@ function EventPanel({ ev, vids, num, prev, next, onGoEv, onGoEp, onClose, popRef
     <div className="sl-pop sl-evpop" ref={popRef} role="dialog" aria-label={ev.name} data-tier={ev.tier}>
       <i className="sl-pop-arrow" aria-hidden="true" />
       <div className="sl-pop-top">
-        <b className={`sl-ep-badge tier-${ev.tier}`}>#{ev.num}</b>
+        <b className={`sl-ep-badge tier-${ev.tier}`}>{ev.tier === 'major' ? '◆' : `#${ev.num}`}</b>
         <h2 className="spoiler-item">{ev.name}</h2>
         <button type="button" className="sl-x" onClick={onClose} aria-label={t('Close')}><X size={18} /></button>
       </div>
@@ -93,7 +96,7 @@ function EventPanel({ ev, vids, num, prev, next, onGoEv, onGoEp, onClose, popRef
       </div>
       <div className="sl-pop-nav">
         <button type="button" disabled={!prev} onClick={() => prev && onGoEv(prev)}><ChevronLeft size={16} />{t('Previous')}</button>
-        <span>{t('Events')}</span>
+        <span>{ev.tier === 'major' ? t('Major events') : t('Events')}</span>
         <button type="button" disabled={!next} onClick={() => next && onGoEv(next)}>{t('Next')}<ChevronRight size={16} /></button>
       </div>
     </div>
@@ -130,6 +133,24 @@ function ArcPicker({ arcs, arcColor, counts, value, onChange, t }) {
   );
 }
 
+function Settings({ opts, set, t }) {
+  const [open, setOpen] = useState(false); const box = useRef(null);
+  useEffect(() => { if (!open) return undefined; const away = (e) => { if (!box.current?.contains(e.target)) setOpen(false); }; document.addEventListener('pointerdown', away); return () => document.removeEventListener('pointerdown', away); }, [open]);
+  const sw = (k, label) => <button type="button" role="switch" aria-checked={!!opts[k]} onClick={() => set({ [k]: !opts[k] })}><span>{t(label)}</span><i className="sw" /></button>;
+  return (
+    <div className="sl-picker" ref={box}>
+      <button type="button" className={`sl-pill icon${open ? ' on' : ''}`} aria-label={t('Settings')} aria-expanded={open} onClick={() => setOpen((o) => !o)}><Settings2 size={18} /></button>
+      {open && (
+        <div className="sl-menu sl-set">
+          <div className="seg">{[['story', 'Story order'], ['release', 'Release order']].map(([k, l]) => <button key={k} type="button" className={opts.order === k ? 'on' : ''} onClick={() => set({ order: k })}>{t(l)}</button>)}</div>
+          {sw('keyOnly', 'Key arcs only')}{sw('events', 'Event marks')}{sw('majors', 'Major events')}{sw('beams', 'Beams')}
+          <button type="button" onClick={() => { try { localStorage.removeItem('ua:seen:v1'); } catch { /* no storage */ } window.location.reload(); }}><span>{t('Replay opening animation')}</span></button>
+        </div>
+      )}
+    </div>
+  );
+}
+
 export default function StorylinePage() {
   const archive = useArchive();
   const t = useT();
@@ -137,8 +158,9 @@ export default function StorylinePage() {
   useDocumentTitle('Storyline');
   const { creators, videos, arcs, index } = archive;
 
-  const [order, setOrder] = useState('story');
-  const [keyOnly, setKeyOnly] = useState(false);
+  const [opts, setOpts] = useState(readOpts);
+  const { order, keyOnly } = opts;
+  const change = (p) => { setSel(''); setOpts((o) => { const n = { ...o, ...p }; try { localStorage.setItem(OPTS, JSON.stringify(n)); } catch { /* no storage */ } return n; }); };
   const [arcId, setArcId] = useState('');
   const [query, setQuery] = useState('');
   const [sel, setSel] = useState('');
@@ -172,10 +194,16 @@ export default function StorylinePage() {
     return l;
   }, [videos, order, num, keyOnly, keyArcs]);
   const pos = useMemo(() => Object.fromEntries(list.map((v, i) => [v.id, i])), [list]);
-  const WORLD_W = LEFT + list.length * COL + 320;
+  const xs = useMemo(() => {
+    const out = []; const count = {}; const side = {}; const lane = {};
+    list.forEach((v, i) => { const c = v.creatorId; const k = count[c] || 0; count[c] = k + 1; const s = `${c}:${k % 2}`;
+      const x = Math.max(i ? out[i - 1] + 44 : LEFT, (side[s] ?? -1e9) + CW + 16, (lane[c] ?? -1e9) + 90); out.push(x); side[s] = x; lane[c] = x; });
+    return out;
+  }, [list]);
+  const WORLD_W = (xs[xs.length - 1] || LEFT) + CW;
   const WORLD_H = TOP * 2 + creators.length * LANE_H;
   const laneY = (k) => TOP + k * LANE_H + LANE_H / 2;
-  const cx = (i) => LEFT + i * COL;
+  const cx = (i) => xs[i] ?? LEFT;
   const vidById = useMemo(() => Object.fromEntries(videos.map((v) => [v.id, v])), [videos]);
   const laneOf = (name) => creators.findIndex((c) => { const a = c.name.toLowerCase(); const b = String(name).toLowerCase(); return a.includes(b) || b.includes(a); });
   // events: each sits on the line of every protagonist it involves, beside that protagonist's first episode in it
@@ -188,11 +216,11 @@ export default function StorylinePage() {
         const mine = vids.filter((v) => v.creatorId === creators[k].id && pos[v.id] != null);
         const base = (mine.length ? mine : vids.filter((v) => pos[v.id] != null)).sort((a, b) => num[a.id] - num[b.id])[0]; if (!base) return;
         const i = pos[base.id]; const key = `${k}:${i}`; const j = at[key] = (at[key] || 0) + 1; const slot = j - 1;
-        out.push({ ev, k, i, vids, x: cx(i) + 34 + Math.min(slot, 4) * 26 + Math.max(0, slot - 4) * 6 });
+        out.push({ ev, k, i, vids, x: cx(i) + 34 + Math.min(slot, 4) * 24 });
       });
     });
     return out;
-  }, [vidById, creators, pos, num]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [vidById, creators, pos, num, xs]); // eslint-disable-line react-hooks/exhaustive-deps
   const evList = useMemo(() => [...new Map([...marks].sort((a, b) => a.ev.num - b.ev.num).map((m) => [m.ev.num, m])).values()], [marks]);
 
   const segments = useMemo(() => { const out = []; list.forEach((v, i) => { const id = primary(v); const last = out[out.length - 1]; if (last && last.id === id) last.len += 1; else out.push({ id, start: i, len: 1 }); }); return out; }, [list]);
@@ -207,7 +235,7 @@ export default function StorylinePage() {
   const selRef = useRef(sel); selRef.current = sel;
   const reduced = useMemo(() => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches, []);
 
-  const minS = () => Math.min(size.current.w / worldRef.current.w, size.current.h / worldRef.current.h);
+  const minS = () => Math.min((size.current.w - RAIL - 8) / worldRef.current.w, size.current.h / worldRef.current.h);
   const fitS = () => size.current.h / worldRef.current.h;
   const bound = (s, tx, ty) => {
     const { w, h } = size.current; const W = worldRef.current;
@@ -219,6 +247,7 @@ export default function StorylinePage() {
   };
   const place = useCallback(() => {
     const c = cam.current; const { w, h } = size.current;
+    if (canvasRef.current) canvasRef.current.style.willChange = 'transform';
     if (canvasRef.current) canvasRef.current.style.transform = `translate3d(${c.tx}px,${c.ty}px,0) scale(${c.s})`;
     railRef.current.forEach((el, k) => { // each face sits beside its line, or stays at the edge when the line is off screen
       if (!el) return;
@@ -228,7 +257,7 @@ export default function StorylinePage() {
     const p = popRef.current; const id = selRef.current;
     if (p && id) { // the panel: beside its card (or event mark) with an arrow (a bottom sheet on phones)
       let x0, x1, y0, y1;
-      if (id.startsWith('ev:')) { const m = markRef.current[id.slice(3).split(':').slice(0, 2).join(':')]; if (!m) return; const r = Math.max(13 * c.s, 13); x0 = c.tx + m.x * c.s - r; x1 = x0 + 2 * r; y0 = c.ty + m.y * c.s - r; y1 = y0 + 2 * r; }
+      if (id.includes(':')) { const m = markRef.current[id.startsWith('mj:') ? id : id.slice(3)]; if (!m) return; const r = Math.max(13 * c.s, 13); x0 = c.tx + m.x * c.s - r; x1 = x0 + 2 * r; y0 = c.ty + m.y * c.s - r; y1 = y0 + 2 * r; }
       else {
         const i = pos[id]; const v = list[i]; const lane = creators.findIndex((cr) => cr.id === v.creatorId);
         const side = mineIdx(v);
@@ -249,7 +278,8 @@ export default function StorylinePage() {
     clearTimeout(settleT.current);
     settleT.current = setTimeout(() => {
       const c = cam.current; const { w } = size.current; const W = worldRef.current;
-      setLod({ lo: c.s < 0.5, xs: c.s < 0.2, hi: c.s > 1.15, pct: Math.round((c.s / fitS()) * 100), l: clamp(-c.tx / c.s / W.w, 0, 1), w: clamp(w / c.s / W.w, 0, 1) });
+      if (canvasRef.current) canvasRef.current.style.willChange = 'auto';
+      setLod({ lo: c.s < 0.4, xs: c.s < 0.22, hi: c.s > 1.15, pct: Math.round((c.s / fitS()) * 100), l: clamp(-c.tx / c.s / W.w, 0, 1), w: clamp(w / c.s / W.w, 0, 1) });
     }, 110);
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const set = useCallback((s, tx, ty) => { cam.current = bound(s, tx, ty); place(); settle(); }, [place, settle]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -265,7 +295,7 @@ export default function StorylinePage() {
     anim.current = requestAnimationFrame(step);
   }, [place, settle, reduced]); // eslint-disable-line react-hooks/exhaustive-deps
   const zoomAt = (f, px, py) => { cancelAnimationFrame(anim.current); const c = cam.current; const s = clamp(c.s * f, minS(), MAXS); const k = s / c.s; set(s, px - (px - c.tx) * k, py - (py - c.ty) * k); };
-  const fit = () => { const s = fitS(); flyTo(s, RAIL, 0); };
+  const fit = () => { setSel(''); flyTo(minS(), RAIL, 0); };
   const centreOn = (wx, wy, s = Math.max(cam.current.s, 0.75), ox = 0.5) => { const { w, h } = size.current; flyTo(s, w * ox - wx * s, h / 2 - wy * s); };
 
   // the stage fills the screen under the header: scroll past any banner above it
@@ -317,11 +347,11 @@ export default function StorylinePage() {
   };
   const onClickCapture = (e) => {
     if (moved.current) { e.stopPropagation(); e.preventDefault(); moved.current = false; return; }
-    if (selRef.current && !e.target.closest('.sl-card, .sl-node, .sl-ev, .sl-pop, .sl-ui, .sl-menu, .sl-dock')) setSel('');
+    if (selRef.current && !e.target.closest('.sl-card, .sl-node, .sl-ev, .sl-major, .sl-pop, .sl-ui, .sl-menu, .sl-dock')) setSel('');
   };
 
   // selecting
-  const go = (id) => { setSel(id); const i = pos[id]; const v = list[i]; if (!v) return; const lane = creators.findIndex((cr) => cr.id === v.creatorId); const narrow = size.current.w < 700; centreOn(cx(i), laneY(lane), Math.max(cam.current.s, narrow ? 0.7 : 0.8), narrow ? 0.5 : 0.36); };
+  const go = (id) => { if (id === selRef.current) { setSel(''); return; } setSel(id); const i = pos[id]; const v = list[i]; if (!v) return; const lane = creators.findIndex((cr) => cr.id === v.creatorId); const narrow = size.current.w < 700; centreOn(cx(i), laneY(lane), Math.max(cam.current.s, narrow ? 0.7 : 0.8), narrow ? 0.5 : 0.36); };
   const focusArc = (id) => {
     setArcId(id); if (!id) return;
     const hit = list.map((v, i) => ((v.arcIds || []).includes(id) ? [i, creators.findIndex((cr) => cr.id === v.creatorId)] : null)).filter(Boolean); if (!hit.length) return;
@@ -337,15 +367,19 @@ export default function StorylinePage() {
     const lane = creators.findIndex((cr) => cr.id === v.creatorId); centreOn(cx(i), laneY(lane), Math.max(cam.current.s, 0.6));
   }, [matches]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { const k = (e) => { if (e.key === 'Escape') { setSel(''); setKeyOpen(false); } }; window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k); }, []);
-  const jumpMini = (e) => { const r = e.currentTarget.getBoundingClientRect(); const f = (e.clientX - r.left) / r.width; const c = cam.current; flyTo(c.s, size.current.w / 2 - f * worldRef.current.w * c.s, c.ty, 360); };
 
-  // hovering an episode or arc lights that whole arc (done on the DOM, so nothing re-renders)
-  const hot = (id) => { const st = stageRef.current; if (!st) return; st.classList.toggle('has-hot', !!id); st.querySelectorAll('.hot').forEach((el) => el.classList.remove('hot')); if (id) st.querySelectorAll(`[data-arc="${CSS.escape(id)}"]`).forEach((el) => el.classList.add('hot')); };
 
-  const selV = sel && !sel.startsWith('ev:') ? list[pos[sel]] : null;
+  const selV = sel && !sel.includes(':') ? list[pos[sel]] : null;
   const selEvNum = sel.startsWith('ev:') ? +sel.split(':')[1] : null;
   const selEv = selEvNum != null ? evList.find((m) => m.ev.num === selEvNum)?.ev : null;
-  const goEv = (num, k) => { const m = marks.find((x) => x.ev.num === num && (k == null || x.k === k)) || marks.find((x) => x.ev.num === num); if (!m) return; setSel(`ev:${num}:${m.k}`); const narrow = size.current.w < 700; centreOn(m.x, laneY(m.k), Math.max(cam.current.s, narrow ? 0.7 : 0.85), narrow ? 0.5 : 0.36); };
+  const goEv = (num, k) => { const m = marks.find((x) => x.ev.num === num && (k == null || x.k === k)) || marks.find((x) => x.ev.num === num); if (!m) return; if (selRef.current === `ev:${num}:${m.k}`) { setSel(''); return; } setSel(`ev:${num}:${m.k}`); const narrow = size.current.w < 700; centreOn(m.x, laneY(m.k), Math.max(cam.current.s, narrow ? 0.7 : 0.85), narrow ? 0.5 : 0.36); };
+  const majors = wikiMajors.map((m, i) => {
+    const vids = m.eps.map((n) => vidById[nToId[n]]).filter((v) => v && pos[v.id] != null); const lanes = [...new Set(m.protags.map(laneOf).filter((k) => k >= 0))].sort((a, b) => a - b);
+    return vids.length && lanes.length ? { i, lanes, vids, x: Math.min(...vids.map((v) => cx(pos[v.id]))) - 24, ev: { num: i, tier: 'major', name: m.name, desc: m.desc, short: m.name, protags: m.protags } } : null;
+  }).filter(Boolean);
+  majors.forEach((m) => { markRef.current[`mj:${m.i}`] = { x: m.x, y: laneY(m.lanes[0]) }; });
+  const goMj = (i) => { if (selRef.current === `mj:${i}`) { setSel(''); return; } const m = majors.find((x) => x.i === i); if (!m) return; setSel(`mj:${i}`); centreOn(m.x, laneY(m.lanes[0]), Math.max(cam.current.s, 0.6), size.current.w < 700 ? 0.5 : 0.36); };
+  const selMj = sel.startsWith('mj:') ? majors.find((m) => `mj:${m.i}` === sel) : null;
   const stepEv = (d) => { const i = evList.findIndex((m) => m.ev.num === selEvNum); const nx = evList[i < 0 ? (d > 0 ? 0 : evList.length - 1) : i + d]; if (nx) goEv(nx.ev.num); };
   useEffect(() => { // keep the chosen event in view in the dock
     const row = dockRow.current; if (!row || selEvNum == null) return;
@@ -360,7 +394,9 @@ export default function StorylinePage() {
       onScroll={(e) => { e.currentTarget.scrollLeft = 0; e.currentTarget.scrollTop = 0; }}>
       <h1 className="sr-only">{t('Storyline')}</h1>
       <div className="sl-canvas" ref={canvasRef} style={{ width: WORLD_W, height: WORLD_H }}>
-        {segments.filter((s) => keyArcs.has(s.id) && s.start > 0).map((s) => <i key={`m${s.start}`} className="sl-mark" style={{ left: cx(s.start) - COL / 2 }} aria-hidden="true"><b>{(index.arcs[s.id]?.title || '').toUpperCase()}</b></i>)}
+        {opts.majors && majors.map((m) => (
+          <button key={m.i} type="button" className="sl-major sl-ev-hit" style={{ left: m.x, top: laneY(m.lanes[0]) - LANE_H / 2 + 8, height: laneY(m.lanes[m.lanes.length - 1]) - laneY(m.lanes[0]) + LANE_H / 2 }} onClick={() => goMj(m.i)} aria-label={m.ev.name}><b>{m.ev.name}</b></button>
+        ))}
         {lanes.map(({ c, k, items }) => {
           const ly = laneY(k);
           const runs = []; items.forEach(([v, i]) => { const id = primary(v); const last = runs[runs.length - 1]; if (last && last.id === id) { last.l = i; last.n += 1; } else runs.push({ id, f: i, l: i, n: 1 }); });
@@ -368,7 +404,7 @@ export default function StorylinePage() {
           return (
             <div key={c.id} className="sl-lane" style={{ '--c': laneColor[c.id], top: ly - LANE_H / 2, height: LANE_H }}>
               <i className="sl-line" style={{ top: LANE_H / 2, width: WORLD_W }} aria-hidden="true" />
-              <svg className="sl-beams" width={WORLD_W} height={LANE_H} aria-hidden="true">
+              <svg className={`sl-beams${opts.beams ? '' : ' off'}`} width={WORLD_W} height={LANE_H} aria-hidden="true">
                 <defs>
                   <linearGradient id={`bu-${c.id}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fff" stopOpacity=".5" /><stop offset="1" stopColor="#fff" stopOpacity=".06" /></linearGradient>
                   <linearGradient id={`bd-${c.id}`} x1="0" y1="1" x2="0" y2="0"><stop offset="0" stopColor="#fff" stopOpacity=".5" /><stop offset="1" stopColor="#fff" stopOpacity=".06" /></linearGradient>
@@ -378,8 +414,8 @@ export default function StorylinePage() {
                   return <polygon key={v.id} className={`sl-beam${dim ? (inFocus(v) ? ' dim' : ' gray') : ''}`} data-arc={primary(v)} points={`${x},${ay} ${x - w / 2},${ly} ${x + w / 2},${ly}`} fill={`url(#${up ? 'bu' : 'bd'}-${c.id})`} style={{ color: arcColor[primary(v)] || '#8f86a8' }} />; })}
               </svg>
               {spans.map(({ id, f, l }) => { const a = index.arcs[id]; const col = a ? arcColor[a.id] : '#8f86a8'; return (
-                <Link key={`b${f}`} to={a ? ROUTES.arc(a.id) : ROUTES.videos} data-arc={id} className={`sl-brk${arcId && id !== arcId ? ' gray' : ''}`} style={{ '--ac': col, left: cx(f), width: (l - f) * COL, top: LANE_H / 2 + 22 }}
-                  onPointerEnter={() => hot(id)} onPointerLeave={() => hot('')}><span>{a ? a.title : t('Standalone')}</span></Link>); })}
+                <button type="button" key={`b${f}`} onClick={() => { setSel(''); focusArc(arcId === id ? '' : id); }} disabled={!a} data-arc={id} className={`sl-brk${arcId && id !== arcId ? ' gray' : ''}`} style={{ '--ac': col, left: cx(f), width: cx(l) - cx(f), top: LANE_H / 2 + 22 }}
+                 ><span>{a ? a.title : t('Standalone')}</span></button>); })}
               {items.map(([v, i], j) => {
                 const up = j % 2 === 0; const col = arcColor[primary(v)] || '#8f86a8'; const x = cx(i);
                 const dim = (matches && !matches.has(v.id)) || !inFocus(v);
@@ -388,14 +424,14 @@ export default function StorylinePage() {
                     <i className="sl-stem" style={{ left: x, top: up ? LANE_H / 2 - GAP : LANE_H / 2, height: GAP }} aria-hidden="true" />
                     <button type="button" className="sl-node" style={{ left: x, top: LANE_H / 2 }} onClick={() => go(v.id)} aria-label={`${epLabel(num[v.id])} ${v.title}`}>{Number.isInteger(num[v.id]) ? num[v.id] : '+'}</button>
                     <button type="button" className={`sl-card${isWatched(v.id) ? ' seen' : ''}`} style={{ left: x - CW / 2, top: up ? LANE_H / 2 - GAP - CH : LANE_H / 2 + GAP, width: CW, height: CH }}
-                      onClick={() => go(v.id)} onPointerEnter={() => hot(primary(v))} onPointerLeave={() => hot('')} title={v.title} aria-haspopup="dialog">
+                      onClick={() => go(v.id)} title={v.title} aria-haspopup="dialog">
                       <span className="sl-pic"><Thumbnail video={v} small={!lod.hi} /><b>{epLabel(num[v.id])}</b>{parseDuration(v.duration) ? <i className="sl-dur">{formatDuration(v.duration)}</i> : null}</span>
                       <span className="sl-body"><strong className="spoiler-item">{v.title}</strong><small>{formatDate(v.uploadDate)}</small></span>
                     </button>
                   </div>
                 );
               })}
-              {marks.filter((m) => m.k === k).map((m) => {
+              {opts.events && marks.filter((m) => m.k === k).map((m) => {
                 const inF = !arcId || m.vids.some((v) => (v.arcIds || []).includes(arcId));
                 return <button key={m.ev.num} type="button" className={`sl-ev ${m.ev.tier}${inF ? '' : ' gray'}${selEvNum === m.ev.num ? ' sel' : ''}`} style={{ left: m.x, top: LANE_H / 2 }} onClick={() => goEv(m.ev.num, k)} title={m.ev.short} aria-label={`${t(TIER[m.ev.tier])} ${m.ev.num}: ${m.ev.short}`}><span>{m.ev.num}</span></button>;
               })}
@@ -420,15 +456,12 @@ export default function StorylinePage() {
           <span className="pct">{lod.pct}%</span>
           <button type="button" onClick={() => zoomAt(1.4, size.current.w / 2, size.current.h / 2)} aria-label={t('Zoom in')}><Plus size={17} /></button>
         </div>
-        <div className="sl-group seg" role="group" aria-label={t('Order')}>
-          <button type="button" className={order === 'story' ? 'on' : ''} aria-pressed={order === 'story'} onClick={() => setOrder('story')}>{t('Story order')}</button>
-          <button type="button" className={order === 'release' ? 'on' : ''} aria-pressed={order === 'release'} onClick={() => setOrder('release')}>{t('Release order')}</button>
-        </div>
-        <button type="button" className={`sl-pill${keyOnly ? ' on' : ''}`} aria-pressed={keyOnly} onClick={() => setKeyOnly((x) => !x)}>{t('Key arcs only')}</button>
         <ArcPicker arcs={arcs} arcColor={arcColor} counts={arcCount} value={arcId} onChange={focusArc} t={t} />
-        {arcId && <button type="button" className="sl-pill on" onClick={() => focusArc('')} aria-label={t('Show every arc')}><X size={15} />{index.arcs[arcId]?.title}</button>}
         <label className="sl-pill search"><Search size={16} aria-hidden="true" /><input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder={t('Search episodes')} aria-label={t('Search episodes')} />{matches && <em>{matches.size}</em>}</label>
+        <Settings opts={opts} set={change} t={t} />
       </div>
+
+      {arcId && <button type="button" className="sl-pill on sl-focus sl-ui" onClick={() => focusArc('')}><X size={15} />{index.arcs[arcId]?.title}</button>}
 
       <div className="sl-bottom sl-ui">
         <div className="sl-btnrow">
@@ -464,15 +497,14 @@ export default function StorylinePage() {
           <div className="sl-dock-step"><button type="button" onClick={() => stepEv(-1)} aria-label={t('Previous event')}><ChevronLeft size={18} /></button><button type="button" onClick={() => stepEv(1)} aria-label={t('Next event')}><ChevronRight size={18} /></button></div>
         </div>
       )}
-      <div className="sl-mini sl-ui" onClick={jumpMini} role="presentation">
-        {segments.map((sg) => <i key={`${sg.id}-${sg.start}`} style={{ flexGrow: sg.len, background: sg.id ? arcColor[sg.id] : '#8f86a8' }} />)}
-        <span className="view" style={{ left: `${lod.l * 100}%`, width: `${Math.max(1.2, lod.w * 100)}%` }} />
-      </div>
-
       {selEv && (
         <EventPanel key={selEv.num} ev={selEv} vids={marks.find((m) => m.ev.num === selEv.num)?.vids || []} num={num} popRef={popRef}
           prev={(() => { const i = evList.findIndex((m) => m.ev.num === selEv.num); return evList[i - 1]?.ev.num; })()} next={(() => { const i = evList.findIndex((m) => m.ev.num === selEv.num); return evList[i + 1]?.ev.num; })()}
           onGoEv={(n) => goEv(n)} onGoEp={go} onClose={() => setSel('')} />
+      )}
+      {selMj && (
+        <EventPanel key={`mj${selMj.i}`} ev={selMj.ev} vids={selMj.vids} num={num} popRef={popRef} prev={majors[majors.indexOf(selMj) - 1] ? majors[majors.indexOf(selMj) - 1].i + 1 : null} next={majors[majors.indexOf(selMj) + 1] ? majors[majors.indexOf(selMj) + 1].i + 1 : null}
+          onGoEv={(n) => goMj(n - 1)} onGoEp={go} onClose={() => setSel('')} />
       )}
       {selV && (
         <EpisodePanel key={selV.id} v={selV} archive={archive} arcColor={arcColor} n={num[selV.id]} mine={list.filter((x) => x.creatorId === selV.creatorId)} popRef={popRef}
