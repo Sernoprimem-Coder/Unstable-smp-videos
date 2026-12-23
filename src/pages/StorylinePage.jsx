@@ -15,11 +15,12 @@ import { formatDate } from '../utils/formatDate';
 import { ROUTES } from '../config/routes';
 import wikiN from '../data/wikiEpisodes.json';
 import wikiEvents from '../data/wikiEvents.json';
+import faceOf from '../data/storyFaces';
 import wikiMajors from '../data/wikiMajors.json';
 import '../styles/storyline.css';
 
 // ---- the map's own coordinates (px at 100% zoom). Episodes run left to right, one column each; every creator has a line.
-const COL = 150, CW = 288, CH = 232, GAP = 70, TOP = 60, LEFT = 230, RAIL = 84;
+const COL = 150, CW = 288, CH = 232, GAP = 70, TOP = 150, LEFT = 720, RAIL = 84;
 const LANE_H = 2 * (CH + GAP) + 30;
 const MAXS = 2.2;
 const ARC_COLORS = ['#e0a458', '#4fc3a1', '#e0604f', '#6aa6ff', '#b47cff', '#e56fb4', '#9bc84d', '#4cc9e0'];
@@ -82,7 +83,7 @@ function EventPanel({ ev, vids, num, prev, next, onGoEv, onGoEp, onClose, popRef
     <div className="sl-pop sl-evpop" ref={popRef} role="dialog" aria-label={ev.name} data-tier={ev.tier}>
       <i className="sl-pop-arrow" aria-hidden="true" />
       <div className="sl-pop-top">
-        <b className={`sl-ep-badge tier-${ev.tier}`}>{ev.tier === 'major' ? '◆' : `#${ev.num}`}</b>
+        <b className={`sl-ep-badge tier-${ev.tier}`}>{ev.tier === 'major' ? <i className="sl-dia" /> : `#${ev.num}`}</b>
         <h2 className="spoiler-item">{ev.name}</h2>
         <button type="button" className="sl-x" onClick={onClose} aria-label={t('Close')}><X size={18} /></button>
       </div>
@@ -125,7 +126,7 @@ function ArcPicker({ arcs, arcColor, counts, value, onChange, t }) {
         <ul className="sl-menu" role="listbox" aria-label={t('Arc')}>
           <li><button type="button" role="option" aria-selected={!value} onClick={() => pick('')}><i className="dot all" />{t('All arcs')}{!value && <Check size={15} />}</button></li>
           {arcs.map((a) => (
-            <li key={a.id}><button type="button" role="option" aria-selected={value === a.id} onClick={() => pick(a.id)}><i className="dot" style={{ background: arcColor[a.id] }} /><span className="nm">{a.title}</span><em>{counts[a.id] || 0}</em>{value === a.id && <Check size={15} />}</button></li>
+            <li key={a.id}><button type="button" role="option" aria-selected={value === a.id} onClick={() => pick(a.id)}><i className="dot" style={{ color: arcColor[a.id] }} /><span className="nm" style={{ color: arcColor[a.id] }}>{a.title}</span><em>{counts[a.id] || 0}</em>{value === a.id && <Check size={15} />}</button></li>
           ))}
         </ul>
       )}
@@ -249,11 +250,18 @@ export default function StorylinePage() {
     const c = cam.current; const { w, h } = size.current;
     if (canvasRef.current) canvasRef.current.style.willChange = 'transform';
     if (canvasRef.current) canvasRef.current.style.transform = `translate3d(${c.tx}px,${c.ty}px,0) scale(${c.s})`;
-    railRef.current.forEach((el, k) => { // each face sits beside its line, or stays at the edge when the line is off screen
-      if (!el) return;
-      const sy = c.ty + laneY(k) * c.s; const y = clamp(sy - 24, 8, h - 70);
-      el.style.transform = `translateY(${y.toFixed(1)}px)`; el.classList.toggle('edge', sy < 8 || sy > h - 40);
-    });
+    { // faces never sit on each other: beside its line, or a small arrow chip stacked at the top / bottom when the line is off screen
+      const els = railRef.current; const sys = els.map((_, k) => c.ty + laneY(k) * c.s);
+      const top = 64, low = h - 130, step = 36; const nUp = sys.filter((y) => y < top).length; const nDown = sys.filter((y) => y > low).length;
+      const gap = LANE_H * c.s; const size = clamp(gap * 0.55, 18, 48); let u = 0, d = 0, last = -1e9;
+      els.forEach((el, k) => {
+        if (!el) return; const sy = sys[k]; const up = sy < top, down = sy > low;
+        const y = up ? top + (u++) * step : down ? low - (nDown - 1 - d++) * step : clamp(sy - size / 2, top + nUp * step, low - nDown * step);
+        const at = up || down ? y : Math.max(y, last + size + 12); if (!up && !down) last = at; // zoomed far out the lines sit closer than the faces
+        el.style.transform = `translateY(${at.toFixed(1)}px)`; el.style.setProperty('--fs', `${size.toFixed(0)}px`);
+        el.classList.toggle('chip', up || down); el.classList.toggle('up', up); el.classList.toggle('down', down); el.classList.toggle('tight', gap < 90);
+      });
+    }
     const p = popRef.current; const id = selRef.current;
     if (p && id) { // the panel: beside its card (or event mark) with an arrow (a bottom sheet on phones)
       let x0, x1, y0, y1;
@@ -394,8 +402,9 @@ export default function StorylinePage() {
       onScroll={(e) => { e.currentTarget.scrollLeft = 0; e.currentTarget.scrollTop = 0; }}>
       <h1 className="sr-only">{t('Storyline')}</h1>
       <div className="sl-canvas" ref={canvasRef} style={{ width: WORLD_W, height: WORLD_H }}>
+        <div className="sl-title" style={{ top: laneY(0) - 250 }} aria-hidden="true"><b>UNSTABLE<br />UNIVERSE</b><span>STORY TIMELINE · EPISODES 1–{Math.floor(Math.max(0, ...list.map((v) => num[v.id])))}</span></div>
         {opts.majors && majors.map((m) => (
-          <button key={m.i} type="button" className="sl-major sl-ev-hit" style={{ left: m.x, top: laneY(m.lanes[0]) - LANE_H / 2 + 8, height: laneY(m.lanes[m.lanes.length - 1]) - laneY(m.lanes[0]) + LANE_H / 2 }} onClick={() => goMj(m.i)} aria-label={m.ev.name}><b>{m.ev.name}</b></button>
+          <button key={m.i} type="button" className="sl-major sl-ev-hit" style={{ left: m.x, top: 40, height: laneY(m.lanes[m.lanes.length - 1]) - 40 }} onClick={() => goMj(m.i)} aria-label={m.ev.name}><b>{m.ev.name}</b></button>
         ))}
         {lanes.map(({ c, k, items }) => {
           const ly = laneY(k);
@@ -425,7 +434,7 @@ export default function StorylinePage() {
                     <button type="button" className="sl-node" style={{ left: x, top: LANE_H / 2 }} onClick={() => go(v.id)} aria-label={`${epLabel(num[v.id])} ${v.title}`}>{Number.isInteger(num[v.id]) ? num[v.id] : '+'}</button>
                     <button type="button" className={`sl-card${isWatched(v.id) ? ' seen' : ''}`} style={{ left: x - CW / 2, top: up ? LANE_H / 2 - GAP - CH : LANE_H / 2 + GAP, width: CW, height: CH }}
                       onClick={() => go(v.id)} title={v.title} aria-haspopup="dialog">
-                      <span className="sl-pic"><Thumbnail video={v} small={!lod.hi} /><b>{epLabel(num[v.id])}</b>{parseDuration(v.duration) ? <i className="sl-dur">{formatDuration(v.duration)}</i> : null}</span>
+                      <span className="sl-pic"><Thumbnail video={v} small loading="eager" /><b>{epLabel(num[v.id])}</b>{parseDuration(v.duration) ? <i className="sl-dur">{formatDuration(v.duration)}</i> : null}</span>
                       <span className="sl-body"><strong className="spoiler-item">{v.title}</strong><small>{formatDate(v.uploadDate)}</small></span>
                     </button>
                   </div>
@@ -442,8 +451,9 @@ export default function StorylinePage() {
 
       <div className="sl-rail sl-ui" aria-hidden="false">
         {creators.map((c, k) => (
-          <Link key={c.id} to={ROUTES.creator(c.id)} ref={(el) => { railRef.current[k] = el; }} className="sl-face" style={{ '--c': laneColor[c.id] }} title={c.name}>
-            <CreatorAvatar creator={c} size={44} /><span>{c.name}</span>
+          <Link key={c.id} to={ROUTES.creator(c.id)} ref={(el) => { railRef.current[k] = el; }} className="sl-face" style={{ '--c': laneColor[c.id] }} title={c.name}
+            onClick={(e) => { if (!e.currentTarget.classList.contains('chip')) return; e.preventDefault(); const m = cam.current; flyTo(m.s, m.tx, size.current.h / 2 - laneY(k) * m.s); }}>
+            {faceOf(c.name) ? <img className="sl-head" src={faceOf(c.name)} alt="" draggable="false" /> : <CreatorAvatar creator={c} size={44} />}<span>{c.name}</span>
           </Link>
         ))}
       </div>
