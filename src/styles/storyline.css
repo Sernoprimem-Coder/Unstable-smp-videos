@@ -291,3 +291,38 @@ button.sl-brk:hover span { color: #fff; }
   .sl-menu, .sl-menu.sl-set { position: fixed; left: 12px; right: 12px; top: 128px; width: auto; }
   .sl-bottom { left: 8px; bottom: 10px; }
 }
+
+/* ================= v11: smooth (only small elements fade), night-sky look, clean event labels ================= */
+.sl-stage { background-color: #061022; background-image: radial-gradient(1.5px 1.5px at 30px 40px, rgba(255,255,255,.75), transparent), radial-gradient(1px 1px at 130px 110px, rgba(255,255,255,.55), transparent), radial-gradient(1.5px 1.5px at 210px 190px, rgba(150,200,255,.6), transparent), linear-gradient(180deg, #040a18, #0a1f38); background-size: 250px 230px, 190px 210px, 310px 270px, 100% 100%; }
+/* a dimmed episode fades its own three parts, never a layer as wide as the whole map */
+.sl-ep, .sl-ep.gray, .sl-ep.dim, .sl-ep.gray:hover, .has-hot .sl-ep:not(.hot) { opacity: 1; filter: none; transition: none; }
+.sl-ep.gray > *, .sl-ep.dim > * { opacity: .16; }
+.sl-ep.gray > .sl-card:hover { opacity: 1; }
+.sl-ev.gray, .sl-brk.gray, .sl-beam.gray { filter: none; opacity: .14; }
+.sl-ev, .sl-brk, .sl-beam, .sl-node { transition: none; }
+.sl-card { transition: transform .15s; }
+.sl-pic::after, .sl-pic img { transition: none; }
+.sl-head { width: 48px; height: 48px; image-rendering: pixelated; border: 3px solid #fff; box-shadow: 0 0 14px rgba(200, 215, 255, .7); }
+.sl-face { background: none; font-family: 'Press Start 2P', monospace; font-size: .5rem; }
+.sl-title { position: absolute; left: 30px; width: 520px; padding: 34px 30px; background: rgba(12, 12, 40, .7); border: 2px solid rgba(190, 200, 255, .25); }
+.sl-title b { display: block; font: 3.3rem/1.35 'Press Start 2P', monospace; color: #fff; text-shadow: 5px 5px 0 #4b2bd6; }
+.sl-title span { display: block; margin-top: 18px; font: .72rem 'Press Start 2P', monospace; color: #c9b8ff; }
+/* major events: the name sits above every video, the dashed line runs behind them */
+.sl-major { z-index: auto; pointer-events: none; }
+.sl-major::before { z-index: 0; }
+.sl-major b { z-index: 8; pointer-events: auto; border-radius: 4px; font-size: .9rem; padding: 12px 18px 10px; background: #171005; box-shadow: 0 6px 18px rgba(0, 0, 0, .6); }
+.sl-lo .sl-major b { font-size: 1.5rem; }
+.sl-dia { display: inline-block; width: 12px; height: 12px; margin: 2px 4px; transform: rotate(45deg); background: #1a1208; }
+/* arc list like a legend: a coloured bracket and the name */
+.sl-menu:not(.sl-set) button { font: .6rem/1.5 'Press Start 2P', monospace; }
+.sl-menu .dot:not(.all) { width: 30px; height: 12px; border-radius: 0; background: linear-gradient(currentColor 0 0) center / 100% 3px no-repeat !important; }
+.sl-beam { fill: currentColor; fill-opacity: .28; }
+
+/* faces: one size per zoom, names only when there is room, arrow chips for lines that are off screen */
+.sl-face { padding: 0; }
+.sl-stage .sl-face .sl-head, .sl-stage .sl-face .avatar { width: var(--fs, 48px) !important; height: var(--fs, 48px) !important; }
+.sl-face.tight span:last-child, .sl-face.chip span:last-child { display: none; }
+.sl-stage .sl-face.chip .sl-head, .sl-stage .sl-face.chip .avatar { width: 22px !important; height: 22px !important; border-width: 1px; box-shadow: none; }
+.sl-face.chip { gap: 0; opacity: 1; }
+.sl-face.chip.up::before { content: '\25B2'; font-size: 8px; line-height: 9px; color: #a7afd3; }
+.sl-face.chip.down::after { content: '\25BC'; font-size: 8px; line-height: 9px; color: #a7afd3; }
