@@ -337,3 +337,10 @@ button.sl-brk:hover span { color: #fff; }
 /* the panel's pointer shows only when the panel sits beside its card */
 .sl-pop:not([data-side="right"]):not([data-side="left"]) .sl-pop-arrow { display: none; }
 @media (max-width: 699px) { .sl-pop .sl-pop-arrow { display: none; } }
+
+/* numbers: one clear font, even sizes, nothing on top of each other */
+.sl-scroll .sl-node, .sl-stage .sl-node, .sl-stage .sl-ev { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-weight: 800; letter-spacing: 0; font-variant-numeric: tabular-nums; }
+.sl-stage .sl-ev.notable { width: 32px; height: 32px; font-size: 12px; border-width: 2px; }
+.sl-stage .sl-ev.minor { width: 30px; height: 30px; font-size: 12px; color: #fff; }
+.sl-stage .sl-ev.key { width: 36px; height: 36px; font-size: 11px; padding-top: 4px; }
+.sl-stage .sl-ev:hover, .sl-stage .sl-ev.sel { transform: translate(-50%, -50%) scale(1.15); }
