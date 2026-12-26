@@ -195,12 +195,25 @@ export default function StorylinePage() {
     return l;
   }, [videos, order, num, keyOnly, keyArcs]);
   const pos = useMemo(() => Object.fromEntries(list.map((v, i) => [v.id, i])), [list]);
-  const xs = useMemo(() => {
-    const out = []; const count = {}; const side = {}; const lane = {};
-    list.forEach((v, i) => { const c = v.creatorId; const k = count[c] || 0; count[c] = k + 1; const s = `${c}:${k % 2}`;
-      const x = Math.max(i ? out[i - 1] + 44 : LEFT, (side[s] ?? -1e9) + CW + 16, (lane[c] ?? -1e9) + 90); out.push(x); side[s] = x; lane[c] = x; });
+  const room = useMemo(() => {
+    const out = {}; const byId = Object.fromEntries(list.map((v) => [v.id, v]));
+    wikiEvents.forEach((ev) => {
+      const vids = ev.eps.map((n) => byId[nToId[n]]).filter(Boolean); const done = new Set();
+      ev.protags.forEach((pn) => {
+        const cr = creators.find((c) => { const a = c.name.toLowerCase(); const b = String(pn).toLowerCase(); return a.includes(b) || b.includes(a); }); if (!cr || done.has(cr.id)) return; done.add(cr.id);
+        const mine = vids.filter((v) => v.creatorId === cr.id); const base = (mine.length ? mine : vids).slice().sort((a, b) => num[a.id] - num[b.id])[0];
+        if (base) { out[base.id] = out[base.id] || {}; out[base.id][cr.id] = (out[base.id][cr.id] || 0) + 1; }
+      });
+    });
     return out;
-  }, [list]);
+  }, [list, creators, num]);
+  const xs = useMemo(() => {
+    const out = []; const count = {}; const side = {}; const lane = {}; const free = {};
+    list.forEach((v, i) => { const c = v.creatorId; const k = count[c] || 0; count[c] = k + 1; const s = `${c}:${k % 2}`;
+      const x = Math.max(i ? out[i - 1] + 44 : LEFT, (side[s] ?? -1e9) + CW + 16, (lane[c] ?? -1e9) + 90, free[c] ?? -1e9, ...Object.keys(room[v.id] || {}).map((o) => free[o] ?? -1e9)); out.push(x); side[s] = x; lane[c] = x;
+      free[c] = x + 48; Object.entries(room[v.id] || {}).forEach(([o, n]) => { free[o] = x + 48 + n * 38; }); });
+    return out;
+  }, [list, room]);
   const WORLD_W = (xs[xs.length - 1] || LEFT) + CW;
   const WORLD_H = TOP * 2 + creators.length * LANE_H;
   const laneY = (k) => TOP + k * LANE_H + LANE_H / 2;
@@ -217,7 +230,7 @@ export default function StorylinePage() {
         const mine = vids.filter((v) => v.creatorId === creators[k].id && pos[v.id] != null);
         const base = (mine.length ? mine : vids.filter((v) => pos[v.id] != null)).sort((a, b) => num[a.id] - num[b.id])[0]; if (!base) return;
         const i = pos[base.id]; const key = `${k}:${i}`; const j = at[key] = (at[key] || 0) + 1; const slot = j - 1;
-        out.push({ ev, k, i, vids, x: cx(i) + 34 + Math.min(slot, 4) * 24 });
+        out.push({ ev, k, i, vids, x: cx(i) + 42 + slot * 38 });
       });
     });
     return out;
