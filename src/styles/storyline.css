@@ -326,3 +326,14 @@ button.sl-brk:hover span { color: #fff; }
 .sl-face.chip { gap: 0; opacity: 1; }
 .sl-face.chip.up::before { content: '\25B2'; font-size: 8px; line-height: 9px; color: #a7afd3; }
 .sl-face.chip.down::after { content: '\25BC'; font-size: 8px; line-height: 9px; color: #a7afd3; }
+
+/* face: centred in its column and exactly on its line, a slim even frame */
+.sl-stage .sl-face { left: 0; width: var(--lw); padding: 0; gap: 4px; align-items: center; }
+.sl-stage .sl-face .sl-head, .sl-stage .sl-face .avatar { display: block; box-sizing: border-box; flex: none; margin: 0 auto; border: 2px solid var(--c); border-radius: 8px; box-shadow: 0 0 0 2px #061022, 0 0 12px color-mix(in srgb, var(--c) 70%, transparent); }
+.sl-stage .sl-face.chip .sl-head, .sl-stage .sl-face.chip .avatar { border-width: 1px; border-radius: 5px; box-shadow: none; }
+/* major event: one gold diamond, centred */
+.sl-pop .sl-ep-badge.tier-major { display: grid; place-items: center; width: 36px; height: 36px; padding: 0; background: rgba(255, 190, 70, .14); border: 1px solid rgba(255, 190, 70, .5); border-radius: 10px; }
+.sl-pop .sl-dia { display: block; width: 18px; height: 18px; margin: 0; transform: none; background: #ffc93c; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+/* the panel's pointer shows only when the panel sits beside its card */
+.sl-pop:not([data-side="right"]):not([data-side="left"]) .sl-pop-arrow { display: none; }
+@media (max-width: 699px) { .sl-pop .sl-pop-arrow { display: none; } }
