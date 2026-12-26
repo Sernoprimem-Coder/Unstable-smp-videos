@@ -37,6 +37,10 @@ export default function VideoCard({ video }) {
       <IconButton className="fav" icon={Heart} label={fav ? 'Remove from favorites' : 'Add to favorites'} active={fav} size={18} onClick={() => toggleFavorite(video.id)} />
       <div className="body">
         <h3><Link to={ROUTES.video(video.id)}>{video.title}</Link></h3>
+        <div className="vc-stats">
+          {views != null && <span>{shortNum(views)} <T>views</T></span>}
+          {length > 0 && <span>{formatDuration(length)}</span>}
+        </div>
         <div className="meta">
           <Link to={ROUTES.creator(video.creatorId)} className="link creator-chip"><CreatorAvatar creator={archive.index.creators[video.creatorId] || { name: video.creatorId }} size={20} />{creatorName(archive, video.creatorId)}</Link>
           <UploadTime video={video} />

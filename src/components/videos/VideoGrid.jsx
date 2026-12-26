@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import VideoCard from './VideoCard';
 import Button from '../common/Button';
 import { APP_CONFIG } from '../../app/AppConfig';
@@ -6,7 +6,14 @@ import { APP_CONFIG } from '../../app/AppConfig';
 // Renders a page of cards at a time so large archives stay fast.
 export default function VideoGrid({ videos, layout = 'grid', pageSize = APP_CONFIG.pageSize }) {
   const [visible, setVisible] = useState(pageSize);
-  useEffect(() => { setVisible(pageSize); }, [videos, pageSize]);
+  // Go back to the first page only when the list really changes (a filter or search dropped videos). Fresh views or live data
+  // hand us a new array with the same videos, and that used to undo "Show more" a few seconds after pressing it.
+  const before = useRef(videos);
+  useEffect(() => {
+    const now = new Set(videos.map((v) => v.id));
+    if (before.current.some((v) => !now.has(v.id))) setVisible(pageSize);
+    before.current = videos;
+  }, [videos, pageSize]);
   return (
     <>
       <div className={`video-grid${layout === 'list' ? ' is-list' : ''}`}>
