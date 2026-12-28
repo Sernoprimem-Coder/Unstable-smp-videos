@@ -1,0 +1,40 @@
+name: AI watches videos
+on:
+  schedule:
+    - cron: "30 3 * * *"      # nightly: work through older videos
+    - cron: "15 */2 * * *"    # every 2 hours: anything new
+  workflow_run:
+    workflows: ["Update videos"]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ai-watch
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Quick summary from the video's own wiki page
+        run: python3 scripts/ai-summaries.py
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Watch the video (detailed summary, times, players)
+        run: python3 scripts/ai-watch.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MAX_AGE_DAYS: ${{ github.event.schedule == '30 3 * * *' && '0' || '10' }}
+          MAX_HOURS: ${{ github.event.schedule == '30 3 * * *' && '4' || '3' }}
+      - run: python3 scripts/validate-archive.py
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/summaries.json
+          git diff --cached --quiet || (git commit -m "AI summaries for videos [skip netlify]" && git pull --rebase && git push)
