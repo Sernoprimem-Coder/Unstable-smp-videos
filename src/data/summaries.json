@@ -5,7 +5,10 @@
     "summary": "Spoke is caught stealing from a group's base and ends up travelling with them to Merchant City and a loot-filled dungeon, while at home he locks down the End and has the NULL Commander raze it with wither cannons. The Nether Kingdom attacks, ReinaDrop crosses their path, and Morr0w jails the group at a LAW base because he distrusts Spoke. After the break-out they fight Invisible Mafia players and find a secret room with an end portal missing an eye.",
     "summaryAr": "",
     "importantEvents": [],
-    "characterIds": [],
+    "characterIds": [
+      "morr0w",
+      "reinadrop"
+    ],
     "locationIds": [],
     "auto": false,
     "aiAt": "2026-12-15"
@@ -277,7 +280,11 @@
     "id": "sum-IOS7FKtiyxE",
     "videoId": "IOS7FKtiyxE",
     "summary": "Spoke tries to recruit Wemmbu, then hunts him across the Far Lands with NULL, and the orbital cannons are destroyed. In a hidden city, Ashswagg, the Invisible Mafia's old leader, tells Spoke he is becoming him.",
-    "importantEvents": [],
+    "importantEvents": [
+      "MinuteTech holds off NULL at the Far Lands entrance and is captured by Spoke's Wraiths",
+      "NULL besieges the Far Lands; Wemmbu's orbital cannons blow up as Spoke loads them",
+      "NULL wither-cannons the OG players' city; Serpentbound logs off"
+    ],
     "characterIds": [
       "ashswagg",
       "eggchan",
@@ -348,7 +355,9 @@
     "id": "sum-h68WUZ8b0O0",
     "videoId": "h68WUZ8b0O0",
     "summary": "Cloudwatch_ hires FlameFrags and NotSkrilley to find Windgrove's lost vault. After racing a rival Resistance group through traps, Cloud reveals there is no vault: it's a trap to kill overpowered players like Flame.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Cloudwatch's fake vault traps Flame in Terminus"
+    ],
     "characterIds": [
       "cloudwatch",
       "flamefrags",
@@ -525,7 +534,10 @@
     "id": "sum-V9HzAdwgf-I",
     "videoId": "V9HzAdwgf-I",
     "summary": "Spoke leads NULL into the Overworld to seize the end portals. He faces invisible attackers and Jamato's warning of a greater threat, and wrecks the Vael Company when JumperWho begs him to give up NULL.",
-    "importantEvents": [],
+    "importantEvents": [
+      "NULL invades the Overworld and seizes its End portals",
+      "JumperWho's invisible army turns on NULL; she escapes Spoke through a portal"
+    ],
     "characterIds": [
       "dukevael",
       "jamatop",
@@ -671,7 +683,9 @@
     "id": "sum-yBy5NnLTiWQ",
     "videoId": "yBy5NnLTiWQ",
     "summary": "TheG0DofWar trains FlameFrags as they fight through arena champions to retake his old base from Antaggg's warriors. G0dofWar is killed, and Antaggg uses dirty tricks to claim victory over Flame.",
-    "importantEvents": [],
+    "importantEvents": [
+      "TheG0dofWar is killed; Antaggg cheats Flame and claims the win"
+    ],
     "characterIds": [
       "antaggg",
       "flamefrags",
@@ -1549,7 +1563,10 @@
     "id": "sum-cVm98BBkQRY",
     "videoId": "cVm98BBkQRY",
     "summary": "Hunting for his missing best friend Mapicc, Spoke and JumperWho follow a book of coordinates while fleeing NULL, bounty hunters who abduct 'bad' players. At the end, Mapicc turns up at their door.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke asks King Parrot for help with the missing players and is turned away",
+      "NULL wipes out Jumper's spies; Mapicc returns to Spoke after a month missing"
+    ],
     "characterIds": [
       "jumperwho",
       "mapicc",
@@ -1698,7 +1715,9 @@
     "id": "sum-m0K2HV50fIM",
     "videoId": "m0K2HV50fIM",
     "summary": "Seeking the missing Mapicc, SpokeIsHere is hunted by NULL, skinless bounty hunters who seem unkillable. With JumperWho he traces the bounty to SirPig_ and kills their leader with an arrow railgun.",
-    "importantEvents": [],
+    "importantEvents": [
+      "NULL begins hunting Spoke"
+    ],
     "characterIds": [
       "1-88-x",
       "jumperwho",
@@ -1803,7 +1822,9 @@
     "id": "sum-La1zClF8jdY",
     "videoId": "La1zClF8jdY",
     "summary": "Now living peacefully, Wemmbu agrees to recover a lost mace for a village. He wins a 4v4 tournament with Eggchan and Jaden_MAN to learn where its tomb is, then fights off an invisible rival who grabs it first.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu recovers the Wheat Kingdom's lost mace"
+    ],
     "characterIds": [
       "eggchan",
       "fieldsofelysium",
@@ -2083,7 +2104,9 @@
     "id": "sum-spXJwMbHZSw",
     "videoId": "spXJwMbHZSw",
     "summary": "SpokeIsHere dares the server to come for him and turns trap-filled biomes against Leow0ok's LAW army. Ex-BAT spymaster JumperWho keeps saving him, and after Leo's railguns blast their base, Spoke accepts her alliance.",
-    "importantEvents": [],
+    "importantEvents": [
+      "JumperWho saves PrinceZam from Leow0ok and breaks with BAT to side with Spoke"
+    ],
     "characterIds": [
       "jumperwho",
       "leow0ok",
@@ -2278,7 +2301,9 @@
     "id": "sum-D7hmj_cT-Qk",
     "videoId": "D7hmj_cT-Qk",
     "summary": "FlameFrags trains with retired PvP legend ItzRealMe, learning advanced mace tricks and 'the zone', a state of total focus. He wipes out a LAW patrol, then wins a final duel against Itz.",
-    "importantEvents": [],
+    "importantEvents": [
+      "ItzRealMe trains Flame and teaches him the Zone"
+    ],
     "characterIds": [
       "flamefrags",
       "itzrealme"
@@ -2376,7 +2401,9 @@
     "id": "sum-s0UdN6baK2c",
     "videoId": "s0UdN6baK2c",
     "summary": "The LAW finishes a giant orbital cannon aimed at the Pirates' city, and LettuceK blasts Wemmbu far out to sea. Re-armed by the hermit Linnwyrm, he returns with Eggchan and destroys the cannon, though Jaden is captured.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu and Jaden's pirates destroy the LAW's orbital cannon in the Great Sea"
+    ],
     "characterIds": [
       "deputy-ace",
       "eggchan",
@@ -2513,7 +2540,9 @@
     "id": "sum-HNnqJmlLR_w",
     "videoId": "HNnqJmlLR_w",
     "summary": "Wemmbu and Eggchan join the Pirates and search the Great Sea for a collector whose music discs the LAW needs to aim a giant cannon. They find him, but LettuceK steals the discs and kills him.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Jaden saves Wemmbu and Egg from Deputy_Ace; Wemmbu joins Jaden's Pirates against the LAW"
+    ],
     "characterIds": [
       "deputy-ace",
       "eggchan",
@@ -2876,7 +2905,10 @@
     "id": "sum-zCqJWe1dczo",
     "videoId": "zCqJWe1dczo",
     "summary": "LettuceK, leader of the LAW, calls for an elected king and turns the server against FlameFrags. Flame saves his friend Lomedy but is beaten by Lettuce's hidden netherite army, and goes into exile vowing to master combat.",
-    "importantEvents": [],
+    "importantEvents": [
+      "LettuceK announces an election for King at the Northern Council",
+      "LettuceK exiles FlameFrags from Capitol City"
+    ],
     "characterIds": [
       "4cvit",
       "conexion",
@@ -3538,7 +3570,9 @@
     "id": "sum-DwlWTKGUBoQ",
     "videoId": "DwlWTKGUBoQ",
     "summary": "Parrot and Theo seek a sunken city in the Great Sea, escape the Ocean Rangers and rescue prisoner Boomie, but Theo quits. An invisible player kills Boomie to protect his identity, and Parrot vows to stop him.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu, as the Invisible Knight, kills Boomie in front of Parrot"
+    ],
     "characterIds": [
       "boomie",
       "dragonmc",
@@ -3557,7 +3591,9 @@
     "id": "sum-QlW3qCTCfK4",
     "videoId": "QlW3qCTCfK4",
     "summary": "Wemmbu joins Jaden_MAN's pirates in the Great Sea to hunt Boosfer. He kills Boomie in front of Parrot to protect his secret, then kills Marine Ranger leader TheLobsterMan and gives Jaden their base.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu, as the Invisible Knight, kills Boomie in front of Parrot"
+    ],
     "characterIds": [
       "boomie",
       "boosfer",
@@ -4446,7 +4482,9 @@
     "id": "sum-RDsvjW82SRc",
     "videoId": "RDsvjW82SRc",
     "summary": "Wemmbu enters AJTHEBOLD's PvP tournament for a rematch with FlameFrags. With advice from his rival Wyll, he beats Wyll and Sharpness to reach the final, where Flame outplays him and wins.",
-    "importantEvents": [],
+    "importantEvents": [
+      "FlameFrags beats Wemmbu in the final of AJTHEBOLD's PvP tournament"
+    ],
     "characterIds": [
       "ajthebold",
       "conexion",
@@ -4506,7 +4544,9 @@
     "id": "sum-VBhOumCHKac",
     "videoId": "VBhOumCHKac",
     "summary": "Wemmbu helps Baablu respawn the ender dragon, then learns Baablu and Fantst plan to farm dragons and destroy spawn. He teams up with MinuteTech, guardian of the End, and they fight the whole team off.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu and MinuteTech stop Baablu's ender-dragon plot"
+    ],
     "characterIds": [
       "4cvit",
       "baablu",
@@ -4841,7 +4881,9 @@
     "id": "sum-VKAJNHx40xQ",
     "videoId": "VKAJNHx40xQ",
     "summary": "Starting over, Wemmbu and Eggchan raid rival teams for leather, books and cows until Egg leaves to focus on his studies. Wemmbu wipes out a whole team, then fights FlameFrags in a rematch that ends in a disputed draw.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu-FlameFrags rematch at Flame's house ends in a disputed draw"
+    ],
     "characterIds": [
       "eggchan",
       "flamefrags",
@@ -4971,7 +5013,9 @@
     "id": "sum-4JyJCTNUEAc",
     "videoId": "4JyJCTNUEAc",
     "summary": "Framed as The Director inside BAT, Parrot goes on the run, and JumperWho secretly helps him by disguising him as a spy. The Director finally meets Parrot, admits killing Wifies and escapes; Jumper then leaves BAT.",
-    "importantEvents": [],
+    "importantEvents": [
+      "BAT accuses Parrot of being the Director; he flees"
+    ],
     "characterIds": [
       "derapchu",
       "jumperwho",
@@ -5564,7 +5608,10 @@
     "id": "sum-r_zCM4ueMAY",
     "videoId": "r_zCM4ueMAY",
     "summary": "Parrot, Wifies and Dean trek toward the Far Lands city to avenge Luigi, hunted by the Mafia all the way. Dean admits leaking their location and leaves, Wifies burns the compass, and Parrot arrives alone.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke and Mapicc, as Mafia, chase Parrot's group at a trial chamber",
+      "deanthebean9 confesses he has led the Mafia to Parrot's group"
+    ],
     "characterIds": [
       "deanthebean9",
       "f1nlo",
@@ -6327,7 +6374,9 @@
     "id": "sum-J0Jj6A72OoE",
     "videoId": "J0Jj6A72OoE",
     "summary": "Spoke sends Parrot and his friend Wifies on a scavenger hunt of clue discs. It's revenge: Wifies sacrifices himself to a chunk ban (a trap that bans whoever enters), and Spoke then steps in too.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wifies takes Spoke's chunk ban to spare Parrot; Spoke then bans himself"
+    ],
     "characterIds": [
       "flamefrags",
       "luigitoan",
@@ -6554,8 +6603,13 @@
     "summary": "Wemmbu and Eggchan enter the Underworld, where they cannot place or break blocks, until TheOathBinder frees them after overhearing them mention the Forge. They cross a griefed castle and barren land with an invisible Soul Keeper trailing them, and Mapicc joins to help corner a Soul Keeper for questioning.",
     "importantEvents": [],
     "characterIds": [
+      "eggchan",
+      "flamefrags",
+      "mapicc",
       "parrotx2",
-      "spokeishere"
+      "spokeishere",
+      "theoathbinder",
+      "wemmbu"
     ],
     "locationIds": [],
     "auto": false,
