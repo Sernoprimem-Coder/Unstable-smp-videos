@@ -73,7 +73,7 @@
   {
     "id": "sum-ZT-k42SC7L0",
     "videoId": "ZT-k42SC7L0",
-    "summary": "Fresh out of Terminus, FlameFrags takes temporary command of the LAW in its war with Cindercrest. He trades prisoners for the Warriors' help, frees LettuceK from Cindercrest's grip, crushes its invasion of LAW HQ and breaks NotSkrilley out of Terminus, then hands the LAW to Morr0w.",
+    "summary": "FlameFrags prepares for an all-out war against Cindercrest on the Unstable SMP server after escaping their prison. Returning to his base to gather supplies, FlameFrags is confronted by LettuceK, who warns him of Cindercrest's rage. Shortly after, a massive army of Cindercrest players ambushes FlameFrags inside his base. Trapped in cobwebs and surrounded, FlameFrags fights for survival against the overwhelming numbers. Members of LAW arrive on a flying ghast to rescue FlameFrags from the surrounding forces. FlameFrags escapes on the ghast and travels to the LAW Headquarters to seek aid from SargeLAW.",
     "importantEvents": [
       "The Nether Kingdom attacks Neverworm but is slaughtered by Spoke and the NULL.",
       "TorrinTheTitan offers the NULL a temporary alliance against ParrotX2's army.",
@@ -81,16 +81,12 @@
       "Spoke and others retreat to a weapon-testing site containing four player cages."
     ],
     "characterIds": [
-      "antaggg",
       "flamefrags",
       "lettucek",
-      "morr0w",
       "notskrilley",
-      "orioncat",
-      "parrotx2",
+      "saparata",
       "sargelaw",
-      "shoebilly",
-      "torrinthetitan"
+      "shoebilly"
     ],
     "locationIds": [],
     "source": "unstable-universe-wiki",
@@ -111,7 +107,47 @@
         "url": "https://unstable-universe-mc.fandom.com/wiki/Rebirth_Arc"
       }
     ],
-    "aiAt": "2026-12-15"
+    "aiAt": "2026-12-15",
+    "summaryAr": "",
+    "moments": [
+      {
+        "t": "0:00",
+        "text": "FlameFrags introduces his war against Cindercrest on the Unstable SMP."
+      },
+      {
+        "t": "0:05",
+        "text": "Flashback footage shows the rulers of Cindercrest and their vast player armies."
+      },
+      {
+        "t": "0:39",
+        "text": "FlameFrags arrives at his base after escaping from prison."
+      },
+      {
+        "t": "0:48",
+        "text": "LettuceK confronts FlameFrags and warns him that Cindercrest is coming for him."
+      },
+      {
+        "t": "1:33",
+        "text": "Cindercrest soldiers ambush FlameFrags inside his base."
+      },
+      {
+        "t": "1:42",
+        "text": "FlameFrags fights off multiple attackers while caught in cobwebs."
+      },
+      {
+        "t": "2:03",
+        "text": "FlameFrags looks out and sees hundreds of Cindercrest soldiers lining his perimeter wall."
+      },
+      {
+        "t": "2:12",
+        "text": "LAW members arrive on a flying ghast and rescue FlameFrags from his base."
+      },
+      {
+        "t": "2:22",
+        "text": "FlameFrags enters the LAW Headquarters to meet with SargeLAW."
+      }
+    ],
+    "auto": false
   },
   {
     "id": "sum-y5IdSoHdkgg",
@@ -248,7 +284,7 @@
   {
     "id": "sum-BWmWZTDxFrk",
     "videoId": "BWmWZTDxFrk",
-    "summary": "Trapped in the Underworld with a thousand ex-prisoners and unable to place blocks, Parrot leads them through mazes, wardens and traps, losing nearly all. He escapes alone, only for NULL to capture him.",
+    "summary": "Trapped in the Underworld far below the Nether alongside 1,000 under-geared players, Parrot searches for an exit while trying to keep as many players alive as possible. They encounter a tyrant named TheOathBinder inside a dark tower, who refuses to release the players and slaughters hundreds when he locks the structure down. Parrot leads the remaining survivors through treacherous ravines, ancient tombs filled with lethal Wardens, and a hallucination-filled snowy wasteland. As hunger and environmental hazards deplete their numbers to just a handful of players, internal betrayal breaks out over limited Striders. Player kamp3 turns on the group to steal a Strider, but Parrot eliminates him using a hidden poisoned suspicious stew. Reaching the final gateway back to the Overworld, Parrot's last two companions, hey_b1o and dunea91, sacrifice themselves by holding down pressure plates to keep the portal open. Parrot steps through the portal alone as the sole survivor of the 1,000 players, returning to the Overworld only to face an impending threat.",
     "importantEvents": [
       "Parrot introduces The Underworld, a place below the Nether where block placement and breaking are disabled.",
       "Parrot and his team wander the barren lands for 12 hours while dealing with broken coordinates.",
@@ -256,11 +292,8 @@
       "Parrot encounters TheOathBinder and questions why he can place and break blocks."
     ],
     "characterIds": [
-      "hey-b1o",
       "parrotx2",
-      "soul-keepers",
-      "theoathbinder",
-      "underscore"
+      "theoathbinder"
     ],
     "locationIds": [],
     "source": "unstable-universe-wiki",
@@ -281,7 +314,55 @@
         "url": "https://unstable-universe-mc.fandom.com/wiki/Exile_Arc"
       }
     ],
-    "aiAt": "2026-12-16"
+    "aiAt": "2026-12-16",
+    "summaryAr": "",
+    "moments": [
+      {
+        "t": "0:20",
+        "text": "Parrot leads 1,000 players trapped in the Underworld across a barren grey landscape."
+      },
+      {
+        "t": "3:09",
+        "text": "Parrot enters an ancient tower and meets TheOathBinder, who refuses to let the 1,000 players escape."
+      },
+      {
+        "t": "6:15",
+        "text": "The tower walls lock shut, and TheOathBinder slaughters hundreds of trapped players while Parrot leads survivors out using a boat clutch."
+      },
+      {
+        "t": "12:25",
+        "text": "Parrot builds a boat bridge across a massive ravine, allowing surviving players to jump across one by one."
+      },
+      {
+        "t": "21:05",
+        "text": "The group discovers an abandoned city filled with sweet berry bushes, where many players decide to remain behind."
+      },
+      {
+        "t": "30:08",
+        "text": "Parrot performs a boat drop into a pitch-black pit inside an ancient tomb and signals the crew to follow using a goat horn."
+      },
+      {
+        "t": "33:50",
+        "text": "Noise in the tomb activates sculk sensors, summoning Wardens that massacre most of the remaining crew."
+      },
+      {
+        "t": "45:15",
+        "text": "Survivors emerge into a snowy forest where fake hallucinations of dead players trick people into freezing in powdered snow."
+      },
+      {
+        "t": "52:00",
+        "text": "After encountering _Charon_, the ferryman who refuses to transport everyone, Parrot kills him to take control of his flying redstone boat."
+      },
+      {
+        "t": "57:55",
+        "text": "Upon reaching an island with only three Striders, kamp3 betrays the group, but dies after unknowingly consuming Parrot's poisoned suspicious stew."
+      },
+      {
+        "t": "1:09:45",
+        "text": "At the giant Nether portal gate, hey_b1o and dunea91 sacrifice themselves by holding down pressure plates so Parrot can return to the Overworld."
+      }
+    ],
+    "auto": false
   },
   {
     "id": "sum-IOS7FKtiyxE",
