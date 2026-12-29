@@ -4,10 +4,17 @@
     "videoId": "qvR50Jh7OmU",
     "summary": "Spoke is caught stealing from a group's base and ends up travelling with them to Merchant City and a loot-filled dungeon, while at home he locks down the End and has the NULL Commander raze it with wither cannons. The Nether Kingdom attacks, ReinaDrop crosses their path, and Morr0w jails the group at a LAW base because he distrusts Spoke. After the break-out they fight Invisible Mafia players and find a secret room with an end portal missing an eye.",
     "summaryAr": "",
-    "importantEvents": [],
+    "importantEvents": [
+      "Spoke is caught stealing and travels with the group to Merchant City.",
+      "Back home, Spoke locks down the End and has the NULL Commander raze it.",
+      "The Nether Kingdom attacks and Morr0w jails the group at a LAW base.",
+      "After the break-out they fight Invisible Mafia players.",
+      "They find a secret room with an end portal missing an eye."
+    ],
     "characterIds": [
       "morr0w",
-      "reinadrop"
+      "reinadrop",
+      "spokeishere"
     ],
     "locationIds": [],
     "auto": false,
@@ -6601,13 +6608,15 @@
     "id": "sum-rRcSULCJcAI",
     "videoId": "rRcSULCJcAI",
     "summary": "Wemmbu and Eggchan enter the Underworld, where they cannot place or break blocks, until TheOathBinder frees them after overhearing them mention the Forge. They cross a griefed castle and barren land with an invisible Soul Keeper trailing them, and Mapicc joins to help corner a Soul Keeper for questioning.",
-    "importantEvents": [],
+    "importantEvents": [
+      "Wemmbu and Eggchan enter the Underworld, where blocks cannot be placed or broken.",
+      "TheOathBinder frees them after hearing them mention the Forge.",
+      "An invisible Soul Keeper follows them across the castle and barren land.",
+      "Mapicc joins and helps corner a Soul Keeper for questioning."
+    ],
     "characterIds": [
       "eggchan",
-      "flamefrags",
       "mapicc",
-      "parrotx2",
-      "spokeishere",
       "theoathbinder",
       "wemmbu"
     ],
