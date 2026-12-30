@@ -459,7 +459,7 @@
   {
     "id": "sum-lA1ohDqw8XA",
     "videoId": "lA1ohDqw8XA",
-    "summary": "Seeking to decode Jamato's 'Tomb' book, Spoke enters the Underworld and solves puzzle dungeons with a hostile Mapicc. At the Citadel library he hears the scholars' warnings, then escapes and leaves Mapicc trapped.",
+    "summary": "Spoke uses NULL bedrock-breaking technology to descend below the Nether into the void dimension known as the Underworld, seeking the Citadel library to decipher a secret book stolen from JamatoP. Upon arrival, he discovers he is unable to place or break blocks, making his shulker boxes useless and trapping him in the dimension. As he navigates treacherous void chasms towards the west, he is ambushed by Mapicc, who followed him down seeking revenge. The two rivals form a tense, temporary alliance to complete the Citadel's puzzle rooms, including a mob-spawning button trap and a high-stakes Connect 4 game. Reaching the main library hall, they meet Athenaeum724, a scholar who warns Spoke of an impending server-wide war. After solving a final riddle to open the exit portal back to the Nether, Spoke betrays Mapicc by trapping him beneath a piston, escaping to the surface alone.",
     "importantEvents": [
       "Spoke has NULL break the bedrock at the bottom of the Nether.",
       "Spoke jumps into the void and arrives in the Underworld.",
@@ -468,11 +468,9 @@
     ],
     "characterIds": [
       "athenaeum724",
-      "george-junior",
+      "jamatop",
       "mapicc",
-      "raphael",
-      "spokeishere",
-      "underscore"
+      "spokeishere"
     ],
     "locationIds": [],
     "source": "unstable-universe-wiki",
@@ -493,7 +491,55 @@
         "url": "https://unstable-universe-mc.fandom.com/wiki/End_Civilization_Arc"
       }
     ],
-    "aiAt": "2026-12-16"
+    "aiAt": "2026-12-16",
+    "summaryAr": "",
+    "moments": [
+      {
+        "t": "0:19",
+        "text": "Spoke uses a NULL bedrock breaker to breach the Nether floor and drop into the Underworld."
+      },
+      {
+        "t": "1:36",
+        "text": "Spoke reaches the Underworld and discovers ancient ruined structures floating in the void."
+      },
+      {
+        "t": "2:18",
+        "text": "Spoke realizes he cannot break or place any blocks in the dimension."
+      },
+      {
+        "t": "5:20",
+        "text": "Spoke carefully navigates expanding void chasms using wind charges and ender pearls."
+      },
+      {
+        "t": "10:48",
+        "text": "Spoke spots the massive Citadel structure floating in the distance."
+      },
+      {
+        "t": "11:51",
+        "text": "Spoke executes a wind charge pearl-clutch to reach the entrance of the Citadel."
+      },
+      {
+        "t": "15:13",
+        "text": "Mapicc appears and attacks Spoke, having tracked him down into the dimension."
+      },
+      {
+        "t": "26:38",
+        "text": "Spoke and Mapicc enter a puzzle room filled with buttons that spawn hostile mobs."
+      },
+      {
+        "t": "45:25",
+        "text": "Spoke and Mapicc play a giant Connect 4 game against an unseen entity to unlock the door."
+      },
+      {
+        "t": "63:18",
+        "text": "Spoke and Mapicc meet Athenaeum724, a scholar guarding the Citadel library."
+      },
+      {
+        "t": "74:33",
+        "text": "Spoke traps Mapicc beneath a piston machine before escaping through the exit portal."
+      }
+    ],
+    "auto": false
   },
   {
     "id": "sum-we2dBzQxtgQ",
@@ -621,7 +667,7 @@
   {
     "id": "sum-V9HzAdwgf-I",
     "videoId": "V9HzAdwgf-I",
-    "summary": "Spoke leads NULL into the Overworld to seize the end portals. He faces invisible attackers and Jamato's warning of a greater threat, and wrecks the Vael Company when JumperWho begs him to give up NULL.",
+    "summary": "Having conquered the End, Spoke leads his army, NULL, in an invasion of the Overworld by launching TNT minecarts through the exit portal to annihilate Cindercrest's spawn trap. Spoke commands NULL to capture all 128 strongholds across the Overworld, establishing their new capital over the first stronghold they conquer from Cindercrest. Following coordinates found in JamatoP's writings about an assassin known as The Wraith, Spoke navigates an ancient underground labyrinth and meets JamatoP, who warns him of powerful forces threatening his empire. Upon returning to the capital, Spoke finds his former ally JumperWho held captive, but their interrogation is interrupted when tracking lamps reveal that multiple strongholds are simultaneously falling under attack. Spoke leads NULL to investigate the attacked stronghold, where they are ambushed by coordinated, invisible diamond-armored fighters and forced to retreat to the End. A subsequent deployment using a pearl cannon is sabotaged by an infiltrator, sending Spoke and his soldiers into a deadly Warden trap from which Spoke barely escapes. After hunting down the saboteur, Spoke discovers JumperWho and DukeVael allied against him at the Veil Company's grand stronghold. Spoke and NULL lay siege to the fortress, decimating the defenders and pushing JumperWho to the brink before Spoke turns his ambitions toward conquering the Underworld.",
     "importantEvents": [
       "NULL invades the Overworld and seizes its End portals",
       "JumperWho's invisible army turns on NULL; she escapes Spoke through a portal"
@@ -630,13 +676,65 @@
       "dukevael",
       "jamatop",
       "jumperwho",
-      "shoebilly",
       "spokeishere",
       "underscore"
     ],
     "locationIds": [],
     "source": "unstable-universe-wiki",
-    "aiAt": "2026-12-16"
+    "aiAt": "2026-12-16",
+    "summaryAr": "",
+    "moments": [
+      {
+        "t": "2:00",
+        "text": "Spoke orders NULL to launch TNT minecarts through the End portal to destroy the Cindercrest spawn camp."
+      },
+      {
+        "t": "10:48",
+        "text": "Spoke and Commander breach the Cindercrest fortress built over a stronghold and wipe out the defenders."
+      },
+      {
+        "t": "16:54",
+        "text": "Spoke sets his stasis pearl before launching himself from the pearl cannon to locate the Wraith."
+      },
+      {
+        "t": "27:12",
+        "text": "Spoke navigates deep into an underground chamber and discovers JamatoP waiting for him."
+      },
+      {
+        "t": "35:28",
+        "text": "Spoke returns to his stronghold and finds that JumperWho has been taken prisoner by Commander."
+      },
+      {
+        "t": "40:17",
+        "text": "The status lamps reveal that six of NULL's captured strongholds have suddenly been taken over."
+      },
+      {
+        "t": "44:05",
+        "text": "Spoke and NULL arrive at their attacked stronghold and are ambushed by invisible diamond-armored warriors."
+      },
+      {
+        "t": "61:06",
+        "text": "Sabotaged by a traitor, Spoke and NULL are teleported directly into an obsidian pit filled with Wardens."
+      },
+      {
+        "t": "63:44",
+        "text": "Spoke hunts down the saboteur fayduchess, who leaves a sign claiming allegiance to Purgatory before being killed."
+      },
+      {
+        "t": "69:29",
+        "text": "Spoke and the NULL army arrive at the Veil Company's stronghold and are confronted by DukeVael."
+      },
+      {
+        "t": "74:10",
+        "text": "Spoke calls in an aerial TNT strike on the Veil Company palace, destroying the structure and annihilating the defenders."
+      },
+      {
+        "t": "76:54",
+        "text": "Spoke corners JumperWho on the castle roof and orders NULL to execute her as punishment for her betrayal."
+      }
+    ],
+    "auto": false,
+    "ai": true
   },
   {
     "id": "sum-1EgS0othQe4",
@@ -726,7 +824,7 @@
   {
     "id": "sum-BCiRLHaeHkI",
     "videoId": "BCiRLHaeHkI",
-    "summary": "FlameFrags enters Antaggg's PvP tournament to avenge G0dofWar and wins every round with Falconu's help. He loses the final duel to Antaggg, who Falconu reveals was secretly swapping in other players.",
+    "summary": "FlameFrags travels to Warrior Island to participate in a high-stakes PvP tournament organized by Antaggg, hoping to avenge his fallen friend TheG0DofWar. After Antaggg lays out the rules, FlameFrags overcomes WitherSt0rm_ in the first round and defeats LordWhirlwind in a cavernous arena. He advances past Phantom in a perilous underground chamber despite the presence of a Warden. For the finals, Antaggg introduces a 2v2 format, where FlameFrags teams up with Falconu to defeat Smokebomb_. FlameFrags earns the right to face Antaggg directly in the championship match under agreed restrictions, but Antaggg eventually overpowers him. At the docks afterward, Falconu reveals that Antaggg cheated by swapping places with a fully equipped body double, prompting the two to plan a true rematch.",
     "importantEvents": [
       "FlameFrags enters a PVP tournament hosted by AJTHEBOLD to get a rematch against Wemmbu.",
       "Flame easily defeats Willsion and watches other matches involving players like WyLL, FerreMC, and Wemmbu.",
@@ -735,15 +833,11 @@
       "Flame buys blast protection in Merchant City and uses it to counter TheobaldTheBird's carts."
     ],
     "characterIds": [
-      "ajthebold",
       "antaggg",
       "falconu",
-      "ferremc",
       "flamefrags",
       "smokebomb",
-      "theobaldthebird",
-      "wemmbu",
-      "willsion"
+      "theg0dofwar"
     ],
     "locationIds": [],
     "source": "unstable-universe-wiki",
@@ -765,12 +859,60 @@
         "url": "https://unstable-universe-mc.fandom.com/wiki/Warriors_Arc"
       }
     ],
-    "aiAt": "2026-12-16"
+    "aiAt": "2026-12-16",
+    "summaryAr": "",
+    "moments": [
+      {
+        "t": "00:25",
+        "text": "FlameFrags travels by boat to Warrior Island to enter a tournament hosted by Antaggg to avenge his fallen friend."
+      },
+      {
+        "t": "01:18",
+        "text": "Antaggg welcomes the sixteen competitors and outlines the tournament rules before they sign the registry."
+      },
+      {
+        "t": "03:10",
+        "text": "FlameFrags fights and defeats his first-round opponent, WitherSt0rm_, inside the grand stone colosseum."
+      },
+      {
+        "t": "06:24",
+        "text": "FlameFrags battles LordWhirlwind in a cavernous arena, adapting against his opponent's trident and water techniques."
+      },
+      {
+        "t": "11:15",
+        "text": "FlameFrags meets Falconu during an intermission and reflects on past encounters and Antaggg's rising influence."
+      },
+      {
+        "t": "14:12",
+        "text": "FlameFrags enters a dimly lit underground arena to face Phantom in the semi-finals."
+      },
+      {
+        "t": "20:01",
+        "text": "Antaggg announces a 2v2 format for the tournament finals, prompting FlameFrags to choose Falconu as his partner."
+      },
+      {
+        "t": "23:23",
+        "text": "FlameFrags and Falconu engage Smokebomb_ in an explosive obsidian-and-lava arena until Smokebomb_ surrenders."
+      },
+      {
+        "t": "28:40",
+        "text": "FlameFrags challenges Antaggg directly for the championship duel, demanding restrictions on restocking during the match."
+      },
+      {
+        "t": "30:35",
+        "text": "FlameFrags and Antaggg duel under fire from an overhead ghast, culminating in FlameFrags running out of armor and losing."
+      },
+      {
+        "t": "37:56",
+        "text": "Falconu reveals to FlameFrags at the docks that Antaggg cheated by swapping with an identical decoy during their fight."
+      }
+    ],
+    "auto": false
   },
   {
     "id": "sum-yBy5NnLTiWQ",
     "videoId": "yBy5NnLTiWQ",
-    "summary": "TheG0DofWar trains FlameFrags as they fight through arena champions to retake his old base from Antaggg's warriors. G0dofWar is killed, and Antaggg uses dirty tricks to claim victory over Flame.",
+    "summary": "Seeking to reach the rank of Combat Grandmaster, FlameFrags makes a deal with TheG0DofWar to help him reclaim his fallen civilization in exchange for advanced combat training. TheG0DofWar instructs FlameFrags in foundational combat arts, testing his melee combos and teaching him rapid spear-swapping techniques. Together, they advance through the desert arenas, defeating several hostile champions who rely on crutches and cheap tactics. In the deep underground arena, the rules are shattered when a horde of enemy warriors ambushes them and executes TheG0DofWar with an arrow cannon. Pushed to his limit, FlameFrags unleashes mace and wind charge combos to eliminate the remaining combatants before confronting Antaggg, the leader who usurped the civilization. Antaggg uses unfair beacon effects before fleeing the fight, leaving FlameFrags determined to honor TheG0DofWar's legacy by upholding true warrior standards and seeking a rematch.",
     "importantEvents": [
       "TheG0dofWar is killed; Antaggg cheats Flame and claims the win"
     ],
@@ -781,7 +923,60 @@
     ],
     "locationIds": [],
     "source": "unstable-universe-wiki",
-    "aiAt": "2026-12-16"
+    "aiAt": "2026-12-16",
+    "summaryAr": "",
+    "moments": [
+      {
+        "t": "0:44",
+        "text": "TheG0DofWar agrees to train FlameFrags on the condition that they reclaim his former base together."
+      },
+      {
+        "t": "1:41",
+        "text": "TheG0DofWar tests FlameFrags' melee sword fundamentals by requiring him to land a five-hit combo."
+      },
+      {
+        "t": "3:55",
+        "text": "FlameFrags and TheG0DofWar defeat the civilization's first two arena champions."
+      },
+      {
+        "t": "6:08",
+        "text": "TheG0DofWar trains FlameFrags in spear-swapping to drastically increase his mobility."
+      },
+      {
+        "t": "8:42",
+        "text": "FlameFrags and TheG0DofWar battle MasterOfTurtles and CrowsofMars in the desert arena."
+      },
+      {
+        "t": "16:33",
+        "text": "The duo confronts a trio of heavily equipped champions in the underground amphitheater."
+      },
+      {
+        "t": "20:00",
+        "text": "A massive group of enemy fighters ambushes FlameFrags and TheG0DofWar, breaking combat standards."
+      },
+      {
+        "t": "22:40",
+        "text": "TheG0DofWar is killed by an arrow cannon and permanently banned from the server."
+      },
+      {
+        "t": "24:14",
+        "text": "FlameFrags uses wind charges and a mace to decimate the overwhelming enemy mob."
+      },
+      {
+        "t": "29:33",
+        "text": "FlameFrags confronts Antaggg, the ruler of the usurped civilization, in the grand arena."
+      },
+      {
+        "t": "34:36",
+        "text": "Antaggg flees the arena after using beacon status effects to gain an unfair advantage."
+      },
+      {
+        "t": "35:48",
+        "text": "FlameFrags resolves to uphold TheG0DofWar's principles of honorable combat and avenge him in a rematch."
+      }
+    ],
+    "auto": false,
+    "ai": true
   },
   {
     "id": "sum-8_Au10osdEo",
