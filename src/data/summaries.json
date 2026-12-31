@@ -584,7 +584,7 @@
   {
     "id": "sum-Ytm8WiQLNZA",
     "videoId": "Ytm8WiQLNZA",
-    "summary": "Wemmbu sets out to free Eggchan by destroying the many stasis pearls Arachn1d uses to hold him. With Yungyx, Jaden and Flame he topples Arachn1d and saves Egg, then loses the kingdom to Yungyx in a duel.",
+    "summary": "On the Unstable SMP, Wemmbu unites with Yungyx, Jaden MAN, The BanditKing, and The Codmaster14 to overthrow Arachn1d, the tyrannical ruler of the Kingdom of the Caves who holds Wemmbu's friend Eggchan hostage with linked stasis pearls. After an initial ambush fails due to Arachn1d's dead man's switch, the group embarks on a mission to locate and safely drop all 16 stasis pearls into the void using bedrock-breaking glitches. Wemmbu infiltrates secure facilities and duels FlameFrags to secure the remaining pearls, successfully freeing Eggchan. Back at the cave kingdom, Arachn1d activates a global Thorns curse machine and unleashes his army against them. Wemmbu infiltrates the subterranean core to disable the machine before defeating and banning Arachn1d for good. Following the victory, Yungyx challenges Wemmbu to an arena duel for the throne, leading Wemmbu and his friends to leave the kingdom behind.",
     "importantEvents": [
       "Spoke plans to take over the entire End dimension using NULL's control.",
       "His army deconstructs the Hunger Games arena for resources and rebuilds the pearl cannon.",
@@ -593,8 +593,6 @@
     ],
     "characterIds": [
       "arachn1d",
-      "descentofangel",
-      "dione4k",
       "eggchan",
       "flamefrags",
       "jaden-man",
@@ -622,12 +620,64 @@
         "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
       }
     ],
-    "aiAt": "2026-12-16"
+    "aiAt": "2026-12-16",
+    "summaryAr": "",
+    "moments": [
+      {
+        "t": "02:40",
+        "text": "Wemmbu and his allies pull Arachn1d into an ambush via stasis pearl, but Arachn1d escapes by revealing a dead man's switch on Eggchan."
+      },
+      {
+        "t": "14:15",
+        "text": "Wemmbu and Yungyx break bedrock beneath an obsidian chamber to drop a stasis pearl safely into the void."
+      },
+      {
+        "t": "22:15",
+        "text": "Wemmbu navigates deep inside an oceanic fortress and discovers a room filled with stasis pearls."
+      },
+      {
+        "t": "30:25",
+        "text": "The group gathers around a meeting table in their upgraded underground base to coordinate their attack on the remaining pearls."
+      },
+      {
+        "t": "37:50",
+        "text": "Wemmbu and Yungyx lure out and defeat guards outside the facility to safely access the stasis chambers."
+      },
+      {
+        "t": "42:30",
+        "text": "Wemmbu and Yungyx disarm the facility's pearls by voiding them through broken bedrock."
+      },
+      {
+        "t": "49:20",
+        "text": "Wemmbu engages FlameFrags in a forest duel to win the four pearls entrusted to him."
+      },
+      {
+        "t": "61:20",
+        "text": "Arachn1d teleports Eggchan to his side in the grand hall as Wemmbu and his allies arrive."
+      },
+      {
+        "t": "72:30",
+        "text": "Arachn1d triggers a Thorns curse mechanism, inflicting continuous damage on Wemmbu's faction."
+      },
+      {
+        "t": "85:05",
+        "text": "Wemmbu reaches the massive hidden redstone room and pulls the master switch to deactivate the Thorns curse."
+      },
+      {
+        "t": "89:25",
+        "text": "Yungyx strikes down Arachn1d, banishing him from the server and freeing the kingdom."
+      },
+      {
+        "t": "93:45",
+        "text": "Yungyx and Wemmbu duel in the center of the arena to determine who will claim rule over the Kingdom of the Caves."
+      }
+    ],
+    "auto": false
   },
   {
     "id": "sum-BkYekSPynVo",
     "videoId": "BkYekSPynVo",
-    "summary": "FlameFrags and Falconu defend the Canary civilization from Antaggg's warriors, surviving ambushes and an arrow cannon. Flame finally tracks down Antaggg's hidden stasis, forces a fair duel and beats him.",
+    "summary": "FlameFrags seeks to defeat Antaggg, a player who gained a reputation as the strongest fighter in Minecraft history through dishonest tactics and the defeat of FlameFrags' friend TheG0DofWar. Joining Falconu in the Canary civilization, FlameFrags meets LeaderCanary just before Antaggg arrives at their gates demanding unconditional surrender. FlameFrags and Falconu track down the enemy to an outpost, where Antaggg springs an ambush, though they manage to capture two of his warriors. After interrogating a prisoner who reveals Antaggg's plan to bomb Canary with TNT dupers, they attempt to evacuate the citizens to an allied trading town. Antaggg anticipates the evacuation and unleashes wardens upon the town, massacring civilians before proposing a prisoner exchange that also turns into an explosive trap. FlameFrags discovers Antaggg's secret stasis chamber and ambushes him as he teleports back, initiating their final showdown. Outmatched by FlameFrags' combat tactics across Canary, Antaggg concedes defeat and retreats. With Canary saved, LeaderCanary encourages Falconu to accompany FlameFrags on his continued travels.",
     "importantEvents": [
       "FlameFrags aims to defeat Wemmbu in a rematch to claim the title of the server's strongest player.",
       "Flame tells NotSkrilley about his goal and beats an invisible assassin associated with Wemmbu into stasis.",
@@ -639,9 +689,8 @@
       "falconu",
       "flamefrags",
       "leadercanary",
-      "notskrilley",
       "smokebomb",
-      "wemmbu"
+      "theg0dofwar"
     ],
     "locationIds": [],
     "source": "unstable-universe-wiki",
@@ -662,7 +711,59 @@
         "url": "https://unstable-universe-mc.fandom.com/wiki/Warriors_Arc"
       }
     ],
-    "aiAt": "2026-12-16"
+    "aiAt": "2026-12-16",
+    "summaryAr": "",
+    "moments": [
+      {
+        "t": "1:05",
+        "text": "FlameFrags and Falconu meet LeaderCanary in the throne room to discuss the conflict with Antaggg."
+      },
+      {
+        "t": "2:01",
+        "text": "Antaggg and his warrior legion gather outside Canary to issue an ultimatum to surrender."
+      },
+      {
+        "t": "6:33",
+        "text": "Antaggg springs an ambush after a scout leads FlameFrags and Falconu into an outpost."
+      },
+      {
+        "t": "17:15",
+        "text": "FlameFrags locates Antaggg's secret stasis chamber hidden behind a bookshelf in the castle."
+      },
+      {
+        "t": "20:43",
+        "text": "A captured warrior discloses that Antaggg plans to wipe out the civilization using TNT dupers."
+      },
+      {
+        "t": "28:14",
+        "text": "Wardens and explosive traps are unleashed on the civilians evacuated to the trading town."
+      },
+      {
+        "t": "39:23",
+        "text": "Antaggg blows up the prisoners during the exchange, turning the deal into a trap."
+      },
+      {
+        "t": "46:27",
+        "text": "FlameFrags strikes back against Antaggg's warriors using TNT minecarts and flaming arrows."
+      },
+      {
+        "t": "52:25",
+        "text": "FlameFrags and Falconu dive into the water to escape relentless pursuit by the warriors."
+      },
+      {
+        "t": "1:05:28",
+        "text": "FlameFrags waits in Antaggg's secret stasis chamber to surprise him upon teleporting back."
+      },
+      {
+        "t": "1:11:48",
+        "text": "Antaggg concedes defeat to FlameFrags after being overpowered in their duel."
+      },
+      {
+        "t": "1:12:20",
+        "text": "LeaderCanary and the Canary defenders celebrate FlameFrags' victory over Antaggg."
+      }
+    ],
+    "auto": false
   },
   {
     "id": "sum-V9HzAdwgf-I",
@@ -1519,7 +1620,7 @@
   {
     "id": "sum-ZjO0dep5VjU",
     "videoId": "ZjO0dep5VjU",
-    "summary": "Wemmbu teams up with the invisible assassin to find a kidnapped Eggchan, then learns the assassin has him. An auction for Egg becomes a brawl, and Arachn1d tells Wemmbu to join his caves or Egg dies.",
+    "summary": "After discovering his friend Eggchan has gone missing on the Unstable SMP, Wemmbu is approached by a mysterious player who claims Eggchan has been kidnapped by a hostile faction. The two form an uneasy alliance and search for leads across the server, beginning at a seaside fishing village where Yungyx is also hunting for Eggchan. Following clues to a destroyed wheat settlement, local guards accuse the mysterious player of being the true kidnapper, prompting Wemmbu to turn on him in combat. Wemmbu then pursues FlameFrags to a desert complex, where he learns FlameFrags previously captured Eggchan before the mysterious player stole him back. Realizing they share a common objective, Wemmbu and FlameFrags travel to Linnwyrm's mountain fortress to gather intelligence and re-arm with Jaden MAN. Led to a secluded mountain arena where an auction is being held for Eggchan, a fierce multi-faction battle erupts across the cliffs and crystal caverns. Navigating a vast subterranean labyrinth, Wemmbu confronts the conspirators in the inner sanctum, where Yungyx reveals their true scheme to blackmail Wemmbu into fighting for Arachnid.",
     "importantEvents": [
       "Flame questions _keycapper about Wemmbu's death and learns of Luke4472.",
       "Flame kills SpringMike in self-defense after being attacked on the streets.",
@@ -1533,7 +1634,6 @@
       "jaden-man",
       "linnwyrm",
       "lomedy",
-      "luke4472",
       "wemmbu",
       "yungyx"
     ],
@@ -1556,7 +1656,63 @@
         "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
       }
     ],
-    "aiAt": "2026-12-17"
+    "aiAt": "2026-12-17",
+    "summaryAr": "",
+    "moments": [
+      {
+        "t": "0:54",
+        "text": "Wemmbu confronts the mysterious player at his tree base and reluctantly agrees to team up to find Eggchan."
+      },
+      {
+        "t": "3:45",
+        "text": "Wemmbu and his companion arrive at a coastal village to purchase disguise armor and search for clues."
+      },
+      {
+        "t": "6:27",
+        "text": "Wemmbu attacks Yungyx, who has been aggressively interrogating fishermen about Eggchan's location."
+      },
+      {
+        "t": "13:20",
+        "text": "Villagers at a trampled wheat farm accuse the mysterious player of taking Eggchan, causing Wemmbu to turn on him."
+      },
+      {
+        "t": "17:15",
+        "text": "Wemmbu confronts FlameFrags at a desert base and detonates explosives after demanding Eggchan's return."
+      },
+      {
+        "t": "21:00",
+        "text": "FlameFrags explains that the mysterious player already stole Eggchan from his custody and agrees to help Wemmbu track him."
+      },
+      {
+        "t": "25:40",
+        "text": "Wemmbu and FlameFrags consult Linnwyrm at his island castle to uncover the mysterious player's coordinates."
+      },
+      {
+        "t": "30:05",
+        "text": "Wemmbu, FlameFrags, and Jaden MAN restock supplies and repair their gear in Linnwyrm's armory."
+      },
+      {
+        "t": "36:00",
+        "text": "Wemmbu and his allies arrive at an expansive mountain fortress where Arachn1d_ and Yungyx are waiting."
+      },
+      {
+        "t": "37:45",
+        "text": "The mysterious player appears in the mountain arena and starts an open auction for Eggchan."
+      },
+      {
+        "t": "40:28",
+        "text": "Negotiations collapse into an intense aerial and cave battle across the rocky peaks."
+      },
+      {
+        "t": "50:40",
+        "text": "Wemmbu enters deep stone catacombs and maneuvers through a winding labyrinth."
+      },
+      {
+        "t": "57:00",
+        "text": "In the inner sanctum, Yungyx reveals to Wemmbu that Eggchan was used purely as bait to force Wemmbu to fight on Arachnid's behalf."
+      }
+    ],
+    "auto": false
   },
   {
     "id": "sum-j7JddsoUH8A",
