@@ -198,7 +198,7 @@
   {
     "id": "sum-9-j9GWjyWpY",
     "videoId": "9-j9GWjyWpY",
-    "summary": "In NULL's five-floor End prison, Parrot wins duels, is trained by MinuteTech and cracks a door code, then wins the last round when Minute yields. Spoke, who built the prison, asks Parrot to join him, and Parrot refuses.",
+    "summary": "Trapped in a massive five-floor prison in the End dimension on the Unstable SMP, ParrotX2 is assigned inmate number #17718 and forced to fight for his freedom. On Floor 1, Parrot defeats inmate VexCrester in a colosseum combat trial. Moving to Floor 2, he meets MinuteTech, a former king of the End who reveals that Spoke constructed the prison to trap players. After losing a duel on Floor 3, Parrot undergoes rigorous PvP training with MinuteTech to master spacing, W-tapping, and aim, ultimately winning his rematch to advance. On Floor 4, Parrot decodes a hidden timestamp cipher to identify Door 11 as the only safe exit, saving himself and MinuteTech from deadly guards. On Floor 5, the pair team up to defeat a mace-wielding guard commander using a TNT minecart trap. Finally required to battle MinuteTech in a 1v1 duel for the single exit portal, MinuteTech surrenders so Parrot can return to the Overworld and confront Spoke.",
     "importantEvents": [
       "Parrot wakes up trapped in an End prison and waits in a queue until his number is called.",
       "A NULL general brings Parrot into a coliseum overseen by a NULL commander.",
@@ -208,9 +208,7 @@
     "characterIds": [
       "minutetech",
       "parrotx2",
-      "spokeishere",
-      "underscore",
-      "x"
+      "spokeishere"
     ],
     "locationIds": [],
     "source": "unstable-universe-wiki",
@@ -231,7 +229,63 @@
         "url": "https://unstable-universe-mc.fandom.com/wiki/Exile_Arc"
       }
     ],
-    "aiAt": "2026-12-15"
+    "aiAt": "2026-12-15",
+    "summaryAr": "",
+    "moments": [
+      {
+        "t": "1:51",
+        "text": "Parrot's inmate number is called, allowing him to step onto the Floor 1 entrance platform."
+      },
+      {
+        "t": "2:40",
+        "text": "Parrot is transported to the Floor 1 colosseum arena and confronted by VexCrester."
+      },
+      {
+        "t": "6:37",
+        "text": "Parrot defeats VexCrester with a spear to complete Floor 1."
+      },
+      {
+        "t": "11:15",
+        "text": "Parrot meets MinuteTech on Floor 2, who reveals that Spoke designed the End prison."
+      },
+      {
+        "t": "16:04",
+        "text": "Parrot and MinuteTech complete a difficult double neo jump to clear Floor 2."
+      },
+      {
+        "t": "20:22",
+        "text": "Parrot wins his first colosseum duel on Floor 3 against fernoedfelix."
+      },
+      {
+        "t": "25:38",
+        "text": "MinuteTech begins training Parrot in PvP techniques after Parrot loses a match."
+      },
+      {
+        "t": "37:45",
+        "text": "Parrot defeats oTilted in a high-stakes rematch to earn his passage off Floor 3."
+      },
+      {
+        "t": "47:48",
+        "text": "Parrot decodes the door timestamp cipher on Floor 4 to identify Door 11 as the safe path."
+      },
+      {
+        "t": "1:08:02",
+        "text": "MinuteTech detonates a TNT minecart to defeat the mace-wielding boss on Floor 5."
+      },
+      {
+        "t": "1:16:30",
+        "text": "Parrot lands a high-altitude mace hit on MinuteTech during their final duel."
+      },
+      {
+        "t": "1:23:37",
+        "text": "MinuteTech yields and surrenders the duel to allow Parrot to escape back to the Overworld."
+      },
+      {
+        "t": "1:26:42",
+        "text": "Parrot exits the prison and directly confronts Spoke at the End portal."
+      }
+    ],
+    "auto": false
   },
   {
     "id": "sum-8t8YBu7bdT0",
@@ -442,19 +496,71 @@
   {
     "id": "sum-h68WUZ8b0O0",
     "videoId": "h68WUZ8b0O0",
-    "summary": "Cloudwatch_ hires FlameFrags and NotSkrilley to find Windgrove's lost vault. After racing a rival Resistance group through traps, Cloud reveals there is no vault: it's a trap to kill overpowered players like Flame.",
+    "summary": "FlameFrags and NotSkrilley join Cloudwatch_, a representative of the Windgrove civilization, on a quest to locate a legendary vault filled with game-changing resources left behind by Windgrove's first king. As they travel across the server, they are relentlessly pursued by the Resistance, a hostile faction determined to claim the vault for themselves. Upon reaching Windgrove Castle, KingSkybound provides them with an unmapped compass clue, leading the trio deeper into enemy territory. After surviving intense battles, TNT minecart traps, and a perilous journey through the Nether, FlameFrags uses a summoned Wither to blast open the vault's obsidian exterior. However, once inside the central chamber, Cloudwatch_ turns on his companions, confessing that the vault story was entirely fabricated to lure them into a trap. FlameFrags and NotSkrilley are left trapped inside as the structure collapses around them.",
     "importantEvents": [
       "Cloudwatch's fake vault traps Flame in Terminus"
     ],
     "characterIds": [
       "cloudwatch",
+      "falconu",
       "flamefrags",
       "kingskybound",
-      "notskrilley"
+      "lomedy",
+      "notskrilley",
+      "saparata"
     ],
     "locationIds": [],
     "source": "unstable-universe-wiki",
-    "aiAt": "2026-12-16"
+    "aiAt": "2026-12-16",
+    "summaryAr": "",
+    "moments": [
+      {
+        "t": "0:04",
+        "text": "FlameFrags introduces the lore of Windgrove and the rumored vault containing ultimate server-saving power."
+      },
+      {
+        "t": "1:28",
+        "text": "Cloudwatch_ distributes coordinate books from a barrel to recruit explorers for the vault expedition."
+      },
+      {
+        "t": "3:26",
+        "text": "A greedy player attacks the group over loot distribution, but FlameFrags quickly kills him."
+      },
+      {
+        "t": "5:04",
+        "text": "FlameFrags, NotSkrilley, and Cloudwatch_ sneak away from the main expedition group to search on their own."
+      },
+      {
+        "t": "10:10",
+        "text": "The trio flees into a large city to escape a hostile group of players pursuing them."
+      },
+      {
+        "t": "19:10",
+        "text": "The group escapes from the city by riding a flying Ghast contraption high above the terrain toward Windgrove."
+      },
+      {
+        "t": "27:54",
+        "text": "KingSkybound welcomes the group at Windgrove Castle and grants them a compass leading to an unmapped tunnel."
+      },
+      {
+        "t": "35:48",
+        "text": "The Resistance traps NotSkrilley in a minecart tunnel, triggering a massive TNT explosion."
+      },
+      {
+        "t": "48:00",
+        "text": "The Resistance captures Cloudwatch_ in the Nether, demanding Wither skulls as ransom."
+      },
+      {
+        "t": "1:08:46",
+        "text": "FlameFrags uses TNT minecarts and a Wither to breach the vault's obsidian walls while fighting off the Resistance."
+      },
+      {
+        "t": "1:14:24",
+        "text": "Inside the obsidian chamber, Cloudwatch_ reveals he faked the vault quest and betrays his companions."
+      }
+    ],
+    "auto": false,
+    "ai": true
   },
   {
     "id": "sum-lA1ohDqw8XA",
@@ -4200,7 +4306,7 @@
   {
     "id": "sum-1zaoCECm97o",
     "videoId": "1zaoCECm97o",
-    "summary": "After losing to Wemmbu, FlameFrags rebuilds: he sets up a new base with Lomedy, farms experience, builds a wolf army and wipes out the Skullhound Bandits for full netherite. Then he hears Wemmbu has died.",
+    "summary": "After losing his ultimate gear and status in a battle against Wemmbu, FlameFrags sets out on a journey to rebuild his power from scratch on the Unstable SMP hardcore server. While attempting to recover potion supplies from his ruined old base, he is confronted and mocked by CraftedJoker and the Skullhound Bandits. FlameFrags escapes to a mesa biome, builds a new underground base, and enlists his friend Lomedy to construct essential farms and base systems. He crafts full diamond armor, builds a cobweb EXP farm, and mines nether gold, leading to a fight where he slays bandit FreeNight64 and loots netherite gear. FlameFrags then breeds an army of over 300 armadillo-armored wolves connected to a redstone teleportation machine. Returning to his old base, he unleashes the wolf horde to decimate the Skullhound Bandits, only to discover afterward that Wemmbu has already died.",
     "importantEvents": [
       "FlameFrags survives a dripstone trap and an ambush at his house.",
       "He sets out on a journey to obtain a full set of netherite armor again.",
@@ -4209,13 +4315,8 @@
     ],
     "characterIds": [
       "4cvit",
-      "ashen",
-      "clownpierce",
-      "ferremc",
       "flamefrags",
-      "helios",
       "lomedy",
-      "mugm",
       "wemmbu"
     ],
     "locationIds": [],
@@ -4237,7 +4338,55 @@
         "url": "https://unstable-universe-mc.fandom.com/wiki/Skill_Arc"
       }
     ],
-    "aiAt": "2026-12-18"
+    "aiAt": "2026-12-18",
+    "summaryAr": "",
+    "moments": [
+      {
+        "t": "0:00",
+        "text": "FlameFrags reflects on his defeat against Wemmbu and the loss of his reputation as the Immortal Demon."
+      },
+      {
+        "t": "0:46",
+        "text": "FlameFrags kills a player named RottenBanana who stole his freshly smelted iron."
+      },
+      {
+        "t": "1:56",
+        "text": "FlameFrags returns to his old base for potion supplies and is ambushed by CraftedJoker and his bandit gang."
+      },
+      {
+        "t": "5:17",
+        "text": "FlameFrags discovers a mesa lake location and begins excavating a new hidden mountain base."
+      },
+      {
+        "t": "9:18",
+        "text": "FlameFrags invites his friend Lomedy to help construct animal farms and base infrastructure."
+      },
+      {
+        "t": "10:17",
+        "text": "FlameFrags demonstrates cobweb combat traps and builds a cobweb EXP farm to enchant his diamond armor."
+      },
+      {
+        "t": "15:15",
+        "text": "FlameFrags encounters bandit FreeNight64 while mining gold in the Nether and engages in combat."
+      },
+      {
+        "t": "16:31",
+        "text": "FlameFrags eliminates FreeNight64 and loots high-tier Netherite equipment from his dropped shulker boxes."
+      },
+      {
+        "t": "22:32",
+        "text": "FlameFrags breeds a massive army of armored wolves and links them to a redstone teleportation machine."
+      },
+      {
+        "t": "25:02",
+        "text": "FlameFrags returns to his old base and unleashes his wolf army to wipe out the Skullhound Bandits."
+      },
+      {
+        "t": "28:21",
+        "text": "FlameFrags questions player keycappper and learns that Wemmbu has already died on the server."
+      }
+    ],
+    "auto": false
   },
   {
     "id": "sum-ji_ljyIrGxg",
