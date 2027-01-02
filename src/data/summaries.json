@@ -989,7 +989,7 @@
   {
     "id": "sum-ynkhNRpQ9Xc",
     "videoId": "ynkhNRpQ9Xc",
-    "summary": "Leading NULL, Spoke conquers the End: he defeats its guardian and old friend MinuteTech, forces Jamato to build wither cannons and destroys villages for the end crystals needed to escape the End.",
+    "summary": "Following his victory in Purgatory, Spoke leads his Null army to invade and conquer the End dimension to construct a supreme civilization. Upon arriving through the portal, Spoke demands control of the End, but MinuteTech refuses and destroys the End Portal to lock down the entire dimension. In order to reopen the portal and escape, Spoke must locate four rare End Crystals scattered across various player colonies to respawn the Ender Dragon. Spoke travels across the End with his captive JamatoP, using force, parkour challenges, and high-value trades with players like VoidMoon, MinerMan, and TimeDeo to collect the crystals. After placing all four crystals and defeating the Ender Dragon amidst widespread destruction, Spoke uses a stasis pearl to return to his castle and commands his army to destroy the stronghold portal room, permanently trapping MinuteTech in the End.",
     "importantEvents": [
       "Spoke gains control of NULL and plans to conquer the End dimension.",
       "Spoke's army deconstructs the Hunger Games arena and attacks a village above a stronghold.",
@@ -1003,7 +1003,6 @@
       "minutetech",
       "spokeishere",
       "timedeo",
-      "underscore",
       "voidmoon"
     ],
     "locationIds": [],
@@ -1026,7 +1025,51 @@
         "url": "https://unstable-universe-mc.fandom.com/wiki/End_Civilization_Arc"
       }
     ],
-    "aiAt": "2026-12-16"
+    "aiAt": "2026-12-16",
+    "summaryAr": "",
+    "moments": [
+      {
+        "t": "2:45",
+        "text": "Spoke activates a massive pearl cannon to teleport his Null army towards the stronghold."
+      },
+      {
+        "t": "6:10",
+        "text": "Spoke and his army travel through the End Portal into the End dimension."
+      },
+      {
+        "t": "11:15",
+        "text": "The Null army begins excavating End islands to gather materials for Spoke's new empire."
+      },
+      {
+        "t": "20:00",
+        "text": "Spoke attacks an End City colony using fireworks and explosive weaponry."
+      },
+      {
+        "t": "34:20",
+        "text": "Spoke discovers MinuteTech's note revealing the End Portal has been destroyed to lock down the dimension."
+      },
+      {
+        "t": "1:01:25",
+        "text": "Spoke completes VoidMoon's hardcore parkour challenge to earn the first End Crystal."
+      },
+      {
+        "t": "1:23:00",
+        "text": "Spoke overpowers MinerMan in his underwater monument base to secure the second End Crystal."
+      },
+      {
+        "t": "1:48:40",
+        "text": "Spoke trades his rare Mace to TimeDeo in exchange for the third End Crystal."
+      },
+      {
+        "t": "2:07:35",
+        "text": "Spoke places the four End Crystals to trigger the respawn of the Ender Dragon."
+      },
+      {
+        "t": "2:18:10",
+        "text": "Spoke uses his stasis chamber to return to his castle and orders the Null army to destroy the portal room."
+      }
+    ],
+    "auto": false
   },
   {
     "id": "sum-BCiRLHaeHkI",
@@ -1307,7 +1350,7 @@
   {
     "id": "sum-Ym2wmd19S_c",
     "videoId": "Ym2wmd19S_c",
-    "summary": "To prove he's the strongest, FlameFrags guards the stasis pearls holding Eggchan prisoner, which forces Wemmbu to fight him. Wemmbu gives up mid-duel, Flame hands over the pearls, and they promise a real fight later.",
+    "summary": "FlameFrags sets out on a mission on the Unstable SMP to challenge Wemmbu to a duel and prove he is the server's strongest player. After discussing his goal with NotSkrilley, FlameFrags travels to the underground city searching for Wemmbu's whereabouts. He gets ambushed by Jaden_MAN and a team of fighters, leading to a long chase and battle across multiple biomes. The_BanditKing interrupts the conflict and offers to lead FlameFrags to one of Eggchan's stasis chambers hidden inside an inverted house. After defeating a guard and discovering the stasis pearls, FlameFrags heads to Merchant City to prepare a counter-strategy against Wemmbu's orbital strike cannon. There he acquires stacks of obsidian from Spongs and learns to utilize cobwebs defensively before finally confronting Wemmbu in an intense battle.",
     "importantEvents": [
       "Flame is robbed by RottenBanana, whom he subsequently kills.",
       "Flame gets ambushed by the Skullhound Bandits and relocates to a mesa hill to build a new base.",
@@ -1316,14 +1359,9 @@
     ],
     "characterIds": [
       "descentofangel",
-      "eggchan",
       "flamefrags",
-      "jaden-man",
-      "lomedy",
       "notskrilley",
       "spongs",
-      "the-banditking",
-      "the-codmaster14",
       "wemmbu",
       "yungyx"
     ],
@@ -1342,7 +1380,59 @@
         "url": "https://unstable-universe-mc.fandom.com/wiki/I_Became_Powerful_on_a_Hardcore_Minecraft_Server"
       }
     ],
-    "aiAt": "2026-12-16"
+    "aiAt": "2026-12-16",
+    "summaryAr": "",
+    "moments": [
+      {
+        "t": "0:00",
+        "text": "FlameFrags introduces his quest to challenge Wemmbu for the title of the strongest player on the server."
+      },
+      {
+        "t": "0:49",
+        "text": "FlameFrags discusses his plan with NotSkrilley and repels an ambush from an assassin at his arena base."
+      },
+      {
+        "t": "3:30",
+        "text": "FlameFrags searches the underground city for Wemmbu and encounters Jaden_MAN and The_CodMaster14."
+      },
+      {
+        "t": "5:08",
+        "text": "FlameFrags gets ambushed by Jaden_MAN's squad and engages in an extended chase and fight across multiple biomes."
+      },
+      {
+        "t": "14:30",
+        "text": "The_BanditKing intervenes in the battle and takes FlameFrags to a mountain peak to propose an alliance."
+      },
+      {
+        "t": "17:27",
+        "text": "FlameFrags and The_BanditKing journey through a dense forest to reach an upside-down house structure."
+      },
+      {
+        "t": "18:24",
+        "text": "FlameFrags defeats the guard foodtown585 outside the house and gains access to the building."
+      },
+      {
+        "t": "18:57",
+        "text": "FlameFrags and The_BanditKing explore the upside-down house and discover Eggchan's stasis chamber containing four pearls."
+      },
+      {
+        "t": "25:32",
+        "text": "FlameFrags visits Merchant City to prepare supplies and devise a counter to Wemmbu's orbital strike cannon."
+      },
+      {
+        "t": "27:16",
+        "text": "FlameFrags interacts with Spongs at a bread stand and obtains nine stacks of obsidian after exposing his trap."
+      },
+      {
+        "t": "33:33",
+        "text": "FlameFrags arrives at Wemmbu's base where Wemmbu stands waiting with his squad."
+      },
+      {
+        "t": "35:16",
+        "text": "FlameFrags fights Wemmbu in the surrounding forest using cobwebs and obsidian to counter Wemmbu's explosive attacks."
+      }
+    ],
+    "auto": false
   },
   {
     "id": "sum-4v_jk0w7wR0",
@@ -2070,7 +2160,7 @@
   {
     "id": "sum-pS1bWc29g0Q",
     "videoId": "pS1bWc29g0Q",
-    "summary": "Hired to assassinate Mistrul, the feared enforcer of the hidden Mist civilization, FlameFrags infiltrates the Mist, brings in his friend Lomedy and duels Mistrul. As they flee, Lomedy is shot off their ghast.",
+    "summary": "FlameFrags infiltrates a secret, hidden civilization within the Mist on the Unstable SMP to locate and defeat its legendary warrior, Mistrul. Upon arriving at the Mist base, he is warned that members are never permitted to leave and is assigned to clear trial chambers with a partner named FluffalsSupreme. FluffalsSupreme suspects FlameFrags of spying, leading the leadership to institute a 2v1 trial by combat. After FlameFrags wins the arena duel, he is granted permission to bring in his own partner, recruiting his trusted ally Lomedy. FlameFrags and Lomedy sneak away from the civilization and survive a massive ambush from pursuing players by unleashing a pre-set wolf army. The duo tracks Mistrul to his secluded ice cave, where FlameFrags challenges him to a direct duel despite Mistrul wielding a powerful mace. After a grueling fight, Mistrul disengages into the fog, allowing FlameFrags and Lomedy to escape and prepare for a future rematch.",
     "importantEvents": [
       "FlameFrags attempts to fight Mistrul to free the members of the Mist civilization.",
       "Mistrul attacks the happy ghast, causing Lomedy to drop off and killing the mount.",
@@ -2102,7 +2192,59 @@
         "url": "https://unstable-universe-mc.fandom.com/wiki/Kingdoms_Arc_(disambiguation)"
       }
     ],
-    "aiAt": "2026-12-17"
+    "aiAt": "2026-12-17",
+    "summaryAr": "",
+    "moments": [
+      {
+        "t": "0:00",
+        "text": "An overview introduces the secret, fog-covered civilization in the Mist on the Unstable SMP."
+      },
+      {
+        "t": "0:40",
+        "text": "FlameFrags travels into the Mist while riding a Ghast."
+      },
+      {
+        "t": "5:11",
+        "text": "FlameFrags is paired with FluffalsSupreme to carry out trial chamber duties."
+      },
+      {
+        "t": "6:15",
+        "text": "FluffalsSupreme accuses FlameFrags of joining under false pretenses to hunt Mistrul."
+      },
+      {
+        "t": "10:43",
+        "text": "A trial by combat is declared to resolve FluffalsSupreme's accusation against FlameFrags."
+      },
+      {
+        "t": "12:05",
+        "text": "FlameFrags wins the 1v2 arena duel against FluffalsSupreme and squashlap."
+      },
+      {
+        "t": "16:08",
+        "text": "FlameFrags recruits his ally Lomedy into the Mist as his new partner."
+      },
+      {
+        "t": "19:48",
+        "text": "FlameFrags and Lomedy sneak out of the trial chambers to search for Mistrul."
+      },
+      {
+        "t": "25:17",
+        "text": "FlameFrags teleports a large wolf army to fight off a horde of pursuing players."
+      },
+      {
+        "t": "34:51",
+        "text": "FlameFrags and Lomedy discover Mistrul reading inside a hidden library in an ice cavern."
+      },
+      {
+        "t": "36:34",
+        "text": "FlameFrags engages Mistrul in an intense duel across the icy terrain."
+      },
+      {
+        "t": "44:42",
+        "text": "Mistrul retreats into the dark, allowing FlameFrags and Lomedy to fly away safely."
+      }
+    ],
+    "auto": false
   },
   {
     "id": "sum-cVm98BBkQRY",
